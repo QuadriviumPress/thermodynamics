@@ -367,7 +367,7 @@ def write_file(spec, known, vocab):
                                label=spec["label"]))
     if spec.get("hero"):
         w.emit(f":::{{figure}} ../images/{spec['hero']}")
-        w.emit(":alt: Chapter opening illustration")
+        w.emit(":alt: " + emit.FIGURE_ALT.get(spec["hero"], "Chapter opening illustration"))
         w.emit(":::")
         w.emit()
     w.emit(f"# {spec['heading']}")

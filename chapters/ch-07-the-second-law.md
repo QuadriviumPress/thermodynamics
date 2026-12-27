@@ -5,7 +5,7 @@ label: ch-07-the-second-law
 ---
 
 :::{figure} ../images/art-p184-1.svg
-:alt: Chapter opening illustration
+:alt: A red block represents the high-temperature reservoir at temperature T sub H.
 :::
 
 # 7. The Second Law
@@ -16,8 +16,7 @@ The Second Law
 
 *Engineer Carnot’s Troubling Discovery*
 
-:::{admonition} Executive summary
-:class: tip
+:::{important} Executive summary
 Heat only moves towards a body at a lower temperature. This poses a fundamental limit on the efficiency of work-heat transformations. This limit depends on the maximum and minimum temperatures at which a machine operates, and is usually very low. Carnot described an engine of maximum efficiency.
 :::
 
@@ -277,7 +276,7 @@ The essentials are here. Carnot outlined a theoretical thermodynamic cycle which
 We can describe the *Carnot cycle* with a fixed amount of mass maintained inside a cylinder undergoing four processes (figure 7.8). It commutes between temperatures $T_{H}$ (“hot” source at high temperature) and $T_{L}$ (“cold” source at low temperature), in order to produce net work:
 
 :::{figure} ../images/art-p183-1.svg
-:alt: Illustration from the original text
+:alt: Diagonal hatching denotes insulation during adiabatic compression, when no heat crosses the boundary.
 :::
 
 **Reversible adiabatic compression from 1 to 2**
@@ -295,7 +294,7 @@ At 2, the fluid has been compressed in the piston at temperature $T_{H}$. The cy
 This phase generates work output $(W_{2\rightarrow 3}< 0)$.
 
 :::{figure} ../images/art-p184-2.svg
-:alt: Illustration from the original text
+:alt: Diagonal hatching denotes insulation during adiabatic expansion, when no heat crosses the boundary.
 :::
 
 **Reversible adiabatic expansion from 3 to 4** In this stage, we aim to decrease the temperature of the fluid to that of the cold source $(T_{L})$.
@@ -305,7 +304,7 @@ At 3, the fluid is still at temperature $T_{H}$. The cylinder is then thermally 
 This phase generates work output $(W_{3\rightarrow 4}< 0)$.
 
 :::{figure} ../images/art-p184-3.svg
-:alt: Illustration from the original text
+:alt: A blue block represents the cold reservoir that receives heat during isothermal cooling.
 :::
 
 **Isothermal cooling from 4 to 1** In this final stage,
@@ -824,12 +823,14 @@ Finally, we assume that the efficiencies of thermal machines based on a Carnot c
 
 **Maximum Efficiency of an Engine** What is the maximum efficiency that a steam power plant can reach when operating in the atmosphere at room temperature $(15^{\circ}C$ or $59^{\circ} F)$, with a maximum temperature of $800^{\circ}C (1472^{\circ} F)$?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-7-1
+:label: sol-7-1
 :class: dropdown
 
 $\eta _{\max.}= 73.1\%$ (eq. 7/6, see example 7.3 p. 196).
 
-:::
 ```
 
 ```{exercise}
@@ -838,13 +839,15 @@ $\eta _{\max.}= 73.1\%$ (eq. 7/6, see example 7.3 p. 196).
 
 **Maximum Efficiency of a Refrigerator** What is the theoretical maximum efficiency that a household freezer could reach when operating between temperatures of $-6^{\circ}C$ and $20^{\circ}C (21.2^{\circ} F$ and $68^{\circ} F)$? For what reason(s) is the cop reached by conventional freezers (around $3)$ lower than this value?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-7-2
+:label: sol-7-2
 :class: dropdown
 
 1) $\mathrm{cop}_{\max.}= 10.3$ (eq. 7/7, see example 7.4 p. 197);
 2) Non-reversible compressions and expansions (thus $w_{4\rightarrow 3}+ w_{2\rightarrow 1}> 0$), especially if a valve is used (§6.2.3); Non-isothermal heat transfers.
 
-:::
 ```
 
 ```{exercise}
@@ -860,14 +863,16 @@ $\eta _{\max.}= 73.1\%$ (eq. 7/6, see example 7.3 p. 196).
 
 2. Estimate the theoretical minimum consumption of the pump on a very cold evening $(T_{\mathrm{ext}.}= -12^{\circ}C = 10.4 ^{\circ} F$; $T_{\mathrm{int}.}= 20^{\circ}C = 68 ^{\circ} F)$. 3. What will be the minimum consumption of the heat pump when the internal and external temperatures are $17^{\circ}C$ and $16^{\circ}C$ respectively? 4. What will be the theoretical minimum consumption of the heat pump in the case where the internal and external temperatures are identical? What happens in theory if the external temperature is higher than inside?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-7-3
+:label: sol-7-3
 :class: dropdown
 
 1) see §6.3.4;
 2) $\dot{W}_{\mathrm{net}}= \frac{\dot{Q}_{\mathrm{out}}}{\eta _{\max.}} = +1.09 kW$;
 3) $\dot{W}_{\mathrm{net}}= +34.5 W$ (!), $\dot{W}_{\mathrm{net}}= 0 W$; and when $T_{\mathrm{ext}.}> T_{\mathrm{int}.},\dot{W}_{\mathrm{net}}$ becomes negative: the heat pump operates as an engine…
 
-:::
 ```
 
 ```{exercise}
@@ -876,7 +881,10 @@ $\eta _{\max.}= 73.1\%$ (eq. 7/6, see example 7.3 p. 196).
 
 **Carnot Cycle** Since this cycle plays a central role in thermodynamics, it is useful to be able to describe it precisely: 1. Describe briefly the four phases of a Carnot engine cycle, describing the direction of heat transfers. 2. Why are heat transfers isothermal? 3. Is it preferable to use a perfect gas or a liquid-vapor mixture to perform this cycle? 4. What practical problems does the Carnot cycle pose?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-7-4
+:label: sol-7-4
 :class: dropdown
 
 1) see §7.3.4, especially figures 7.8 and 7.9;
@@ -884,7 +892,6 @@ $\eta _{\max.}= 73.1\%$ (eq. 7/6, see example 7.3 p. 196).
 3) It doesn't matter at all!
 4) Its volume and its power ratio are very large, and its power is infinitely small…
 
-:::
 ```
 
 ```{exercise}
@@ -893,7 +900,10 @@ $\eta _{\max.}= 73.1\%$ (eq. 7/6, see example 7.3 p. 196).
 
 **Carnot Steam Engine An attempt is made to set up a steam power plant based on the Carnot cycle to generate electricity (figure 7.17). The boiler operates at a maximum temperature of $527 ^{\circ} F (275^{\circ}C)$ and admits water in the state of saturated liquid. When the water leaves the boiler and enters the turbine, it is in the state of saturated vapor. 1. Draw the processes undergone by the water during one cycle on a pressure-volume diagram, qualitatively (that is, without showing numerical values). 2. At what pressure would the water need to be cooled to achieve an efficiency of $40 \%$? 3. What would be the power supplied by the plant if its mass flow rate was $9 kg s^{-1}(19.8 lb/s)$? 4. What would the cycle and the machine look like if the steam were to be further heated at a constant temperature of $527 ^{\circ} F$ at the outlet of the boiler? How would the efficiency of the engine vary then? *Diagram* CC-by-sa *Olivier Cleynen***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-7-5
+:label: sol-7-5
 :class: dropdown
 
 We see that when performed under the saturation curve, the Carnot cycle is already easier to perform in practice, since heat transfers occur at constant pressure (and thus do not require a moving part);
@@ -901,7 +911,6 @@ We see that when performed under the saturation curve, the Carnot cycle is alrea
 3) $q_{\mathrm{in}}= h_{\mathrm{LV} 275^{\circ}C}= +1574.3 kJ kg^{-1}$: we obtain $\dot{W}_{\mathrm{net}}= -\dot{m}\eta q_{\mathrm{in}}= -566.7 kW$;
 4) The power ratio and the complexity of the machine will increase, but the efficiency will remain unchanged!
 
-:::
 ```
 
    :::{figure} ../images/fig-7-17.jpg
@@ -918,12 +927,14 @@ We see that when performed under the saturation curve, the Carnot cycle is alrea
 
 **Reversibility of Machines** Briefly show that it is impossible to design a heat pump with efficiency higher than that achieved by a reversible machine, for example in the same way we did with an engine in fig. 7.7 p. 183.
 
-:::{admonition} Answer
+```
+
+```{solution} prob-7-6
+:label: sol-7-6
 :class: dropdown
 
 A heat pump like this could be powered by a Carnot engine; together, they would form a machine capable of carrying heat from $T_{L}$ to $T_{H}$ without the need for external work (with the arbitrary values shown here, $\dot{Q}_{\mathrm{out\ together}}= -40 W$).
 
-:::
 ```
 
 ```{exercise}
@@ -932,7 +943,10 @@ A heat pump like this could be powered by a Carnot engine; together, they would 
 
 **Ideal Turbine Engine A group of engineers in an engineering company is working on an air engine concept, operating in a steady-flow state using turbines and compressors. The engineers are using the Carnot cycle as a starting point. They plan to be able to supply heat at a temperature of $600^{\circ}C$ and reject heat at a temperature of $20^{\circ}C$. The pressure is 1 bar at the inlet of the adiabatic compressor and 30 bar at the inlet of the adiabatic turbine. These characteristics give the engine a specific net power of $70 kJ kg^{-1}$. 1. Represent schematically the general arrangement of this hypothetical engine, showing the path followed by the air, and all heat and work transfers. 2. Starting from the definition of the efficiency of an engine, show that the efficiency of a reversible engine can be quantified by the equation $\eta _{\mathrm{Carnot\,engine}}= 1 - \dfrac{T_{L}}{T_{H}}$ (equation 7/6). 3. What power will need to be supplied to the engine in the form of heat? 4. What will be the power rejected in the form of heat? Of course, the Carnot cycle is impractical in an industrial application and the group of engineers immediately adopts a modification. In order to be able to supply heat by internal combustion, it is necessary to later vent the air from the engine. Thus, in the modified engine, the expansion in the adiabatic turbine is interrupted when the pressure reaches 1 bar, and the “used” air is then rejected into the atmosphere. The rest of the engine is not affected. 5. Draw the new engine cycle on a pressure-volume diagram, qualitatively, comparing it to that of the Carnot cycle. 6. What is the temperature of the air when it is rejected from the engine? 7. What is the reduction in power of the adiabatic turbine compared to the ideal engine? 8. What amount of power is saved by removing the compressor that was rejecting heat? 9. What is now the efficiency of the engine?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-7-7
+:label: sol-7-7
 :class: dropdown
 
 1) This is the arrangement shown in fig. 7.9 p. 187;
@@ -945,7 +959,6 @@ A heat pump like this could be powered by a Carnot engine; together, they would 
 9) $\eta _{\mathrm{engine} 2}= 64.4 \%$, which is a -2 point change,
 very honorable given the considerable simplification of the machine!
 
-:::
 ```
 
 ```{exercise}
@@ -954,7 +967,10 @@ very honorable given the considerable simplification of the machine!
 
 **Irreversibilities in a Refrigerator We propose to study the operation of a refrigerator starting from a theoretical cycle allowing for maximum efficiency. The refrigerator operates strictly on a Carnot cycle, in a steady-flow state, with a liquid-vapor mixture. 1. Represent the refrigeration cycle on a pressure-volume diagram, indicating the direction of heat and work transfers. Of course, in practice, adiabatic compression and expansion cannot be carried out reversibly. 2. Represent the irreversible cycle on the pressure-volume diagram. 3. How will each of the heat and work transfers vary compared to the theoretical case? 4. Briefly show that these changes lead to a decrease in the efficiency (the cop) of the refrigerator.**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-7-8
+:label: sol-7-8
 :class: dropdown
 
 3) $w_{1\rightarrow 4}$ decreases, $w_{4\rightarrow 3}$ and $w_{3\rightarrow 2}$ increase, $w_{2\rightarrow 1}$
@@ -962,7 +978,6 @@ decreases; $q_{3\rightarrow 2}$ increases and $q_{1\rightarrow 4}$ decreases;
 4) Since $w_{\mathrm{net}}$ increases and $q_{\mathrm{in}}= q_{1\rightarrow 4}$ decreases,
 the cop $= \frac{q_{\mathrm{in}}}{w_{\mathrm{net}}}$ necessarily decreases.
 
-:::
 ```
 
 ```{exercise}
@@ -971,14 +986,16 @@ the cop $= \frac{q_{\mathrm{in}}}{w_{\mathrm{net}}}$ necessarily decreases.
 
 **Refrigeration in Stages A chemical plant uses a refrigeration system to control the temperature of hazardous products. We aim to study the least inefficient refrigeration system to equip it, here based on the Carnot cycle with a perfect gas. The minimum refrigeration temperature is $-50^{\circ}C$ and the heat is rejected at $40^{\circ}C$. While studying the characteristics of the Carnot cycle, a beginner engineer observes that the efficiency of the refrigerator increases if the heat rejection temperature is lowered (eq. 7/7 p. 196). S/he proposes to configure the refrigerator in such a way that it rejects heat at only $10^{\circ}C$. This heat at $10^{\circ}C$ would then be captured by a heat pump which would in turn bring it to $40^{\circ}C$. 1. Show that if the refrigerator operates on a reversible cycle, the proposed modification can only increase (or at best, keep the same) the total consumption of the refrigeration system. 2. Draw the cycle of the refrigerator and of the heat pump as proposed by the engineer on the same pressure-volume diagram, qualitatively. 3. Draw, on a pressure-volume diagram, the cycles that would be followed in the two machines if their expansion phases were adiabatic (without heat transfer), but non-reversible.**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-7-9
+:label: sol-7-9
 :class: dropdown
 
 Let’s bet that the student did better than the beginner engineer in the problem: with two reversible systems in series pumping a quantity
 $q_{\mathrm{in}}$ of heat at temperature $T_{1}= -50^{\circ}C$, with exchange temperature $T_{2}= 10^{\circ}C$ and final high temperature $T_{3}= 40^{\circ}C$, the necessary work
 is $w_{\mathrm{total}}= w_{\mathrm{net}1}+ w_{\mathrm{net}2}= \eta _{1}q_{\mathrm{in}}+ \eta _{2}(q_{\mathrm{in}}+ w_{\mathrm{net}1})= \left(\frac{T_{2}}{T_{1}} - 1\right)q_{\mathrm{in}}+ \left(\frac{T_{3}}{T_{2}} - 1\right)\left(q_{\mathrm{in}}+ \left(\frac{T_{2}}{T_{1}} - 1\right)q_{\mathrm{in}}\right)= \left(\frac{T_{3}}{T_{1}} - 1\right)q_{\mathrm{in}}$, which is the work (and thus the inefficiency) of a single reversible machine operating between $T_{1}$ and $T_{3}$. Stacking two machines in series therefore brings no theoretical advantage.
 
-:::
 ```
 
 ```{exercise}
@@ -987,7 +1004,10 @@ is $w_{\mathrm{total}}= w_{\mathrm{net}1}+ w_{\mathrm{net}2}= \eta _{1}q_{\mathr
 
 **Gasoline Engine Based on a Carnot Cycle We aim to quantify the minimum gasoline consumption that could result from a piston-cylinder automotive engine generating $100 kW$ of power (about $130 hp)$, given some practical constraints imposed by the limited available volume and weight limits: • The compression ratio (namely, the ratio $\frac{v_{\max.}}{v_{\min.}}$ ) is $12$ during the adiabatic phases (to limit mechanical constraints); • The maximum temperature is $1300 K$ (imposed by material resistance); • The engine has four cylinders, each performing $400$ cycles per minute. The engine is fueled by gasoline with a specific heat of combustion of $40 MJ kg^{-1}$. If we consider the best engine that can be designed: 1. At what temperature would the heat be rejected? 2. What would be the efficiency of the engine? 3. What would be the amount of heat to be supplied for each combustion, and the corresponding fuel mass? 4. What would be the hourly gasoline consumption?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-7-10
+:label: sol-7-10
 :class: dropdown
 
 1) At the outlet, $T_{1}= 208^{\circ}C$ (eq. 4/37);
@@ -995,5 +1015,4 @@ is $w_{\mathrm{total}}= w_{\mathrm{net}1}+ w_{\mathrm{net}2}= \eta _{1}q_{\mathr
 $3)\dot{Q}_{\mathrm{in}}= 158.8 kW$ so $Q_{\mathrm{combustion} \mathrm{one} \mathrm{cylinder}}= 5.955kJ \mathrm{at} \mathrm{each} \mathrm{combustion.a} \mathrm{cylinder}, m_{\mathrm{fuel} \mathrm{combustion}}= \frac{Q_{\mathrm{combustion} \mathrm{one} \mathrm{cylinder}}\mathrm{We} \mathrm{obtain},}{q_{\mathrm{fuel}}} \mathrm{for}= 0.149 g$;
 $4)\dot{m}_{\mathrm{fuel}}= 14.3 kg/h = 31.5 lb/h$.
 
-:::
 ```

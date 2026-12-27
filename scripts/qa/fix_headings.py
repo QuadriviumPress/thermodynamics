@@ -80,7 +80,7 @@ def main():
         # the chapter's executive summary box, dropped by the conversion
         summary = executive_summary(ch["start_page"])
         if summary and "Executive summary" not in text:
-            block = (":::{admonition} Executive summary\n:class: tip\n"
+            block = (":::{important} Executive summary\n"
                      f"{summary}\n:::")
             # place it after the chapter's opening frontmatter + title
             m = re.search(r"^## Introduction\s*$", text, re.M)

@@ -5,7 +5,7 @@ label: ch-09-steam-power-cycles
 ---
 
 :::{figure} ../images/art-p245-1.jpg
-:alt: Chapter opening illustration
+:alt: A short vertical line rises from A near the left edge of the saturation dome to B at the same entropy.
 :::
 
 # 9. Steam Power Cycles
@@ -16,8 +16,7 @@ Steam Power Cycles
 
 *The Understated Charm of Thermal Power Plant Water Circuits*
 
-:::{admonition} Executive summary
-:class: tip
+:::{important} Executive summary
 Steam engines are used in stationary applications. Many modifications are made to ideal cycles to reduce cost and increase machine power.
 :::
 
@@ -316,7 +315,7 @@ The process can be drawn qualitatively on a temperature-entropy diagram as follo
 ````
 
 :::{figure} ../images/art-p248-1.jpg
-:alt: Illustration from the original text
+:alt: The vertical path from A reaches B prime inside the dome. The actual expansion curves right to B at greater entropy on the same isobar.
 :::
 
 ````{prf:example}
@@ -707,12 +706,14 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 
 **Superheated Rankine cycle The *Électricité de France* power plant in Porcheville (figure 9.27) received heat from the combustion of oil, and used a steam cycle to power an electric generator. In the power plant, water cycled between the pressures of $0.1$ and $140 bar (0.15$ and $2031 psi)$. The steam reached $545^{\circ}C (1013 ^{\circ} F)$, and the turbines had an isentropic efficiency of $80 \%$. For the purposes of the problem, we consider that the cycle was based on a superheated Rankine cycle. 1. Sketch the physical water circuit in the power plant; draw the cycle followed on a temperature-entropy diagram, qualitatively (that is, without showing numerical values), showing the saturation curve. 2. What is the enthalpy of the water at the outlet of the turbines? 3. What is the enthalpy of the water at the outlet of the pumps? 4. What is the thermal efficiency of the power plant? 5. What is the specific steam consumption of the power plant, namely, the mass of steam that must enter the turbine for the installation to supply $1 kWh$ of work? *Photo* CC-0 *Olivier Cleynen***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-9-1
+:label: sol-9-1
 :class: dropdown
 
 1) See figures 9.14 and 9.15 p. 256; 2) With $s_{\mathrm{E}}= s_{\mathrm{D}}= 6.5399 kJ kg^{-1}$ and $\eta _{\mathrm{T}}= 80 \%$, we obtain $h_{\mathrm{E}}= 2287.7 kJ kg^{-1}$ as in example 9.2 p. 249; 3) Using equation 9/4 we obtain $h_{\mathrm{B}}= 205.9 kJ kg^{-1}$
 
-:::
 ```
 
    :::{figure} ../images/fig-9-27.jpg
@@ -731,13 +732,15 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 
 **Implementation of a reheating process The Porcheville power plant described in Problem 9.1 is modified to accommodate a series of reheating tubes. The water expansion is stopped at 18 bar in the turbines, and the steam is brought back to the maximum temperature of the cycle (that is, $545^{\circ}C)$. The power plant is fueled by heavy fuel oil known as “ulsd”, with a density of $1050 kg m^{-3}$ and a heat of combustion of $40.2 MJ kg^{-1}$. The air used for combustion enters the boiler at a temperature of $15^{\circ}C$ and a pressure of 1 bar. It is heated to a temperature of $820^{\circ}C$ at constant pressure through combustion, before passing around the water pipes. When it leaves the boiler, its temperature is $180^{\circ}C$. 1. What is the new thermal efficiency of the power plant? 2. What is its new specific steam consumption? 3. What air flow rate must be admitted to the boiler in order to maintain a net power of $60 MW$? 4. What is the boiler efficiency? 5. What is the hourly volumetric flow rate of fuel? 6. An engineer proposes to pass the intake air duct through the exhaust gases (without mixing them) to increase its temperature before combustion. Do you think this is a good idea?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-9-2
+:label: sol-9-2
 :class: dropdown
 
 1) $h_{\mathrm{D}2}= 2960.8 kJ kg^{-1}, h_{\mathrm{E}2}= 3570.3 kJ kg^{-1}$, $h_{\mathrm{F}}= 2642.7 kJ kg^{-1}$, thus the efficiency reaches $\eta _{\mathrm{thermal} 2}= 36.31 \%$ (+1 point, already a significant improvement); 2) ssc = $2.576 kg/(kW h) (-18 \%$, good work); 3) In the boiler, the heat rejected by the air is gained by the water:$\dot{m}_{\mathrm{air}}= \frac{-Q\dot{} _{\mathrm{water}}}{c_{p}\Delta T} = \frac{W_{\mathrm{net}}}{\eta _{\mathrm{thermal}}} c_{p}(T_{\mathrm{air}}1_{3}-T_{\mathrm{air} 2}) = 256.9 kg s^{-1}.4) \eta _{\mathrm{boiler}}=5)\dot{V}_{\mathrm{fuel}}3893 imp gal/h$;$=^{Q_{\mathrm{received} \mathrm{by} \mathrm{the} \mathrm{air}}}= 79.5 \%$;$_{\rho _{\mathrm{fuel}}c_{\mathrm{fuel}}\eta _{\mathrm{boiler}}}= 17.7 m^{3}h^{-1}=$
 6) It is an excellent idea. In this way, we reduce the heat carried away by the exhaust gases at the boiler outlet, immediately increasing $\eta _{\mathrm{boiler}}$.
 
-:::
 ```
 
 ```{exercise}
@@ -746,12 +749,14 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 
 **Cycle with regeneration In a polar icebreaker ship (figure 9.28), the propellers are driven by a steam system, itself powered by a nuclear reactor. The cycle is based on a superheated Rankine cycle between pressures of $30$ and 0.5 bar. The steam, heated by a secondary pressurized water system that passes through the reactor, reaches $310^{\circ}C (590 ^{\circ} F)$. For the sake of not overloading this problem, we consider that the turbine is isentropic and perfectly insulated. 1. What is the thermal efficiency of the power plant? 2. We define the specific steam consumption as the inverse of the net power of the power plant: it is the mass of steam that has passed through the turbine when the power plant has generated $1 kWh$ of work. What is the specific consumption of the power plant? *Photo* CC-by-sa *by Commons User:Kiselev d* An engineer proposes to modify the cycle and make it regenerative by extracting steam from the turbine to insert it into the compression circuit. S/he suggests separating the compression into two stages, one from 0.5 bar to 6 bar, and the second from 6 bar to 30 bar; and then inserting the extracted steam into the feedwater between the two pumps. The steam extraction rate is such that the water at the outlet of the mixer is exactly at the saturation point. 1. Make a sketch of the proposed setup (that is, the physical circuit followed by the steam). 2. Draw the cycle qualitatively (that is, without showing numerical values) on a temperature-entropy diagram, showing the saturation curve. 3. What percentage of the turbine steam flow rate would need to be extracted at 6 bar in order to heat the water to saturation between the two pumps? 4. Does the shaft power increase or decrease, and by how much? 5. Does the efficiency of the power plant increase or decrease, and by how much?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-9-3
+:label: sol-9-3
 :class: dropdown
 
 The *50 Let Podeby* actually operates between $29 a$nd 0.75 bar, but these values are not tabulated in the steam tables for this book. 1) Using the diagram from figures 9.14 and 9.15 on page 256, $h_{\mathrm{A}}= 340.5 kJ kg^{-1}, h_{\mathrm{B}}= 343.54 kJ kg^{-1}$, $h_{\mathrm{D}}= 3017.4 kJ kg^{-1}, h_{\mathrm{E}}= 2284.5 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal}}= 27.294 \%$; 2) ssc $= 4.93 kg/(kW h)$; 3) See figure 9.20 p. 259; 4) See figure 9.21 p. 259; 5) $h_{\mathrm{bleed}}= 2673.9 kJ kg^{-1}, h_{\mathrm{pre-mix}}= 341.1 kJ kg^{-1}$, $h_{\mathrm{post-mix}}= 670.4 kJ kg^{-1}$: thus the proportion needed to saturate the water after mixing is $z = 14.1 \%$; 6) $w_{\mathrm{net} 2}= -674.87 kJ kg^{-1}(-9.2 \%$: a tragedy!); 7) $q_{\mathrm{boiler}}= 2344.4 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal} 2}= 28.786 \% (+1.49 pt$: is it really desirable in this application?).
 
-:::
 ```
 
    :::{figure} ../images/fig-9-28.jpg

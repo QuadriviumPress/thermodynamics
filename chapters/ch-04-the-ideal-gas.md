@@ -5,7 +5,7 @@ label: ch-04-the-ideal-gas
 ---
 
 :::{figure} ../images/art-p110-1.svg
-:alt: Chapter opening illustration
+:alt: A curve rises toward the left from A to B as the gas is compressed.
 :::
 
 # 4. The Ideal Gas
@@ -16,8 +16,7 @@ The Ideal Gas
 
 *The Improbable Thermometer of Scholar Clapeyron*
 
-:::{admonition} Executive summary
-:class: tip
+:::{important} Executive summary
 The ideal gas is a mathematical model that allows us to predict the properties (internal energy, enthalpy) of a gas simply based on its temperature. By approximation, air is an ideal gas.
 :::
 
@@ -1098,13 +1097,15 @@ w_{1\rightarrow 2}= RT_{\mathrm{cst}.}\ln \left(\frac{p_{2}}{p_{1}}\right) = RT_
 
 **Air Pressure** A mass of $5 kg (11 lb)$ of air is enclosed in a tank of $2 m^{3}(528.3 US gal)$. 1. What are its specific volume and density? 2. What is the pressure if the temperature is $20^{\circ}C$?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-1
+:label: sol-4-1
 :class: dropdown
 
 1) $v_{1}= \frac{V_{1}}{m_{1}} = 0.4 m^{3}kg^{-1}$; $\rho _{1}= \frac{1}{v_{1}} = 2.5 kg m^{-3}$
 2) $p_{1}= \frac{RT_{1}}{v_{1}} = 2.103 bar$.
 
-:::
 ```
 
 ```{exercise}
@@ -1113,7 +1114,10 @@ w_{1\rightarrow 2}= RT_{\mathrm{cst}.}\ln \left(\frac{p_{2}}{p_{1}}\right) = RT_
 
 **Heating of an Air Tank A compressed air tank made out of sealed concrete has a fixed volume of $1.2 m^{3}$. Air is stored in it at a pressure of 2 bar. The tank is placed in the sun and solar heating raises the temperature from $5^{\circ}C$ to $60^{\circ}C (41 ^{\circ} F$ to $140 ^{\circ} F)$. 1. What are the mass, specific volume, density, and pressure inside the tank, before and after heating? When the temperature reaches $60^{\circ}C$, a valve opens and lets air escape to bring the pressure in the tank back down to the initial pressure of $2 bar (29 psi$. During the release, the temperature of the air inside the tank remains constant. 2. How much air mass should be allowed to escape? When the pressure has reached 2 bar, the valve closes and the tank, once again sealed, cools slowly at constant volume. The final temperature returns to $5^{\circ}C$. 3. What is the final pressure in the tank?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-2
+:label: sol-4-2
 :class: dropdown
 
 1) $m_{1}= \frac{p_{1}V_{1}}{RT_{1}} = 3.006 kg$; $v_{1}= 0.3991 m^{3}kg^{-1}$;
@@ -1122,7 +1126,6 @@ $m_{2}= m_{1}; v_{1}= v_{2}; \rho _{1}= \rho _{2}; p_{2}= \frac{RT_{2}}{v_{2}} =
 2) $m_{3}= 2.51 kg$, thus $m_{\mathrm{exhaust}}= m_{3}-m_{2}0.4959 kg$;
 $3) p_{4}= \frac{RT_{4}m_{4}}{V_{4}} = 1.67bar.$
 
-:::
 ```
 
 ```{exercise}
@@ -1131,12 +1134,14 @@ $3) p_{4}= \frac{RT_{4}m_{4}}{V_{4}} = 1.67bar.$
 
 **Energy and Temperature** There is air in a flexible compartment at a pressure of $3 bar (43.51 psi)$. Its internal energy is $836 kJ kg^{-1}$. It is heated at constant pressure until $900^{\circ}C$; then it is cooled and expanded while its properties vary according to the relation $p v^{1.1}=$ const. until its temperature reaches $25^{\circ}C$. *[Trick question]* How much energy has it received or rejected since the beginning of the process?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-3
+:label: sol-4-3
 :class: dropdown
 
 $\Delta u = c_{v}T_{3}- u_{1}= -622 kJ kg^{-1}$ (easily calculated with the final temperature and does not depend on the process or intermediate states).
 
-:::
 ```
 
 ```{exercise}
@@ -1145,12 +1150,14 @@ $\Delta u = c_{v}T_{3}- u_{1}= -622 kJ kg^{-1}$ (easily calculated with the fina
 
 **Power of an Air Pump An air pump (figure 4.15) compresses air adiabatically, with a steady flow. The air temperature increases from $15^{\circ}C$ to $100^{\circ}C$. What is the specific power input? portable air tank *Photo by Commons User:Grikalmis (retouched, public domain)***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-4
+:label: sol-4-4
 :class: dropdown
 
 $w_{1\rightarrow 2}= \Delta h = c_{p}\Delta T = +85.4 kJ kg^{-1}$ (3/15 & 4/13)
 
-:::
 ```
 
    :::{figure} ../images/fig-4-15.jpg
@@ -1167,13 +1174,15 @@ $w_{1\rightarrow 2}= \Delta h = c_{p}\Delta T = +85.4 kJ kg^{-1}$ (3/15 & 4/13)
 
 **Turbine of a Turbojet Engine A student disassembles the *Turboméca Marboré* turbojet engine from a Fouga Magister in order to study and modify its operation. S/he operates the engine on a test bench. At the inlet of the turbine, the conditions are measured at $110 m s^{-1}(246 mph)$ and $1000^{\circ}C (1832 ^{\circ} F)$. At the outlet of the turbine, these properties are measured at $125 m s^{-1}(279.6 mph)$ and $650^{\circ}C (1202 ^{\circ} F)$. The student also measures the heat losses from the turbine as $75 kJ kg^{-1}$. 1. What is the specific power delivered by the turbine? 2. What condition must the student maintain to obtain a power of $1 MW$?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-5
+:label: sol-4-5
 :class: dropdown
 
 1) With equation 3/15, $w_{\mathrm{turbine}}= c_{p}(T_{\mathrm{B}}- T_{\mathrm{A}}) + \frac{1}{2}(C_{\mathrm{B}}^{2}- C_{\mathrm{A}}^{2}) - q_{\mathrm{A}\rightarrow \mathrm{B}}= -275 kJ kg^{-1}$
 2) $\dot{m}= \frac{\dot{W}_{\mathrm{turbine}}}{w_{\mathrm{turbine}}} = 3.64 kg s^{-1}$
 
-:::
 ```
 
 ```{exercise}
@@ -1182,13 +1191,15 @@ $w_{1\rightarrow 2}= \Delta h = c_{p}\Delta T = +85.4 kJ kg^{-1}$ (3/15 & 4/13)
 
 **Elementary Processes: Isothermal Compression** A mass of $3.5 kg (7.716 lb)$ of air is compressed reversibly in an isothermal manner (constant temperature) from $2 bar$ and $15^{\circ}C$ to $45 bar$ (from $29.01 psi$ and $59^{\circ} F$ to $652.7 psi)$. 1. Draw the process qualitatively (that is, without showing numerical values) on a pressure-volume diagram. 2. What are the amounts of work and heat involved? 3. If the compression were carried out in a reversible adiabatic manner, would the final volume be different?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-6
+:label: sol-4-6
 :class: dropdown
 
 2) With equation 4/26, $w_{1\rightarrow 2}= +257.58 kJ kg^{-1}$ (so, an amount of work received); $W_{1\rightarrow 2}= +901.2 kJ$; $Q_{1\rightarrow 2}= -W_{1\rightarrow 2}$ (so, an amount of heat expended)
 3) Yes, we would have $v_{2 \mathrm{ad.rev}.}= v_{1}\left(\frac{p_{1}}{p_{2}}\right)^{\frac{1}{\gamma}} > v_{2 \mathrm{isoth}.}= v_{1}\left(\frac{p_{1}}{p_{2}}\right)$.
 
-:::
 ```
 
 ```{exercise}
@@ -1197,13 +1208,15 @@ $w_{1\rightarrow 2}= \Delta h = c_{p}\Delta T = +85.4 kJ kg^{-1}$ (3/15 & 4/13)
 
 **Elementary Processes: Isobaric and Isochoric Coolings** A mass of $2 kg$ of air in a deformable reservoir is at a pressure of $4.5 bar (65.27 psi)$ and occupies a volume of $800 L (211.3 US gal)$. It is cooled, and the reservoir maintains constant pressure until the volume has been reduced by $40\%$. After this, the cooling is continued at constant volume until the temperature reaches $25^{\circ}C (77 ^{\circ} F)$. 1. Sketch the process on a pressure-volume diagram. 2. What is the work done by the air? 3. What is the heat cost for the entire process?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-7
+:label: sol-4-7
 :class: dropdown
 
 2) $W_{1\rightarrow 3}= -\int_{1}^{2} pdV - \int_{2}^{3} pdV = -p_{\mathrm{cst}.}\Delta V - 0 = +144 kJ$
 3) $Q_{1\rightarrow 3}= U_{3}- U_{1}- W_{1\rightarrow 3}= mc_{v}\left(T_{3}- \frac{p_{1}V_{1}}{mR}\right) - W_{1\rightarrow 3}= -616.5 kJ$
 
-:::
 ```
 
 ```{exercise}
@@ -1212,12 +1225,14 @@ $w_{1\rightarrow 2}= \Delta h = c_{p}\Delta T = +85.4 kJ kg^{-1}$ (3/15 & 4/13)
 
 **Elementary Processes: Isentropic Compression** What is the minimum amount of work required to compress $5 kg$ of air at $1 bar$ and $20^{\circ}C$ to $50 bar$ without heat transfer? Plot the process undergone by the air on a pressure-volume diagram, qualitatively (that is, without showing numerical values).
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-8
+:label: sol-4-8
 :class: dropdown
 
 Optimal case: reversible adiabatic compression. Using equation 4/37, we calculate $T_{\mathrm{B}}= 896.4 K$; $W_{\mathrm{minimal}}= mc_{v}(T_{\mathrm{B}}- T_{\mathrm{A}}) = +2.166 MJ$.
 
-:::
 ```
 
 ```{exercise}
@@ -1232,12 +1247,14 @@ Among the processes above, which ones are:
 
 2. at constant volume (isochoric)?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-9
+:label: sol-4-9
 :class: dropdown
 
 Isothermal $2 \rightarrow 3$, isochoric $1 \rightarrow 2$.
 
-:::
 ```
 
 ```{exercise}
@@ -1246,14 +1263,16 @@ Isothermal $2 \rightarrow 3$, isochoric $1 \rightarrow 2$.
 
 **Elementary Processes: Pressure and Volume Among the reversible processes described on each of the diagrams in figure 4.16, identify (without having to justify) the process at constant temperature, the process at constant pressure, the reversible adiabatic process, and the process at constant volume. perfect gas *Diagram* CC-0 *Olivier Cleynen***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-10
+:label: sol-4-10
 :class: dropdown
 
 *Clockwise, starting horizontally, on both diagrams:*
 isobaric $(p$ constant), isothermal $(T$ constant),
 reversible adiabatic, isochoric $(v$ constant).
 
-:::
 ```
 
    :::{figure} ../images/fig-4-16.svg
@@ -1286,7 +1305,10 @@ valid for a reversible adiabatic process undergone by a perfect gas, show (witho
 
 2. What is the minimum theoretical power to be supplied to the compressor? 3. Under what conditions would this power be obtained? In reality, the compressor requires significantly more power to operate. We model the actual process inside the compressor with two distinct phases: • A heating at constant pressure, conducted by friction, with power representing $15 \%$ of the theoretical power calculated earlier; • Then, an ideal compression up to 8 bar. 4. Compare the theoretical compression from question 2 and this new process on a pressure-volume diagram. Graphically represent the work done on one of the processes. 5. What is the power supplied to the compressor in this new scenario? under license by Sulzer in Switzerland *Photo* CC-by-sa *Sulzer AG***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-11
+:label: sol-4-11
 :class: dropdown
 
 1) Replace $v_{2}$ with $\frac{RT_{2}}{p_{2}}$, do the same with $v_{1}$. Work
@@ -1297,7 +1319,6 @@ $W_{\mathrm{A}\rightarrow \mathrm{B}}= +20.87 MW$;
 5) $T_{\mathrm{C}}= 279.8 K$; $T_{\mathrm{D}}= 753.1 K$; thus
 $W_{\mathrm{real} \mathrm{compressor}}=\dot{W}_{\mathrm{friction} \mathrm{losses} \mathrm{A}\rightarrow \mathrm{C}}+\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}= +29.29 MW (+40 \%)$.
 
-:::
 ```
 
    :::{figure} ../images/fig-4-17.jpg
@@ -1322,7 +1343,10 @@ $W_{\mathrm{real} \mathrm{compressor}}=\dot{W}_{\mathrm{friction} \mathrm{losses
 
 **Compression and Combustion in a Diesel Engine In 1890, a young German engineer with a passion for thermodynamics (§7.6) developed a low-power, low-speed, and high-efficiency engine in a laboratory (figure 4.18). The engine was designed to be robust and simple; it had only one cylinder. Here, we study part of its operating cycle. The piston inside the cylinder periodically varies the volume between $3 L$ (*bottom dead center*, piston at the bottom of its stroke) and $0.3 L$ (*top dead center*, piston at the top of its stroke). The engine starts its cycle at bottom dead center, when it is filled with air at $20^{\circ}C$ and $1 bar (68 ^{\circ} F$ and $14.5 psi)$. The piston compresses this air to top dead center. The compression is done reversibly (very slowly), but non-adiabatically: the air receives heat through the walls throughout the process. The engineer predicted that its properties would vary according to the relation $p v^{1.5}=$ constant. 1. The work done by a force $\vec{F}$ along a displacement $l$ is expressed as $W \equiv \vec{F} \cdot \vec{l}$ (equation 1/10). Starting from this equation, express the work done on a fixed mass body in terms of its specific volume and internal pressure. 2. How much energy in the form of work will the gas compression have cost? 3. How much energy in the form of heat will the gas have received during compression? When the piston reaches the top of its stroke, fuel is progressively injected into the cylinder to allow for combustion to occur. The amount of injected fuel provides for a total heat input of $2 kJ$. The combustion takes place at constant pressure. 4. Draw the processes undergone by the gas during compression and combustion on a pressure-volume diagram, qualitatively (that is, without showing numerical values). 5. What will be the maximum temperature reached within the engine? 6. In order to avoid structural failure, the engineer must ensure that the force transmitted by the piston never exceeds $10 kN (2248 lbf)$. What constraint must be respected for this?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-12
+:label: sol-4-12
 :class: dropdown
 
 1) see §1.3 p. 16 & §2.4.1 p. 36;
@@ -1332,7 +1356,6 @@ $W_{\mathrm{real} \mathrm{compressor}}=\dot{W}_{\mathrm{friction} \mathrm{losses
 $T_{\mathrm{C}}= \frac{Q_{\mathrm{B}\rightarrow \mathrm{C}}}{m c_{p}} + T_{\mathrm{B}}= 1483.7 K (1211^{\circ}C)$.
 6) $A_{\max}= \frac{F_{\max}}{p_{\mathrm{B}}} = 3.164 \times 10^{-3}m^{2}$ (diameter $D_{\max}= 6.35 cm)$.
 
-:::
 ```
 
 ```{exercise}
@@ -1387,12 +1410,14 @@ valid for a reversible adiabatic process undergone by a perfect gas, show (witho
 
 10. On the same pressure-volume diagram, plot the processes that the gas would follow if the compressor could not compress the air reversibly (real compressor, compression with internal friction).
 
-:::{admonition} Answer
+```
+
+```{solution} prob-4-13
+:label: sol-4-13
 :class: dropdown
 
 2) With equation 4/37, $T_{\mathrm{B}}= 664.83 K$; 3) With equation 3/15, $w_{\mathrm{compressor}}= w_{\mathrm{A}\rightarrow \mathrm{B}}= +388.61 kJ kg^{-1}$; 4) $T_{\mathrm{C}}= 1373.15 K$; thus $q_{\mathrm{combustion}}= q_{\mathrm{B}\rightarrow \mathrm{C}}= +711.86 kJ kg^{-1}$; 5) Since $w_{\mathrm{turbine}}= -w_{\mathrm{compressor}}$, we have $T_{D}= 986.47 K$; 6) With equation 4/37, $p_{\mathrm{D}}= 5.97 bar$; 7) Idem, with equation 4/37, $T_{\mathrm{E}}= 574.49 K$; 8) With equation 3/15, $C_{\mathrm{E}}= (-2\Delta h)^{\frac{1}{2}} = 909.98 m s^{-1}$. Of course, these values do not account for the irreversibilities in an actual turbojet. These effects are approached in problem 4.11 p. 108 and formalized in chapter 10 (*air-based power cycles*).
 
-:::
 ```
 
    :::{figure} ../images/fig-4-19.svg

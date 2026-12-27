@@ -12,8 +12,7 @@ Thermodynamic Cycles
 
 *A Foray into the Sorcery of Heat Mechanics*
 
-:::{admonition} Executive summary
-:class: tip
+:::{important} Executive summary
 When a compressed fluid is heated, it provides more work upon expansion than was spent during compression. As a fluid expands, its temperature drops and thus we can absorb heat from a relatively “cooler” body. With these two processes, we transform heat into work and vice versa.
 :::
 
@@ -494,13 +493,15 @@ We assume that for a reversible adiabatic process (without heat transfer and inf
 
 **Engine Efficiency** The Diesel engine of an excavator has an efficiency of $40\%$ and delivers a continuous power of $60 kW$ (approximately $80 hp$). It is powered by fuel with a calorific value of $35 MJ kg^{-1}$. 1. What is the hourly fuel consumption of the machine? 2. What is the power rejected as heat in the exhaust pipe?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-6-1
+:label: sol-6-1
 :class: dropdown
 
 1) $\dot{Q}_{\mathrm{in}}= \frac{-\dot{W}_{\mathrm{net}}}{\eta _{\mathrm{engine}}} = \frac{-(60\times 10^{3})}{0.4} = +150 kW$; thus $\dot{m}= \frac{\dot{Q}_{\mathrm{in}}}{c_{\mathrm{fuel}}} = 15.4 kg h^{-1}$ (about 12 liters or 3 US gallons per hour);
 2) $\dot{Q}_{\mathrm{out}}= -\dot{Q}_{\mathrm{in}}- \dot{W}_{\mathrm{net}}= -90 kW$.
 
-:::
 ```
 
 ```{exercise}
@@ -509,12 +510,14 @@ We assume that for a reversible adiabatic process (without heat transfer and inf
 
 **Refrigerator Efficiency** A refrigerator with a cop of $1.2$ must extract $100 kJ$ from food placed in the cold chamber. How much electrical energy must be provided for this? How much heat will it have rejected at the end of the cooling process?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-6-2
+:label: sol-6-2
 :class: dropdown
 
 $W_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +83.3 kJ$; $Q_{\mathrm{out}}= -Q_{\mathrm{in}}- W_{\mathrm{net}}= -183.3 kJ$.
 
-:::
 ```
 
 ```{exercise}
@@ -523,12 +526,14 @@ $W_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +83.
 
 **Heat Pump Efficiency** A heat pump with a cop of $3.1$ provides a power of $4000 W$ to an apartment. What is the electrical power required? What is the power absorbed from the atmosphere?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-6-3
+:label: sol-6-3
 :class: dropdown
 
 $\dot{W}_{\mathrm{net}}= \frac{-\dot{Q}_{\mathrm{out}}}{\eta _{\mathrm{heat\ pump}}} = \frac{-(-4\times 10^{3})}{3.1} = +1.29 kW$; $\dot{Q}_{\mathrm{in}}= -\dot{W}_{\mathrm{net}}- \dot{Q}_{\mathrm{out}}= +2.71 kW$.
 
-:::
 ```
 
 ```{exercise}
@@ -551,7 +556,10 @@ The local electricity grid operator applies a tariff of $0.15$ AC$/(kW h)$.
 
 4. Will the room cool down if the refrigerator door is left open?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-6-4
+:label: sol-6-4
 :class: dropdown
 
 1) If we assume that the density of the liquid is equal to that of liquid water $(\rho _{\mathrm{liquid}}= 10^{3}kg m^{-3})$, the heat $Q_{\mathrm{in}}$ absorbed by the refrigerator is $Q_{\mathrm{in}}= -Q_{\mathrm{glass}}- Q_{\mathrm{liquid}}- Q_{\mathrm{walls}}= -n_{\mathrm{bottles}}(m_{\mathrm{glass}}c_{\mathrm{glass}}+ m_{\mathrm{liquid}}c_{\mathrm{liquid}})(\Delta T)_{\mathrm{packs}}-\dot{Q}_{\mathrm{walls}}\Delta t = -60(0.172 \times 0.75\times 10^{3}+0.25\times 4.2\times 10^{3})\times (5-19)-10\times 4\times 3600 = +1134.4 kJ$. Thus, $W_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +1194.1 kJ$.
@@ -559,7 +567,6 @@ The local electricity grid operator applies a tariff of $0.15$ AC$/(kW h)$.
 3) The room will be heated up by the heat rejection $Q_{\mathrm{out}}= -Q_{\mathrm{in}}- W_{\mathrm{net}}= -2.329 MJ$.
 4) Opening the door only increases the heat $Q_{\mathrm{in}}$ that needs to be extracted from the cold chamber, which will consequently increase $Q_{\mathrm{out}}$ and the warming of the room (with a net power $\dot{Q}_{\mathrm{net}}= \dot{Q}_{\mathrm{in}}+\dot{Q}_{\mathrm{out}}= -\dot{W}_{\mathrm{net}})$.
 
-:::
 ```
 
    :::{figure} ../images/fig-6-19.svg
@@ -576,12 +583,14 @@ The local electricity grid operator applies a tariff of $0.15$ AC$/(kW h)$.
 
 **Operation of a Heat Pump** Describe the path followed by the fluid inside a heat pump, indicating the direction of heat flows and the location (inside/outside) of the different components. Why do we let the fluid expand in a valve instead of using a turbine that could supply work? (One can also practice by focusing on the cycles and configurations of an air conditioner, a refrigerator, or an engine: which part is heated and where?)
 
-:::{admonition} Answer
+```
+
+```{solution} prob-6-5
+:label: sol-6-5
 :class: dropdown
 
 See §6.2.3 p. 154, and in particular figures 6.6, 6.7 and 6.8.
 
-:::
 ```
 
 ```{exercise}
@@ -596,12 +605,14 @@ See §6.2.3 p. 154, and in particular figures 6.6, 6.7 and 6.8.
 
 (6/7) *(This demonstration will be useful in the next chapter (§7.5). One can also practice by attacking in the same way equations eq. 6/5 p. 159 and eq. 6/9 p. 161. Pay attention to absolute values!)*
 
-:::{admonition} Answer
+```
+
+```{solution} prob-6-6
+:label: sol-6-6
 :class: dropdown
 
 $\eta _{\mathrm{conditioner}}\equiv \left|\frac{\dot{Q}_{\mathrm{in}}}{\dot{W}_{\mathrm{net}}}\right| = \frac{\dot{Q}_{\mathrm{in}}}{\dot{W}_{\mathrm{net}}} = \frac{\dot{Q}_{\mathrm{in}}}{-\dot{Q}_{\mathrm{in}}-\dot{Q}_{\mathrm{out}}} = \frac{1}{-1-\dfrac{\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}}}$. Now, by definition $\dot{Q}_{\mathrm{out}}< 0$ and $\dot{Q}_{\mathrm{in}}> 0$; thus $\dfrac{\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}} = -\left|\dfrac{\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}}\right|$. We thus have $\eta _{\mathrm{conditioner}}= \dfrac{1}{-1+\left|\dfrac{\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}}\right|}$. It is now your turn, with equations 6/5 and 6/9!
 
-:::
 ```
 
 ```{exercise}
@@ -610,12 +621,14 @@ $\eta _{\mathrm{conditioner}}\equiv \left|\frac{\dot{Q}_{\mathrm{in}}}{\dot{W}_{
 
 **Cooling of a Wind Tunnel The cryogenic wind tunnel etw (for *European Transonic Windtunnel*, figure 6.20) allows the circulation of nitrogen in a closed circuit to observe flows around models. It allows reaching Mach $0.8$ at 4 bar and $-200^{\circ}C (58 psi$ and $-328 ^{\circ} F)$, using a $50 MW$ fan. The walls of the wind tunnel are highly insulated, so that its thermal transfers with the outside are negligible compared to other energy transfers. The nitrogen cooling system has a cop of $0.8$. When the wind tunnel is operating at full capacity, what power as work is received by the cooling system? What power is rejected as heat into the atmosphere? *Photo 1* CC-by-sa *by Commons User:Dantor Photo 2 by Fred Jones (NASA, public domain)***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-6-7
+:label: sol-6-7
 :class: dropdown
 
 The $50 MW$ expended by the fan are entirely dissipated as friction in the wind tunnel, and thus converted into heat that must be removed if we want to maintain a constant temperature. Therefore,$\dot{W}_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +62.5 MW$ (quite a refrigerator...). It follows that$\dot{Q}_{\mathrm{out}}= -\dot{Q}_{\mathrm{in}}-\dot{W}_{\mathrm{net}}= -112.5 MW$.
 
-:::
 ```
 
    :::{figure} ../images/fig-6-20.svg
@@ -632,7 +645,10 @@ The $50 MW$ expended by the fan are entirely dissipated as friction in the wind 
 
 **Electricity Generation With a Gas Turbine A gas turbine (in English the term *gas turbine* can be used to describe the engine as a whole) is set up to operate an electric generator (figure 6.21); it operates with a flow rate of $0.5 kg s^{-1}$ of atmospheric air. The gas is typically expanded (in the turbine, between C and D) to atmospheric pressure. *Diagram* CC-by-sa *Olivier Cleynen* • The air enters the machine at $20^{\circ}C (68 ^{\circ} F)$ and 1 bar; it is compressed (A $\rightarrow$ B) to 30 bar in the compressor. • The air then receives heat through combustion, at constant pressure (B $\rightarrow$ C), until its temperature reaches $1000^{\circ}C$. • Finally, the air is expanded in a turbine (C $\rightarrow$ D) until it reaches atmospheric pressure and is discharged outside. The compressor is mechanically powered by the turbine, and the shaft connecting them also drives the electric current generator. In order to quantify the maximum efficiency that could be achieved by the machine, we consider that the compressor and the turbine are reversible adiabatic (meaning that compression and expansion occur very slowly and without heat transfer). 1. Draw the process undergone by the air during one cycle on a pressure-volume diagram, qualitatively (that is, without showing numerical values). 2. At what temperature does the air exit the compressor? 3. What is the power of the compressor? 4. At what temperature is the air rejected into the atmosphere? What power is rejected as heat into the atmosphere? 5. What is the efficiency of the machine? 6. How do the four energy transfers of this theoretical machine compare to those of a real machine, where the compressor and the turbine cannot be reversible?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-6-8
+:label: sol-6-8
 :class: dropdown
 
 2) With equation 4/37, $T_{\mathrm{B}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{B}}} )^{\frac{\gamma -1}{\gamma}} = 774.7 K$;
@@ -648,7 +664,6 @@ We will see in chapter 7 (*the second law*) that the
 efficiency also decreases.
 *Note: We had already studied this engine in problems 1.9 p. 29 and especially 3.2 p. 75. Our ability to analyze and quantify performance improves each time...*
 
-:::
 ```
 
    :::{figure} ../images/fig-6-21.jpg
@@ -665,7 +680,10 @@ efficiency also decreases.
 
 **Cycle of a Steam Engine In a steam power plant, water circulates continuously through four components: • A quasi-adiabatic pump where water enters as saturated liquid and its pressure is raised from 0.5 bar to 40 bar; • A boiler where its temperature is raised to $650^{\circ}C$ at constant pressure; • A quasi-adiabatic turbine that allows the water to return to 0.5 bar while expending energy as work; • A condenser that cools the water at constant pressure $(0.5 bar)$ until its return to the pump. We accept the following assumptions: • At the turbine outlet, the steam is at a temperature of $110^{\circ}C$ (after chapter 8, we will be able to predict this outlet temperature); • The compression in the pump is reversible, and the density of water does not vary as it passes through it. 1. Draw the process undergone by the water on a pressure-volume diagram, qualitatively (that is, without showing numerical values) and showing the saturation curve. 2. What is the efficiency of the engine? 3. What would happen if, in order to eliminate heat rejection, we removed the condenser by connecting the pump inlet directly to the turbine outlet?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-6-9
+:label: sol-6-9
 :class: dropdown
 
 1) To assist in constructing these diagrams, one
@@ -677,7 +695,6 @@ vapor to follow the path from D to C, bringing
 it back to a temperature of $650^{\circ}C$ and making it
 impossible to add heat in the boiler. We would then effectively have a machine made up of a turbine and a pump exchanging water: it would be impossible to generate work this way...
 
-:::
 ```
 
 ```{exercise}
@@ -686,7 +703,10 @@ impossible to add heat in the boiler. We would then effectively have a machine m
 
 **Industrial Refrigeration A supermarket chain is seeking your expertise to assess the profitability of an ambitious project to renew a fleet of refrigerators. All supermarkets in the company use the same model of refrigerator. Its efficiency is $100 \%$. You travel to a representative supermarket, which allows you to take measurements and quantify the thermal transfers of the building. You highlight that: • The power absorbed as heat by the cold chambers of the refrigerators, averaged over the year, is $80 kW$. • In the winter, the building loses heat with an average power of $400 kW$. It is heated with a heat pump unit of cop $4$. • In the summer, the building absorbs heat with an average power of $160 kW$. It is cooled with an air conditioning unit of cop $0.9$. • During autumn and spring, the heating/cooling needs are almost negligible. The company is considering replacing its entire fleet of refrigerators with a model of $220 \%$ efficiency, which requires a significant investment. It has a total of 100 supermarkets and pays $0.15$ AC per $kW h$ on average for electricity. What would be the annual financial savings generated by changing the refrigerator model?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-6-10
+:label: sol-6-10
 :class: dropdown
 
 In a supermarket, both in spring and autumn, the energy savings provided by the new refrigerators
@@ -695,7 +715,6 @@ In summer, the heat to be absorbed by the air conditioners is reduced. Therefore
 $1.672 \times 10^{12}J$, or $69.7 k$AC per supermarket, which
 must be compared to the required investment and the costs incurred (including the call for your expertise...).
 
-:::
 ```
 
 ```{exercise}
@@ -704,7 +723,10 @@ must be compared to the required investment and the costs incurred (including th
 
 **Operation of an AC Unit An air conditioner operates according to the circuit schematized in figure 6.22. The fluid used in the circuit is air (in practice, fluids that liquefy and evaporate within the machine are often used instead, but the operating principle remains the same). The air inside the circuit circulates in a steady flow. Both the compressor and the turbine are adiabatic and we consider them to be reversible. Heat transfers occur at constant pressure. When the air conditioner is started, the outside temperature and the inside temperature are both $86 ^{\circ} F (30^{\circ}C)$. The temperatures of the air inside the circuit are $T_{\mathrm{A}}= 68 ^{\circ} F = 20^{\circ}C, T_{\mathrm{B}}= 140 ^{\circ} F = 60^{\circ}C$, and $T_{\mathrm{C}}= 104 ^{\circ} F = 40^{\circ}C$. 1. Draw the process qualitatively (that is, without showing numerical values) on a pressure-volume diagram; and indicate the work and heat transfers. 2. What is the pressure ratio between A and B? 3. What is the temperature of the air at point D? 4. Calculate the specific powers for each of the four energy transfers, and thus calculate the efficiency of the air conditioner. 5. The owner wants to obtain a flow of cool air at $53.6 ^{\circ} F (12^{\circ}C)$ with a flow rate of $529.7 CFM (0.25 m^{3}s^{-1})$. What electrical power must be supplied to the air conditioner for this purpose? The air in the air conditioner circuit circulates in a steady flow (A $\rightarrow$ B $\rightarrow$ C $\rightarrow$ D $\rightarrow$ A), without ever leaving the machine. *Diagram* CC-by-sa *Olivier Cleynen* 6. What will be the minimum flow rate of outside air to be circulated in the outdoor section of the air conditioner? 7. During the winter, the owner wants to modify the air conditioner to turn it into a heat pump. Describe (qualitatively) a modification of the circuit for this purpose, and draw the process undergone by the air in the circuit on a new pressure-volume diagram, indicating the energy transfers.**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-6-11
+:label: sol-6-11
 :class: dropdown
 
 2) With equation 4/37, $\dfrac{p_{\mathrm{B}}}{p_{\mathrm{A}}} = \left(\dfrac{T_{\mathrm{B}}}{T_{\mathrm{A}}}\right)^{\frac{\gamma}{\gamma -1}} = 1.565$;
@@ -726,7 +748,6 @@ $\dot{m}_{\mathrm{external\,air\,min.}}= \dfrac{-\dot{Q}_{\mathrm{out\,air\,cond
 
 7) In principle, it is sufficient to reverse the positions of the compressor and the turbine. In practice, the temperature ranges will also need to be shifted to allow heat absorption in cold weather.
 
-:::
 ```
 
    :::{figure} ../images/fig-6-22.jpg
@@ -808,7 +829,10 @@ Finally, it is expanded in a turbine (in practice, this is the turbine used in c
 14. What is the cop of the heating system generated with circuit A in question 3?
 15. What is the cop of the air conditioning performed with circuit C in question 12?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-6-12
+:label: sol-6-12
 :class: dropdown
 
 1) If the ram circuit is closed, then $T_{3\mathrm{A}}= T_{2\mathrm{A}}$; and since $T_{4\mathrm{A}}= T_{3\mathrm{A}}$ (§4.3.2) we obtain $T_{4\mathrm{A}}= T_{1\mathrm{A}}(\frac{p_{2\mathrm{B}}}{p_{1\mathrm{B}}} ) ^{\frac{\gamma -1}{\gamma}}= 377.19 K = 104.1^{\circ}C = 219.4 ^{\circ} F$.
@@ -833,7 +857,6 @@ Finally, it is expanded in a turbine (in practice, this is the turbine used in c
 
 A few final comments: 1) In reality, adiabatic processes are not reversible, which further reduces the efficiencies calculated here. 2) The low values of these efficiencies result from compromises made to reduce the size, complexity, and especially the weight of the onboard systems. In this application, the available power as work is high, pneumatic energy is widely available, and any excess in volume or weight has disproportionate consequences. 3) In more recent aircraft (referred to as *more electric*), such as the B787 and the A350, the packs are now powered by electricity rather than using the same air intended for the cabin.
 
-:::
 ```
 
    :::{figure} ../images/fig-6-23.jpg

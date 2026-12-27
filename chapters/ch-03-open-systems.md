@@ -5,7 +5,7 @@ label: ch-03-open-systems
 ---
 
 :::{figure} ../images/art-p078-1.svg
-:alt: Chapter opening illustration
+:alt: Two expansion paths from A show pressure falling as specific volume increases. The dashed path lies above the solid one.
 :::
 
 # 3. Open Systems
@@ -16,8 +16,7 @@ Open Systems
 
 *Measuring the Intangible in the Ungraspable*
 
-:::{admonition} Executive summary
-:class: tip
+:::{important} Executive summary
 An open system is crossed by a mass flow. Heat and work transfers cause variations in the enthalpy of the fluid. For work to be reversible, the movement must be infinitely slow.
 :::
 
@@ -468,7 +467,7 @@ The process can be drawn qualitatively (that is, without showing numerical value
 ````
 
 :::{figure} ../images/art-p069-1.jpg
-:alt: Illustration from the original text
+:alt: Pressure rises vertically from A to B at constant specific volume.
 :::
 
 ````{prf:example}
@@ -540,7 +539,7 @@ If the processes occur infinitely slowly, the pressure and specific volume alway
 ````
 
 :::{figure} ../images/art-p071-1.jpg
-:alt: Illustration from the original text
+:alt: Compression and expansion retrace one pressure–specific volume curve. A, C and E coincide, as do B, D and F.
 :::
 
 ````{prf:example}
@@ -550,7 +549,7 @@ However, if the processes are carried out with realistic speed, at each trip the
 ````
 
 :::{figure} ../images/art-p071-2.jpg
-:alt: Illustration from the original text
+:alt: Successive compression and expansion curves shift to the right. C has a greater specific volume than A at the same pressure.
 :::
 
 ````{prf:example}
@@ -607,7 +606,7 @@ He did not make any assumptions about the nature of this heat that he characteri
 :::{figure} ../images/fig-3-9.jpg
 :label: fig-3-9
 :enumerator: 3.9
-:alt: Joseph Black conducting an experiment on latent heat during a university lecture in Edinburgh. One can imagine that he had no difficulty engaging the students, since it was about thermodynamics...
+:alt: Joseph Black stands beside a demonstration table with laboratory vessels as seated students watch the experiment.
 
 Joseph Black conducting an experiment on latent heat during a university lecture in Edinburgh. One can imagine that he had no difficulty engaging the students, since it was about thermodynamics...
 :::
@@ -624,12 +623,14 @@ Joseph Black conducting an experiment on latent heat during a university lecture
 
 **Steam Turbine A steam turbine (figure 3.10) is used in a small power plant fueled by the combustion of biomass. At the inlet of the turbine, the steam has the following properties: • Pressure: $45 bar (652.7 psi)$ • Temperature: $400^{\circ}C (932 ^{\circ} F)$ • Specific volume: $0.064 77 m^{3}kg^{-1}$ • Internal energy: $2914.2 kJ kg^{-1}$ At the outlet of the turbine, the following properties are measured: • Pressure: $0.75 bar (10.8 psi)$ • Temperature: $91.61^{\circ}C (196.9 ^{\circ} F)$ • Specific volume: $2.122 m^{3}kg^{-1}$ • Internal energy: $2316.3 kJ kg^{-1}$ The heat losses are negligible. 1. What is the specific power output released by the turbine in the form of work? 2. What steam flow rate is required to produce a power of $4 MW$? *Diagram* CC-0 *Olivier Cleynen; Photo* CC-by-sa *Siemens Pressebild***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-3-1
+:label: sol-3-1
 :class: dropdown
 
 1) $w_{\mathrm{A}\rightarrow \mathrm{B}}= -730.3 kJ kg^{-1} 2)\dot{m} =\frac{\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}}{\dot{w}_{\mathrm{A}\rightarrow \mathrm{B}}} = 5.477kgs^{-1}$
 
-:::
 ```
 
    :::{figure} ../images/fig-3-10.svg
@@ -646,12 +647,14 @@ Joseph Black conducting an experiment on latent heat during a university lecture
 
 **Electric Power Generator In a portable electricity-generating power plant, the electric generator is driven by a mechanical shaft. Along this shaft, there is an air compressor and a turbine (figure 3.11). This type of device, sometimes simply called a “gas turbine”, is particularly compact and efficient; however, it requires the use of refined fuels. Schematic diagram of an electricity-generating turboshaft engine *Diagram* CC-by-sa *Olivier Cleynen* The compressor brings the air from atmospheric conditions to a high pressure and temperature. Compressor inlet: • Pressure: $1 bar (14.5 psi)$ • Specific volume: $0.751 m^{3}kg^{-1}$ • Internal energy: $206.78 kJ kg^{-1}$ Compressor outlet: • Pressure: $35 bar (507.6 psi)$ • Specific volume: $6.602 \times 10^{-2}m^{3}kg^{-1}$ • Internal energy: $578.13 kJ kg^{-1}$ Between the compressor and the turbine, the combustion chamber raises the temperature. The combustion takes place at constant pressure; it brings the gases to a specific volume of $0.1168 m^{3}kg^{-1}$ and an internal energy of $1028.8 kJ kg^{-1}$. At the turbine outlet, the gases are ready to be cooled in a catalytic exhaust system designed, among other things, to reduce noise emissions. Turbine outlet: • Pressure: $1.2 bar (17.4 psi)$ • Specific volume: $1.526 m^{3}kg^{-1}$ • Internal energy: $460.88 kJ kg^{-1}$ The air flow rate admitted into the machine is $8 kg s^{-1}$; the changes in its mechanical energy are nearly zero. Heat losses through the walls of the machine are negligible. Mechanical losses are $2 \%$ of the power transmitted to the generator. The electric generator itself has an efficiency of $85 \%$. 1. What power is received or rejected by the air in the compressor? 2. What power is received or rejected by the air in the turbine? 3. What is the electric power generated by the power plant? 4. Represent the processes undergone by the air as it passes through the engine on a pressure-volume diagram, qualitatively (that is, without showing numerical values). 5. What is the power lost in the form of heat together with the exhaust gases? [hint: it is the heat that the gases should lose to return to their state at the inlet of the compressor]**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-3-2
+:label: sol-3-2
 :class: dropdown
 
 $1)\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= +4.219 MW 2)\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}= -6.349 MW 3)\dot{E}_{\mathrm{generator}}= \eta _{\mathrm{generator}}\eta _{\mathrm{transmission}}(\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}+\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}) = -1.774 MW 5)\dot{Q}_{\mathrm{cooling}}= -\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}-\dot{Q}_{\mathrm{combustion}}-\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}= -2.897 MW$ (so more than half of the combustion heat… )
 
-:::
 ```
 
    :::{figure} ../images/fig-3-11.jpg
@@ -668,12 +671,14 @@ $1)\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= +4.219 MW 2)\dot{W}_{\mathrm{C}\r
 
 **Steam Boiler A power plant provides electricity as well as industrial and domestic heat from the combustion of household waste (known as a *cogeneration* plant). It is equipped with a water circuit that receives some of the heat released by the combustion, at constant pressure, in a boiler. Water enters the boiler (figure 3.12) in a liquid state, pressurized at $71.89 kg_{f}/cm^{2}(70.5 bar)$. Its internal energy is then $1160.2 kJ kg^{-1}$. We want to feed the turbine with $317 t h^{-1}$ of steam at an enthalpy of $3595.9 kJ kg^{-1}$. *Diagram* CC-0 *Olivier Cleynen* The combustion of household waste generates between $9$ and $11 MJ kg^{-1}$ of heat; the boiler efficiency is $76 \%$. What is the minimum flow rate of waste that the power plant must receive in order to produce the required amount of steam?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-3-3
+:label: sol-3-3
 :class: dropdown
 
 $1)\dot{m}_{\mathrm{waste}}\ge 92.1 t/h \approx 203 000 lb/h$
 
-:::
 ```
 
    :::{figure} ../images/fig-3-12.jpg
@@ -690,14 +695,16 @@ $1)\dot{m}_{\mathrm{waste}}\ge 92.1 t/h \approx 203 000 lb/h$
 
 **Turbine Engine Nozzle In the nozzle of a small turbojet engine, the air pressure drops while its speed increases. The nozzle (figure 3.13) is a component without any moving parts: no work is done there. Heat losses are negligible, and the air flow rate is $26 kg s^{-1}(57.22 lb/s)$. At the inlet, the following characteristics are measured: • Specific enthalpy: $1092 kJ kg^{-1}$ • Velocity: $10 m s^{-1}(32.8 ft/s)$ • Temperature: $1250.33 ^{\circ} F (950 K)$ • Specific volume: $1.36 m^{3}kg^{-1}$ • Pressure: $2.325 kg_{f}/cm^{2}(2.28 bar)$ • Internal energy: $781.85 kJ kg^{-1}$ At the outlet, the air is brought back down to atmospheric pressure $(1 bar)$. It is predicted (we will see how in chapter 4) that the air characteristics will reach: • Temperature: $944.7 ^{\circ} F (780.2 K)$ • Specific volume: $2.55 m^{3}kg^{-1}$ • Internal energy: $642.1 kJ kg^{-1}$ 1. What is the ejection speed of the gases? 2. What are the volumetric flow rates of air at the inlet and outlet of the nozzle? *Diagram* CC-0 *Olivier Cleynen; Photo* CC-by-sa *Ad Meskens (edited)***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-3-4
+:label: sol-3-4
 :class: dropdown
 
 1) $C_{2}= 624 m s^{-1}$ (about $2250 km/h$ or
 $1400 mph$...)
 $2)\dot{V}_{1}=\dot{m} v_{1}= 35.4 m^{3}s^{-1}\&\dot{V}_{2}= 66.3 m^{3}s^{-1}$.
 
-:::
 ```
 
    :::{figure} ../images/fig-3-13.png
@@ -714,12 +721,14 @@ $2)\dot{V}_{1}=\dot{m} v_{1}= 35.4 m^{3}s^{-1}\&\dot{V}_{2}= 66.3 m^{3}s^{-1}$.
 
 **Water Turbine An engineer is working on a small hydroelectric power plant project. The objective is to harness the flow of a river $(3170 US gal/s$ or $12 m^{3}s^{-1})$ with a turbine connected to an electric generator (figure 3.14). power plant *Diagram* CC-0 *Olivier Cleynen* In its liquid state, water is essentially incompressible (meaning its density does not change when its pressure changes). Its internal energy also varies negligibly during adiabatic compressions and expansions. The engineer first considers placing the turbine at the foot of a water reservoir, where the pressure is 4 bar and the velocity is nearly zero. The water falls through a height of $2 m (6.56 ft)$ through the turbine, and its ejection velocity is $4 m s^{-1}$ at atmospheric pressure $(1 bar)$. 1. What power could the turbine transmit to the generator? The engineer then studies a different configuration (figure 3.15). The turbine would keep the same characteristics but would be positioned further downstream from the water reservoir (shifted horizontally and vertically by $25 m$, or $82 ft$, each). *Diagram* CC-0 *Olivier Cleynen* 2. What would be the power transmitted in this case?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-3-5
+:label: sol-3-5
 :class: dropdown
 
 $1)\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= -3.74 MW 2)\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}2}= -6.68 MW$
 
-:::
 ```
 
    :::{figure} ../images/fig-3-14.jpg
@@ -744,7 +753,10 @@ $1)\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= -3.74 MW 2)\dot{W}_{\mathrm{A}\ri
 
 **Afterburner System In order to increase the thrust it generates, the nozzle from problem 3.4 is modified to add an *afterburning* device (later to be studied in §10.6.2 p. 291). It consists of a set of burners that allow a second combustion of fuel to occur in the engine, just before the air enters its expansion in the nozzle (figure 3.16). After the second combustion, the air goes through its expansion and acceleration until atmospheric pressure. At the inlet, the conditions are the same as those indicated in problem 3.4. The specific power added in the form of heat by the burners reaches $1322.5 kJ kg^{-1}$. The burnt fuel has a specific thermal capacity of $30 MJ kg^{-1}$. The combustion takes place at constant pressure, and it does not increase the gas’s kinetic energy. When the air completes its acceleration, its internal energy is predicted to be $1406.4 kJ kg^{-1}$ and its specific volume to be $5.59 m^{3}kg^{-1}$. 1. What is the increase in ejection speed (and thus thrust) generated by the afterburner? 2. How much fuel flow rate should be injected into the burners, in $kg/h$? 3. What is the volumetric flow rate of air after its final acceleration? 4. What is the efficiency of the afterburner, in other words, the ratio between the increase in gas kinetic energy and the increase in power to be supplied in the form of heat? Its operation is studied in §10.6.2 p. 291. *Diagram* CC-by-sa *Olivier Cleynen***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-3-6
+:label: sol-3-6
 :class: dropdown
 
 1) $+52\%$ compared to dry thrust ($C_{3\mathrm{b}}= 950.1\,\mathrm{m\,s^{-1}}$)
@@ -753,7 +765,6 @@ $1)\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= -3.74 MW 2)\dot{W}_{\mathrm{A}\ri
 4) $\eta_{\mathrm{afterburning}}= \frac{\tfrac{1}{2}(C_{3\mathrm{b}}^{2}-C_{2}^{2})}{q_{1\rightarrow 2\mathrm{b}}} = 19.2\%$ (one reason
 why it is never used on civilian aircraft)
 
-:::
 ```
 
    :::{figure} ../images/fig-3-16.jpg
@@ -770,13 +781,15 @@ why it is never used on civilian aircraft)
 
 **Steam Turbine** A small steam turbine produces $500 kW$ of power, with a mass flow rate of $1.35 kg s^{-1} (\sim 3 lb/s)$. The average speed of the steam is $60 m s^{-1}$ at the inlet, $360 m s^{-1}$ at the outlet; it gains $3 m$ in altitude during the process. The heat loss is $3 kW$. 1. What are the changes in kinetic energy, potential energy, and enthalpy of the steam as it passes through the turbine? 2. Since the heat loss is $3 kW$, why not thermally isolate the turbine to be able to recover this power in the form of work?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-3-7
+:label: sol-3-7
 :class: dropdown
 
 1) $\Delta e_{c}= +63 kJ kg^{-1}$, $\Delta e_{p}= +0.0294 kJ kg^{-1}$ (!), $\Delta h = -435.6 kJ kg^{-1}$.
 2) In equation 3/15, setting $q_{1\rightarrow 2}= 0$ does not guarantee that $w_{1\rightarrow 2}$ will increase. It is probable that the outlet conditions are modified: the $3 kW$ will at least partly be found in the $\Delta$ values calculated above.
 
-:::
 ```
 
 ```{exercise}
@@ -785,7 +798,10 @@ why it is never used on civilian aircraft)
 
 **Theoretical and Actual Turbines In the free turbine of a helicopter’s turboshaft engine, air is expanded to extract work which is transmitted to the two rotors. The characteristics are as follows: • Mass flow rate: $2 kg s^{-1}$ • Heat losses: negligible • Inlet: 4 bar and $0.41 m^{3}kg^{-1}$ • Outlet pressure: 1.1 bar In the most favorable case, the expansion would take place reversibly, and the air would follow a relationship of the form $pv^{1.4}= k$ (where $k$ is a constant). 1. Which conditions must be met for the expansion to be reversible? 2. What would be the power supplied by the turbine in this case? In practice, it is observed that the power supplied by the turbine is $20 \%$ lower than the value calculated above. An engineer installs probes at the inlet and outlet of the turbine and observes that the pressure there indeed reaches the theoretically expected values. S/he also measures the heat transfer from the air to the turbine and confirms that it is negligible. 3. Draw the processes undergone by the air in the reversible and real cases on a pressure-volume diagram, qualitatively. 4. In which form will the engineer find (and measure) the missing $20 \%$ of power?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-3-8
+:label: sol-3-8
 :class: dropdown
 
 1) see §2.4.4 p. 49
@@ -794,7 +810,6 @@ why it is never used on civilian aircraft)
 higher specific volume and temperature (internal
 energy), and maybe also higher kinetic energy.
 
-:::
 ```
 
 ```{exercise}
@@ -803,7 +818,10 @@ energy), and maybe also higher kinetic energy.
 
 **Compressor and Turbine of a Turboprop Engine The compressor within a turboprop engine (figure 3.17) admits a constant flow of air at ambient conditions $(0.8 bar/11.6 psi$ and $1 m^{3}kg^{-1})$. It must bring this air to a final pressure of $11 bar (159.5 psi)$, without any heat transfer. *Diagram* CC-by-sa *Olivier Cleynen* Within the compressor, the air behaves in such a way that its properties follow the relation $p v^{1.4}= k$, where $k$ is a constant. 1. What is the minimum specific power to be supplied to the compressor? 2. Represent the properties of the gas as it passes through the compressor on a pressure-volume diagram, qualitatively. 3. On the above diagram, show the change the gas would undergo if the compressor were not reversible (real compressor, inducing internal friction in the gas) but nevertheless maintained its outlet pressure at 11 bar. Within the same engine, the turbine, which is adiabatic, must power not only the compressor but also the propeller at the front of the engine. It is equipped with numerous probes to measure the properties of the air. At its inlet, the following properties are measured: • Pressure 11 bar • Velocity $12 m s^{-1}$ • Specific volume $0.36 m^{3}kg^{-1}$ • Internal energy $985.8 kJ kg^{-1}$ At the outlet, the properties of the air have become: • Pressure 0.8 bar • Velocity $12 m s^{-1}$ • Specific enthalpy $652.5 kJ kg^{-1}$ 4. What is the specific power of the turbine? 5. What condition must be met within the engine to provide the propeller with a power of $600 kW$?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-3-9
+:label: sol-3-9
 :class: dropdown
 
 1) $w_{\mathrm{A}\rightarrow \mathrm{B}}\ge \int ^{\mathrm{B}}_{\mathrm{A}}vdp = +312 kJ kg^{-1}$
@@ -811,7 +829,6 @@ energy), and maybe also higher kinetic energy.
 4) $w_{\mathrm{C}\rightarrow \mathrm{D}}= -729.3\,\mathrm{kJ\,kg^{-1}}$
 5) $\dot{m}_{\mathrm{air}}= \frac{\dot{W}_{\mathrm{propeller}}}{w_{\mathrm{propeller}}} = \frac{\dot{W}_{\mathrm{propeller}}}{w_{\mathrm{A}\rightarrow \mathrm{B}}+w_{\mathrm{C}\rightarrow \mathrm{D}}}= 1.438\,\mathrm{kg\,s^{-1}}$.
 
-:::
 ```
 
    :::{figure} ../images/fig-3-17.jpg

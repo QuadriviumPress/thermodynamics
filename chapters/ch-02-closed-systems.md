@@ -12,8 +12,7 @@ Closed Systems
 
 *A Short Treatise for Energy Accounting*
 
-:::{admonition} Executive summary
-:class: tip
+:::{important} Executive summary
 A closed system contains a fixed amount of mass. Heat and work transfers cause variations in the internal energy of the fluid. For work to be reversible, the movement must be infinitely slow.
 :::
 
@@ -313,7 +312,7 @@ The process can be drawn qualitatively (that is, without showing numerical value
 ````
 
 :::{figure} ../images/art-p038-1.jpg
-:alt: Illustration from the original text
+:alt: A horizontal arrow from A to B points left as volume decreases at constant pressure.
 :::
 
 ````{prf:example}
@@ -335,7 +334,7 @@ The process can be drawn qualitatively on a pressure-volume diagram as follows:
 ````
 
 :::{figure} ../images/art-p038-2.jpg
-:alt: Illustration from the original text
+:alt: Pressure increases linearly as volume decreases from A to B.
 :::
 
 ````{prf:example}
@@ -446,7 +445,7 @@ The process can be drawn qualitatively on a pressure-volume diagram as follows:
 ````
 
 :::{figure} ../images/art-p041-1.jpg
-:alt: Illustration from the original text
+:alt: The compression curve from A to B steepens as volume decreases and pressure rises.
 :::
 
 ````{prf:example}
@@ -478,7 +477,7 @@ The process can be drawn qualitatively on a pressure-volume diagram as follows:
 ````
 
 :::{figure} ../images/art-p042-1.jpg
-:alt: Illustration from the original text
+:alt: The expansion curve descends from A to B. Pressure falls most rapidly at small volumes.
 :::
 
 ````{prf:example}
@@ -523,7 +522,7 @@ A gas confined in a sealed container is slowly heated. Its volume remains at $12
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
 :::{figure} ../images/art-p043-1.jpg
-:alt: Illustration from the original text
+:alt: A vertical arrow from A to B shows pressure rising at constant volume.
 :::
 
 The work is zero, of course. Since the volume does not change, $dV$ is zero throughout the process. We can heat or cool as we wish, but as long as no wall is moved, there will be no work done.
@@ -626,7 +625,7 @@ During slow processes, the pressure always passes through the same values during
 ````
 
 :::{figure} ../images/art-p047-1.jpg
-:alt: Illustration from the original text
+:alt: Compression and expansion retrace one pressure–specific volume curve. A, C and E coincide, as do B, D and F.
 :::
 
 ````{prf:example}
@@ -636,7 +635,7 @@ However, when the movements are fast, at the end of each trip the final pressure
 ````
 
 :::{figure} ../images/art-p047-2.jpg
-:alt: Illustration from the original text
+:alt: Each rapid compression and expansion follows a different curve. The pressure at C is higher than at A for the same specific volume.
 :::
 
 ````{prf:example}
@@ -773,13 +772,15 @@ Different steam compound systems.
 
 **Simple Processes** *(An exercise simply designed to practice the sign conventions and vocabulary of the chapter.)* A mass of $400 g$ of water is placed in a sealed reservoir. It undergoes a process during which it receives $50 kJ kg^{-1}$ of heat, and so its internal energy increases by $4 kJ$. 1. Did it receive or supply work, and how much? This same mass is then supplied with $800 J$ of work in an adiabatic manner. 2. What is the change in its specific internal energy?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-2-1
+:label: sol-2-1
 :class: dropdown
 
 1) $W_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta U - mq_{\mathrm{A}\rightarrow \mathrm{B}}= -16 kJ$ (so the work is done)
 2) $\Delta u = q_{\mathrm{B}\rightarrow \mathrm{C}}+ w_{\mathrm{B}\rightarrow \mathrm{C}}= 0 + \frac{W_{\mathrm{B}\rightarrow \mathrm{C}}}{m} = +2 kJ kg^{-1}$.
 
-:::
 ```
 
 ```{exercise}
@@ -788,12 +789,14 @@ Different steam compound systems.
 
 **Arbitrary Processes of a Gas in the Laboratory** A mass of $80 g$ of helium is contained in a cylinder of $0.04 m^{3}$. The gas is first cooled reversibly at constant pressure until $0.02 m^{3}$ and $2 bar$; then heated at constant volume until $4 bar$. 1. Plot the process on a pressure-volume diagram. 2. What is the work supplied or received by the gas?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-2-2
+:label: sol-2-2
 :class: dropdown
 
 2) $W_{\mathrm{A}\rightarrow \mathrm{C}}= W_{\mathrm{A}\rightarrow \mathrm{B}}+ W_{\mathrm{B}\rightarrow \mathrm{C}}= -p_{\mathrm{cst}.}\left[V\right]_{V_{\mathrm{A}}}^{V_{\mathrm{B}}} + 0 = +4 kJ$
 
-:::
 ```
 
 ```{exercise}
@@ -802,7 +805,10 @@ Different steam compound systems.
 
 **Truck Pneumatic Suspension The pneumatic suspension system of a truck trailer can be modeled with an air cylinder. When the trailer is loaded, the piston attached to the trailer descends inside the cylinder attached to the wheel axle, compressing the air trapped inside (figure 2.19). Initially, the truck is loaded very gradually. The air inside the cylinder neither loses nor receives heat. Its characteristics then change according to the relationship $pv^{1.4}= 5.438 \times 10^{4}$ (in si units). The compression starts at $p_{\mathrm{A}}= 2.5 bar (36.26 psi)$. Once the loading has been completed, the pressure has risen to $p_{\mathrm{B}}= 10 bar (146 psi)$. 1. Draw the process qualitatively (that is, without showing numerical values) on a pressure-volume diagram. 2. The work $W$ done by a force$\vec{F}$ over a displacement $l$ is expressed as $W \equiv \vec{F} ⋅\vec{l}$ suspension system. The piston, at the center, compresses a mass of air (in blue) when the trailer is loaded. *Diagram* CC-0 *Olivier Cleynen* From this equation, express the work done on a body of fixed mass in terms of its specific volume and internal pressure. 3. How much energy did the gas receive during loading? 4. How much energy would the gas give back if the truck were unloaded very gradually? The truck is unloaded abruptly and the piston rises quickly until the final pressure $p_{\mathrm{C}}$ drops back to its initial value $p_{\mathrm{C}}= p_{\mathrm{A}}= 2.5 bar$. 5. Draw the process qualitatively on the previous pressure-volume diagram. 6. What can be done to bring the gas back to the exact state it was in before loading?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-2-3
+:label: sol-2-3
 :class: dropdown
 
 2) see §1.3 p. 16 & §2.4.1 p. 36
@@ -811,7 +817,6 @@ $w_{\mathrm{A}\rightarrow \mathrm{B}}= -k[\frac{1}{-0.4} v^{-0.4}]^{v_{\mathrm{B
 4) $w_{\mathrm{B}\rightarrow \mathrm{A}}= -w_{\mathrm{A}\rightarrow \mathrm{B}}$
 6) Cooling at constant pressure, for example.
 
-:::
 ```
 
    :::{figure} ../images/fig-2-19.jpg
@@ -828,13 +833,15 @@ $w_{\mathrm{A}\rightarrow \mathrm{B}}= -k[\frac{1}{-0.4} v^{-0.4}]^{v_{\mathrm{B
 
 **Air Compressor In a small air compressor (figure 2.20), a piston compresses a fixed mass of air slowly and without friction. The cylinder is equipped with fins, which are designed for heat dissipation. Thus, the compression is done at constant internal energy. We spend $150 kJ kg^{-1}$ of work in order to compress the air. 1. What is the heat transfer during compression? Before starting the compression, the air is at atmospheric pressure and density $(1 bar$; $1.2 kg m^{-3})$. The diameter of the cylinder is $5 cm (1.97 in)$ and its inner depth is $15 cm (5.91 in)$. 2. What is the mass of air included in the cylinder? During compression, it is observed that pressure and specific volume are related by the relation $pv = k$ (where $k$ is a constant). 3. To which pressure can the air be compressed at the end of the compression? *Diagram* CC-by-sa *Christophe Dang Ngoc Chan & Olivier Cleynen***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-2-4
+:label: sol-2-4
 :class: dropdown
 
 1) $q_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta u - w_{\mathrm{A}\rightarrow \mathrm{B}}= -w_{\mathrm{A}\rightarrow \mathrm{B}}$.
 $2) m = \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} = 3.534 \times 10^{-4}kg 3) \frac{v_{\mathrm{B}}}{v_{\mathrm{A}}} = \exp [- \frac{w_{\mathrm{A}\rightarrow \mathrm{B}}}{k}]; \mathrm{so} p_{\mathrm{B}}= p_{\mathrm{A}} \frac{v_{\mathrm{A}}}{v_{\mathrm{B}}} = 6.05bar$
 
-:::
 ```
 
    :::{figure} ../images/fig-2-20.jpg
@@ -851,7 +858,10 @@ $2) m = \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} = 3.534 \times 10^{-4}kg 3) \frac{
 
 **Cycle of a Gasoline Engine We want to study the operation of a four-cylinder gasoline engine (figure 2.21). Like all reciprocating heat engines, it supplies work by varying the pressure and volume of small amounts of air trapped in its cylinders. Here, we simplify the details of its operation to reduce it to the ideal case, where all processes are reversible. The engine has a displacement of $1.1 L$; it is equipped with four cylinders of diameter $7 cm$ and has a compression ratio (ratio between maximum and minimum volumes in a cylinder) of $7.9$. Air enters the engine under atmospheric conditions $(14.5 psi$ or $1 bar, 0.84 m^{3}kg^{-1})$. We can describe a cycle inside a cylinder with the following four steps: **From A to B** the air is adiabatically compressed from the bottom dead center to the top dead center. During this process, we know that its properties are related by the relation $p v^{k_{1}}= k_{2}$. At B, the pressure has reached $246.1 psi (16.97 bar)$. **From B to C** it is heated at constant volume (as if the piston were stationary) until the pressure reaches $1087.8 psi (75 bar)$. By measuring temperature, it is found that its specific internal energy increases by $1543.3 kJ kg^{-1}$. **From C to D** the air is adiabatically expanded from the top dead center to the bottom dead center. Its properties are related by the relation $p v^{k_{1}}= k_{3}$. **From D to A** it is cooled at constant volume (as if the piston were stationary) until it returns to its state at A. (In practice, this cooling phase takes place outside the engine, in the atmosphere. However, it can be modeled this way without introducing errors.) 1. Draw the processes undergone by the air qualitatively on a pressure-volume diagram. 2. What is the mass of air present in a cylinder? *hint:* $V_{\mathrm{displacement}}= 4(V_{\max. \mathrm{cylinder}}- V_{\min. \mathrm{cylinder}}) = 4(V_{\mathrm{bottom} \mathrm{dead} \mathrm{center}}- V_{\mathrm{top} \mathrm{dead} \mathrm{center}})$ 3. What is the specific work done to the air during compression (from A to B)? 4. What is the specific heat received by the air during combustion (from B to C)? 5. What is the specific work done by the air during expansion (from C to D)? 6. What is the specific heat transferred away from the air during the cooling phase? 7. What is the engine efficiency, that is, the ratio of the net work output during the cycle to the heat input during combustion? 8. How many cycles must be performed each second for the engine to produce a power of $80 hp (58.84 kW)$? *Photo* CC-by-sa *by Commons User:Mj-bird***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-2-5
+:label: sol-2-5
 :class: dropdown
 
 $2) V_{\mathrm{A}}= 3.149 \times 10^{-4}m^{3}; \mathrm{so} m_{\mathrm{A}}= \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} = 3.748 \times 10^{-4}kg$
@@ -863,7 +873,6 @@ $w_{\mathrm{A}\rightarrow \mathrm{B}}= -k_{2}[\frac{1}{-k_{1}+1} v^{-k_{1}+1}]^{
 7) $\eta _{\mathrm{engine}}= \left|\frac{w_{\mathrm{A}\rightarrow \mathrm{B}}+w_{\mathrm{C}\rightarrow \mathrm{D}}}{q_{\mathrm{B}\rightarrow \mathrm{C}}}\right| = 57.8\%$ (very honorable)
 8) $f = \frac{\dot{W}_{\mathrm{engine}}}{m_{\mathrm{A}}(w_{\mathrm{A}\rightarrow \mathrm{B}}+w_{\mathrm{C}\rightarrow \mathrm{D}})} = 176.1 Hz$ (176 combustions per second), so approximately 5300 rotations per minute with a four-stroke, four-cylinder engine.
 
-:::
 ```
 
 :::{figure} ../images/fig-2-21.jpg
@@ -880,7 +889,10 @@ Cutaway view of pistons and cylinders of an automobile engine.
 
 **Work in a Diesel Engine We are studying the operation of a four-cylinder reciprocating engine by modeling its operation in the most favorable case, in other words, with very slow (perfectly reversible) processes. Inside the engine block schematized in figure 2.22, four pistons linked to the engine shaft by a crankshaft (not shown) are in motion. The process is different in each cylinder: **Cylinder A:** compression (the air remains trapped in the cylinder). The air compression starts at 0.8 bar and its properties are related by the equation $pV^{1.3}= k_{1}$. **Cylinder B:** intake. Air is taken in at constant pressure of 0.8 bar. **Cylinder C:** exhaust. Air is expelled at constant pressure of 1.1 bar. **Cylinder D:** expansion. The high-pressure, high-temperature air is trapped in the cylinder; its properties are also related by the equation $pV^{1.3}= k_{2}$. *Diagram* CC-by-sa *Olivier Cleynen* Of course, the role of each cylinder changes twice per revolution. Here, we are studying the work transfers over one half revolution. Even though cylinders B and C are not closed systems, for the purposes of this problem, we can model their processes as if they were, without introducing errors. The atmospheric conditions are 1 bar and $1.225 kg m^{-3}$. The engine displacement is $1.5 L$ and the compression ratio (that is, the ratio of the maximum to minimum volumes within each cylinder) is $22$. 1. Draw the process in each of the cylinders on the same pressure-volume diagram, qualitatively. 2. What is the energy required to move cylinders B and C? 3. What is the energy received by the gas in cylinder A? We want the engine to deliver a power of $30 kW$ at a speed of $2000 revolutions/\min$. Its mechanical losses are around $15 \%$. 4. What is the work that must be done by cylinder D during expansion? 5. What should be the pressure generated by combustion in cylinder D, so that the expansion may release enough energy to operate the engine?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-2-6
+:label: sol-2-6
 :class: dropdown
 
 2) $W_{\mathrm{cyl}.\,\mathrm{B}}= -p_{\mathrm{B}}[V]_{V_{\mathrm{min}}}^{V_{\mathrm{max}}}= -p_{\mathrm{B}}\left(\frac{V_{\mathrm{displacement}}}{4}\right) = -30\,\mathrm{J}$; $W_{\mathrm{cyl}.\,\mathrm{C}}= +41.3\,\mathrm{J}$
@@ -892,7 +904,6 @@ $W_{\mathrm{cyl}.\,\mathrm{D}}= W_{4\,\mathrm{cylinders}}-W_{\mathrm{cyl}.\,\mat
 5) We calculate $k_{2}$ based on $W_{\mathrm{cyl}.\,\mathrm{D}}$, and we obtain
 $p_{\mathrm{D}1}= 194.8\,\mathrm{bar} = 2825\,\mathrm{psi}$.
 
-:::
 ```
 
    :::{figure} ../images/fig-2-22.jpg
@@ -909,7 +920,10 @@ $p_{\mathrm{D}1}= 194.8\,\mathrm{bar} = 2825\,\mathrm{psi}$.
 
 **Taking Heat From Where it is Cold A student is conducting an experiment with a bit of air in a cylinder, controlling its volume with a piston. The goal is to extract heat from the outside, where the temperature is low, in order to reject it inside the room. The mass of air trapped in the cylinder is $6 \times 10^{-3}kg$. Initially, the air in the cylinder occupies a volume of $0.5 L (0.132 US gal)$. The pressure and temperature are room conditions $(1 bar$; $18^{\circ}C$ or $64.4 ^{\circ} F)$. **From A to B** The student isolates the cylinder well with a thermal insulator, and slowly expands the gas by increasing its volume to $4.5 L (1.189 US gal)$. We know that during this type of expansion, pressure and volume are related by the equation $pv^{1.4}= k_{2}$ where $k_{2}$ is a constant (we will see where this relationship comes from and learn how to calculate the temperature $T_{\mathrm{B}}$ in chapter 4). The gas temperature drops dramatically during the expansion: at B, the thermometer finally reads $T_{\mathrm{B}}= 121 K$. **From B to C** The student ensures the cylinder volume remains constant by mechanically locking the piston, removes the thermal insulator, and places the cylinder outside the building (outside temperature: $-5^{\circ}C$ or $23 ^{\circ} F)$. The gas temperature and pressure slowly rise. **From C to A** When the pressure reaches 1 bar precisely, the cylinder air temperature is indicated as $T_{\mathrm{C}}= 262 K$. The student wishes to return to the initial conditions (by reducing the volume to the initial volume) while keeping the pressure constant at 1 bar. 1. Sketch the process on a pressure-volume diagram. 2. Show that during a reversible process undergone by a closed system whose properties are related by a relation of the form $pv^{k_{1}}= k_{2}$ (where $k_{1}\neq 1$ and $k_{2}$ are constants), the specific work done is: $w_{\mathrm{A}\rightarrow \mathrm{B}}= \frac{p_{\mathrm{B}}v_{\mathrm{B}}- p_{\mathrm{A}}v_{\mathrm{A}}}{k_{1}- 1}$ 3. What is the work done by the gas during the expansion? 4. The thermal capacity of air when its volume is fixed is $718 J kg^{-1}K^{-1}$. How much heat was transferred to or from the outside air? 5. How much work will be needed to perform the C $\rightarrow$ A return at constant pressure? 6. Over the entire cycle, will the student have done or received work? 7. [difficult question] The return path at constant pressure requires heat transfer. In which direction and to what extent? Why can’t (unfortunately) this transfer be entirely done inside the building?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-2-7
+:label: sol-2-7
 :class: dropdown
 
 3) After obtaining $p_{\mathrm{B}}= 4.61 \times 10^{-2}bar$, we calculate $W_{\mathrm{A}\rightarrow \mathrm{B}}= \frac{p_{\mathrm{B}}V_{\mathrm{B}}-p_{\mathrm{A}}V_{\mathrm{A}}}{k_{1}-1} = -73.14 J$.
@@ -920,5 +934,4 @@ $p_{\mathrm{D}1}= 194.8\,\mathrm{bar} = 2825\,\mathrm{psi}$.
 8) It is a matter of temperature...
 *Engineering Thermodynamics* by Olivier Cleynen
 
-:::
 ```

@@ -8,8 +8,7 @@ label: ch-01-fundamental-concepts
 
 (ch-1)=
 
-:::{admonition} Executive summary
-:class: tip
+:::{important} Executive summary
 The first law states that energy is constant and indestructible: we transform it from one form to another. Work is a transfer involving a force and a displacement. Heat is a chaotic transfer associated with a potential, temperature.
 :::
 
@@ -623,7 +622,7 @@ An air thermometer from the early 17th century. The ball was filled with air who
 :::{figure} ../images/fig-1-6.jpg
 :label: fig-1-6
 :enumerator: 1.6
-:alt: A medical thermometer from the early 17th century. The gas bulb was placed in the patient’s mouth. One can well imagine that the thermometer’s sensitivity to atmospheric pressure was not the biggest obstacle to its adoption...
+:alt: A patient holds a thermometer bulb in the mouth. A long tube coils repeatedly on both sides of the patient.
 
 A medical thermometer from the early 17th century. The gas bulb was placed in the patient’s mouth. One can well imagine that the thermometer’s sensitivity to atmospheric pressure was not the biggest obstacle to its adoption...
 :::
@@ -664,13 +663,15 @@ In the early 18th century, the Frenchman Guillaume Amontons built an air thermom
 
 **Free-Wheeling Bicycle A cyclist starts a free wheel descent. With their equipment and bike, their mass is $75 kg (165.3 lb)$. As they pass a point at an altitude of $1200 m (3937 ft)$, their speed is $50 km/h (31.1 mph)$. Exactly $7 \min$ later, as they pass a point at an altitude of $950 m$, their speed is $62 km/h$. 1. How much energy has the cyclist dissipated in the form of friction between these two points? Further down the descent, still freewheeling, the cyclist sees their speed stabilize at $45 km/h$ on a slope of $4 \%$. 2. What is the power with which the cyclist dissipates energy in the form of friction?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-1-1
+:label: sol-1-1
 :class: dropdown
 
 1) $\Delta E_{m}= E_{m2}- E_{m1}= -180 kJ$ (the $7 \min$ of time, of course, does not have any importance)
 2) $\dot{Q}_{\mathrm{friction}}= m g |\dot{z}| = 368 W$.
 
-:::
 ```
 
 ```{exercise}
@@ -679,7 +680,10 @@ In the early 18th century, the Frenchman Guillaume Amontons built an air thermom
 
 **Power of a Steam Power Plant The path followed by the water in a steam power plant can be represented in a simplified way as follows (figure 1.8): *Diagram* CC-by-sa *Olivier Cleynen***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-1-2
+:label: sol-1-2
 :class: dropdown
 
 1) In the end, the water has rejected as much energy as it has received, so $q_{\mathrm{D}\rightarrow \mathrm{A}}= -w_{\mathrm{A}\rightarrow \mathrm{B}}- q_{\mathrm{B}\rightarrow \mathrm{C}}- w_{\mathrm{C}\rightarrow \mathrm{D}}= -306 kJ kg^{-1}$ We ran engines for forty years before we understood this!
@@ -687,7 +691,6 @@ In the early 18th century, the Frenchman Guillaume Amontons built an air thermom
 3) $\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}=\dot{m}w_{\mathrm{C}\rightarrow \mathrm{D}}= -2.91 MW$
 4) $\eta _{\mathrm{plant}}= \left|\frac{w_{\mathrm{turbine}}+w_{\mathrm{pump}}}{q_{\mathrm{boiler}}}\right| = 32 \%$ (realistic value).
 
-:::
 ```
 
    :::{figure} ../images/fig-1-8.jpg
@@ -722,12 +725,14 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 
 **Compression of Springs In the laboratory of a company manufacturing automotive suspension systems, an engineer compares the characteristics of three springs of different geometry. To do this, s/he measures the force $F$ (in $N)$ exerted by each spring as a function of its length $l$ (in $m)$, and models these behaviors as follows: • $F_{\mathrm{A} (l)}= 8 \times 10^{3}- 2 \times 10^{3}l$ • $F_{\mathrm{B} (l)}= 8 \times 10^{3}- 3 \times 10^{3}l^{1.6}$ • $F_{\mathrm{C} (l)}= 0.1 \times 10^{3}l^{-3}$ What is the amount of work required to compress each of these springs from a length of $40 cm (15.74 in)$ down to a length of $12 cm (4.724 in)$?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-1-3
+:label: sol-1-3
 :class: dropdown
 
 1) $W_{\mathrm{A}}= \int _{l_{1}}^{l_{2}}F_{(l)}\,\mathrm{d}l = -10^{3}\left[8l - \frac{1}{2}2l^{2}\right]_{0.4}^{0.12}= +2.094\,\mathrm{kJ}$. 2) $W_{\mathrm{B}}= +2.138\,\mathrm{kJ}$ 3) $W_{\mathrm{C}}= +3.157\,\mathrm{kJ}$.
 
-:::
 ```
 
    :::{figure} ../images/fig-1-9.jpg
@@ -744,12 +749,14 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 
 **Spring-Powered Engine We model the operation of a gasoline engine by replacing the air in a cylinder with a spring. We want to quantify the energy received and then rejected by a powerful spring during a back-and-forth motion (similar to the air during the compression and expansion phases of a piston engine cycle). The experiment proceeds cyclically with the following four steps (figure 1.10): **From 1 to 2:** The experimenter compresses a spring from a length of $25 cm$ to a length of $8 cm$. The spring exerts a force related to its length (in meters) by the relation: $F = 25.4 \times 10^{3}- 40 \times 10^{3}l$ where $F$ is the force (in $N)$; and $l$ is the length of the spring (in $m)$. *Diagram* CC-by-sa *Olivier Cleynen* **From 2 to 3:** When the length of the spring reaches $8 cm$, the experimenter blocks the piston’s movement. A solid block is then inserted between the piston wall and the spring. The force on the piston (which has not moved) increases until reaching $32 kN$. **From 3 to 4:** Once the block has been inserted, the experimenter reverses the motion with the piston until the final length reaches again $25 cm$. **From 4 to 1:** The block is removed without moving the piston, and the force on the piston returns to the value it had at the beginning of the experiment. We want to quantify the energy received and then rejected by the {spring + block} assembly during one back and forth motion. 1. Draw the process on a diagram showing the force as a function of the inner length, qualitatively (that is, without showing numerical values). 2. How much energy did the spring receive from the experimenter during the outbound journey (from 1 to 2)? 3. What is the characteristic $F_{(l)}$ of the {spring + block} assembly during the return journey (from 3 to 4)? 4. How much energy did the spring receive from the piston during the return journey (from 3 to 4)? 5. In the end, how much energy did the experimenter receive or spend during the experiment? 6. At what frequency should the experiment be repeated for the power to reach $25 hp$, that is, $18.4 kW$?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-1-4
+:label: sol-1-4
 :class: dropdown
 
 2) $W_{1\rightarrow 2}= +3.196 kJ$ 3) $F_{(l)3\rightarrow 4}= 35.2 \times 10^{3}- 40 \times 10^{3}l$ 4) $W_{3\rightarrow 4}= -4.862 kJ$ 5) $W_{\mathrm{cycle}}= 1.666 kJ$ 6) $f = 11.04 s^{-1}$ (11 times per second)
 
-:::
 ```
 
    :::{figure} ../images/fig-1-10.jpg
@@ -766,13 +773,15 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 
 **Preparing a Bath** A student exhausted from doing integral calculus with springs wishes to take a bath. Tap water arrives at a temperature of $10^{\circ}C (50 ^{\circ} F)$ in the electric water heater; it has a constant thermal capacity of $c_{\mathrm{liquid\ water}}= 4.2 kJ kg^{-1}K^{-1}$ and a constant density $\rho _{\mathrm{liquid\ water}}= 10^{3}kg m^{-3}$. 1. How much energy is needed to heat the water to $40^{\circ}C (104 ^{\circ} F)$ in order to fill a bathtub of $270 L (10.57 US gal)$? 2. How long will it take the heater to increase the temperature of the water if its heating power is $\dot{Q}= +2 kW$?
 
-:::{admonition} Answer
+```
+
+```{solution} prob-1-5
+:label: sol-1-5
 :class: dropdown
 
 1) $Q_{\mathrm{water}}= \rho _{\mathrm{water}}V_{\mathrm{water}}c_{\mathrm{water}}\Delta T = +34.02 MJ$
 2) $\Delta t = \frac{Q_{\mathrm{water}}}{\dot{Q}} = 4.7 h$
 
-:::
 ```
 
 ```{exercise}
@@ -781,13 +790,15 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 
 **Hydraulic Jack We want to lift a vehicle with a mass of $1200 kg (2645.5 lb)$ using the hydraulic jack schematized in figure 1.11. The surface area of the left piston is $5 cm^{2} (0.775 sq in)$. *Diagram* CC-0 *Olivier Cleynen* The oil within the jack is assumed to be incompressible, meaning its volume is considered constant regardless of pressure. The purpose of the setup is to allow an average-sized person to lift and hold the vehicle in place with the left piston (whose end is equipped with handles). 1. Design the right piston (under the vehicle) so that the force in the left piston does not exceed $100 N (22.48 lbf)$. 2. What is the power required to hold the vehicle in place? We want to lift the vehicle by $25 cm (9.843 in)$, in less than 30 seconds. 3. How far would the left piston need to be pushed for this? 4. What would be the work and power to be supplied in this case?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-1-6
+:label: sol-1-6
 :class: dropdown
 
 1) $A_{2}\le \frac{F_{2}}{p_{2}} = \frac{F_{2}}{p_{1}} = 5.89 \times 10^{-2}m^{2}= 589 cm^{2} (91.3 sq in) 2)\dot{W} = 0 W$ of course, since there is no movement… 3) By calculating the swept oil volume $V, d_{1}= \frac{V_{1}}{A_{1}} = \frac{V_{2}}{A_{1}} = 29.43 m$, an impracticable length, which can be avoided by adding a pumping mechanism. $4)\dot{W}_{\mathrm{mean}}\le \frac{W_{\mathrm{A}\rightarrow \mathrm{B}}}{\Delta t} = 98.1 W$.
 *Engineering Thermodynamics* by Olivier Cleynen
 
-:::
 ```
 
    :::{figure} ../images/fig-1-11.jpg
@@ -804,13 +815,15 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 
 **Water Turbine A constant flow rate of $1200 kg s^{-1}$ of water passes through a small hydraulic power plant represented in figure 1.12. • At point $1$, the water arrives at a speed of $3 m s^{-1}$ with a temperature of $T_{1}= 5^{\circ}C$ and an altitude $z_{1}= 75 m (246.1 ft)$. • At point $2$, it exits at a speed of $2.5 m s^{-1}$ with a temperature $T_{2}= 5.04^{\circ}C$ and an altitude $z_{2}= 4 m (13.12 ft)$. The water pressure is the same at 1 and 2, and the velocity profile of the water at each point is approximately uniform. The water has a specific thermal capacity of $c_{\mathrm{liquid} \mathrm{water}}= 4.2 kJ kg^{-1}K^{-1}$.**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-1-7
+:label: sol-1-7
 :class: dropdown
 
 1) $\Delta e_{m}= -697.9 J kg^{-1}$ (so, a loss by water)
 2) $q_{1\rightarrow 2}= +168 J kg^{-1} 3)\dot{W}_{\mathrm{turbine}}=\dot{m}(\Delta e_{m}+ q_{1\rightarrow 2}) = -635.9 kW$.
 
-:::
 ```
 
    :::{figure} ../images/fig-1-12.jpg
@@ -833,13 +846,15 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 
 **Central Heating Boiler** The boiler of the central heating system of a building, represented in figure 1.13, operates with the combustion of kerosene. The water enters the boiler at a temperature $T_{\mathrm{C}}= 20^{\circ}C (68 ^{\circ} F)$ and exits at $T_{\mathrm{D}}= 70^{\circ}C (158 ^{\circ} F)$, with a flow rate $\dot{V}_{\mathrm{water}}= 0.25 L s^{-1}(0.054 99 imp gal)$. The combustion chamber admits air at $T_{\mathrm{A}}= 8^{\circ}C (46.4 ^{\circ} F)$ and it exits through the chimney at a temperature $T_{\mathrm{B}}= 120^{\circ}C (248 ^{\circ} F)$; the air flow rate is $\dot{m}_{\mathrm{air}}= 0.5 kg s^{-1}$. Specific heat of combustion of kerosene: $46.4 MJ kg^{-1}$ Specific thermal capacity of liquid water: $4.18 kJ kg^{-1}K^{-1}$ Specific thermal capacity of air at constant pressure: $1.15 kJ kg^{-1}K^{-1}$ 1. What is the hourly consumption of kerosene by the boiler? 2. What is the efficiency of the boiler, that is, the ratio between its useful heat transfer and its energy consumption?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-1-8
+:label: sol-1-8
 :class: dropdown
 
 1) $\dot{m}_{\mathrm{kerosene}}= \frac{\dot{Q}_{\mathrm{kerosene}}}{q_{\mathrm{kerosene}}} = \frac{-\dot{Q}_{\mathrm{water}}-\dot{Q}_{\mathrm{air}}}{q_{\mathrm{kerosene}}}= 2.51 \times 10^{-3}\,\mathrm{kg\,s^{-1}}= 9.1\,\mathrm{kg\,h^{-1}}$
 2) $\eta _{\mathrm{boiler}}= \left|\frac{\dot{Q}_{\mathrm{water}}}{\dot{Q}_{\mathrm{kerosene}}}\right| = 44.8\%$
 
-:::
 ```
 
    :::{figure} ../images/fig-1-13.jpg
@@ -856,7 +871,10 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 
 **Helicopter Turboshaft Engine** A helicopter is equipped with two turboshaft engines, namely, gas turbines whose purpose is to rotate a shaft emerging from the engine (figure 1.14). We can evaluate several characteristics of these engines without knowing the details of their internal operation. Each of the two engines admits atmospheric air at a temperature of $15^{\circ}C$. The air is compressed, heated, and then expanded, which allows work to be generated to rotate the rotors. At the engine outlet, the air is discharged at atmospheric pressure and a temperature of $360^{\circ}C (680 ^{\circ} F)$. At constant pressure, the specific thermal capacity of air is approximately $c_{p \mathrm{air}}= 1050 J kg^{-1}K^{-1}$. The combustion of kerosene releases $q_{\mathrm{kerosene}}= 46 MJ kg^{-1}$. 1. What is the specific power rejected by the engines in the form of heat to the atmosphere? *Hint: this is the specific heat that the rejected air must lose to return to its initial temperature.* The flight manual indicates that in the combustion chamber (the part of the engine where the fuel is burned), the air is admitted at a temperature of $250^{\circ}C$ and is heated by the combustion, at constant pressure, up to $776^{\circ}C (1428.8 ^{\circ} F)$. 2. What is the specific power generated by the engines in the form of work? *Hint: in the end, the net energy supplied by the air in the form of work and heat had been supplied to it in the combustion chamber.* In order to maintain the helicopter in stationary flight at full load, the rotors require a total power from the two engines in the form of work of $1.32 MW$ (approximately $1800 hp)$. 3. What is the total air flow rate that needs to be admitted to the two turboshaft engines? 4. What is the total power (in $W)$ to be supplied in the two combustion chambers? 5. What is the hourly consumption of kerosene for the helicopter in stationary flight?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-1-9
+:label: sol-1-9
 :class: dropdown
 
 1) $q_{\mathrm{rejected}}= +362.25 kJ kg^{-1}$
@@ -870,7 +888,6 @@ taken into account).
 4) $\dot{Q}_{\mathrm{chambers}}= 3.836 MW$
 5) $\dot{m}_{\mathrm{kerosene}}= \frac{\dot{Q}_{\mathrm{chambers}}}{q_{\mathrm{kerosene}}} = 300.2 kg h^{-1}$ (realistic value).
 
-:::
 ```
 
    :::{figure} ../images/fig-1-14.svg

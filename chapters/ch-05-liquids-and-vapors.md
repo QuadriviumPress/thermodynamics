@@ -12,8 +12,7 @@ Liquids and Vapors
 
 *The Dissociative Disorder of Liquefying Fluids*
 
-:::{admonition} Executive summary
-:class: tip
+:::{important} Executive summary
 Water generally follows the same trends as an ideal gas, but when it condenses or evaporates, its properties change abruptly. They cannot be calculated like those of an ideal gas: they must be tabulated.
 :::
 
@@ -1053,7 +1052,10 @@ The properties of water are tabulated in Steam Tables 1, 2, and 3 (see Appendix 
 
 **Temperature and Boiling Pressure A student is traveling on a commercial flight and is served a hot drink by the cabin crew (figure 5.26); the drink is almost boiling. S/he measures the temperature to be $190.8 ^{\circ} F (88.2^{\circ}C)$. 1. What is the pressure in the cabin? The aircraft undergoes rapid depressurization and the cabin pressure equalizes with the local atmospheric pressure $(0.175 kg_{f}/cm^{2}$ or $17.2 kPa)$. The student puts on their oxygen mask and unpleasantly notices that the drink, which is cooling down, has started to boil. 2. At what temperature will the boiling stop? *Photo* CC-by *by Flickr User:notbrucelee***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-1
+:label: sol-5-1
 :class: dropdown
 
 1) Interpolating between $T_{\mathrm{sat}.}= 85^{\circ}C$ and $T_{\mathrm{sat}.}= 90^{\circ}C$ in Steam Table 2, we obtain $p_{\mathrm{sat}.}= 0.67 bar$
@@ -1061,7 +1063,6 @@ The properties of water are tabulated in Steam Tables 1, 2, and 3 (see Appendix 
 $p_{\mathrm{sat}.}= 0.018 MPa$ in Steam Table 3, we obtain
 $T_{\mathrm{sat}.}= 56.8^{\circ}C = 134.2 ^{\circ} F$ (yuck!)
 
-:::
 ```
 
    :::{figure} ../images/fig-5-26.jpg
@@ -1078,13 +1079,15 @@ $T_{\mathrm{sat}.}= 56.8^{\circ}C = 134.2 ^{\circ} F$ (yuck!)
 
 **Evaporation of Water 1. How much heat is needed to completely evaporate a pot of water (figure 5.27)? The container contains $2.5 L (0.66 US gal)$ of water at $50 ^{\circ} F (10^{\circ}C)$, and the ambient atmospheric pressure is $1 bar (14.5 psi)$. 2. Draw the process qualitatively (that is, without showing numerical values) on a temperature-volume diagram, showing the saturation curve. 3. The water is heated with an electric heating plate of $1500 W$. How long does it take to vaporize the water, and what is the cost incurred by the experiment? The operator charges $0.15$AC per $kW h$ and the losses from the plate to the room are around $10 \%$. *Photo* CC-by *by Indi Samarajiva***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-2
+:label: sol-5-2
 :class: dropdown
 
 1) To heat up the water until the boiling point (B) then complete evaporation (C): $Q_{\mathrm{A}\rightarrow \mathrm{C}}= m(q_{\mathrm{A}\rightarrow \mathrm{B}}+ q_{\mathrm{B}\rightarrow \mathrm{C}}) = \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} (h_{L 0.1 MPa}-h_{\mathrm{A}}+h_{LV 0.1 MPa}) = +6582 kJ$.
 3) $\Delta t = \frac{Q_{\mathrm{A}\rightarrow \mathrm{C}}}{\dot{Q}_{\mathrm{average}}} = 1 h 21 \min$ with a cost of $0.29$AC.
 
-:::
 ```
 
    :::{figure} ../images/fig-5-27.jpg
@@ -1101,12 +1104,14 @@ $T_{\mathrm{sat}.}= 56.8^{\circ}C = 134.2 ^{\circ} F$ (yuck!)
 
 **Simple Recap Exercise** Describe very briefly an experiment where a fixed mass of subcooled liquid water is heated at constant temperature. Draw the process qualitatively on a pressure-volume diagram, showing the saturation curve.
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-3
+:label: sol-5-3
 :class: dropdown
 
 see §5.2.3 p. 121 & figure 5.9.
 
-:::
 ```
 
 ```{exercise}
@@ -1115,12 +1120,14 @@ see §5.2.3 p. 121 & figure 5.9.
 
 **High-Pressure Steam Generation** An industrial chemical process requires a steam flow rate of $2 kg s^{-1}(4.41 lb/s)$ at $6 bar$ and $875^{\circ}C (87 psi$ and $1607 ^{\circ} F)$. The machine responsible for providing this steam is fed by a pressurized liquid water pipeline at $10^{\circ}C$ and $6 bar (50 ^{\circ} F$ and $87 psi)$. 1. What power in the form of work and heat is required to generate this steam flow? 2. Draw the process undergone by the water on a pressure-volume diagram, qualitatively (that is, without showing numerical values), showing the saturation curve.
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-4
+:label: sol-5-4
 :class: dropdown
 
 1) Reading in Steam Table 1 @ $p_{\mathrm{A}}= 0.6 MPa$, $h_{\mathrm{A}}= 42.6 kJ kg^{-1}$. Interpolating between 800 and $900^{\circ}C$ in this table, we obtain $h_{\mathrm{B}}= 4336.6 kJ kg^{-1}$. Thus with equation 5/10, $\dot{Q}_{\mathrm{A}\rightarrow \mathrm{B}}= \dot{m}\Delta h = +8.59 MW$. $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= 0 W$ (5/9).
 
-:::
 ```
 
 ```{exercise}
@@ -1129,13 +1136,15 @@ see §5.2.3 p. 121 & figure 5.9.
 
 **Everything Depends On the Valve A student decides to maintain a balanced diet, and to do so, cooks food in a pressure cooker (figure 5.28). The valve of the pressure cooker is a small metal cylinder that is partly hollowed out, and sits freely on top of a small vertical exhaust pipe on the lid. The valve weighs $0.476 lb (216 g)$; it is placed on an exhaust pipe with a diameter of $5 mm (0.197 in)$. The ambient atmospheric pressure is $1.122 kg_{f}/cm^{2}(1.1 bar)$. 1. At which temperature does the pressure cooker allow the student to cook their food? 2. What temperature and pressure could a person generate inside the pressure cooker by pressing on the valve? How could an accident then be prevented? *Photo* CC-by-sa *by Commons User:rama***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-5
+:label: sol-5-5
 :class: dropdown
 
 1) $p_{\mathrm{inner}}= p_{\mathrm{valve}}+ p_{\mathrm{atm}.}= \frac{F_{\mathrm{weight}}}{S_{\mathrm{outlet}}} + 1 bar = 2.0797 bar$. Interpolating in Steam Table 2,
 $T_{\mathrm{sat}.p=2.0797 bar}= 121.37^{\circ}C = 250.47 ^{\circ} F$.
 
-:::
 ```
 
    :::{figure} ../images/fig-5-28.jpg
@@ -1152,7 +1161,10 @@ $T_{\mathrm{sat}.p=2.0797 bar}= 121.37^{\circ}C = 250.47 ^{\circ} F$.
 
 **A First Steam Engine An engineer conducts an experiment with water vapor, aiming to develop a very simple, small steam engine (figure 5.29). S/he puts $2 L (0.44 imp gal)$ of liquid water at $20^{\circ}C$ into a large cylinder. The water is compressed to 2 bar by a piston. S/he then heats the water, and the piston moves while maintaining constant pressure, until the volume reaches $300 L (66 imp gal)$. 1. Draw the process qualitatively (that is, without showing numerical values) on a pressure-volume diagram, showing the saturation curve. 2. What was the amount of work done? 3. How much heat had to be supplied? 4. What would be the transfers of work and heat if the expansion were continued until $4500 L (990 imp gal)$? *Diagram* CC-0 *by Olivier Cleynen***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-6
+:label: sol-5-6
 :class: dropdown
 
 2) $W_{\mathrm{A}\rightarrow \mathrm{B}}\approx 0$ (equation 5/11); with $m = \frac{V_{\mathrm{B}}}{v_{\mathrm{B}}}$ and $v_{\mathrm{D}}= \frac{V_{\mathrm{D}}}{m}$,
@@ -1163,7 +1175,6 @@ $W_{\mathrm{B}\rightarrow \mathrm{E}}= -899.6 kJ$ and $Q_{\mathrm{B}\rightarrow 
 efficiency jumps from $3.8$ to $11.7 \%$... there is a
 lead to follow here...)
 
-:::
 ```
 
    :::{figure} ../images/fig-5-29.jpg
@@ -1180,7 +1191,10 @@ lead to follow here...)
 
 **Pumping Water A pump is installed to draw liquid water at $5^{\circ}C$ up from a lower tank (figure 5.30). 1. Up to what height $\Delta z$ can the pumping be done? 2. How could we change the setup to pump water to a greater height? The first observation of the height limit calculated in this problem was made in 1630 by Giovanni Battista Baliani. *Sketch* CC-0 *by Olivier Cleynen***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-7
+:label: sol-5-7
 :class: dropdown
 
 1) Hydrostatic pressure in the pipe depends on
@@ -1189,7 +1203,6 @@ pump goes below $p_{\mathrm{sat}.}$, the water starts boiling.
 For $\Delta p_{\mathrm{boiling}}= 9.9127 \times 10^{4}Pa, \Delta z_{\mathrm{boiling}}= 10.1 m$.
 2) One can do better than heating up the tank...
 
-:::
 ```
 
    :::{figure} ../images/fig-5-30.jpg
@@ -1206,14 +1219,16 @@ For $\Delta p_{\mathrm{boiling}}= 9.9127 \times 10^{4}Pa, \Delta z_{\mathrm{boil
 
 **Steam Turbine On a Portable Power Plant A company is developing a small steam power plant that can be carried in a standard-sized shipping container. Once connected to an external boiler, it is capable of converting heat from unrefined fuels (such as wood, paper, or coal) into electricity with a relatively high efficiency. Within this power plant, the turbine is adiabatic and receives $5 t/h (11 023 lb/h)$ of steam at 90 bar and $510^{\circ}C$ from the boiler. The outlet pressure is barely above atmospheric pressure (we will take $1 bar)$. An engineer predicts, as we will also be able to do after chapter 8 (*entropy*), that the outlet specific internal energy of the steam will then be $2676.6 kJ kg^{-1}$. The turbine is mechanically connected to a power generator with an efficiency of $85 \%$. 1. What is the power output of the generator? At the other end of the container, an electric pump (the only other mechanical element in the plant) collects the condensed water in a saturated liquid state $(1 bar)$ and increases its pressure back to 90 bar to feed the boiler. It is assumed that during pumping, the specific volume of water varies negligibly, and that the compression is reversible. 2. What is the power required to power the pump?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-8
+:label: sol-5-8
 :class: dropdown
 
 1) In A in Steam Table 1 we interpolate at $9 MPa$
 between $500$ and $600^{\circ}C$ to obtain $h_{510^{\circ}C\&90 bar}= 3412 kJ kg^{-1}$. The same is done in B where $u_{\mathrm{B}}> u_{V1 bar}(h_{\mathrm{B}}= 2899.4 kJ kg^{-1})$. Finally$\dot{W}_{\mathrm{electrical}}= \eta _{\mathrm{conversion}}\dot{m}\Delta h = -605.8 kW$.
 $2)\dot{W}_{\mathrm{pump}}=\dot{m}\int vdp \approx \dot{mv}_{L}\Delta p = +12.9 kW$.
 
-:::
 ```
 
 ```{exercise}
@@ -1222,7 +1237,10 @@ $2)\dot{W}_{\mathrm{pump}}=\dot{m}\int vdp \approx \dot{mv}_{L}\Delta p = +12.9 
 
 **The Crushed Barrel In order to perform a physics demonstration, a group of students bring water to a boil at ambient pressure in a steel drum. The drum’s capacity is $55 US gal (208 L)$ and it is $34.6 in (88 cm)$ high. The barrel is removed from the heat source and hermetically sealed. The purpose of the operation is to observe the barrel being crushed by the atmosphere due to the change of internal pressure as the contained water condenses. 1. Which pressure can be generated inside the barrel by letting it cool down? 2. What would be the vertical force exerted on the upper wall of the barrel at that point? *Some more challenging questions:* 3. There are $5 L (1.32 US gal)$ of liquid left at the bottom of the barrel when the lid is closed. What is the steam dryness fraction? 4. How much steam has condensed during cooling? 5. How much heat had to be removed in order to reach the final pressure?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-9
+:label: sol-5-9
 :class: dropdown
 
 1) If we attain $T_{\mathrm{B}}= 30^{\circ}C$ with constant volume,
@@ -1234,7 +1252,6 @@ barrel will of course be crushed before that);
 4) $m_{\mathrm{condensed}}= 0.113 52 kg = 0.25 lb$;
 5) $Q_{\mathrm{A}\rightarrow \mathrm{B}}= -1.669 MJ$.
 
-:::
 ```
 
 ```{exercise}
@@ -1243,7 +1260,10 @@ barrel will of course be crushed before that);
 
 **Newcomen Engine In their time, around 1720, Newcomen engines (figure 5.23) were at the forefront of technology. Slightly overheated steam $(1 bar, 250^{\circ}C)$ was injected into a large cylinder (height $1 m$, diameter $1.5 m)$. This steam was then cooled (by allowing a small amount of liquid water at atmospheric pressure and temperature to enter), maintaining the internal pressure at 0.1 bar. The piston would then descend, providing work. The water available to the engine was at $1 bar, 10^{\circ}C$. 1. Plot the process on a pressure-volume or temperature-volume diagram, showing the saturation curve. 2. How much heat must be supplied to fill the cylinder with steam before the descent can be performed? 3. How much work is supplied by the engine during the piston’s descent? *Hint: Consider the work done by the atmosphere on the outer face of the piston.* 4. What is the efficiency of the engine, if friction and all other heat losses are neglected? Newcomen, the first true success in steam power. *Engraving C. L. Moll (1873, public domain)***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-10
+:label: sol-5-10
 :class: dropdown
 
 2) Reading Steam Table 1 gives us $h_{\mathrm{A}}= 42.1 kJ kg^{-1}$. Through interpolation we obtain
@@ -1252,7 +1272,6 @@ we calculate $Q_{\mathrm{A}\rightarrow \mathrm{B}}= m\Delta h = +2154 kJ$ (equat
 3) While calculating $m$ we already obtained $v_{\mathrm{B}}= 2.406 m^{3}kg^{-1}$. Thus $W_{\mathrm{piston}\rightarrow \mathrm{shaft}}= W_{\mathrm{atm}.\rightarrow \mathrm{piston}}+ W_{\mathrm{piston}\rightarrow \mathrm{steam}}= m(p_{\mathrm{C}}-p_{\mathrm{ext}.})(v_{\mathrm{D}}-v_{\mathrm{C}}) = -159 kJ$.
 4) $\eta \equiv \frac{Q_{\mathrm{supplied}}}{W_{\mathrm{useful}}} = 7.38 \%$ (realistic value).
 
-:::
 ```
 
    :::{figure} ../images/fig-5-31.jpg
@@ -1269,13 +1288,15 @@ we calculate $Q_{\mathrm{A}\rightarrow \mathrm{B}}= m\Delta h = +2154 kJ$ (equat
 
 **Condenser of a Steam Power Plant In a high-power electric power plant, the condenser is responsible for recovering water at the output of the turbines and removing energy from it, so that it may return to the liquid state and re-enter the pumps $\rightarrow$ boilers $\rightarrow$ turbines circuit. The water from the system $(180 t/h)$ arrives at 0.5 bar with a specific volume of $3.1247 m^{3}kg^{-1}$; it must leave at the same pressure, in a saturated liquid state. In order to extract heat from the water in the power plant, the condensers use a secondary water circuit directly from a river, where water is drawn at $10^{\circ}C$. In order to reduce the ecological impact of the power plant, the goal is to discharge the secondary water into the river at a temperature no higher than $35^{\circ}C$. 1. What flow rate of secondary water should be drawn from the river? 2. In order to limit heat discharge into the river, where (and how) is the condenser heat also discharged in practice?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-11
+:label: sol-5-11
 :class: dropdown
 
 1) $x_{\mathrm{A}}= 96.44 \% \& x_{\mathrm{B}}= 0$; thus$\dot{Q}_{\mathrm{A}\rightarrow \mathrm{B}}= -111.13 MW$, which is the reason why we need
 $m_{\mathrm{secondary}}\ge 1062.4 kg s^{-1}$ or $2342.2 lb/s$. 2) Into the atmosphere, through the secondary water which is released through the large towers...
 
-:::
 ```
 
 ```{exercise}
@@ -1284,12 +1305,14 @@ $m_{\mathrm{secondary}}\ge 1062.4 kg s^{-1}$ or $2342.2 lb/s$. 2) Into the atmos
 
 **Aircraft Catapult On an Aircraft Carrier An aircraft catapult is mounted on a military ship (figures 5.32 and 5.33). It consists of a steam reservoir connected to a long cylinder, in which a piston slides to propel the aircraft during takeoff. At the beginning of the catapult launch, the steam is at 140 bar and $700^{\circ}C$. After a brief run of $50 m$, the aircraft has left the deck and the steam is at 4 bar and $410^{\circ}C$. 1. How much energy did the catapult provide to the aircraft per kilogram of steam? 2. What must be the diameter of the piston and the total mass of steam, for the thrust provided to the aircraft to always exceed $2.5 t_{f}(5512 lbf)$? (And a question which we can not yet answer: what is the *maximum* amount of energy that the catapult could have supplied to the aircraft by allowing the steam to expand?) *Photo by Geoffrey Lewis, U.S. Navy (public domain) Photo* CC-by-sa *by Jean-Michel Roche, Netmarine&#46;net***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-12
+:label: sol-5-12
 :class: dropdown
 
 1) $\Delta u = -433.1 kJ kg^{-1}(= w_{\mathrm{A}\rightarrow \mathrm{B}}$ if we suppose that the process is adiabatic); 2) $D_{\min.}= 32.26 cm$ (care must be taken to take atmospheric pressure into account); $m = \frac{V_{\max}-V_{\min}}{v_{\max}-v_{\min}} = 5.243 kg$. Nota: the data given in this problem is hypothetical, for lack of reliable published data.
 
-:::
 ```
 
    :::{figure} ../images/fig-5-32.jpg
@@ -1314,12 +1337,14 @@ $m_{\mathrm{secondary}}\ge 1062.4 kg s^{-1}$ or $2342.2 lb/s$. 2) Into the atmos
 
 **Turbine of a Nuclear Power Plant In a nuclear power plant, the electricity generator is driven by a steam turbine (figure 5.34). Most of the steam (heated by the nuclear reactor) passes through the entire turbine. However, in the middle of the turbine, a steam bleed is carried out. It allows, on one hand, to heat the water in another part of the circuit (§9.4.5), and on the other hand, to precisely control the mass flow rate in circulation. The total flow rate at the inlet is $317 t/h$ of steam. We measure the following steam properties: Inlet: 120 bar; $565^{\circ}C$ Extraction: 10 bar; $250^{\circ}C$; $1.2 kg s^{-1}$ Outlet: 1 bar; $115^{\circ}C$ What is the shaft power of the turbine? Balakovo nuclear power station $(\sim 1 GW$ plant power), in maintenance (top) and during installation (bottom). *Photos 1 and 2* CC-by-sa *The Center of the Public Information Balakovo NPP***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-5-13
+:label: sol-5-13
 :class: dropdown
 
 $W_{\mathrm{turbine}}= -71 MW$.
 
-:::
 ```
 
    :::{figure} ../images/fig-5-34.png

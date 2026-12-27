@@ -24,4 +24,4 @@ npm run convert
 
 ## Presentation gap
 
-Worked examples are `{prf:example}`. Problems are `{exercise}` with a manual enumerator, and answers are an `{admonition}` Answer dropdown rather than `{solution}`. Source numbering is kept until a later presentation pass.
+Worked examples use `{prf:example}`. Exercises retain their source labels and numbers. Each existing answer is a linked `{solution}` dropdown. Exercises 8.5 and 10.1 have no supplied answer in the converted chapters.

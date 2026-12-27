@@ -15,7 +15,7 @@ jobs:
   deploy:
     uses: QuadriviumPress/bindery/.github/workflows/deploy.yml@main
     with:
-      install-hunspell: true
       pre-build-command: npm run verify
       build-command: npm run build
       output-dir: _build/html
+      install-hunspell: true

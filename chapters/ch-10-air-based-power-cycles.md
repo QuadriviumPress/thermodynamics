@@ -5,7 +5,7 @@ label: ch-10-air-based-power-cycles
 ---
 
 :::{figure} ../images/art-p277-1.jpg
-:alt: Chapter opening illustration
+:alt: A cutaway shows a turbine and compressor connected by a common shaft inside a turbocharger.
 :::
 
 # 10. Air-Based Power Cycles
@@ -16,8 +16,7 @@ Air-Based Power Cycles
 
 *Build Your Own Combustion Cycle: the Essential Starter Pack*
 
-:::{admonition} Executive summary
-:class: tip
+:::{important} Executive summary
 Air-based engines are more compact and lighter than steam engines. Many modifications are made to ideal cycles to reduce bulk and adapt to the temperature limits of engine components.
 :::
 
@@ -360,7 +359,7 @@ We start by calculating the power of an ideal (isentropic) compressor; the outle
 ````
 
 :::{figure} ../images/art-p279-1.jpg
-:alt: Illustration from the original text
+:alt: Compression from A at 1 bar to 40 bar reaches B at higher entropy and temperature than the ideal endpoint B prime.
 :::
 
 ````{prf:example}
@@ -524,7 +523,7 @@ The process which would allow the highest ejection speed is an isentropic expans
 ````
 
 :::{figure} ../images/art-p283-1.jpg
-:alt: Illustration from the original text
+:alt: A vertical arrow from A at 7 bar to B at 1 bar shows a temperature drop at constant entropy.
 :::
 
 ````{prf:example}
@@ -689,7 +688,7 @@ It is sometimes desirable to increase the work ratio and specific power, even at
 In order to reduce the power absorbed by the compressor, *intercooling* is sometimes used. The compression is interrupted and the air is cooled before the compression process is completed (figure 10.22).
 
 :::{figure} ../images/art-p289-1.jpg
-:alt: Illustration from the original text
+:alt: The compressor and turbine each have two stages. Cooling separates the compressor stages and reheating separates the turbine stages.
 :::
 
 :::{figure} ../images/fig-10-22.jpg
@@ -846,7 +845,10 @@ Thermodynamic circuit of the air in a 2014 Formula 1 engine. The shaft of the co
 
 **Gasoline Engine We propose to study the basic operation of the piston/cylinder engine of a private plane (figure 10.31). The engine is referred to as a “gasoline engine” and is based on the theoretical Otto cycle. • At the beginning of the cycle, the air is at $21^{\circ}C$ and $1 bar (70 ^{\circ} F$ and $14.5 psi)$; • The specific heat supplied during each cycle in cruise flight is $500 kJ kg^{-1}$; *Engine photo* CC-by-sa *by Commons User:FlugKerl2; Aircraft photo* CC-by-sa *by Commons User:Airman7474.* • The compression ratio $\varepsilon \equiv \frac{V_{\max}}{V_{\min}}$ is $7$. In this study, we consider that compression and expansion are isentropic and that heat addition and rejection occur at constant volume. 1. Draw the cycle followed on a pressure-volume or temperature-entropy diagram, qualitatively, indicating all heat and work transfers. 2. What are the air temperatures at the beginning and at the end of combustion? 3. What is the amount of heat rejected during cooling? 4. What is the efficiency of this theoretical engine cycle? 5. In practice, the process undergone by the air is very different from the cycle described by Otto. Propose two reasons explaining this. 6. It is observed that when the aircraft gains altitude, the power that the engine can provide decreases significantly. What modification can be made to the engine to compensate for this?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-10-2
+:label: sol-10-2
 :class: dropdown
 
 1) See figure 10.3 p. 273;
@@ -856,7 +858,6 @@ $q_{\mathrm{D}\rightarrow \mathrm{A}}= c_{v (\mathrm{gaz})}(T_{\mathrm{D}}- T_{\
 $4)\eta _{\mathrm{engine}}= \frac{q_{\mathrm{net}}}{q_{\mathrm{in}}} = 47.99\%(\mathrm{purely theoretical value},$
 since compressions and expansions are reversible: in practice, expect around $35 \%)$; 5) See §10.3.4 p. 276; 6)Power decreases since the air density of the atmosphere decreases with altitude. In order to increase $m_{\mathrm{air}}$, one can, for example, install a turbocharging system (see §10.3.5) as shown in figure 10.31.
 
-:::
 ```
 
 ```{exercise}
@@ -865,7 +866,10 @@ since compressions and expansions are reversible: in practice, expect around $35
 
 **Diesel Engine A piston-cylinder engine used to propel a ship (figure 10.32) is turbocharged by a turbo that increases the pressure and temperature of the intake air using energy extracted from the exhaust gases (the turbocharger is a component that does not require any external input of energy in the form of work or heat, see §10.3.5 p. 276). The engine has the following operating characteristics: • the air admitted to the cylinders is at $115^{\circ}C$ and $3 bar (239 ^{\circ} F$ and $45.3 psi$; • the specific heat supplied each cycle is $1250 kJ kg^{-1}$; • the compression ratio $\varepsilon \equiv \frac{V_{\max}}{V_{\min}}$ is $17$. We consider the optimal operating case, that is, following the Diesel cycle, according to the following characteristics: • isentropic compression and expansion; • combustion at constant pressure; • heat rejection at constant volume. 1. Draw the thermodynamic cycle undergone by the air on a pressure-volume or temperature-entropy diagram, qualitatively, indicating all heat and work transfers. 2. What is the air temperature at the end of the compression? *Photos 1 and 2* CC-by-sa *by Hervé Cozanet***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-10-3
+:label: sol-10-3
 :class: dropdown
 
 2) $T_{\mathrm{B}}= 1205.5 K = 932.4^{\circ}C = 1710.2 ^{\circ} F$ (equation 4/36);
@@ -876,7 +880,6 @@ gases will still need to power the turbocharger’s turbine before being ejected
 $6) \eta _{\mathrm{engine}}= \frac{q_{\mathrm{net}}}{q_{\mathrm{in}}} = 56.19\% (\mathrm{close} \mathrm{to} \mathrm{reality} \mathrm{since}$
 these engines are very slow); 7) See sections §10.3.3 p. 274 and §10.3.4 p. 276.
 
-:::
 ```
 
    :::{figure} ../images/fig-10-32.svg
@@ -903,7 +906,10 @@ these engines are very slow); 7) See sections §10.3.3 p. 274 and §10.3.4 p. 27
 
 **Turboprop Engine A regional airliner is powered by two turboprop engines (figure 10.34). In each of them, a single turbine drives an axial compressor, as well as the propeller through a gearbox (figure 10.33). During cruise, the air flow within the engine is $12.3 lb/s (5.6 kg s^{-1})$, and the circuit is as follows: • Air at ambient pressure and temperature $(7.98 psi$ and $23 ^{\circ} F$, or 0.55 bar and $-5^{\circ}C)$ is admitted into the compressor; • The compressor raises the air pressure to $110.2 psi (7.6 bar)$ with an isentropic efficiency of $80 \%$; • The air is then heated in the combustion chamber to $2400 ^{\circ} F (1315^{\circ}C)$; • The combustion gases are then expanded in the turbine and ejected into the atmosphere; the turbine has an isentropic efficiency of $80 \%$. The turbine drives the compressor (through a shaft with negligible losses) and the propeller (through a transmission box with an efficiency of $83 \%)$. We want to quantify the shaft power actually received by the propeller during flight. 1. Draw the cycle undergone by the air on a temperature-entropy diagram, qualitatively. 2. What is the compressor outlet temperature? 3. What is the turbine outlet temperature? 4. What is the power supplied to the propeller? *Diagram* CC-by-sa *by Olivier Cleynen* In order to de-ice the wings, a small gas bleed is carried out in the compressor. The extraction flow rate is $0.22 lb/s (0.1 kg s^{-1})$, and the air temperature is $392 ^{\circ} F (200^{\circ}C)$. 5. Propose and quantify a modification to the engine operation so that it may supply the propeller with the same power. *Engine photo derived from a photo* CC-by *by Flickr User:cliff1066; Aircraft photo* CC-by-sa *by Flickr User:Björn***
 
-:::{admonition} Answer
+```
+
+```{solution} prob-10-4
+:label: sol-10-4
 :class: dropdown
 
 1) See figure 3.17 p. 78;
@@ -913,7 +919,6 @@ these engines are very slow); 7) See sections §10.3.3 p. 274 and §10.3.4 p. 27
 $4)\dot{W}_{\mathrm{propellers}}= -m\dot{\eta} _{\mathrm{transmission}}(w_{\mathrm{turbine}}+ w_{\mathrm{compressor}}) = +1.517 MW$ (with a thermal efficiency before transmission of $27.6 \%$, a value slightly lower than reality); 5) One possibility: increase$\dot{m}_{\mathrm{engine} \mathrm{air}}$ without modifying the temperatures. Then,$\dot{m}_{\mathrm{inlet} \mathrm{engine} 2}= 12.729 lb/s = 5.774 kg s^{-1}(+0.383 lb/s$ or
 $+0.174 kg s^{-1})$.
 
-:::
 ```
 
    :::{figure} ../images/fig-10-33.jpg
@@ -938,7 +943,10 @@ $+0.174 kg s^{-1})$.
 
 **Modification of a Turbojet A turbojet operates with a single engine spool (single compressor and single turbine). Its operating characteristics are as follows: • Air flow rate: $4 kg s^{-1}$ • Atmospheric temperature: $283 K$ • Atmospheric pressure: $0.969 kg_{f}/cm^{2}(0.95 bar)$ • Pressure ratio $\frac{p_{\max.}}{p_{\min.}}$: $25$ • Maximum temperature: $1300 K$ • Isentropic efficiencies of compressor and turbine: $85 \%$ We are looking to quantify its performance before it is modified. 1. Represent the components of the turbojet and the thermodynamic cycle undergone by the air on a temperature-entropy or pressure-volume diagram. 2. What is the pressure available at the turbine outlet? 3. What speed would the gases reach at the nozzle outlet if the expansion were isentropic? *Photo derived from a photo* CC-by *by Greg Goebel* The team of engineers in charge of designing the components proposes to modify the engine by using two spools instead of one (figure 10.35). The rotating assembly closest to the center of the engine can operate at higher speeds, increasing the isentropic efficiency of the components: • Isentropic efficiency of the low-pressure compressor and turbine (lp spool): $85 \%$ (pressure ratio: $2)$ • Isentropic efficiency of the high-pressure compressor and turbine (hp spool): $90 \%$ (pressure ratio: $12.5)$ All other operating characteristics of the engine remain unchanged. 4. What is the new available pressure at the turbine outlet? 5. What is the new theoretical exhaust gas velocity?**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-10-5
+:label: sol-10-5
 :class: dropdown
 
 1) See figure 10.17 p. 286;
@@ -951,7 +959,6 @@ to $T_{3}= 774.2 K$, the temperature at the turbine outlet is $T_{6}= 870.7 K$, 
 5) Cover your ears: $C_{7}= 811.3 m s^{-1}$ (the same
 remarks apply here as well).
 
-:::
 ```
 
    :::{figure} ../images/fig-10-35.jpg
@@ -968,7 +975,10 @@ remarks apply here as well).
 
 **Intercooled Turboshaft You are tasked by a small company to develop an engine that will be used to generate electricity in a factory. It is decided to base the engine on a turbofan jet engine from a retired commercial aircraft: it is a venerable General Electric cf6 (figures 10.36 and 10.37). The turbofan engine has two concentric spools: • The low-pressure spool connects the fan, a compressor section called the *booster*, and the low-pressure turbine; • The high-pressure spool connects the rest of the compressor to the high-pressure turbine. The turbofan engine has the following properties: Maximum pressure ratio: $29.3$ Booster pressure ratio: $1.2$ Fan pressure ratio: $1.2$ Maximum temperature: $1300^{\circ}C$ Isentropic efficiency of compressors: $85 \%$ *Diagram public domain U.S. FAA Diagram* CC-by-sa *Olivier Cleynen* Isentropic efficiency of turbines: $85 \%$ Exhaust gas discharge pressure: 1.1 bar In order to convert the turbofan into a turboshaft engine, you have the nacelle and the fan removed, and mechanically connect the low-pressure spool to the generator (figure 10.38). The turboshaft engine is started at atmospheric conditions of 1 bar and $18^{\circ}C$. At full throttle, it uses an air flow rate of $80 kg s^{-1}$. 1. Draw the thermodynamic cycle undergone by the air on a pressure-volume diagram, qualitatively. 2. What is the net power delivered by the machine? 3. What is its work ratio? 4. What is its efficiency? The client company receives your engine but wishes to increase its power. Since the engine is already operating at full capacity, you are unable to increase either the air mass flow rate or the combustion temperature. In order to increase the power, you install an intercooling system (figure 10.38). The air compression is interrupted at a pressure of 7 bar; the air is led into a large heat exchanger where it is cooled at constant pressure. Once its temperature has dropped back to $40^{\circ}C$, compression resumes in the compressor, which has not been modified.**
 
-:::{admonition} Answer
+```
+
+```{solution} prob-10-6
+:label: sol-10-6
 :class: dropdown
 
 $2)\dot{W}_{\mathrm{net}}=\dot{mc}_{p(\mathrm{gases})}(T_{\mathrm{D}}-T_{\mathrm{C}}) + c_{p(\mathrm{air})}(T_{\mathrm{B}}-T_{\mathrm{A}}) = -3.536 MW$ (approximately $3400 hp$, not too bad
@@ -983,7 +993,6 @@ $6)\dot{W}_{\mathrm{net}2}= -3.325 MW$, that is a remarkable increase of $31 \%$
 a marginal efficiency of $29.7 \%$. The overall efficiency decreases to $\eta _{2}= 31.04 \%$, only $-0.5 pt$...
 an interesting compromise!
 
-:::
 ```
 
    :::{figure} ../images/fig-10-36.jpg
