@@ -358,6 +358,16 @@ def write_body(w, spec):
                 w.para(w.text(block["lines"]))
 
 
+def add_review_links(text, path):
+    if not os.path.basename(path).startswith("ch-"):
+        return text
+    target = "review-" + os.path.basename(path).split("-")[1] + "-problems"
+    if "\n## Problems\n" not in text or f"({target})=" in text:
+        return text
+    text = text.replace("\n## Problems\n", f"\n({target})=\n## Problems\n", 1)
+    return re.sub(r"^# .+$", lambda m: f"{m[0]}\n\n[Problems](#{target})", text, count=1, flags=re.M)
+
+
 def write_file(spec, known, vocab):
     w = emit.Writer(known, vocab)
     w.chapter_num = spec.get("number")
@@ -394,7 +404,7 @@ def write_file(spec, known, vocab):
     path = os.path.join(ROOT, spec["path"])
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w") as fh:
-        fh.write(body.rstrip() + "\n")
+        fh.write(add_review_links(body.rstrip() + "\n", path))
     return w
 
 

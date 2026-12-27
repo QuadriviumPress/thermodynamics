@@ -10,6 +10,8 @@ label: ch-07-the-second-law
 
 # 7. The Second Law
 
+[Problems](#review-07-problems)
+
 (ch-7)=
 
 The Second Law
@@ -773,6 +775,7 @@ Ultimately, there is probably not a product in today's industry that we manufact
 
 ::::
 
+(review-07-problems)=
 ## Problems
 
 The properties of water are tabulated in Steam Tables 1, 2, and 3 (see Appendix A1 p. 305)

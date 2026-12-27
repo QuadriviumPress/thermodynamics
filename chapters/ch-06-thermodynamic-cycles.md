@@ -6,6 +6,8 @@ label: ch-06-thermodynamic-cycles
 
 # 6. Thermodynamic Cycles
 
+[Problems](#review-06-problems)
+
 (ch-6)=
 
 Thermodynamic Cycles
@@ -465,6 +467,7 @@ Crankcase intake system. The intake air, laden with fuel for combustion and oil 
 
 *Diagram public domain by Commons User:Tomeq183*
 
+(review-06-problems)=
 ## Problems
 
 Air is considered an ideal gas.

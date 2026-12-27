@@ -10,6 +10,8 @@ label: ch-04-the-ideal-gas
 
 # 4. The Ideal Gas
 
+[Problems](#review-04-problems)
+
 (ch-4)=
 
 The Ideal Gas
@@ -1055,6 +1057,7 @@ At the time when this text was written, the atomic hypothesis remained largely s
 
 ::::
 
+(review-04-problems)=
 ## Problems
 
 Air is considered an ideal gas.

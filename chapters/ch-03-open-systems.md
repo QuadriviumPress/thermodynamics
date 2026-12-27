@@ -10,6 +10,8 @@ label: ch-03-open-systems
 
 # 3. Open Systems
 
+[Problems](#review-03-problems)
+
 (ch-3)=
 
 Open Systems
@@ -615,6 +617,7 @@ Joseph Black conducting an experiment on latent heat during a university lecture
 
 ::::
 
+(review-03-problems)=
 ## Problems
 
 ```{exercise}

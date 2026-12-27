@@ -6,6 +6,8 @@ label: ch-02-closed-systems
 
 # 2. Closed Systems
 
+[Problems](#review-02-problems)
+
 (ch-2)=
 
 Closed Systems
@@ -764,6 +766,7 @@ Different steam compound systems.
 
 ::::
 
+(review-02-problems)=
 ## Problems
 
 ```{exercise}

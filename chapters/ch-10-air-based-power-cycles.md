@@ -10,6 +10,8 @@ label: ch-10-air-based-power-cycles
 
 # 10. Air-Based Power Cycles
 
+[Problems](#review-10-problems)
+
 (ch-10)=
 
 Air-Based Power Cycles
@@ -829,6 +831,7 @@ Thermodynamic circuit of the air in a 2014 Formula 1 engine. The shaft of the co
 
 ::::
 
+(review-10-problems)=
 ## Problems
 
 ```{exercise}

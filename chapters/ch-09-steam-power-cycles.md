@@ -10,6 +10,8 @@ label: ch-09-steam-power-cycles
 
 # 9. Steam Power Cycles
 
+[Problems](#review-09-problems)
+
 (ch-9)=
 
 Steam Power Cycles
@@ -690,6 +692,7 @@ The 1957 Boeing *707*, with a configuration and performances anticipating those 
 
 *Comet Photo and 707 (edited)* CC-by-sa *by Piergiuliano Chesi*
 
+(review-09-problems)=
 ## Problems
 
 The properties of water are tabulated in Steam Tables 1, 2, and 3 (see Appendix A1 p. 305)

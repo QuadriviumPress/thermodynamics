@@ -10,6 +10,8 @@ label: ch-08-entropy
 
 # 8. Entropy
 
+[Problems](#review-08-problems)
+
 (ch-8)=
 
 Entropy
@@ -932,6 +934,7 @@ During his adventurous life, he managed to make at least two important discoveri
 
 ::::
 
+(review-08-problems)=
 ## Problems
 
 The properties of water are tabulated in Steam Tables 1, 2, and 3 (see Appendix A1 p. 305)
