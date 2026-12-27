@@ -78,5 +78,7 @@ site:
     - title: Original textbook
       url: https://thermodynamicsbook.com
   nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/thermodynamics/blob/main/SOURCES.md

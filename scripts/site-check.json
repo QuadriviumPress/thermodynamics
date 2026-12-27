@@ -1,5 +1,7 @@
 {
   "search": {
     "ch-01-fundamental-concepts": true
-  }
+  },
+  "maxWebBytes": 50000000,
+  "maxExportBytes": 1000000
 }
