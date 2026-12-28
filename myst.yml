@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   id: thermodynamics
   title: Engineering Thermodynamics
@@ -15,15 +17,6 @@ project:
     content: CC-BY-SA-4.0
   open_access: true
   github: QuadriviumPress/thermodynamics
-  error_rules:
-    # Remote hosts often answer 403, 404, or 5xx to the CI checker even when the
-    # page is fine in a browser. Internal links and missing files still fail.
-    - rule: link-resolves
-      severity: ignore
-      keys:
-        - "{http,https}://**"
-    - rule: doi-link-valid
-      severity: ignore
   keywords:
     - thermodynamics
     - heat engines
@@ -66,7 +59,6 @@ project:
     - file: SOURCES.md
       searchable: false
 site:
-  template: book-theme
   title: Engineering Thermodynamics
   options:
     style: css/custom.css
@@ -78,8 +70,3 @@ site:
   actions:
     - title: Original textbook
       url: https://thermodynamicsbook.com
-  nav:
-    - title: Book catalogue
-      url: https://quadriviumpress.github.io/
-    - title: Sources & Attribution
-      url: /sources
