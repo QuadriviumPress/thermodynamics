@@ -896,7 +896,7 @@ taken into account).
    :::{figure} ../images/fig-1-14.svg
    :label: fig-1-14
    :enumerator: 1.14
-   :alt: A Sikorsky S-76B helicopter, equipped with two P&WC pt-6b turboshaft engines, each with $980 hp$. The airflow through the engines is shown in a schematic diagram. We will study these engines in more detail in chapter 10 (air-based power cycles).
+   :alt: A Sikorsky S-76B helicopter, equipped with two P&WC pt-6b turboshaft engines, each with 980 hp. The airflow through the engines is shown in a schematic diagram. We will study these engines in more detail in chapter 10 (air-based power cycles).
    
    A Sikorsky S-76B helicopter, equipped with two *P&WC* pt-6b turboshaft engines, each with $980 hp$. The airflow through the engines is shown in a schematic diagram. We will study these engines in more detail in chapter 10 (*air-based power cycles*).
    :::

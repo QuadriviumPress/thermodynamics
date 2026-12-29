@@ -429,7 +429,7 @@ Conversely, if heat is taken away during compression, the pressure increases les
 :::{figure} ../images/fig-2-10.jpg
 :label: fig-2-10
 :enumerator: 2.10
-:alt: Behavior of a fluid when infinitely slowly compressed. The more heat is supplied during compression, the more rapidly the pressure increases. The adiabatic curve represents the case where no heat transfer occurs $(Q = 0)$.
+:alt: Behavior of a fluid when infinitely slowly compressed. The more heat is supplied during compression, the more rapidly the pressure increases. The adiabatic curve represents the case where no heat transfer occurs (Q = 0).
 
 Behavior of a fluid when infinitely slowly compressed. The more heat is supplied during compression, the more rapidly the pressure increases. The adiabatic curve represents the case where no heat transfer occurs $(Q = 0)$.
 :::

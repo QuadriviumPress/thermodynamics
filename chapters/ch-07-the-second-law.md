@@ -238,7 +238,7 @@ Rudolf Clausius, 1850 [[10](#ref-10), [11](#ref-11), [21](#ref-21)]
 :::{figure} ../images/fig-7-7.jpg
 :label: fig-7-7
 :enumerator: 7.7
-:alt: Proof by contradiction that the best possible engine is reversible. A hypothetical engine (on the left) with higher efficiency than a reversible refrigerator (on the right) could simply power the latter. Thus, we would obtain a spontaneous net heat flow (here of $100 W)$ from the cold source to the hot source, without a net input of work: according to the second law, this is impossible.
+:alt: Proof by contradiction that the best possible engine is reversible. A hypothetical engine (on the left) with higher efficiency than a reversible refrigerator (on the right) could simply power the latter. Thus, we would obtain a spontaneous net heat flow (here of 100 W) from the cold source to the hot source, without a net input of work: according to the second law, this is impossible.
 
 Proof by contradiction that the best possible engine is reversible. A hypothetical engine (on the left) with higher efficiency than a reversible refrigerator (on the right) could simply power the latter. Thus, we would obtain a spontaneous net heat flow (here of $100 W)$ from the cold source to the hot source, without a net input of work: according to the second law, this is impossible.
 :::
@@ -740,7 +740,7 @@ The tragic disappearance of its creator would not suffice to slow down the progr
 :::{figure} ../images/fig-7-14.jpg
 :label: fig-7-14
 :enumerator: 7.14
-:alt: The second prototype developed at MAN by Rudolf Diesel, and the first to operate independently, in February 1894. It has only one cylinder with a diameter of $22 cm$, and the direct fuel injection is done by a compressed air circuit. The engine is now exhibited at the headquarters of the MAN company.
+:alt: The second prototype developed at MAN by Rudolf Diesel, and the first to operate independently, in February 1894. It has only one cylinder with a diameter of 22 cm, and the direct fuel injection is done by a compressed air circuit. The engine is now exhibited at the headquarters of the MAN company.
 
 The second prototype developed at MAN by Rudolf Diesel, and the first to operate independently, in February 1894. It has only one cylinder with a diameter of $22 cm$, and the direct fuel injection is done by a compressed air circuit. The engine is now exhibited at the headquarters of the MAN company.
 :::
@@ -760,7 +760,7 @@ Diesel's third prototype, and his first operational engine. The cylinder diamete
 :::{figure} ../images/fig-7-16.jpg
 :label: fig-7-16
 :enumerator: 7.16
-:alt: A nine-cylinder Sulzer RTA76 Diesel engine producing $25 MW$ of power at $95 rpm$. This unit is installed here in a factory but the model is commonly used to propel merchant ships.
+:alt: A nine-cylinder Sulzer RTA76 Diesel engine producing 25 MW of power at 95 rpm. This unit is installed here in a factory but the model is commonly used to propel merchant ships.
 
 A nine-cylinder *Sulzer RTA76* Diesel engine producing $25 MW$ of power at $95 rpm$. This unit is installed here in a factory but the model is commonly used to propel merchant ships.
 :::

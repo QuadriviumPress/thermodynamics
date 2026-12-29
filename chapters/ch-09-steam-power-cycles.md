@@ -183,7 +183,7 @@ Schematic diagram of a water pump
 :::{figure} ../images/fig-9-2.jpg
 :label: fig-9-2
 :enumerator: 9.2
-:alt: A pump from the manufacturer ksb delivering $2500 t/h$ of water at 350 bar in a steam power plant. Liquid pumps are usually powered by an electric motor, but this model is mechanically driven by the turbine and must therefore operate over a wider speed range. Its maximum power is $38 MW$; the power of the driven turbine exceeds $800 MW$.
+:alt: A pump from the manufacturer ksb delivering 2500 t/h of water at 350 bar in a steam power plant. Liquid pumps are usually powered by an electric motor, but this model is mechanically driven by the turbine and must therefore operate over a wider speed range. Its maximum power is 38 MW; the power of the driven turbine exceeds 800 MW.
 
 A pump from the manufacturer ksb delivering $2500 t/h$ of water at 350 bar in a steam power plant. Liquid pumps are usually powered by an electric motor, but this model is mechanically driven by the turbine and must therefore operate over a wider speed range. Its maximum power is $38 MW$; the power of the driven turbine exceeds $800 MW$.
 :::

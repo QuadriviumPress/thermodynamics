@@ -259,7 +259,7 @@ An important drawback of reciprocating engines is that the irreversibility of co
 :::{figure} ../images/fig-10-6.png
 :label: fig-10-6
 :enumerator: 10.6
-:alt: On the left, a 1950 Curtiss-Wright r-3350 *Duplex-Cyclone* of $3500 hp$ with 18 cylinders arranged in two successive rows. Four of these engines powered the long-range aircraft Lockheed *Super Constellation*. On the right, a 1991 Honda ra121e V12 engine. It powered the McLaren mp4/6 Formula 1 car.
+:alt: On the left, a 1950 Curtiss-Wright r-3350 Duplex-Cyclone of 3500 hp with 18 cylinders arranged in two successive rows. Four of these engines powered the long-range aircraft Lockheed Super Constellation. On the right, a 1991 Honda ra121e V12 engine. It powered the McLaren mp4/6 Formula 1 car.
 
 On the left, a 1950 Curtiss-Wright r-3350 *Duplex-Cyclone* of $3500 hp$ with 18 cylinders arranged in two successive rows. Four of these engines powered the long-range aircraft Lockheed *Super Constellation*. On the right, a 1991 Honda ra121e V12 engine. It powered the McLaren mp4/6 Formula 1 car.
 :::
@@ -786,7 +786,7 @@ Schematic diagram of the thermodynamic circuit of the Napier *Nomad I*. The shaf
 :::{figure} ../images/fig-10-28.png
 :label: fig-10-28
 :enumerator: 10.28
-:alt: The prototype of the Napier Nomad I. The displacement was $40 L$ and the weight exceeded 2 tons.
+:alt: The prototype of the Napier Nomad I. The displacement was 40 L and the weight exceeded 2 tons.
 
 The prototype of the *Napier Nomad I*. The displacement was $40 L$ and the weight exceeded 2 tons.
 :::
