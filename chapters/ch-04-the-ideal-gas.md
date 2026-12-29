@@ -339,7 +339,7 @@ In their most remarkable experiment, Joule and Gay-Lussac were seeking to vary t
 :::{figure} ../images/fig-4-5.jpg
 :label: fig-4-5
 :enumerator: 4.5
-:alt: The expansion of Joule and Gay-Lussac. A gas is initially trapped in a reservoir on the left; it is allowed to expand by opening the valve (in the center) which separates it from a completely empty reservoir on the right. Joule and Gay-Lussac are interested in the temperature changes measured in each reservoir. The closer the gas properties resemble the behavior of ideal gases model (§4.1.4), the smaller the temperature changes they measure, becoming undetectable for some simple gases at high temperatures.
+:alt: The expansion of Joule and Gay-Lussac. A gas is initially trapped in a reservoir on the left; it is allowed to expand by opening the valve (in the center) which separates it from a completely empty reservoir on the right. Joule and Gay-Lussac are interested in the temperature changes measured in each reservoir. The closer the gas properties resemble the behavior predicted by the ideal gas model (§4.1.4), the smaller the temperature changes they measure, becoming undetectable for some simple gases at high temperatures.
 
 The expansion of Joule and Gay-Lussac. A gas is initially trapped in a reservoir on the left; it is allowed to expand by opening the valve (in the center) which separates it from a completely empty reservoir on the right. Joule and Gay-Lussac are interested in the temperature changes measured in each reservoir. The closer the gas properties resemble the behavior predicted by the ideal gas model (§4.1.4), the smaller the temperature changes they measure, becoming undetectable for some simple gases at high temperatures.
 :::

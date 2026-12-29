@@ -107,7 +107,7 @@ There are infinitely many possible cycles to perform this process, but they all 
 :enumerator: 6.2
 :alt: Engine thermodynamic cycle. The fluid absorbs heat supplied at high temperature T_H. The compression power is lower than the expansion power: the net power in the form of work Ẇ_net=Ẇᵢₙ+Ẇ_out is negative.
 
-Engine thermodynamic cycle. The fluid absorbs heat supplied at high temperature $T_{H}$. The compression power is lower than the expansion power: the net power in the form of work$\dot{W}_{\mathrm{net}}=\dot{W}_{\mathrm{in}}+\dot{W}_{\mathrm{out}}$ is negative.
+Engine thermodynamic cycle. The fluid absorbs heat supplied at high temperature $T_{H}$. The compression power is lower than the expansion power: the net power in the form of work $\dot{W}_{\mathrm{net}}=\dot{W}_{\mathrm{in}}+\dot{W}_{\mathrm{out}}$ is negative.
 :::
 
 *Diagram* CC-0 *Olivier Cleynen*
@@ -122,14 +122,14 @@ Engine thermodynamic cycle carried out by separating the stages in time (rather 
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-It is possible to mechanically link the sections that receive and supply energy in the form of work. In the case where the fluid circulates continuously, the compressor and the turbine can be connected by the same shaft, as shown in figure 6.4. In the case where the processes are separated in time, such as in an internal combustion engine, the processes can be linked by performing multiple offset cycles simultaneously (with multiple cylinders) or by storing energy in a flywheel. The engine then does not receive external work, and the resulting output is a power$\dot{W}_{\mathrm{net}}$.
+It is possible to mechanically link the sections that receive and supply energy in the form of work. In the case where the fluid circulates continuously, the compressor and the turbine can be connected by the same shaft, as shown in figure 6.4. In the case where the processes are separated in time, such as in an internal combustion engine, the processes can be linked by performing multiple offset cycles simultaneously (with multiple cylinders) or by storing energy in a flywheel. The engine then does not receive external work, and the resulting output is a power $\dot{W}_{\mathrm{net}}$.
 
 :::{figure} ../images/fig-6-4.jpg
 :label: fig-6-4
 :enumerator: 6.4
 :alt: An engine thermodynamic cycle in which the compressor and the turbine are mechanically coupled. Since the turbine supplies a power Ẇ_out greater than that absorbed by the compressor (Ẇᵢₙ), it is able to not only drive the compressor but also to provide an excess Ẇ_net sent outside of the engine.
 
-An engine thermodynamic cycle in which the compressor and the turbine are mechanically coupled. Since the turbine supplies a power$\dot{W}_{\mathrm{out}}$ greater than that absorbed by the compressor $(\dot{W}_{\mathrm{in}})$, it is able to not only drive the compressor but also to provide an excess$\dot{W}_{\mathrm{net}}$ sent outside of the engine.
+An engine thermodynamic cycle in which the compressor and the turbine are mechanically coupled. Since the turbine supplies a power $\dot{W}_{\mathrm{out}}$ greater than that absorbed by the compressor $(\dot{W}_{\mathrm{in}})$, it is able to not only drive the compressor but also to provide an excess $\dot{W}_{\mathrm{net}}$ sent outside of the engine.
 :::
 
 *Diagram* CC-0 *Olivier Cleynen*
@@ -145,7 +145,7 @@ By performing these steps one after the other, we obtain a *refrigeration cycle*
 
 Careful examination of these two figures will reveal a major surprise: they are exactly the same arrangement as for an engine! The only difference lies in the operating temperatures. The temperature reached during compression must be **higher than the high temperature** $T_{H}$, and the temperature reached during expansion must be **lower than the low temperature** $T_{L}$. Unless these conditions are met, the heat transfers will occur in the wrong direction.
 
-In a refrigeration cycle, the fluid has a larger volume when compressed (after having been heated) than when expanded (after having being cooled): this time, the compression requires more power than the expansion. The net power$\dot{W}_{\mathrm{net}}$ in the form of work is therefore positive, meaning that the machine must be powered by an external source of work.
+In a refrigeration cycle, the fluid has a larger volume when compressed (after having been heated) than when expanded (after having been cooled): this time, the compression requires more power than the expansion. The net power $\dot{W}_{\mathrm{net}}$ in the form of work is therefore positive, meaning that the machine must be powered by an external source of work.
 
 In practice in refrigeration systems, a trick is often used to lower the temperature: instead of a turbine, a simple valve (sometimes called a *throttling valve*) is used. In this component without moving parts, the fluid does not do work (therefore the power to be supplied to the machine is increased), but it is much simpler to manufacture and use.
 
@@ -154,7 +154,7 @@ In practice in refrigeration systems, a trick is often used to lower the tempera
 :enumerator: 6.5
 :alt: A refrigeration cycle, for use in refrigerators, air conditioners, and heat pumps. A power Q̇ᵢₙ in the form of heat is absorbed at low temperature (the fluid is then heated) while a power Q̇_out is rejected at high temperature (the fluid is then cooled).
 
-A refrigeration cycle, for use in refrigerators, air conditioners, and heat pumps. A power$\dot{Q}_{\mathrm{in}}$ in the form of heat is absorbed at low temperature (the fluid is then heated) while a power$\dot{Q}_{\mathrm{out}}$ is rejected at high temperature (the fluid is then cooled).
+A refrigeration cycle, for use in refrigerators, air conditioners, and heat pumps. A power $\dot{Q}_{\mathrm{in}}$ in the form of heat is absorbed at low temperature (the fluid is then heated) while a power $\dot{Q}_{\mathrm{out}}$ is rejected at high temperature (the fluid is then cooled).
 :::
 
 *Diagram* CC-0 *Olivier Cleynen*
@@ -240,14 +240,14 @@ By convention, the efficiency is always expressed as a positive number; thus we 
 (sec-6-3-2)=
 ### 6.3.2 Efficiency of an engine
 
-The function of a thermal engine, like those found on board road vehicles or in power plants, is to supply work, meaning a negative quantity$\dot{W}_{\mathrm{net}}$ (figure 6.11). The expense incurred to generate this work is the heat it receives, namely the quantity$\dot{Q}_{\mathrm{in}}$ (usually originating from the combustion of fuel or the fission of atomic nuclei).
+The function of a thermal engine, like those found on board road vehicles or in power plants, is to supply work, meaning a negative quantity $\dot{W}_{\mathrm{net}}$ (figure 6.11). The expense incurred to generate this work is the heat it receives, namely the quantity $\dot{Q}_{\mathrm{in}}$ (usually originating from the combustion of fuel or the fission of atomic nuclei).
 
 :::{figure} ../images/fig-6-11.jpg
 :label: fig-6-11
 :enumerator: 6.11
 :alt: Energy transfers associated with an engine. We aim to obtain a large transfer Ẇ_net (result) from the transfer Q̇ᵢₙ (cost). The rejection Q̇_out is undesirable.
 
-Energy transfers associated with an engine. We aim to obtain a large transfer$\dot{W}_{\mathrm{net}}$ (result) from the transfer$\dot{Q}_{\mathrm{in}}$ (cost). The rejection$\dot{Q}_{\mathrm{out}}$ is undesirable.
+Energy transfers associated with an engine. We aim to obtain a large transfer $\dot{W}_{\mathrm{net}}$ (result) from the transfer $\dot{Q}_{\mathrm{in}}$ (cost). The rejection $\dot{Q}_{\mathrm{out}}$ is undesirable.
 :::
 
 *Diagram* CC-0 *Olivier Cleynen*
@@ -272,11 +272,11 @@ The efficiency is $\eta _{\mathrm{engine}}= \left|\frac{\dot{W}_{\mathrm{net}}}{
 
 This engine rejects $\dot{Q}_{\mathrm{out}}= -\dot{W}_{\mathrm{net}}-\dot{Q}_{\mathrm{in}}= -(-55 \times 10^{3}) - 100 \times 10^{3}= -45 kW$ as heat. Most of this energy is carried away with the exhaust gases.
 
-Since one must always supply at least as much heat$\dot{Q}_{\mathrm{in}}$ as the engine outputs in work$\dot{W}_{\mathrm{net}}$, the efficiency of an engine will always necessarily be less than $1$.
+Since one must always supply at least as much heat $\dot{Q}_{\mathrm{in}}$ as the engine outputs in work $\dot{W}_{\mathrm{net}}$, the efficiency of an engine will always necessarily be less than $1$.
 
 ````
 
-The net power$\dot{W}_{\mathrm{net}}$ in the form of work can be expressed in terms of other energy transfers, as follows:
+The net power $\dot{W}_{\mathrm{net}}$ in the form of work can be expressed in terms of other energy transfers, as follows:
 
 :::{math}
 W_{\mathrm{net}}=\dot{W}_{\mathrm{in}}+\dot{W}_{\mathrm{out}}= -Q\dot{} _{\mathrm{in}}-\dot{Q}_{\mathrm{out}}
@@ -288,12 +288,12 @@ W_{\mathrm{net}}=\dot{W}_{\mathrm{in}}+\dot{W}_{\mathrm{out}}= -Q\dot{} _{\mathr
 \eta _{\mathrm{engine}}= 1 - \left|\frac{\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}}\right|
 :::
 
-This equation 6/5 will be very useful in the next chapter (§7.5.1 p. 195), where we will want to relate the heat transfers$\dot{Q}_{\mathrm{in}}$ and$\dot{Q}_{\mathrm{out}}$ to the temperatures at which they occur.
+This equation 6/5 will be very useful in the next chapter (§7.5.1 p. 195), where we will want to relate the heat transfers $\dot{Q}_{\mathrm{in}}$ and $\dot{Q}_{\mathrm{out}}$ to the temperatures at which they occur.
 
 (sec-6-3-3)=
 ### 6.3.3 Efficiency of a refrigerator or air conditioner
 
-The function of a refrigerator or an air conditioner is to extract heat, and thus to generate a positive power$\dot{Q}_{\mathrm{in}}$ (heat extracted every second from the compartment to be cooled). This transfer (figure 6.12) is made possible by supplying work to the refrigerator,$\dot{W}_{\mathrm{net}}$, an “expense” that must be positive, too.
+The function of a refrigerator or an air conditioner is to extract heat, and thus to generate a positive power $\dot{Q}_{\mathrm{in}}$ (heat extracted every second from the compartment to be cooled). This transfer (figure 6.12) is made possible by supplying work to the refrigerator, $\dot{W}_{\mathrm{net}}$, an “expense” that must be positive, too.
 
 According to the definition 6/3, the efficiency of a refrigerator or an air conditioner, also called the *coefficient of performance* cop$_{\mathrm{refrigeration}}$, is therefore:
 
@@ -308,7 +308,7 @@ According to the definition 6/3, the efficiency of a refrigerator or an air cond
 :enumerator: 6.12
 :alt: Energy transfers associated with a refrigerator or an air conditioner. We aim to obtain a large transfer Q̇ᵢₙ (result) from the transfer Ẇ_net (cost).
 
-Energy transfers associated with a refrigerator or an air conditioner. We aim to obtain a large transfer$\dot{Q}_{\mathrm{in}}$ (result) from the transfer$\dot{W}_{\mathrm{net}}$ (cost).
+Energy transfers associated with a refrigerator or an air conditioner. We aim to obtain a large transfer $\dot{Q}_{\mathrm{in}}$ (result) from the transfer $\dot{W}_{\mathrm{net}}$ (cost).
 :::
 
 *Diagram* CC-0 *Olivier Cleynen*
@@ -345,7 +345,7 @@ A heat pump operates exactly the same way as an air conditioner. Its function is
 :enumerator: 6.13
 :alt: Energy transfers associated with a heat pump. We aim to obtain a large transfer Q̇_out (result) from the transfer Ẇ_net (cost).
 
-Energy transfers associated with a heat pump. We aim to obtain a large transfer$\dot{Q}_{\mathrm{out}}$ (result) from the transfer$\dot{W}_{\mathrm{net}}$ (cost).
+Energy transfers associated with a heat pump. We aim to obtain a large transfer $\dot{Q}_{\mathrm{out}}$ (result) from the transfer $\dot{W}_{\mathrm{net}}$ (cost).
 :::
 
 *Diagram* CC-0 *Olivier Cleynen*
@@ -385,7 +385,7 @@ Just as we did for the previous sections, we can express this efficiency in term
 Sadi Carnot, 1824 [[4](#ref-4)]
 :::
 
-In all the cases we have studied above, for each cycle, we have included an undesirable transfer. In the engine cycle, some of the energy is wasted in the form of heat rejection $(\dot{Q}_{\mathrm{out}})$. In refrigeration cycles, work must be supplied $(\dot{W}_{\mathrm{in}})$ to carry out a heat transfer that *a priori* could have seemed “free” $(\dot{Q}_{\mathrm{out}}$ then being equal to$\dot{Q}_{\mathrm{in}})$. Engineering students will certainly be indignant about the role played by these losses in this chapter – and about the modest efficiencies achieved by the machines described in the examples. Why are the efficiencies calculated in the examples and in the following problems so low, and more importantly, how can we design cycles with greater efficiency? We take these worries to heart, and will address them in chapter 7 (*the second law*).
+In all the cases we have studied above, for each cycle, we have included an undesirable transfer. In the engine cycle, some of the energy is wasted in the form of heat rejection $(\dot{Q}_{\mathrm{out}})$. In refrigeration cycles, work must be supplied $(\dot{W}_{\mathrm{in}})$ to carry out a heat transfer that *a priori* could have seemed “free” $(\dot{Q}_{\mathrm{out}}$ then being equal to $\dot{Q}_{\mathrm{in}})$. Engineering students will certainly be indignant about the role played by these losses in this chapter – and about the modest efficiencies achieved by the machines described in the examples. Why are the efficiencies calculated in the examples and in the following problems so low, and more importantly, how can we design cycles with greater efficiency? We take these worries to heart, and will address them in chapter 7 (*the second law*).
 
 ::::{admonition} A Bit of History
 :class: note
@@ -630,7 +630,7 @@ $\eta _{\mathrm{conditioner}}\equiv \left|\frac{\dot{Q}_{\mathrm{in}}}{\dot{W}_{
 :label: sol-6-7
 :class: dropdown
 
-The $50 MW$ expended by the fan are entirely dissipated as friction in the wind tunnel, and thus converted into heat that must be removed if we want to maintain a constant temperature. Therefore,$\dot{W}_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +62.5 MW$ (quite a refrigerator...). It follows that$\dot{Q}_{\mathrm{out}}= -\dot{Q}_{\mathrm{in}}-\dot{W}_{\mathrm{net}}= -112.5 MW$.
+The $50 MW$ expended by the fan are entirely dissipated as friction in the wind tunnel, and thus converted into heat that must be removed if we want to maintain a constant temperature. Therefore, $\dot{W}_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +62.5 MW$ (quite a refrigerator...). It follows that $\dot{Q}_{\mathrm{out}}= -\dot{Q}_{\mathrm{in}}-\dot{W}_{\mathrm{net}}= -112.5 MW$.
 
 ```
 
@@ -655,14 +655,14 @@ The $50 MW$ expended by the fan are entirely dissipated as friction in the wind 
 :class: dropdown
 
 2) With equation 4/37, $T_{\mathrm{B}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{B}}} )^{\frac{\gamma -1}{\gamma}} = 774.7 K$;
-3) With equations 3/14 and 4/14,$\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{} mc_{p}(T_{\mathrm{B}}- T_{\mathrm{A}}) = +242 kW$;
+3) With equations 3/14 and 4/14, $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{} mc_{p}(T_{\mathrm{B}}- T_{\mathrm{A}}) = +242 kW$;
 4) With equation 4/37, $T_{\mathrm{D}}= T_{\mathrm{C}}(\frac{p_{\mathrm{D}}}{p_{\mathrm{C}}} )^{\frac{\gamma -1}{\gamma}} = T_{\mathrm{C}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} )^{-\frac{\gamma -1}{\gamma}} = 481.8 K$. Therefore, the rejected
-air must lose$\dot{Q}_{\mathrm{D}\rightarrow \mathrm{A}}= c_{p}\Delta T = -94.8 kW$ in order
+air must lose $\dot{Q}_{\mathrm{D}\rightarrow \mathrm{A}}= c_{p}\Delta T = -94.8 kW$ in order
 to return to its initial state (§6.2.1);
-6) With a real compressor$\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}_{2}}>\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}$ and
-$T_{\mathrm{B}_{2}}> T_{\mathrm{B}}$. It follows that if $T_{\mathrm{C}}$ is kept constant,$\dot{Q}_{\mathrm{B}\rightarrow \mathrm{C}_{2}}<\dot{Q}_{\mathrm{B}\rightarrow \mathrm{C}}$. Nevertheless, we still have
+6) With a real compressor $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}_{2}}>\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}$ and
+$T_{\mathrm{B}_{2}}> T_{\mathrm{B}}$. It follows that if $T_{\mathrm{C}}$ is kept constant, $\dot{Q}_{\mathrm{B}\rightarrow \mathrm{C}_{2}}<\dot{Q}_{\mathrm{B}\rightarrow \mathrm{C}}$. Nevertheless, we still have
 $W_{\mathrm{C}\rightarrow \mathrm{D}_{2}}<\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}$ and $T_{\mathrm{D}_{2}}> T_{\mathrm{D}}$ in the turbine. The
-power$\dot{W}_{\mathrm{net}}$ decreases, the rejection$\dot{Q}_{\mathrm{out}}$ increases.
+power $\dot{W}_{\mathrm{net}}$ decreases, the rejection $\dot{Q}_{\mathrm{out}}$ increases.
 We will see in chapter 7 (*the second law*) that the
 efficiency also decreases.
 *Note: We had already studied this engine in problems 1.9 p. 29 and especially 3.2 p. 75. Our ability to analyze and quantify performance improves each time...*

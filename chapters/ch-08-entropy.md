@@ -493,7 +493,7 @@ In order to quantify changes in entropy, we will proceed exactly as we did with 
 :::{figure} ../images/fig-8-8.jpg
 :label: fig-8-8
 :enumerator: 8.8
-:alt: Temperature-entropy diagram of a liquid/vapor mixture. This figure closely resembles fgi. 5.7 p. 121.
+:alt: Temperature-entropy diagram of a liquid/vapor mixture. This figure closely resembles fig. 5.7 p. 121.
 
 Temperature-entropy diagram of a liquid/vapor mixture. This figure closely resembles fig. 5.7 p. 121.
 :::
