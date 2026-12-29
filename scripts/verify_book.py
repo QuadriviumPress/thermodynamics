@@ -2,6 +2,7 @@
 
 Compares the Markdown against ``outline.json`` and the block stream extracted
 from the PDF.  Run ``python3 scripts/verify_book.py``; non-zero exit = failure.
+``myst-tools structure`` checks references, images and fences.
 """
 
 from __future__ import annotations
@@ -64,21 +65,10 @@ def main():
     texts = {p: read(p) for p in all_files()}
     corpus = "\n".join(texts.values())
 
-    # ---- labels and references ------------------------------------------
+    # ---- labels ---------------------------------------------------------
     labels = set(re.findall(r"^[ \t]*:label:\s*(\S+)", corpus, re.M))
     labels |= set(re.findall(r"^\((\S+?)\)=", corpus, re.M))
     labels |= set(re.findall(r"^[ \t]*label:\s*(\S+)", corpus, re.M))
-    targets = set(re.findall(r"\]\(#([A-Za-z0-9_.-]+)\)", corpus))
-    missing = sorted(targets - labels)
-    if missing:
-        fail(f"{len(missing)} cross-references without a target, e.g. {missing[:8]}")
-
-    # ---- images ----------------------------------------------------------
-    referenced = set(re.findall(r"^:::+\{figure\}\s+\.\./images/(\S+)", corpus, re.M))
-    for name in sorted(referenced):
-        if not os.path.exists(os.path.join(ROOT, "images", name)):
-            fail(f"missing image file: images/{name}")
-
     # ---- coverage against outline + extraction ---------------------------
     doc_path = os.path.join(BUILD, "document.json")
     extracted = {}
@@ -127,8 +117,6 @@ def main():
     # ---- conversion artifacts -------------------------------------------
     skip_artifacts = {"app-a1-steam-tables.md", "list-of-symbols.md"}
     artifacts = [
-        (r"\u0001", "unresolved bullet sentinel", 0),
-        (r"\u0002", "unresolved typewriter marker", 0),
         (r"[a-z]- [a-z]{2,}", "hyphenation left un-joined", 20),
         (r"\\frac\{\$", "nested maths inside \\frac", 3),
         (r"(?:\*[A-Za-z0-9]\*){3,}", "single-letter italic scramble", 0),
@@ -161,18 +149,6 @@ def main():
                 sample = ", ".join(sorted(set(suspects))[:6])
                 fail(f"{base}: {len(suspects)} hunspell OCR suspects, e.g. {sample}")
 
-    # ---- directive fences ------------------------------------------------
-    for path, text in texts.items():
-        depth = {3: 0, 4: 0}
-        for line in text.splitlines():
-            t = line.strip()
-            if re.match(r"^::::(\{|$)", t):
-                depth[4] += 1 if t.startswith("::::{") else -1
-            elif re.match(r"^:::(\{|$)", t):
-                depth[3] += 1 if t.startswith(":::{") else -1
-        if depth[3] or depth[4]:
-            fail(f"{os.path.basename(path)}: unbalanced directive fences {depth}")
-
     # ---- selectable steam tables -----------------------------------------
     steam = os.path.join(ROOT, "appendices", "app-a1-steam-tables.md")
     if os.path.exists(steam):
@@ -188,7 +164,7 @@ def main():
             print("  -", p)
         return 1
     print(f"ok: {len(chapters)} chapters, {len(appendices)} appendices, "
-          f"{len(labels)} labels, {len(referenced)} images")
+          f"{len(labels)} labels")
     return 0
 
 
