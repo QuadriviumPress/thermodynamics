@@ -210,7 +210,7 @@ The process can be drawn qualitatively on a temperature-entropy diagram as shown
 
 In Steam Table 3 at $0.05 MPa$ we read the inlet enthalpy $h_{\mathrm{A}}= h_{L0.05 MPa}= 340.5 kJ kg^{-1}$. The specific volume will remain almost constant in the pump, at the value $v_{\mathrm{A}}= v_{L0.05 MPa}= 0.001 03 m^{3}kg^{-1}$.
 
-Using equation 9/4 we calculate$\dot{W}_{\mathrm{pump}}\approx \dot{m} v_{L}(p_{\mathrm{B}}- p_{\mathrm{A}}) = 35 \times 0.001 03(40 \times 10^{5}- 0.5 \times 10^{5}) = +142.4 kW$.
+Using equation 9/4 we calculate $\dot{W}_{\mathrm{pump}}\approx \dot{m} v_{L}(p_{\mathrm{B}}- p_{\mathrm{A}}) = 35 \times 0.001 03(40 \times 10^{5}- 0.5 \times 10^{5}) = +142.4 kW$.
 
 Since the compression is assumed to be isentropic, we could also start from the fact that $s_{\mathrm{A}}= s_{\mathrm{B}}$ to obtain $h_{\mathrm{B}}$ by interpolation in Steam Table 1 and thus calculate the power of the pump. A calculation of $v_{\mathrm{B}}$ using this method allows us to see that the specific volume varies imperceptibly (less than $0.1 \%)$ during this process.
 
@@ -229,7 +229,7 @@ Because it operates at high pressure (beyond 60 bar in modern power plants) and 
 
 When the heat in the power plant comes from combustion, the thermal energy of the gases can only be transferred to the water in the circuit when the temperature of the water is lower. Thus, the higher the minimum temperature of the water, the greater the amount of heat lost above the boiler. The efficiency $\eta _{\mathrm{boiler}}= \frac{Q_{\mathrm{water}}}{Q_{\mathrm{heat} \mathrm{source}}}$ of a high-performance gas boiler is typically around $80 \%$.
 
-Since no work is supplied in the boiler, the power$\dot{Q}_{\mathrm{boiler}}$ supplied to the water by the boiler is expressed as:
+Since no work is supplied in the boiler, the power $\dot{Q}_{\mathrm{boiler}}$ supplied to the water by the boiler is expressed as:
 
 :::{math}
 :label: eq-9-5
@@ -272,7 +272,7 @@ The efficiency of a turbine is measured by comparing its power with that of an i
 \eta _{\mathrm{T}}\equiv \frac{\dot{W}_{\mathrm{actual} \mathrm{turbine}}}{\dot{W}_{\mathrm{isentropic} \mathrm{turbine}}}
 :::
 
-where$\dot{W}_{\mathrm{actual} \mathrm{turbine}}$ is the actual power supplied by the turbine, and $W_{\mathrm{isentropic} \mathrm{turbine}}$ is the power of an isentropic turbine operating with the same mass flow rate and between the same pressures.
+where $\dot{W}_{\mathrm{actual} \mathrm{turbine}}$ is the actual power supplied by the turbine, and $W_{\mathrm{isentropic} \mathrm{turbine}}$ is the power of an isentropic turbine operating with the same mass flow rate and between the same pressures.
 
 :::{figure} ../images/art-p247-1.jpg
 :label: fig-9-5
@@ -324,7 +324,7 @@ The process can be drawn qualitatively on a temperature-entropy diagram as follo
 
 We start by imagining that we are equipped –a thermodynamicist’s irrepressible dream!– with an isentropic turbine between these same pressures. In Steam Table 1 at $4 MPa$, we read $h_{\mathrm{A}}= 3674.9 kJ kg^{-1}$ and $s_{\mathrm{A}}= 7.3705 kJ K^{-1}kg^{-1}$. The steam at the outlet of this hypothetical turbine (at B’) has the same entropy: $s_{\mathrm{B}^{'}}= s_{\mathrm{A}}$, and we observe that $s_{\mathrm{B}^{'}}< s_{V0.05 MPa}$: the water is partially condensed. The calculation of the dryness fraction (§5.3.3) allows us to calculate the value of its enthalpy: $h_{\mathrm{B}^{'}}= h_{L0.05 MPa}+ ^{s_{\mathrm{B}'}-s_{L0.05 MPa}}_{s_{LV0.05 MPa}}h_{LV0.05 MPa}= 2566.3 kJ kg^{-1}$.
 
-We can now return to the painful reality: the actual turbine delivers only $85 \%$ of the power of this hypothetical turbine, so$\dot{W}_{\mathrm{real} \mathrm{turbine}}=\dot{} m\eta _{\mathrm{T}}(h_{\mathrm{B}^{'}}-h_{\mathrm{A}}) = 35\times 0.85\times (2566.3\times 10^{3}-3674.9\times 10^{3}) = -32 980 kW = -32.98 MW$.
+We can now return to the painful reality: the actual turbine delivers only $85 \%$ of the power of this hypothetical turbine, so $\dot{W}_{\mathrm{real} \mathrm{turbine}}=\dot{} m\eta _{\mathrm{T}}(h_{\mathrm{B}^{'}}-h_{\mathrm{A}}) = 35\times 0.85\times (2566.3\times 10^{3}-3674.9\times 10^{3}) = -32 980 kW = -32.98 MW$.
 
 [Equation 9/7](#eq-9-7) allows us to calculate the enthalpy $h_{\mathrm{B}}$ actually obtained at the outlet of the turbine: $h_{\mathrm{B}}=\dot{} \frac{W_{\mathrm{turbine}}}{m} +h_{\mathrm{A}}= 2732.6 kJ kg^{-1}$, which is very useful for later calculating the power of the condenser. A glance at Steam Table 2 shows us that $h_{\mathrm{B}}> h_{V0.05 MPa}$: the steam is dry throughout its expansion.
 
@@ -472,7 +472,7 @@ It is this last option that is very often chosen. This modification is called *s
 :enumerator: 9.14
 :alt: Diagram of a steam power plant operating on a superheated Rankine cycle. The water at the outlet of the boiler is heated to a higher temperature (section C → D) before entering the turbine.
 
-Diagram of a steam power plant operating on a superheated Rankine cycle. The water at the outlet of the boiler is heated to a higher temperature (section C $\rightarrow$D) before entering the turbine.
+Diagram of a steam power plant operating on a superheated Rankine cycle. The water at the outlet of the boiler is heated to a higher temperature (section C $\rightarrow$ D) before entering the turbine.
 :::
 
 *Diagram* CC-by-sa *Olivier Cleynen*
@@ -741,7 +741,9 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 :label: sol-9-2
 :class: dropdown
 
-1) $h_{\mathrm{D}2}= 2960.8 kJ kg^{-1}, h_{\mathrm{E}2}= 3570.3 kJ kg^{-1}$, $h_{\mathrm{F}}= 2642.7 kJ kg^{-1}$, thus the efficiency reaches $\eta _{\mathrm{thermal} 2}= 36.31 \%$ (+1 point, already a significant improvement); 2) ssc = $2.576 kg/(kW h) (-18 \%$, good work); 3) In the boiler, the heat rejected by the air is gained by the water:$\dot{m}_{\mathrm{air}}= \frac{-Q\dot{} _{\mathrm{water}}}{c_{p}\Delta T} = \frac{W_{\mathrm{net}}}{\eta _{\mathrm{thermal}}} c_{p}(T_{\mathrm{air}}1_{3}-T_{\mathrm{air} 2}) = 256.9 kg s^{-1}.4) \eta _{\mathrm{boiler}}=5)\dot{V}_{\mathrm{fuel}}3893 imp gal/h$;$=^{Q_{\mathrm{received} \mathrm{by} \mathrm{the} \mathrm{air}}}= 79.5 \%$;$_{\rho _{\mathrm{fuel}}c_{\mathrm{fuel}}\eta _{\mathrm{boiler}}}= 17.7 m^{3}h^{-1}=$
+1) $h_{\mathrm{D}2}= 2960.8 kJ kg^{-1}, h_{\mathrm{E}2}= 3570.3 kJ kg^{-1}$, $h_{\mathrm{F}}= 2642.7 kJ kg^{-1}$, thus the efficiency reaches $\eta _{\mathrm{thermal} 2}= 36.31 \%$ (+1 point, already a significant improvement); 2) ssc = $2.576 kg/(kW h) (-18 \%$, good work); 3) In the boiler, the heat rejected by the air is gained by the water: $\dot{m}_{\mathrm{air}}= \frac{-\dot{Q}_{\mathrm{water}}}{c_{p}\,\Delta T} = \frac{\dot{W}_{\mathrm{net}}}{\eta _{\mathrm{thermal}}} \frac{1}{c_{p}(T_{\mathrm{air}\,3}-T_{\mathrm{air}\,2})} = 256.9\,\mathrm{kg\,s^{-1}}$;
+4) $\eta _{\mathrm{boiler}}= \frac{\dot{Q}_{\mathrm{water}}}{\dot{Q}_{\mathrm{received\ by\ the\ air}}}= 79.5 \%$;
+5) $\dot{V}_{\mathrm{fuel}}= \frac{\dot{Q}_{\mathrm{received\ by\ the\ air}}}{\rho _{\mathrm{fuel}}c_{\mathrm{fuel}}\eta _{\mathrm{boiler}}}= 17.7\,\mathrm{m^{3}\,h^{-1}} = 3893\,\mathrm{imp\ gal/h}$;
 6) It is an excellent idea. In this way, we reduce the heat carried away by the exhaust gases at the boiler outlet, immediately increasing $\eta _{\mathrm{boiler}}$.
 
 ```
@@ -758,7 +760,7 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 :label: sol-9-3
 :class: dropdown
 
-The *50 Let Podeby* actually operates between $29 a$nd 0.75 bar, but these values are not tabulated in the steam tables for this book. 1) Using the diagram from figures 9.14 and 9.15 on page 256, $h_{\mathrm{A}}= 340.5 kJ kg^{-1}, h_{\mathrm{B}}= 343.54 kJ kg^{-1}$, $h_{\mathrm{D}}= 3017.4 kJ kg^{-1}, h_{\mathrm{E}}= 2284.5 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal}}= 27.294 \%$; 2) ssc $= 4.93 kg/(kW h)$; 3) See figure 9.20 p. 259; 4) See figure 9.21 p. 259; 5) $h_{\mathrm{bleed}}= 2673.9 kJ kg^{-1}, h_{\mathrm{pre-mix}}= 341.1 kJ kg^{-1}$, $h_{\mathrm{post-mix}}= 670.4 kJ kg^{-1}$: thus the proportion needed to saturate the water after mixing is $z = 14.1 \%$; 6) $w_{\mathrm{net} 2}= -674.87 kJ kg^{-1}(-9.2 \%$: a tragedy!); 7) $q_{\mathrm{boiler}}= 2344.4 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal} 2}= 28.786 \% (+1.49 pt$: is it really desirable in this application?).
+The *50 Let Podeby* actually operates between 29 and 0.75 bar, but these values are not tabulated in the steam tables for this book. 1) Using the diagram from figures 9.14 and 9.15 on page 256, $h_{\mathrm{A}}= 340.5 kJ kg^{-1}, h_{\mathrm{B}}= 343.54 kJ kg^{-1}$, $h_{\mathrm{D}}= 3017.4 kJ kg^{-1}, h_{\mathrm{E}}= 2284.5 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal}}= 27.294 \%$; 2) ssc $= 4.93 kg/(kW h)$; 3) See figure 9.20 p. 259; 4) See figure 9.21 p. 259; 5) $h_{\mathrm{bleed}}= 2673.9 kJ kg^{-1}, h_{\mathrm{pre-mix}}= 341.1 kJ kg^{-1}$, $h_{\mathrm{post-mix}}= 670.4 kJ kg^{-1}$: thus the proportion needed to saturate the water after mixing is $z = 14.1 \%$; 6) $w_{\mathrm{net} 2}= -674.87 kJ kg^{-1}(-9.2 \%$: a tragedy!); 7) $q_{\mathrm{boiler}}= 2344.4 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal} 2}= 28.786 \% (+1.49 pt$: is it really desirable in this application?).
 
 ```
 

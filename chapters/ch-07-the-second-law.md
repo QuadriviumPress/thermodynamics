@@ -114,7 +114,7 @@ In order to study heat and work transformations more rigorously, we will use the
 
 • $T_{H}$ and $T_{L}$ will represent the high and low temperatures respectively;
 
-• We will always call$\dot{Q}_{TH}$ the power in the form of heat transferred at high temperature, and$\dot{Q}_{TL}$ its equivalent at low temperature (each can be positive or negative).
+• We will always call $\dot{Q}_{TH}$ the power in the form of heat transferred at high temperature, and $\dot{Q}_{TL}$ its equivalent at low temperature (each can be positive or negative).
 
 Thus, the thermal machine in its most general representation looks like figure 7.3.
 
@@ -401,7 +401,7 @@ It is a complex process for such an inglorious step: the rejection of unusable h
 
 What is the cycle’s balance? The compression phases required $w_{\mathrm{compression}}= w_{1\rightarrow 2}+ w_{4\rightarrow 1}= +529.2 kJ kg^{-1}$. In the expansion, we recovered $w_{\mathrm{expansion}}= w_{2\rightarrow 3}+ w_{3\rightarrow 4}= -757.2 kJ kg^{-1}$. The net work is $w_{\mathrm{net}}= w_{\mathrm{compression}}+ w_{\mathrm{expansion}}= -228 kJ kg^{-1}$; $W_{\mathrm{net}}= m w_{\mathrm{net}}= -22.8 kJ$.
 
-We included the gas mass as late as possible. If we had studied a cycle carried out continuously as depicted in figure 7.9, we would only need to replace $m$ with$\dot{m}$ to obtain the sought powers in watts.
+We included the gas mass as late as possible. If we had studied a cycle carried out continuously as depicted in figure 7.9, we would only need to replace $m$ with $\dot{m}$ to obtain the sought powers in watts.
 
 Compared to the recovered quantity, a substantial amount of work must be invested, an undesirable characteristic that will be quantified in chapter 10 (*air-based power cycles*) under the name of *work ratio* (10/1).
 
@@ -449,7 +449,7 @@ Kelvin defines a temperature scale, called *absolute temperature*. Within a Carn
 \left|\frac{\dot{Q}_{TH}}{\dot{Q}_{TL}}\right| \equiv \frac{T_{H}}{T_{L}}
 :::
 
-by definition, in a Carnot engine, where$\dot{Q}_{TH}$ is the heat transfer rate absorbed or rejected at high temperature $(\dot{Q}_{TL}$, at low temperature), and where the temperatures are absolute (measured in $K)$.
+by definition, in a Carnot engine, where $\dot{Q}_{TH}$ is the heat transfer rate absorbed or rejected at high temperature $(\dot{Q}_{TL}$, at low temperature), and where the temperatures are absolute (measured in $K)$.
 
 This equation 7/4 is a definition. Therefore, we can determine the temperature of a body without needing to use a specific fluid. Kelvin calibrates his scale such that $0^{\circ}C = 273.15 K$.
 
@@ -504,7 +504,7 @@ Thomson’s proposition is as follows: consider a body at a temperature $T_{1}$ 
 
 [^ch7-fn2]: In fact, the records are again not that simple. Thomson initially proposed (in 1848 [[9](#ref-9)]) a scale in which $\frac{\dot{Q}_{TH}}{\dot{Q}_{TL}}$ is proportional to the *difference* of temperatures; making it a logarithmic scale from our current perspective. He revised this with the help of James Prescott Joule to arrive at proposition 7/4 six years later [[14](#ref-14)].
 
-in a Carnot engine (actually, for any machine performing a reversible transformation), where$\dot{Q}_{TH}$ is the heat transfer rate absorbed or rejected at high temperature $(\dot{Q}_{TL}$, at low temperature), and where the temperatures are *absolute* (measured in $K)$.
+in a Carnot engine (actually, for any machine performing a reversible transformation), where $\dot{Q}_{TH}$ is the heat transfer rate absorbed or rejected at high temperature $(\dot{Q}_{TL}$, at low temperature), and where the temperatures are *absolute* (measured in $K)$.
 
 :::{figure} ../images/fig-7-12.jpg
 :label: fig-7-12
@@ -569,7 +569,7 @@ The final definition of temperature in 7/4 allows us to return to thermal machin
 (sec-7-5-1)=
 ### 7.5.1 Efficiency of the Carnot engine
 
-In the previous chapter (§6.3.2), we saw that the efficiency of an engine was the ratio between the work produced (useful transfer,$\dot{W}_{\mathrm{net}})$ and the heat received (energy expenditure,$\dot{Q}_{\mathrm{in}})$. We had transformed this expression into another that was perhaps less demonstrative:
+In the previous chapter (§6.3.2), we saw that the efficiency of an engine was the ratio between the work produced (useful transfer, $\dot{W}_{\mathrm{net}})$ and the heat received (energy expenditure, $\dot{Q}_{\mathrm{in}})$. We had transformed this expression into another that was perhaps less demonstrative:
 
 :::{math}
 \eta _{\mathrm{engine}}= 1 - \left|\frac{\dot{Q}_{TL}}{\dot{Q}_{TH}}\right|
@@ -634,7 +634,7 @@ We have indeed found the result obtained previously in example 7.1 p. 188, with 
 (sec-7-5-2)=
 ### 7.5.2 Efficiency of the Carnot refrigerator
 
-We saw in §6.3.3 that the efficiency of a refrigerator is the comparison between the heat extracted from the cold source (useful transfer,$\dot{Q}_{\mathrm{in}})$ and the work input (energy expenditure,$\dot{W}_{\mathrm{net}})$. We had expressed this efficiency with the obscure expression:
+We saw in §6.3.3 that the efficiency of a refrigerator is the comparison between the heat extracted from the cold source (useful transfer, $\dot{Q}_{\mathrm{in}})$ and the work input (energy expenditure, $\dot{W}_{\mathrm{net}})$. We had expressed this efficiency with the obscure expression:
 
 :::{math}
 :enumerator: 6/7

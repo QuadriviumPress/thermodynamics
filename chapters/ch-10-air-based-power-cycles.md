@@ -326,7 +326,7 @@ Just as we did for the turbine (9/6), we quantify the efficiency of a compressor
 \eta _{\mathrm{C}}\equiv \frac{\dot{W}_{\mathrm{isentropic} \mathrm{compressor}}}{\dot{W}_{\mathrm{actual} \mathrm{compressor}}}
 :::
 
-where$\dot{W}_{\mathrm{actual} \mathrm{compressor}}$ is the actual shaft power received by the compressor, and $W_{\mathrm{isentropic} \mathrm{compressor}}$ is the power of an isentropic compressor that would operate with the same mass flow rate and between the same pressures.
+where $\dot{W}_{\mathrm{actual} \mathrm{compressor}}$ is the actual shaft power received by the compressor, and $W_{\mathrm{isentropic} \mathrm{compressor}}$ is the power of an isentropic compressor that would operate with the same mass flow rate and between the same pressures.
 
 Like that of a turbine, the isentropic efficiency of a compressor is always less than 1. If this efficiency is known, we can compare the actual properties of the air at the inlet and outlet of the compressor with those that would be measured in the ideal case:
 
@@ -358,11 +358,11 @@ We start by calculating the power of an ideal (isentropic) compressor; the outle
 
 ````{prf:example}
 
-With equation 10/5, the power of the compressor naturally comes as:$\dot{W}_{\mathrm{compressor}}=\dot{m} \frac{1}{\eta _{\mathrm{C}}} w_{\mathrm{isentropic} \mathrm{compressor}}= 38 \times \frac{1}{0.85} \times 5.225 \times 10^{5}= 2.336 \times 10^{7}W = 23.36 MW$.
+With equation 10/5, the power of the compressor naturally comes as: $\dot{W}_{\mathrm{compressor}}=\dot{m} \frac{1}{\eta _{\mathrm{C}}} w_{\mathrm{isentropic} \mathrm{compressor}}= 38 \times \frac{1}{0.85} \times 5.225 \times 10^{5}= 2.336 \times 10^{7}W = 23.36 MW$.
 
 Note that unlike for turbines, the actual power is *greater* than the theoretical power, and we must divide by the efficiency in the final calculation.
 
-Equation 10/6 would allow us to calculate the actual outlet temperature: $T_{\mathrm{B} \mathrm{real}}= \frac{1}{\eta _{\mathrm{C}}} c_{p}(T_{\mathrm{B}^{'}}- T_{\mathrm{A}}) + T_{\mathrm{A}}= \frac{1}{0.85}(798 - 278.15) + 278.15 = 889.7 K = 616.6^{\circ}C = 1141.8 ^{\circ} F$. Here, the $92^{\circ}C (165 ^{\circ} F)$ difference from the isentropic case is the result of converting work into heat due to friction in the compressor, an unnecessary expense representing$\dot{m} c_{p}(T_{\mathrm{B}}- T_{\mathrm{B}^{'}}) = +3.5 MW$.
+Equation 10/6 would allow us to calculate the actual outlet temperature: $T_{\mathrm{B} \mathrm{real}}= \frac{1}{\eta _{\mathrm{C}}} c_{p}(T_{\mathrm{B}^{'}}- T_{\mathrm{A}}) + T_{\mathrm{A}}= \frac{1}{0.85}(798 - 278.15) + 278.15 = 889.7 K = 616.6^{\circ}C = 1141.8 ^{\circ} F$. Here, the $92^{\circ}C (165 ^{\circ} F)$ difference from the isentropic case is the result of converting work into heat due to friction in the compressor, an unnecessary expense representing $\dot{m} c_{p}(T_{\mathrm{B}}- T_{\mathrm{B}^{'}}) = +3.5 MW$.
 
 ````
 
@@ -403,7 +403,7 @@ The power delivered in the combustion chamber is quantified rather easily by mod
 q_{\mathrm{chamber}}= h_{\mathrm{B}}- h_{\mathrm{A}}= c_{p(\mathrm{gases})}T_{\mathrm{B}}- c_{p(\mathrm{air})}T_{\mathrm{A}}
 :::
 
-Fluid flow within the combustion chamber depends in a correlated manner on combustion chemistry and the spatial distribution of velocities and pressure: it is therefore difficult to model. In practice, a slight pressure drop is generated between the inlet and outlet of the chambers. The influence on the turbine power of the fuel mass flow rate$\dot{m}_{\mathrm{fuel}}$, always much lower than that of air, can be safely neglected.
+Fluid flow within the combustion chamber depends in a correlated manner on combustion chemistry and the spatial distribution of velocities and pressure: it is therefore difficult to model. In practice, a slight pressure drop is generated between the inlet and outlet of the chambers. The influence on the turbine power of the fuel mass flow rate $\dot{m}_{\mathrm{fuel}}$, always much lower than that of air, can be safely neglected.
 
 (sec-10-4-3)=
 ### 10.4.3 Turbine
@@ -911,7 +911,7 @@ these engines are very slow); 7) See sections §10.3.3 p. 274 and §10.3.4 p. 27
 2) $T_{\mathrm{B}}= 642.8 K = 369.6^{\circ}C = 697.4 ^{\circ} F$ (4/37 & 10/6);
 3) $T_{\mathrm{D}}= 976.9 K = 703.8^{\circ}C = 1298.8 ^{\circ} F$ (4/37 &
 10/9);
-$4)\dot{W}_{\mathrm{propellers}}= -m\dot{\eta} _{\mathrm{transmission}}(w_{\mathrm{turbine}}+ w_{\mathrm{compressor}}) = +1.517 MW$ (with a thermal efficiency before transmission of $27.6 \%$, a value slightly lower than reality); 5) One possibility: increase$\dot{m}_{\mathrm{engine} \mathrm{air}}$ without modifying the temperatures. Then,$\dot{m}_{\mathrm{inlet} \mathrm{engine} 2}= 12.729 lb/s = 5.774 kg s^{-1}(+0.383 lb/s$ or
+$4)\dot{W}_{\mathrm{propellers}}= -m\dot{\eta} _{\mathrm{transmission}}(w_{\mathrm{turbine}}+ w_{\mathrm{compressor}}) = +1.517 MW$ (with a thermal efficiency before transmission of $27.6 \%$, a value slightly lower than reality); 5) One possibility: increase $\dot{m}_{\mathrm{engine} \mathrm{air}}$ without modifying the temperatures. Then, $\dot{m}_{\mathrm{inlet} \mathrm{engine} 2}= 12.729 lb/s = 5.774 kg s^{-1}(+0.383 lb/s$ or
 $+0.174 kg s^{-1})$.
 
 ```

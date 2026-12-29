@@ -291,7 +291,7 @@ Finally, we are pleased to note that the Carnot cycle, consisting of two isother
 :enumerator: 8.6
 :alt: Carnot engine cycle, on a p-v diagram for an ideal gas (left), on a p-v diagram for a liquid-vapor system (right), and on a T-s diagram (bottom). Regardless of the fluid used, the temperature-entropy diagram remains the same.
 
-Carnot engine cycle, on a $p-v$ diagram for an ideal gas (left), on a $p-v$ diagram for a liquid-vapor system (right), and on a $T-s$diagram (bottom). Regardless of the fluid used, the temperature-entropy diagram remains the same.
+Carnot engine cycle, on a $p-v$ diagram for an ideal gas (left), on a $p-v$ diagram for a liquid-vapor system (right), and on a $T-s$ diagram (bottom). Regardless of the fluid used, the temperature-entropy diagram remains the same.
 :::
 
 *Diagrams 1, 2 and 3* CC-0 *Olivier Cleynen*
@@ -708,7 +708,7 @@ Thus, a real adiabatic compression causes the fluid to reach a higher temperatur
 :enumerator: 8.11
 :alt: Theoretical (isentropic, solid lines) and real (dotted lines) adiabatic expansions and compressions. It is important to note that the increase in entropy is not related to a heat transfer “δq”. The path on the T-s diagram is not continuous, and the area underneath does not represent a heat flow across the system boundaries.
 
-Theoretical (isentropic, solid lines) and real (dotted lines) adiabatic expansions and compressions. It is important to note that the increase in entropy is not related to a heat transfer “δ$q$”. The path on the $T-s$diagram is not continuous, and the area underneath does not represent a heat flow across the system boundaries.
+Theoretical (isentropic, solid lines) and real (dotted lines) adiabatic expansions and compressions. It is important to note that the increase in entropy is not related to a heat transfer “δ$q$”. The path on the $T-s$ diagram is not continuous, and the area underneath does not represent a heat flow across the system boundaries.
 :::
 
 *Diagrams* CC-0 *Olivier Cleynen*
@@ -1160,9 +1160,9 @@ With equation 8/11 we get $\Delta s = +39.77 J K^{-1}kg^{-1}$ but – aha! – $
 $1)\dot{W}_{\mathrm{pump}}=\dot{mc}_{p}\Delta T = +5.493 kW$ (equations 3/15
 & 4/13);
 2) Using equation 4/37 $T_{2\mathrm{is}.}= 351.3 K$, that is,
-$78.1^{\circ}C$ or $172.7 ^{\circ} F$, thus$\dot{W}_{\mathrm{ideal}}= +4.231 kW$;
+$78.1^{\circ}C$ or $172.7 ^{\circ} F$, thus $\dot{W}_{\mathrm{ideal}}= +4.231 kW$;
 3) One possibility: isentropic expansion to obtain
-$W_{2\rightarrow 1}= -4.231 kW$, then a necessary cooling without work of$\dot{Q}_{2\rightarrow 1}= -1.262 kW$. All reversible
+$W_{2\rightarrow 1}= -4.231 kW$, then a necessary cooling without work of $\dot{Q}_{2\rightarrow 1}= -1.262 kW$. All reversible
 processes with a net sum of transfers taking these values (for example during a cooled expansion) will allow the air to return to state 1.
 
 ```
@@ -1179,7 +1179,7 @@ processes with a net sum of transfers taking these values (for example during a 
 :label: prob-8-12
 :enumerator: 8.12
 
-**Theoretical Power Plant During the design of a power plant, a group of enthusiastic engineers is studying the possibility of having water follow a Carnot cycle. The heat released by coal combustion is transferred to a steam boiler. The steam is expanded in a turbine, which powers an electric generator. **From A to B** Water is compressed in an isentropic pump. At A, the liquid-vapor mixture is at a pressure of $0.04 bar (0.58 psi)$. At B, the water is in the saturated liquid state, at a pressure of $40 bar (580 psi)$. **From B to C** Water is heated at constant pressure $(40 bar)$ in the boiler. At C, the water is in the saturated vapor state. **From C to D** Water is expanded in an isentropic turbine. At D, the water is at the initial pressure, that is, 0.04 bar. **From D to A** Water is cooled in a condenser at constant pressure $(0.04 b$ar). 1. Sketch the elements of the circuit followed by the steam, and draw the process qualitatively on a temperature-entropy diagram, showing the saturation curve. 2. What is the dryness fraction of the water when condensation is interrupted (at A)? What is the specific enthalpy at that point? 3. What is the dryness fraction at the turbine outlet (at D) and the specific enthalpy at this point? 4. What is the power delivered by the turbine? 5. What is the power of the boiler? 6. What is the power of the pump? 7. What is the efficiency of the power plant?**
+**Theoretical Power Plant During the design of a power plant, a group of enthusiastic engineers is studying the possibility of having water follow a Carnot cycle. The heat released by coal combustion is transferred to a steam boiler. The steam is expanded in a turbine, which powers an electric generator. **From A to B** Water is compressed in an isentropic pump. At A, the liquid-vapor mixture is at a pressure of $0.04 bar (0.58 psi)$. At B, the water is in the saturated liquid state, at a pressure of $40 bar (580 psi)$. **From B to C** Water is heated at constant pressure $(40 bar)$ in the boiler. At C, the water is in the saturated vapor state. **From C to D** Water is expanded in an isentropic turbine. At D, the water is at the initial pressure, that is, 0.04 bar. **From D to A** Water is cooled in a condenser at constant pressure (0.04 bar). 1. Sketch the elements of the circuit followed by the steam, and draw the process qualitatively on a temperature-entropy diagram, showing the saturation curve. 2. What is the dryness fraction of the water when condensation is interrupted (at A)? What is the specific enthalpy at that point? 3. What is the dryness fraction at the turbine outlet (at D) and the specific enthalpy at this point? 4. What is the power delivered by the turbine? 5. What is the power of the boiler? 6. What is the power of the pump? 7. What is the efficiency of the power plant?**
 
 ```
 
@@ -1223,7 +1223,7 @@ of course not the only quality required of them… ).
 :label: prob-8-14
 :enumerator: 8.14
 
-**Irreversible Compressions and Expansions The team of engineers in charge of the engine from the previous problem (Carnot cycle operating between $290^{\circ}C$ and $15^{\circ}C$, problem 8.13) discovers that the compression and expansion phases are not reversible. The compressor does bring the water to a high temperature, but its energy consumption is $10 \%$ higher than expected. The turbine does bring the water to a low temperature, but it supplies$10 \%$less work than expected. 1. What is the rate of increase of entropy of the steam in each of these two components? 2. By how much do the heat rejections increase? 3. What is the efficiency loss of the system compared to a reversible system?**
+**Irreversible Compressions and Expansions The team of engineers in charge of the engine from the previous problem (Carnot cycle operating between $290^{\circ}C$ and $15^{\circ}C$, problem 8.13) discovers that the compression and expansion phases are not reversible. The compressor does bring the water to a high temperature, but its energy consumption is $10 \%$ higher than expected. The turbine does bring the water to a low temperature, but it supplies$10 \%$ less work than expected. 1. What is the rate of increase of entropy of the steam in each of these two components? 2. By how much do the heat rejections increase? 3. What is the efficiency loss of the system compared to a reversible system?**
 
 ```
 

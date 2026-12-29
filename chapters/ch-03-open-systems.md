@@ -65,7 +65,7 @@ Aurel Stodola, 1904
 *Diagram* CC-0 *Olivier Cleynen*
 :::
 
-• being crossed by a constant mass flow rate$\dot{m}$ (positive by convention).
+• being crossed by a constant mass flow rate $\dot{m}$ (positive by convention).
 
 These systems are said to be in *steady state* (sometimes called *steady flow* or *stationary flow* regime).
 
@@ -102,7 +102,7 @@ W_{\mathrm{insertion}}= p_{1}V_{\mathrm{element}}
 
 where $W_{\mathrm{insertion}}$ is the insertion work $(J)$, and $V_{\mathrm{element}}$ is the volume of the fluid element $(m^{3})$.
 
-If such a volume of fluid enters the system every second, then the system receives power in the form of work, which we call *insertion power*,$\dot{W}_{\mathrm{insertion}}$.
+If such a volume of fluid enters the system every second, then the system receives power in the form of work, which we call *insertion power*, $\dot{W}_{\mathrm{insertion}}$.
 
 :::{figure} ../images/fig-3-2.jpg
 :label: fig-3-2
@@ -144,7 +144,7 @@ W_{\mathrm{extraction}}= -p_{2}\dot{V}_{2}=\dot{m}_{2}p_{2}v_{2}= -\dot{m} p_{2}
 w_{\mathrm{extraction}}= -p_{2}v_{2}
 :::
 
-where the outgoing mass flow rate$\dot{m}_{2}$ (negative) is expressed in terms of the mass flow rate$\dot{m}$ crossing the system (always positive, $kg s^{-1})$.
+where the outgoing mass flow rate $\dot{m}_{2}$ (negative) is expressed in terms of the mass flow rate $\dot{m}$ crossing the system (always positive, $kg s^{-1})$.
 
 The net sum of these two powers at the boundaries is called *flow power*, $W_{\mathrm{flow}}\equiv \dot{W}_{\mathrm{insertion}}+\dot{W}_{\mathrm{extraction}}$. Its sign depends on the operating conditions – the student is encouraged to visualize and formulate the conditions under which the flow power can be negative, zero, or positive.
 
@@ -153,7 +153,7 @@ The net sum of these two powers at the boundaries is called *flow power*, $W_{\m
 
 Let us try to design an open system in steady flow in the most general way possible, as represented in figure 3.3. We will now account for all energy transfers within it.
 
-When entering the system, the fluid already has an internal energy $u_{1}$; therefore, the system sees its own internal energy increase with power$\dot{U}_{1}$:
+When entering the system, the fluid already has an internal energy $u_{1}$; therefore, the system sees its own internal energy increase with power $\dot{U}_{1}$:
 
 :::{math}
 :label: eq-3-6
@@ -474,7 +474,7 @@ The process can be drawn qualitatively (that is, without showing numerical value
 
 ````{prf:example}
 
-We use equation 3/23, being cautious with the units. Since $v$ is independent of $p$, integration is straightforward:$\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}\int ^{\mathrm{B}}_{\mathrm{A}}vdp =\dot{} m v_{L}\int ^{\mathrm{B}}_{\mathrm{A}}dp =\dot{m} v_{L}[p]^{p_{\mathrm{B}}}_{p_{\mathrm{A}}}= 2 \times 10^{-3}(20 \times 10^{5}- 1 \times 10^{5}) = +3.8 \times 10^{3}W = +3.8 kW$.
+We use equation 3/23, being cautious with the units. Since $v$ is independent of $p$, integration is straightforward: $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}\int ^{\mathrm{B}}_{\mathrm{A}}vdp =\dot{} m v_{L}\int ^{\mathrm{B}}_{\mathrm{A}}dp =\dot{m} v_{L}[p]^{p_{\mathrm{B}}}_{p_{\mathrm{A}}}= 2 \times 10^{-3}(20 \times 10^{5}- 1 \times 10^{5}) = +3.8 \times 10^{3}W = +3.8 kW$.
 
 This power is indeed positive, since the fluid in the system is receiving the work.
 

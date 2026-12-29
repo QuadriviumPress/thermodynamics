@@ -715,7 +715,7 @@ impossible to add heat in the boiler. We would then effectively have a machine m
 In a supermarket, both in spring and autumn, the energy savings provided by the new refrigerators
 amount to $43.6 kW$.
 In summer, the heat to be absorbed by the air conditioners is reduced. Therefore, an additional saving of $48.5 kW$ in electricity can be added at the level of the air conditioners. In winter, the heat required by the heat pumps is increased. Therefore, an additional expense of $10.9 kW$ must be added at the level of the heat pumps. In the end, this represents an annual savings of
-$1.672 \times 10^{12}J$, or $69.7 k$AC per supermarket, which
+$1.672 \times 10^{12}J$, or 69.7 k€ per supermarket, which
 must be compared to the required investment and the costs incurred (including the call for your expertise...).
 
 ```

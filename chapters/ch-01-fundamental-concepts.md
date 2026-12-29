@@ -113,16 +113,16 @@ Other units are often used, such as the horsepower. One horsepower is approximat
 1 hp = 735.5 W
 :::
 
-We will denote power by placing a dot above the symbol for energy; thus we write$\dot{E}$ as a power (for example, mechanical) delivering an amount of energy $E$ every second.
+We will denote power by placing a dot above the symbol for energy; thus we write $\dot{E}$ as a power (for example, mechanical) delivering an amount of energy $E$ every second.
 
-In everyday language, the term “power” is used to quantify *the maximum useful power* of a system. For example, when we say that a car has “100 horsepower”, it means the car has an engine capable of providing it with a power of$\dot{W}_{\mathrm{mech}.}= 100 hp$ for a few moments—but for this, the engine receives about$\dot{Q}_{\mathrm{combustion}}= 300 hp$ in the form of heat. Furthermore, on the road, the average mechanical power supplied by the engine probably does not exceed $20 hp$.
+In everyday language, the term “power” is used to quantify *the maximum useful power* of a system. For example, when we say that a car has “100 horsepower”, it means the car has an engine capable of providing it with a power of $\dot{W}_{\mathrm{mech}.}= 100 hp$ for a few moments—but for this, the engine receives about $\dot{Q}_{\mathrm{combustion}}= 300 hp$ in the form of heat. Furthermore, on the road, the average mechanical power supplied by the engine probably does not exceed $20 hp$.
 
 :::{figure} ../images/fig-1-2.svg
 :label: fig-1-2
 :enumerator: 1.2
 :alt: A trailer, with zero power (Q̇ = 0 W) but capable of delivering a lot of energy. The combustion of 20 t of kerosene releases about Q = 800 GJ as heat; A Trent 900 turbofan engine, with very high power (able to supply Ẇ = 14 MW to a commercial aircraft) but devoid of energy (0 J).
 
-A trailer, with zero power $(\dot{Q} = 0 W)$ but capable of delivering a lot of energy. The combustion of $20 t$ of kerosene releases about $Q = 800 GJ$ as heat; A *Trent 900* turbofan engine, with very high power (able to supply$\dot{W} = 14 MW$ to a commercial aircraft) but devoid of energy $(0 J)$.
+A trailer, with zero power $(\dot{Q} = 0 W)$ but capable of delivering a lot of energy. The combustion of $20 t$ of kerosene releases about $Q = 800 GJ$ as heat; A *Trent 900* turbofan engine, with very high power (able to supply $\dot{W} = 14 MW$ to a commercial aircraft) but devoid of energy $(0 J)$.
 :::
 
 *Turbofan engine photo derived from a photo* CC-0 *by Commons User:Dr Brains Trailer photo derived from a photo* CC-by *by Thomas R Machnitzki*
@@ -168,15 +168,15 @@ where $e$ is the specific power $(J kg^{-1})$, $\dot{E}$ is the power $(W)$, and
 :label: ex-1-2
 :enumerator: 1.2
 
-A combustion chamber in a jet engine must supply a specific power $q_{\mathrm{comb}.}= 300 kJ kg^{-1}$ regardless of the air flow rate through the engine. What will be the power supplied when $m_{\mathrm{air}}= 0.5 kg s^{-1}$ and when$\dot{m}_{\mathrm{air}}= 1 kg s^{-1}$?
+A combustion chamber in a jet engine must supply a specific power $q_{\mathrm{comb}.}= 300 kJ kg^{-1}$ regardless of the air flow rate through the engine. What will be the power supplied when $m_{\mathrm{air}}= 0.5 kg s^{-1}$ and when $\dot{m}_{\mathrm{air}}= 1 kg s^{-1}$?
 
-A power$\dot{Q}_{\mathrm{comb}.1}=\dot{m}_{1}q_{\mathrm{comb}.}= 0.5 \times 300 \times 10^{3}= 150 \times 10^{3}W = 150 kW$ will be required in the first case, and$\dot{Q}_{\mathrm{comb}.2}=\dot{m}_{2}q_{\mathrm{comb}.}= 300 kW$ in the second case.
+A power $\dot{Q}_{\mathrm{comb}.1}=\dot{m}_{1}q_{\mathrm{comb}.}= 0.5 \times 300 \times 10^{3}= 150 \times 10^{3}W = 150 kW$ will be required in the first case, and $\dot{Q}_{\mathrm{comb}.2}=\dot{m}_{2}q_{\mathrm{comb}.}= 300 kW$ in the second case.
 
 ````
 
 ````{prf:example}
 
-Power$\dot{Q}$ and mass flow$\dot{m}$ are written with a dot (flow in time) but not the specific power as heat $q$, which is measured in $J kg^{-1}$ just like specific heat.
+Power $\dot{Q}$ and mass flow $\dot{m}$ are written with a dot (flow in time) but not the specific power as heat $q$, which is measured in $J kg^{-1}$ just like specific heat.
 
 Thanks to the concepts of specific energy and specific power, we can compare the same physical process (air heated up by combustion) in this example with the previous one, in two very different machines.
 

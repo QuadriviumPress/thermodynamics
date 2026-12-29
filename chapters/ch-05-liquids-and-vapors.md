@@ -24,7 +24,7 @@ Chapter 5 has exactly the same objectives as chapter 4 (*the ideal gas*), but ap
 
 • How can we describe the behavior of a liquid or vapor when it is heated or compressed?
 
-• How can we predict the values of$u$and$h$when we use water in machines?
+• How can we predict the values of $u$ and $h$ when we use water in machines?
 
 This chapter is incompatible with chapter 4 (*the ideal gas*) and we must forget everything that was learned there.
 
@@ -1229,7 +1229,7 @@ For $\Delta p_{\mathrm{boiling}}= 9.9127 \times 10^{4}Pa, \Delta z_{\mathrm{boil
 :class: dropdown
 
 1) In A in Steam Table 1 we interpolate at $9 MPa$
-between $500$ and $600^{\circ}C$ to obtain $h_{510^{\circ}C\&90 bar}= 3412 kJ kg^{-1}$. The same is done in B where $u_{\mathrm{B}}> u_{V1 bar}(h_{\mathrm{B}}= 2899.4 kJ kg^{-1})$. Finally$\dot{W}_{\mathrm{electrical}}= \eta _{\mathrm{conversion}}\dot{m}\Delta h = -605.8 kW$.
+between $500$ and $600^{\circ}C$ to obtain $h_{510^{\circ}C\&90 bar}= 3412 kJ kg^{-1}$. The same is done in B where $u_{\mathrm{B}}> u_{V1 bar}(h_{\mathrm{B}}= 2899.4 kJ kg^{-1})$. Finally $\dot{W}_{\mathrm{electrical}}= \eta _{\mathrm{conversion}}\dot{m}\Delta h = -605.8 kW$.
 $2)\dot{W}_{\mathrm{pump}}=\dot{m}\int vdp \approx \dot{mv}_{L}\Delta p = +12.9 kW$.
 
 ```
@@ -1297,7 +1297,7 @@ we calculate $Q_{\mathrm{A}\rightarrow \mathrm{B}}= m\Delta h = +2154 kJ$ (equat
 :label: sol-5-11
 :class: dropdown
 
-1) $x_{\mathrm{A}}= 96.44 \% \& x_{\mathrm{B}}= 0$; thus$\dot{Q}_{\mathrm{A}\rightarrow \mathrm{B}}= -111.13 MW$, which is the reason why we need
+1) $x_{\mathrm{A}}= 96.44 \% \& x_{\mathrm{B}}= 0$; thus $\dot{Q}_{\mathrm{A}\rightarrow \mathrm{B}}= -111.13 MW$, which is the reason why we need
 $m_{\mathrm{secondary}}\ge 1062.4 kg s^{-1}$ or $2342.2 lb/s$. 2) Into the atmosphere, through the secondary water which is released through the large towers...
 
 ```
