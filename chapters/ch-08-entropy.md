@@ -1157,7 +1157,7 @@ With equation 8/11 we get $\Delta s = +39.77 J K^{-1}kg^{-1}$ but – aha! – $
 :label: sol-8-11
 :class: dropdown
 
-$1)\dot{W}_{\mathrm{pump}}=\dot{mc}_{p}\Delta T = +5.493 kW$ (equations 3/15
+1) $\dot{W}_{\mathrm{pump}}=\dot{m}c_{p}\Delta T = +5.493 kW$ (equations 3/15
 & 4/13);
 2) Using equation 4/37 $T_{2\mathrm{is}.}= 351.3 K$, that is,
 $78.1^{\circ}C$ or $172.7 ^{\circ} F$, thus $\dot{W}_{\mathrm{ideal}}= +4.231 kW$;

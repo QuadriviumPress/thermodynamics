@@ -103,7 +103,7 @@ In general, obtaining high thermal efficiency requires a high compression ratio 
 (sec-10-2-3)=
 ### 10.2.3 Specific thrust and specific power
 
-We use the concepts of *specific thrust* $\frac{P\dot{}}{m}$ and *specific power* $w_{\mathrm{net}}$, in other words, the thrust and power of the engine divided by the mass flow rate of air passing through it, to compare engine cycles succinctly. Increasing these parameters is often desirable in applications where a high power-to-weight ratio is sought.
+We use the concepts of *specific thrust* $\frac{P}{\dot{m}}$ and *specific power* $w_{\mathrm{net}}$, in other words, the thrust and power of the engine divided by the mass flow rate of air passing through it, to compare engine cycles succinctly. Increasing these parameters is often desirable in applications where a high power-to-weight ratio is sought.
 
 For example, a heavier aircraft must provide greater lift, which increases drag, and in turn the thrust, and finally the power required to generate it – so in that case, an increase in efficiency is not always justified if it results in an increase in weight or size.
 
@@ -911,7 +911,7 @@ these engines are very slow); 7) See sections §10.3.3 p. 274 and §10.3.4 p. 27
 2) $T_{\mathrm{B}}= 642.8 K = 369.6^{\circ}C = 697.4 ^{\circ} F$ (4/37 & 10/6);
 3) $T_{\mathrm{D}}= 976.9 K = 703.8^{\circ}C = 1298.8 ^{\circ} F$ (4/37 &
 10/9);
-$4)\dot{W}_{\mathrm{propellers}}= -m\dot{\eta} _{\mathrm{transmission}}(w_{\mathrm{turbine}}+ w_{\mathrm{compressor}}) = +1.517 MW$ (with a thermal efficiency before transmission of $27.6 \%$, a value slightly lower than reality); 5) One possibility: increase $\dot{m}_{\mathrm{engine} \mathrm{air}}$ without modifying the temperatures. Then, $\dot{m}_{\mathrm{inlet} \mathrm{engine} 2}= 12.729 lb/s = 5.774 kg s^{-1}(+0.383 lb/s$ or
+4) $\dot{W}_{\mathrm{propellers}}= -\dot{m}\eta _{\mathrm{transmission}}(w_{\mathrm{turbine}}+ w_{\mathrm{compressor}}) = +1.517 MW$ (with a thermal efficiency before transmission of $27.6 \%$, a value slightly lower than reality); 5) One possibility: increase $\dot{m}_{\mathrm{engine} \mathrm{air}}$ without modifying the temperatures. Then, $\dot{m}_{\mathrm{inlet} \mathrm{engine} 2}= 12.729 lb/s = 5.774 kg s^{-1}(+0.383 lb/s$ or
 $+0.174 kg s^{-1})$.
 
 ```
@@ -976,7 +976,7 @@ remarks apply here as well).
 :label: sol-10-6
 :class: dropdown
 
-$2)\dot{W}_{\mathrm{net}}=\dot{mc}_{p(\mathrm{gases})}(T_{\mathrm{D}}-T_{\mathrm{C}}) + c_{p(\mathrm{air})}(T_{\mathrm{B}}-T_{\mathrm{A}}) = -3.536 MW$ (approximately $3400 hp$, not too bad
+2) $\dot{W}_{\mathrm{net}}=\dot{m}c_{p(\mathrm{gases})}(T_{\mathrm{D}}-T_{\mathrm{C}}) + c_{p(\mathrm{air})}(T_{\mathrm{B}}-T_{\mathrm{A}}) = -3.536 MW$ (approximately $3400 hp$, not too bad
 for a machine first run in 1971... even after 15
 years of service hung under a wing, a cf6 still sells
 for several million euros);

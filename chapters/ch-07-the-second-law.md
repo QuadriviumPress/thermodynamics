@@ -138,7 +138,7 @@ A thermal machine transforming work and heat in its most general representation.
 
 The second law has particular consequences for each of the two main types of thermal machines:
 
-**An engine** takes heat from a high-temperature source $(Q\dot{} _{TH}> 0)$ and produces work $(W\dot{} _{\mathrm{net}}< 0$, figure 7.4). We have just seen that if we want to carry out this transformation continuously, we have no choice but to reject heat into a low-temperature reservoir $(Q\dot{} _{TL}< 0)$.
+**An engine** takes heat from a high-temperature source $(\dot{Q}_{TH}> 0)$ and produces work $(\dot{W}_{\mathrm{net}}< 0$, figure 7.4). We have just seen that if we want to carry out this transformation continuously, we have no choice but to reject heat into a low-temperature reservoir $(\dot{Q}_{TL}< 0)$.
 
 :::{figure} ../images/fig-7-4.jpg
 :label: fig-7-4
@@ -166,7 +166,7 @@ Purists will express this corollary, called the *Kelvin-Planck corollary*, with 
 
 for any thermal engine.
 
-**A refrigerator, an air conditioner, or a heat pump** operates in the opposite way to engines. These machines extract heat from a low-temperature source $(\dot{Q}_{TL}> 0)$ to reject it into a reservoir at a higher temperature $(\dot{Q}_{TH}< 0$, figure 7.5). An inevitable consequence is that they must receive work for this $(W\dot{} _{\mathrm{net}}> 0)$.
+**A refrigerator, an air conditioner, or a heat pump** operates in the opposite way to engines. These machines extract heat from a low-temperature source $(\dot{Q}_{TL}> 0)$ to reject it into a reservoir at a higher temperature $(\dot{Q}_{TH}< 0$, figure 7.5). An inevitable consequence is that they must receive work for this $(\dot{W}_{\mathrm{net}}> 0)$.
 
 :::{figure} ../images/fig-7-5.jpg
 :label: fig-7-5

@@ -199,3 +199,13 @@ The same page-by-page audit (chapter 9 against PDF pp.239–266, chapter 10 agai
 **Ligature/OCR-style word garbling in running text.** Several words in chapter 9 and chapter 10 body prose (not figure captions) were garbled versions of the correct PDF word, of the same "fi"/"fl"-ligature-transposition kind documented in `scripts/qa/fix_ligatures.py`, but in forms its regexes did not catch (an inserted space, or a swapped letter, rather than a same-word transposition): "fin ally" → "finally" (ch.9 §9.4.4); "ef-fi ciency" → "efficiency" (ch.9 exercise 9.1); "fin ite" → "finite", "ffity" → "fifty", "fti tightly" → "fit tightly", "briefly )" → "briefly)" (ch.10 §10.2.1/§10.3/§10.3.1); "inful ence" → "influence" ×2, ```orifcie``` → "orifice" (ch.10 §10.4.2/§10.4.4). Each was confirmed against `doc.get_text()` on the source PDF page before correcting. A pre-existing PDF-native typo ("the the painful reality", example 9.2; "air a as a working fluid", chapter 10 introduction; "to the the fact", eq. 10/4 discussion) was confirmed present in the raw PDF text itself and left untouched, as it is a source-document error rather than a conversion artifact.
 
 No other content-loss, garbling, or orphaned-artifact defects were found in chapters 9–10; `scripts/verify_book.py`'s structural exercise-count check continues to pass for both chapters after these fixes.
+
+### Formula and Spacing Corrections (2026-12-29)
+
+**Misplaced rate dots.** In chapters 3 and 5–10, the dot of $\dot{Q}$, $\dot{W}$ or $\dot{m}$ had been placed beside its symbol, over a neighboring symbol, or lost. Each formula was corrected against the PDF.
+
+**Lost and scrambled answers (chapter 9).** Exercise 9.1 had lost its answers 4–6, and its question 6 had been left outside the exercise. Answers 3–5 of exercise 9.2 were scrambled. All were restored from the PDF (pp. 264 and 266).
+
+**Split values and symbols.** "0.04 bar" (exercise 8.12) and "29 and 0.75 bar" (exercise 9.3) had been split by math delimiters, and the euro sign in exercise 6.10 was garbled. Missing spaces around inline math were added throughout the chapters.
+
+**Correction to the source (exercise 9.2, answer 5).** The PDF divides $\dot{Q}_{\mathrm{received\ by\ the\ air}}$ by $\rho _{\mathrm{fuel}}c_{\mathrm{fuel}}\eta _{\mathrm{boiler}}$. The heat received by the air is already the heat released by the fuel, and the printed result of $17.7\,\mathrm{m^{3}\,h^{-1}}$ is obtained only without $\eta _{\mathrm{boiler}}$, so this edition omits that factor. The result is unchanged.

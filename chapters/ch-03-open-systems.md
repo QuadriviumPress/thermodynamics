@@ -474,7 +474,7 @@ The process can be drawn qualitatively (that is, without showing numerical value
 
 ````{prf:example}
 
-We use equation 3/23, being cautious with the units. Since $v$ is independent of $p$, integration is straightforward: $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}\int ^{\mathrm{B}}_{\mathrm{A}}vdp =\dot{} m v_{L}\int ^{\mathrm{B}}_{\mathrm{A}}dp =\dot{m} v_{L}[p]^{p_{\mathrm{B}}}_{p_{\mathrm{A}}}= 2 \times 10^{-3}(20 \times 10^{5}- 1 \times 10^{5}) = +3.8 \times 10^{3}W = +3.8 kW$.
+We use equation 3/23, being cautious with the units. Since $v$ is independent of $p$, integration is straightforward: $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}\int ^{\mathrm{B}}_{\mathrm{A}}vdp =\dot{m} v_{L}\int ^{\mathrm{B}}_{\mathrm{A}}dp =\dot{m} v_{L}[p]^{p_{\mathrm{B}}}_{p_{\mathrm{A}}}= 2 \times 10^{-3}(20 \times 10^{5}- 1 \times 10^{5}) = +3.8 \times 10^{3}W = +3.8 kW$.
 
 This power is indeed positive, since the fluid in the system is receiving the work.
 

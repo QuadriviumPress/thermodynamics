@@ -214,7 +214,7 @@ Using equation 9/4 we calculate $\dot{W}_{\mathrm{pump}}\approx \dot{m} v_{L}(p_
 
 Since the compression is assumed to be isentropic, we could also start from the fact that $s_{\mathrm{A}}= s_{\mathrm{B}}$ to obtain $h_{\mathrm{B}}$ by interpolation in Steam Table 1 and thus calculate the power of the pump. A calculation of $v_{\mathrm{B}}$ using this method allows us to see that the specific volume varies imperceptibly (less than $0.1 \%)$ during this process.
 
-Since we have calculated the pump power, we are able to calculate $h_{\mathrm{B}}=\dot{} \frac{W_{\mathrm{pump}}}{m} + h_{\mathrm{A}}= 482.9 kJ kg^{-1}$, which is the enthalpy of the water at the boiler inlet, very useful information for later calculating the boiler power.
+Since we have calculated the pump power, we are able to calculate $h_{\mathrm{B}}=\frac{\dot{W}_{\mathrm{pump}}}{\dot{m}} + h_{\mathrm{A}}= 482.9 kJ kg^{-1}$, which is the enthalpy of the water at the boiler inlet, very useful information for later calculating the boiler power.
 
 ````
 
@@ -324,9 +324,9 @@ The process can be drawn qualitatively on a temperature-entropy diagram as follo
 
 We start by imagining that we are equipped –a thermodynamicist’s irrepressible dream!– with an isentropic turbine between these same pressures. In Steam Table 1 at $4 MPa$, we read $h_{\mathrm{A}}= 3674.9 kJ kg^{-1}$ and $s_{\mathrm{A}}= 7.3705 kJ K^{-1}kg^{-1}$. The steam at the outlet of this hypothetical turbine (at B’) has the same entropy: $s_{\mathrm{B}^{'}}= s_{\mathrm{A}}$, and we observe that $s_{\mathrm{B}^{'}}< s_{V0.05 MPa}$: the water is partially condensed. The calculation of the dryness fraction (§5.3.3) allows us to calculate the value of its enthalpy: $h_{\mathrm{B}^{'}}= h_{L0.05 MPa}+ ^{s_{\mathrm{B}'}-s_{L0.05 MPa}}_{s_{LV0.05 MPa}}h_{LV0.05 MPa}= 2566.3 kJ kg^{-1}$.
 
-We can now return to the painful reality: the actual turbine delivers only $85 \%$ of the power of this hypothetical turbine, so $\dot{W}_{\mathrm{real} \mathrm{turbine}}=\dot{} m\eta _{\mathrm{T}}(h_{\mathrm{B}^{'}}-h_{\mathrm{A}}) = 35\times 0.85\times (2566.3\times 10^{3}-3674.9\times 10^{3}) = -32 980 kW = -32.98 MW$.
+We can now return to the painful reality: the actual turbine delivers only $85 \%$ of the power of this hypothetical turbine, so $\dot{W}_{\mathrm{real} \mathrm{turbine}}=\dot{m}\eta _{\mathrm{T}}(h_{\mathrm{B}^{'}}-h_{\mathrm{A}}) = 35\times 0.85\times (2566.3\times 10^{3}-3674.9\times 10^{3}) = -32 980 kW = -32.98 MW$.
 
-[Equation 9/7](#eq-9-7) allows us to calculate the enthalpy $h_{\mathrm{B}}$ actually obtained at the outlet of the turbine: $h_{\mathrm{B}}=\dot{} \frac{W_{\mathrm{turbine}}}{m} +h_{\mathrm{A}}= 2732.6 kJ kg^{-1}$, which is very useful for later calculating the power of the condenser. A glance at Steam Table 2 shows us that $h_{\mathrm{B}}> h_{V0.05 MPa}$: the steam is dry throughout its expansion.
+[Equation 9/7](#eq-9-7) allows us to calculate the enthalpy $h_{\mathrm{B}}$ actually obtained at the outlet of the turbine: $h_{\mathrm{B}}=\frac{\dot{W}_{\mathrm{turbine}}}{\dot{m}} +h_{\mathrm{A}}= 2732.6 kJ kg^{-1}$, which is very useful for later calculating the power of the condenser. A glance at Steam Table 2 shows us that $h_{\mathrm{B}}> h_{V0.05 MPa}$: the steam is dry throughout its expansion.
 
 The $15 \%$ of missing power in the mechanical shaft of the turbine is transferred as heat (through turbulence) to the water during its expansion in the turbine.
 
@@ -707,7 +707,7 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 :label: prob-9-1
 :enumerator: 9.1
 
-**Superheated Rankine cycle The *Électricité de France* power plant in Porcheville (figure 9.27) received heat from the combustion of oil, and used a steam cycle to power an electric generator. In the power plant, water cycled between the pressures of $0.1$ and $140 bar (0.15$ and $2031 psi)$. The steam reached $545^{\circ}C (1013 ^{\circ} F)$, and the turbines had an isentropic efficiency of $80 \%$. For the purposes of the problem, we consider that the cycle was based on a superheated Rankine cycle. 1. Sketch the physical water circuit in the power plant; draw the cycle followed on a temperature-entropy diagram, qualitatively (that is, without showing numerical values), showing the saturation curve. 2. What is the enthalpy of the water at the outlet of the turbines? 3. What is the enthalpy of the water at the outlet of the pumps? 4. What is the thermal efficiency of the power plant? 5. What is the specific steam consumption of the power plant, namely, the mass of steam that must enter the turbine for the installation to supply $1 kWh$ of work? *Photo* CC-0 *Olivier Cleynen***
+**Superheated Rankine cycle The *Électricité de France* power plant in Porcheville (figure 9.27) received heat from the combustion of oil, and used a steam cycle to power an electric generator. In the power plant, water cycled between the pressures of $0.1$ and $140 bar (0.15$ and $2031 psi)$. The steam reached $545^{\circ}C (1013 ^{\circ} F)$, and the turbines had an isentropic efficiency of $80 \%$. For the purposes of the problem, we consider that the cycle was based on a superheated Rankine cycle. 1. Sketch the physical water circuit in the power plant; draw the cycle followed on a temperature-entropy diagram, qualitatively (that is, without showing numerical values), showing the saturation curve. 2. What is the enthalpy of the water at the outlet of the turbines? 3. What is the enthalpy of the water at the outlet of the pumps? 4. What is the thermal efficiency of the power plant? 5. What is the specific steam consumption of the power plant, namely, the mass of steam that must enter the turbine for the installation to supply $1 kWh$ of work? 6. What hourly steam flow rate is required in the circuit in order to achieve a net power of $60 MW$? *Photo* CC-0 *Olivier Cleynen***
 
 ```
 
@@ -715,7 +715,10 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 :label: sol-9-1
 :class: dropdown
 
-1) See figures 9.14 and 9.15 p. 256; 2) With $s_{\mathrm{E}}= s_{\mathrm{D}}= 6.5399 kJ kg^{-1}$ and $\eta _{\mathrm{T}}= 80 \%$, we obtain $h_{\mathrm{E}}= 2287.7 kJ kg^{-1}$ as in example 9.2 p. 249; 3) Using equation 9/4 we obtain $h_{\mathrm{B}}= 205.9 kJ kg^{-1}$
+1) See figures 9.14 and 9.15 p. 256; 2) With $s_{\mathrm{E}}= s_{\mathrm{D}}= 6.5399 kJ kg^{-1}$ and $\eta _{\mathrm{T}}= 80 \%$, we obtain $h_{\mathrm{E}}= 2287.7 kJ kg^{-1}$ as in example 9.2 p. 249; 3) Using equation 9/4 we obtain $h_{\mathrm{B}}= 205.9 kJ kg^{-1}$ as in example 9.1;
+4) $\eta _{\mathrm{thermal}}= \left|\frac{(h_{\mathrm{E}}-h_{\mathrm{D}})+(h_{\mathrm{B}}-h_{\mathrm{A}})}{(h_{\mathrm{D}}-h_{\mathrm{B}})}\right| = 35.29 \%$ (6/4);
+5) ssc = $3.15\,\mathrm{kg/(kW\,h)}$;
+6) $\dot{m}_{\mathrm{water}}= 52.5\,\mathrm{kg\,s^{-1}} = 116\,\mathrm{lb/s}$.
 
 ```
 
@@ -726,9 +729,6 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
    
    The Porcheville power plant, running on coal until 1987, then on oil until 2017, when it closed down. It mainly served peak demands.
    :::
-
-6. What hourly steam flow rate is required in the circuit in order to achieve a net power of $60 MW$?
-
 ```{exercise}
 :label: prob-9-2
 :enumerator: 9.2
@@ -743,7 +743,7 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 
 1) $h_{\mathrm{D}2}= 2960.8 kJ kg^{-1}, h_{\mathrm{E}2}= 3570.3 kJ kg^{-1}$, $h_{\mathrm{F}}= 2642.7 kJ kg^{-1}$, thus the efficiency reaches $\eta _{\mathrm{thermal} 2}= 36.31 \%$ (+1 point, already a significant improvement); 2) ssc = $2.576 kg/(kW h) (-18 \%$, good work); 3) In the boiler, the heat rejected by the air is gained by the water: $\dot{m}_{\mathrm{air}}= \frac{-\dot{Q}_{\mathrm{water}}}{c_{p}\,\Delta T} = \frac{\dot{W}_{\mathrm{net}}}{\eta _{\mathrm{thermal}}} \frac{1}{c_{p}(T_{\mathrm{air}\,3}-T_{\mathrm{air}\,2})} = 256.9\,\mathrm{kg\,s^{-1}}$;
 4) $\eta _{\mathrm{boiler}}= \frac{\dot{Q}_{\mathrm{water}}}{\dot{Q}_{\mathrm{received\ by\ the\ air}}}= 79.5 \%$;
-5) $\dot{V}_{\mathrm{fuel}}= \frac{\dot{Q}_{\mathrm{received\ by\ the\ air}}}{\rho _{\mathrm{fuel}}c_{\mathrm{fuel}}\eta _{\mathrm{boiler}}}= 17.7\,\mathrm{m^{3}\,h^{-1}} = 3893\,\mathrm{imp\ gal/h}$;
+5) $\dot{V}_{\mathrm{fuel}}= \frac{\dot{Q}_{\mathrm{received\ by\ the\ air}}}{\rho _{\mathrm{fuel}}c_{\mathrm{fuel}}}= 17.7\,\mathrm{m^{3}\,h^{-1}} = 3893\,\mathrm{imp\ gal/h}$;
 6) It is an excellent idea. In this way, we reduce the heat carried away by the exhaust gases at the boiler outlet, immediately increasing $\eta _{\mathrm{boiler}}$.
 
 ```

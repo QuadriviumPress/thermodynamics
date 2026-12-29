@@ -279,7 +279,7 @@ Since one must always supply at least as much heat $\dot{Q}_{\mathrm{in}}$ as th
 The net power $\dot{W}_{\mathrm{net}}$ in the form of work can be expressed in terms of other energy transfers, as follows:
 
 :::{math}
-W_{\mathrm{net}}=\dot{W}_{\mathrm{in}}+\dot{W}_{\mathrm{out}}= -Q\dot{} _{\mathrm{in}}-\dot{Q}_{\mathrm{out}}
+\dot{W}_{\mathrm{net}}=\dot{W}_{\mathrm{in}}+\dot{W}_{\mathrm{out}}= -\dot{Q}_{\mathrm{in}}-\dot{Q}_{\mathrm{out}}
 :::
 
 :::{math}
@@ -655,7 +655,7 @@ The $50 MW$ expended by the fan are entirely dissipated as friction in the wind 
 :class: dropdown
 
 2) With equation 4/37, $T_{\mathrm{B}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{B}}} )^{\frac{\gamma -1}{\gamma}} = 774.7 K$;
-3) With equations 3/14 and 4/14, $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{} mc_{p}(T_{\mathrm{B}}- T_{\mathrm{A}}) = +242 kW$;
+3) With equations 3/14 and 4/14, $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}c_{p}(T_{\mathrm{B}}- T_{\mathrm{A}}) = +242 kW$;
 4) With equation 4/37, $T_{\mathrm{D}}= T_{\mathrm{C}}(\frac{p_{\mathrm{D}}}{p_{\mathrm{C}}} )^{\frac{\gamma -1}{\gamma}} = T_{\mathrm{C}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} )^{-\frac{\gamma -1}{\gamma}} = 481.8 K$. Therefore, the rejected
 air must lose $\dot{Q}_{\mathrm{D}\rightarrow \mathrm{A}}= c_{p}\Delta T = -94.8 kW$ in order
 to return to its initial state (§6.2.1);
