@@ -40,16 +40,24 @@ npm run check          # verify and build
 
 ## Convert from PDF
 
-Download the source PDF from [thermodynamicsbook.com](https://thermodynamicsbook.com)
-into the repo root as `thermodynamics-free-textbook.pdf`, then:
+Fetch the original edition from the pinned Git revision with `curl` and
+verify it with `sha256sum`. The script checks existing files in place and
+leaves mismatches untouched. Regular site builds do not need the PDF.
 
 ```bash
-python3 scripts/pdf_to_images.py thermodynamics-free-textbook.pdf --out work/pages
+sh scripts/fetch-source.sh
 sh scripts/build.sh    # extract → figures → steam tables → markdown
 npm run verify
 ```
 
-Requires `PyMuPDF`, `Pillow`, `mutool` (`mupdf-tools`), `hunspell`, and Node ≥ 20.
+Requires `PyMuPDF`, `Pillow`, `mutool` (`mupdf-tools`), `hunspell`, and Node ≥ 26.
+
+For optional visual checks, use the [shared page renderer](https://github.com/QuadriviumPress/bindery/tree/main/skills/quadrivium-book-to-myst)
+with Bindery checked out alongside this repository.
+
+```bash
+python3 ../bindery/skills/quadrivium-book-to-myst/scripts/pdf_to_images.py thermodynamics-free-textbook.pdf --out work/pages
+```
 
 ## Layout
 

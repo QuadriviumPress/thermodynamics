@@ -2,7 +2,7 @@
 
 Checks and repairs for the PDF → MyST port, independent of `scripts/` (the
 conversion pipeline). Everything re-reads `thermodynamics-free-textbook.pdf`
-directly, so the PDF is the authority.
+directly. Run `sh scripts/fetch-source.sh` from the repository root before these checks.
 
 | Script | Purpose |
 | --- | --- |
