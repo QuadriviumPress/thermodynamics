@@ -206,7 +206,7 @@ Since the temperature of a gas also varies when work is done on it or by it, the
 :::{figure} ../images/fig-4-2.jpg
 :label: fig-4-2
 :enumerator: 4.2
-:alt: Two identical quantities of gas receive the same amount of heat $Q$. The temperature increase will be lower on the right due to the work done on the piston.
+:alt: Two identical quantities of gas receive the same amount of heat Q. The temperature increase will be lower on the right due to the work done on the piston.
 
 Two identical quantities of gas receive the same amount of heat $Q$. The temperature increase will be lower on the right due to the work done on the piston.
 :::
@@ -224,7 +224,7 @@ These two quantities are properties (or state quantities, see Appendix A4 p. 316
 :::{figure} ../images/fig-4-3.jpg
 :label: fig-4-3
 :enumerator: 4.3
-:alt: Definitions of heat capacities. On the left, the volume is fixed and the specific thermal capacity will be $c_{v}$. On the right, the pressure is constant and the capacity will be $c_{p}$.
+:alt: Definitions of heat capacities. On the left, the volume is fixed and the specific thermal capacity will be cᵥ. On the right, the pressure is constant and the capacity will be cₚ.
 
 Definitions of heat capacities. On the left, the volume is fixed and the specific thermal capacity will be $c_{v}$. On the right, the pressure is constant and the capacity will be $c_{p}$.
 :::

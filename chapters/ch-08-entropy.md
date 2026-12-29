@@ -224,7 +224,7 @@ where the subscript *rev.* indicates the calculation is done along a reversible 
 :::{figure} ../images/fig-8-2.jpg
 :label: fig-8-2
 :enumerator: 8.2
-:alt: Volume changes during adiabatic expansions. The increase in volume is calculable by integrating $\delta W/p$ along a reversible path $(1 \rightarrow 2^{'})$, but not along an irreversible path $(1 \rightarrow 2)$.
+:alt: Volume changes during adiabatic expansions. The increase in volume is calculable by integrating δW/p along a reversible path (1 → 2′), but not along an irreversible path (1 → 2).
 
 Volume changes during adiabatic expansions. The increase in volume is calculable by integrating $\delta W/p$ along a reversible path $(1 \rightarrow 2^{'})$, but not along an irreversible path $(1 \rightarrow 2)$.
 :::
@@ -252,7 +252,7 @@ In this way, we are able to represent the processes on a *temperature-entropy di
 :::{figure} ../images/art-p213-1.jpg
 :label: fig-8-3
 :enumerator: 8.3
-:alt: Temperature-entropy diagram. During a reversible process, the area under the curve of a T-s diagram represents the transmitted heat Q_{1→2'}; but not when it is irreversible.
+:alt: Temperature-entropy diagram. During a reversible process, the area under the curve of a T-s diagram represents the transmitted heat Q₁→₂′; but not when it is irreversible.
 
 Temperature-entropy diagram. During a reversible process, the area under the curve of a $T-s$ diagram represents the transmitted heat $Q_{1\rightarrow 2^{'}}$; but not when it is irreversible.
 :::
@@ -289,7 +289,7 @@ Finally, we are pleased to note that the Carnot cycle, consisting of two isother
 :::{figure} ../images/fig-8-6.svg
 :label: fig-8-6
 :enumerator: 8.6
-:alt: Carnot engine cycle, on a 𝑝-𝑣diagram for an ideal gas (left), on a 𝑝-𝑣 diagram for a liquid-vapor system (right), and on a 𝑇-𝑠diagram (bottom). Regardless of the fluid used, the temperature-entropy diagram remains the same.
+:alt: Carnot engine cycle, on a p-v diagram for an ideal gas (left), on a p-v diagram for a liquid-vapor system (right), and on a T-s diagram (bottom). Regardless of the fluid used, the temperature-entropy diagram remains the same.
 
 Carnot engine cycle, on a $p-v$ diagram for an ideal gas (left), on a $p-v$ diagram for a liquid-vapor system (right), and on a $T-s$diagram (bottom). Regardless of the fluid used, the temperature-entropy diagram remains the same.
 :::
@@ -394,7 +394,7 @@ The change in entropy is $\Delta S= m\Delta s= 2\times 277.4= +554.8\,\mathrm{J\
 :::{figure} ../images/fig-8-7.jpg
 :label: fig-8-7
 :enumerator: 8.7
-:alt: Isobaric and isochoric curves on a 𝑇-𝑠diagram, for an ideal gas. Here 𝑝1 > 𝑝2 and 𝑣3 > 𝑣4.
+:alt: Isobaric and isochoric curves on a T-s diagram, for an ideal gas. Here p₁ > p₂ and v₃ > v₄.
 
 Isobaric and isochoric curves on a $T-s$ diagram, for an ideal gas. Here $p_{1}> p_{2}$ and $v_{3}> v_{4}$.
 :::
@@ -677,7 +677,7 @@ Since $T_{\mathrm{A}}> T_{\mathrm{B}}$, this change is *positive and non-zero*; 
 :::{figure} ../images/fig-8-10.jpg
 :label: fig-8-10
 :enumerator: 8.10
-:alt: Entropy changes for bodies A and B. The two shaded areas are equal (representing the heat quantity δ$q)$, but the sum of the two entropies increases.
+:alt: Entropy changes for bodies A and B. The two shaded areas are equal (representing the heat quantity δq), but the sum of the two entropies increases.
 
 Entropy changes for bodies A and B. The two shaded areas are equal (representing the heat quantity δ$q)$, but the sum of the two entropies increases.
 :::
@@ -706,7 +706,7 @@ Thus, a real adiabatic compression causes the fluid to reach a higher temperatur
 :::{figure} ../images/fig-8-11.svg
 :label: fig-8-11
 :enumerator: 8.11
-:alt: Theoretical (isentropic, solid lines) and real (dotted lines) adiabatic expansions and compressions. It is important to note that the increase in entropy is not related to a heat transfer “δ$q$”. The path on the $T-s$diagram is not continuous, and the area underneath does not represent a heat flow across the system boundaries.
+:alt: Theoretical (isentropic, solid lines) and real (dotted lines) adiabatic expansions and compressions. It is important to note that the increase in entropy is not related to a heat transfer “δq”. The path on the T-s diagram is not continuous, and the area underneath does not represent a heat flow across the system boundaries.
 
 Theoretical (isentropic, solid lines) and real (dotted lines) adiabatic expansions and compressions. It is important to note that the increase in entropy is not related to a heat transfer “δ$q$”. The path on the $T-s$diagram is not continuous, and the area underneath does not represent a heat flow across the system boundaries.
 :::

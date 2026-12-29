@@ -67,16 +67,10 @@ In order to address this concept, let us first study the case of an engine whose
 :::{figure} ../images/fig-10-1.jpg
 :label: fig-10-1
 :enumerator: 10.1
-:alt: The cycle of a hypothetical engine with low work ratio. The delivered poweriṡ𝑊net =̇ 𝑊compression+̇𝑊expansion = +90+(−100) = −10 W, and the efficiency 20 = 50 %.
+:alt: The cycle of a hypothetical engine with low work ratio. The net power is +90 + (−100) = −10 W, and with 20 W of heat supplied the efficiency is 50%.
 
-The cycle of a hypothetical engine with low work ratio. The delivered power is $\dot{W}_{\mathrm{net}}=\dot{W}_{\mathrm{compression}}+\dot{W}_{\mathrm{expansion}}= +90+(-100) = -10 W$, and the efficiency
+The cycle of a hypothetical engine with low work ratio. The delivered power is $\dot{W}_{\mathrm{net}}=\dot{W}_{\mathrm{compression}}+\dot{W}_{\mathrm{expansion}}= +90+(-100) = -10 W$, and the efficiency is $\eta _{\mathrm{engine}}= -\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}} = - \frac{-10}{20} = 50\%$. *Diagram* CC-0 *Olivier Cleynen*
 :::
-
-:::{math}
-\eta _{\mathrm{engine}}= -\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}} = - \frac{-10}{20} = 50\%.
-:::
-
-*Diagram* CC-0 *Olivier Cleynen*
 
 Let us now compare this case with an engine of the same efficiency, same power, but with a different cycle, as shown in figure 10.2. In that new engine, if the isentropic efficiency of the turbine went from $100 \%$ to $95 \%$, the net power would decrease from 10 to $9 W$ – a decrease of only $10 \%$.
 
@@ -95,14 +89,12 @@ and $W_{\mathrm{compressions}}$ is the shaft power received during compressions.
 :::{figure} ../images/fig-10-2.jpg
 :label: fig-10-2
 :enumerator: 10.2
-:alt: The cycle of a second (also hypothetical) engine, with a high work ratio. The delivered power$\dot{W}_{\mathrm{net}}= +10 + (-20) = -10 W$, and the efficiency $\eta _{\mathrm{engine}}=$
+:alt: The cycle of a second hypothetical engine, with a high work ratio. The net power is +10 + (−20) = −10 W, and with 20 W of heat supplied the efficiency is 50%.
 
-The cycle of a second (also hypothetical) engine, with a high work ratio. The delivered power$\dot{W}_{\mathrm{net}}= +10 + (-20) = -10 W$, and the efficiency $\eta _{\mathrm{engine}}=$
+The cycle of a second (also hypothetical) engine, with a high work ratio. The delivered power $\dot{W}_{\mathrm{net}}= +10 + (-20) = -10 W$, and the efficiency $\eta _{\mathrm{engine}}= -\frac{-10}{20} = 50 \%$ are identical to those of the engine described in figure 10.1. *Diagram* CC-0 *Olivier Cleynen*
 :::
 
-$-\frac{-10}{20} = 50 \%$ are identical to those of the engine described in figure 10.1. *Diagram* CC-0 *Olivier Cleynen*
-
-A machine with a large work ratio loses less of its efficiency when operating outside its optimal speed range: it is therefore more flexible in use. The work ratio is one of the indicators of an engine’s responsiveness, namely, its ability to change power and speed quickly. A parallel can be drawn with the concept of *net profit margin* in economics: all else being equal, it is more interesting to sell items bought at $2$AC for $3$AC than items bought at $100$AC for $101$AC, notably because the profit of $1$AC is then less sensitive to a change in price or cost imposed by the market.
+A machine with a large work ratio loses less of its efficiency when operating outside its optimal speed range: it is therefore more flexible in use. The work ratio is one of the indicators of an engine’s responsiveness, namely, its ability to change power and speed quickly. A parallel can be drawn with the concept of *net profit margin* in economics: all else being equal, it is more interesting to sell items bought at $2$ € for $3$ € than items bought at $100$ € for $101$ €, notably because the profit of $1$ € is then less sensitive to a change in price or cost imposed by the market.
 
 The Carnot engine is the typical example of a thermodynamic cycle with high efficiency but low work ratio. By plotting the cycle on a pressure-volume diagram (figure 7.10 p. 188), this weakness is evident: the curves during the compression and expansion phases are very close to each other. Rankine, when he modified this cycle (§9.4.2), significantly increased the work ratio.
 
@@ -633,7 +625,7 @@ There are two separate air flows within a turbofan:
 :::{figure} ../images/fig-10-19.jpg
 :label: fig-10-19
 :enumerator: 10.19
-:alt: Schematic diagram of a turbofan. The engine’s thermodynamic core (A $\rightarrow$ E) mechanically powers the fan, which allows the bypass flow (A $\rightarrow$ G) to provide the majority of the thrust.
+:alt: Schematic diagram of a turbofan. The engine’s thermodynamic core (A → E) mechanically powers the fan, which allows the bypass flow (A → G) to provide the majority of the thrust.
 
 Schematic diagram of a turbofan. The engine’s thermodynamic core (A $\rightarrow$ E) mechanically powers the fan, which allows the bypass flow (A $\rightarrow$ G) to provide the majority of the thrust.
 :::

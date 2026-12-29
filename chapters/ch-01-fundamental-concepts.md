@@ -120,7 +120,7 @@ In everyday language, the term “power” is used to quantify *the maximum usef
 :::{figure} ../images/fig-1-2.svg
 :label: fig-1-2
 :enumerator: 1.2
-:alt: A trailer, with zero power $(\dot{Q} = 0 W)$ but capable of delivering a lot of energy. The combustion of $20 t$ of kerosene releases about $Q = 800 GJ$ as heat; A *Trent 900* turbofan engine, with very high power (able to supply$\dot{W} = 14 MW$ to a commercial aircraft) but devoid of energy $(0 J)$.
+:alt: A trailer, with zero power (Q̇ = 0 W) but capable of delivering a lot of energy. The combustion of 20 t of kerosene releases about Q = 800 GJ as heat; A Trent 900 turbofan engine, with very high power (able to supply Ẇ = 14 MW to a commercial aircraft) but devoid of energy (0 J).
 
 A trailer, with zero power $(\dot{Q} = 0 W)$ but capable of delivering a lot of energy. The combustion of $20 t$ of kerosene releases about $Q = 800 GJ$ as heat; A *Trent 900* turbofan engine, with very high power (able to supply$\dot{W} = 14 MW$ to a commercial aircraft) but devoid of energy $(0 J)$.
 :::
@@ -299,7 +299,7 @@ On a diagram representing the force as a function of distance, this work $W_{\ma
 :::{figure} ../images/fig-1-3.jpg
 :label: fig-1-3
 :enumerator: 1.3
-:alt: On a force-distance diagram, the work done by an object can be visualized by the area under the curve. In the case shown here, the object’s length $l$ increases, and the work will be negative (done by the object).
+:alt: On a force-distance diagram, the work done by an object can be visualized by the area under the curve. In the case shown here, the object’s length l increases, and the work will be negative (done by the object).
 
 On a force-distance diagram, the work done by an object can be visualized by the area under the curve. In the case shown here, the object’s length $l$ increases, and the work will be negative (done by the object).
 :::
@@ -765,7 +765,7 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
    :::{figure} ../images/fig-1-10.jpg
    :label: fig-1-10
    :enumerator: 1.10
-   :alt: Experiment conducted with a powerful spring. The piston compresses the spring from $1$ to $2$, then the spring pushes back the piston from $3$ to $4$. On the return path, the force exerted by the spring is greater.
+   :alt: Experiment conducted with a powerful spring. The piston compresses the spring from 1 to 2, then the spring pushes back the piston from 3 to 4. On the return path, the force exerted by the spring is greater.
    
    Experiment conducted with a powerful spring. The piston compresses the spring from $1$ to $2$, then the spring pushes back the piston from $3$ to $4$. On the return path, the force exerted by the spring is greater.
    :::

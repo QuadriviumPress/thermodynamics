@@ -105,7 +105,7 @@ There are infinitely many possible cycles to perform this process, but they all 
 :::{figure} ../images/fig-6-2.jpg
 :label: fig-6-2
 :enumerator: 6.2
-:alt: Engine thermodynamic cycle. The fluid absorbs heat supplied at high temperature $T_{H}$. The compression power is lower than the expansion power: the net power in the form of work$\dot{W}_{\mathrm{net}}=\dot{W}_{\mathrm{in}}+\dot{W}_{\mathrm{out}}$ is negative.
+:alt: Engine thermodynamic cycle. The fluid absorbs heat supplied at high temperature T_H. The compression power is lower than the expansion power: the net power in the form of work Ẇ_net=Ẇᵢₙ+Ẇ_out is negative.
 
 Engine thermodynamic cycle. The fluid absorbs heat supplied at high temperature $T_{H}$. The compression power is lower than the expansion power: the net power in the form of work$\dot{W}_{\mathrm{net}}=\dot{W}_{\mathrm{in}}+\dot{W}_{\mathrm{out}}$ is negative.
 :::
@@ -115,7 +115,7 @@ Engine thermodynamic cycle. The fluid absorbs heat supplied at high temperature 
 :::{figure} ../images/fig-6-3.jpg
 :label: fig-6-3
 :enumerator: 6.3
-:alt: Engine thermodynamic cycle carried out by separating the stages in time (rather than in space as shown in figure 6.2). The fluid is heated by a high-temperature heat source $T_{H}$. The net work $W_{\mathrm{net}}= W_{\mathrm{in}}+ W_{\mathrm{out}}$ is negative.
+:alt: Engine thermodynamic cycle carried out by separating the stages in time (rather than in space as shown in figure 6.2). The fluid is heated by a high-temperature heat source T_H. The net work W_net= Wᵢₙ+ W_out is negative.
 
 Engine thermodynamic cycle carried out by separating the stages in time (rather than in space as shown in figure 6.2). The fluid is heated by a high-temperature heat source $T_{H}$. The net work $W_{\mathrm{net}}= W_{\mathrm{in}}+ W_{\mathrm{out}}$ is negative.
 :::
@@ -127,7 +127,7 @@ It is possible to mechanically link the sections that receive and supply energy 
 :::{figure} ../images/fig-6-4.jpg
 :label: fig-6-4
 :enumerator: 6.4
-:alt: An engine thermodynamic cycle in which the compressor and the turbine are mechanically coupled. Since the turbine supplies a power$\dot{W}_{\mathrm{out}}$ greater than that absorbed by the compressor $(\dot{W}_{\mathrm{in}})$, it is able to not only drive the compressor but also to provide an excess$\dot{W}_{\mathrm{net}}$ sent outside of the engine.
+:alt: An engine thermodynamic cycle in which the compressor and the turbine are mechanically coupled. Since the turbine supplies a power Ẇ_out greater than that absorbed by the compressor (Ẇᵢₙ), it is able to not only drive the compressor but also to provide an excess Ẇ_net sent outside of the engine.
 
 An engine thermodynamic cycle in which the compressor and the turbine are mechanically coupled. Since the turbine supplies a power$\dot{W}_{\mathrm{out}}$ greater than that absorbed by the compressor $(\dot{W}_{\mathrm{in}})$, it is able to not only drive the compressor but also to provide an excess$\dot{W}_{\mathrm{net}}$ sent outside of the engine.
 :::
@@ -152,7 +152,7 @@ In practice in refrigeration systems, a trick is often used to lower the tempera
 :::{figure} ../images/fig-6-5.jpg
 :label: fig-6-5
 :enumerator: 6.5
-:alt: A refrigeration cycle, for use in refrigerators, air conditioners, and heat pumps. A power$\dot{Q}_{\mathrm{in}}$ in the form of heat is absorbed at low temperature (the fluid is then heated) while a power$\dot{Q}_{\mathrm{out}}$ is rejected at high temperature (the fluid is then cooled).
+:alt: A refrigeration cycle, for use in refrigerators, air conditioners, and heat pumps. A power Q̇ᵢₙ in the form of heat is absorbed at low temperature (the fluid is then heated) while a power Q̇_out is rejected at high temperature (the fluid is then cooled).
 
 A refrigeration cycle, for use in refrigerators, air conditioners, and heat pumps. A power$\dot{Q}_{\mathrm{in}}$ in the form of heat is absorbed at low temperature (the fluid is then heated) while a power$\dot{Q}_{\mathrm{out}}$ is rejected at high temperature (the fluid is then cooled).
 :::
@@ -245,7 +245,7 @@ The function of a thermal engine, like those found on board road vehicles or in 
 :::{figure} ../images/fig-6-11.jpg
 :label: fig-6-11
 :enumerator: 6.11
-:alt: Energy transfers associated with an engine. We aim to obtain a large transfer$\dot{W}_{\mathrm{net}}$ (result) from the transfer$\dot{Q}_{\mathrm{in}}$ (cost). The rejection$\dot{Q}_{\mathrm{out}}$ is undesirable.
+:alt: Energy transfers associated with an engine. We aim to obtain a large transfer Ẇ_net (result) from the transfer Q̇ᵢₙ (cost). The rejection Q̇_out is undesirable.
 
 Energy transfers associated with an engine. We aim to obtain a large transfer$\dot{W}_{\mathrm{net}}$ (result) from the transfer$\dot{Q}_{\mathrm{in}}$ (cost). The rejection$\dot{Q}_{\mathrm{out}}$ is undesirable.
 :::
@@ -306,7 +306,7 @@ According to the definition 6/3, the efficiency of a refrigerator or an air cond
 :::{figure} ../images/fig-6-12.jpg
 :label: fig-6-12
 :enumerator: 6.12
-:alt: Energy transfers associated with a refrigerator or an air conditioner. We aim to obtain a large transfer$\dot{Q}_{\mathrm{in}}$ (result) from the transfer$\dot{W}_{\mathrm{net}}$ (cost).
+:alt: Energy transfers associated with a refrigerator or an air conditioner. We aim to obtain a large transfer Q̇ᵢₙ (result) from the transfer Ẇ_net (cost).
 
 Energy transfers associated with a refrigerator or an air conditioner. We aim to obtain a large transfer$\dot{Q}_{\mathrm{in}}$ (result) from the transfer$\dot{W}_{\mathrm{net}}$ (cost).
 :::
@@ -343,7 +343,7 @@ A heat pump operates exactly the same way as an air conditioner. Its function is
 :::{figure} ../images/fig-6-13.jpg
 :label: fig-6-13
 :enumerator: 6.13
-:alt: Energy transfers associated with a heat pump. We aim to obtain a large transfer$\dot{Q}_{\mathrm{out}}$ (result) from the transfer$\dot{W}_{\mathrm{net}}$ (cost).
+:alt: Energy transfers associated with a heat pump. We aim to obtain a large transfer Q̇_out (result) from the transfer Ẇ_net (cost).
 
 Energy transfers associated with a heat pump. We aim to obtain a large transfer$\dot{Q}_{\mathrm{out}}$ (result) from the transfer$\dot{W}_{\mathrm{net}}$ (cost).
 :::
@@ -551,7 +551,7 @@ The refrigerator has an efficiency of $95 \%$. The imperfectly insulated walls o
 
 1. How much electrical energy did the refrigerator receive during these four hours?
 
-The local electricity grid operator applies a tariff of $0.15$ AC$/(kW h)$.
+The local electricity grid operator applies a tariff of $0.15$ €$/(kW h)$.
 
 2. What is the financial cost of the cooling performed?
 
@@ -566,7 +566,7 @@ The local electricity grid operator applies a tariff of $0.15$ AC$/(kW h)$.
 :class: dropdown
 
 1) If we assume that the density of the liquid is equal to that of liquid water $(\rho _{\mathrm{liquid}}= 10^{3}kg m^{-3})$, the heat $Q_{\mathrm{in}}$ absorbed by the refrigerator is $Q_{\mathrm{in}}= -Q_{\mathrm{glass}}- Q_{\mathrm{liquid}}- Q_{\mathrm{walls}}= -n_{\mathrm{bottles}}(m_{\mathrm{glass}}c_{\mathrm{glass}}+ m_{\mathrm{liquid}}c_{\mathrm{liquid}})(\Delta T)_{\mathrm{packs}}-\dot{Q}_{\mathrm{walls}}\Delta t = -60(0.172 \times 0.75\times 10^{3}+0.25\times 4.2\times 10^{3})\times (5-19)-10\times 4\times 3600 = +1134.4 kJ$. Thus, $W_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +1194.1 kJ$.
-2) $W_{\mathrm{net}}= +1194.1 kJ = +1194.1 kW s = +0.332 kW h$. Thus the cost adds up to $0.05$AC (!).
+2) $W_{\mathrm{net}}= +1194.1 kJ = +1194.1 kW s = +0.332 kW h$. Thus the cost adds up to $0.05$ € (!).
 3) The room will be heated up by the heat rejection $Q_{\mathrm{out}}= -Q_{\mathrm{in}}- W_{\mathrm{net}}= -2.329 MJ$.
 4) Opening the door only increases the heat $Q_{\mathrm{in}}$ that needs to be extracted from the cold chamber, which will consequently increase $Q_{\mathrm{out}}$ and the warming of the room (with a net power $\dot{Q}_{\mathrm{net}}= \dot{Q}_{\mathrm{in}}+\dot{Q}_{\mathrm{out}}= -\dot{W}_{\mathrm{net}})$.
 
@@ -704,7 +704,7 @@ impossible to add heat in the boiler. We would then effectively have a machine m
 :label: prob-6-10
 :enumerator: 6.10
 
-**Industrial Refrigeration A supermarket chain is seeking your expertise to assess the profitability of an ambitious project to renew a fleet of refrigerators. All supermarkets in the company use the same model of refrigerator. Its efficiency is $100 \%$. You travel to a representative supermarket, which allows you to take measurements and quantify the thermal transfers of the building. You highlight that: • The power absorbed as heat by the cold chambers of the refrigerators, averaged over the year, is $80 kW$. • In the winter, the building loses heat with an average power of $400 kW$. It is heated with a heat pump unit of cop $4$. • In the summer, the building absorbs heat with an average power of $160 kW$. It is cooled with an air conditioning unit of cop $0.9$. • During autumn and spring, the heating/cooling needs are almost negligible. The company is considering replacing its entire fleet of refrigerators with a model of $220 \%$ efficiency, which requires a significant investment. It has a total of 100 supermarkets and pays $0.15$ AC per $kW h$ on average for electricity. What would be the annual financial savings generated by changing the refrigerator model?**
+**Industrial Refrigeration A supermarket chain is seeking your expertise to assess the profitability of an ambitious project to renew a fleet of refrigerators. All supermarkets in the company use the same model of refrigerator. Its efficiency is $100 \%$. You travel to a representative supermarket, which allows you to take measurements and quantify the thermal transfers of the building. You highlight that: • The power absorbed as heat by the cold chambers of the refrigerators, averaged over the year, is $80 kW$. • In the winter, the building loses heat with an average power of $400 kW$. It is heated with a heat pump unit of cop $4$. • In the summer, the building absorbs heat with an average power of $160 kW$. It is cooled with an air conditioning unit of cop $0.9$. • During autumn and spring, the heating/cooling needs are almost negligible. The company is considering replacing its entire fleet of refrigerators with a model of $220 \%$ efficiency, which requires a significant investment. It has a total of 100 supermarkets and pays $0.15$ € per $kW h$ on average for electricity. What would be the annual financial savings generated by changing the refrigerator model?**
 
 ```
 
@@ -756,7 +756,7 @@ $\dot{m}_{\mathrm{external\,air\,min.}}= \dfrac{-\dot{Q}_{\mathrm{out\,air\,cond
    :::{figure} ../images/fig-6-22.jpg
    :label: fig-6-22
    :enumerator: 6.22
-   :alt: Schematic diagram of an air conditioner. The air in the air conditioner circuit circulates in a steady flow (A $\rightarrow$ B $\rightarrow$ C $\rightarrow$ D $\rightarrow$ A), without ever leaving the machine.
+   :alt: Schematic diagram of an air conditioner. The air in the air conditioner circuit circulates in a steady flow (A → B → C → D → A), without ever leaving the machine.
    
    Schematic diagram of an air conditioner. The air in the air conditioner circuit circulates in a steady flow (A $\rightarrow$ B $\rightarrow$ C $\rightarrow$ D $\rightarrow$ A), without ever leaving the machine.
    :::

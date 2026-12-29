@@ -324,7 +324,7 @@ This quantity of work $W_{\mathrm{net}}$ represents the maximum that can be obta
 :::{figure} ../images/fig-7-8.jpg
 :label: fig-7-8
 :enumerator: 7.8
-:alt: The four stages of the Carnot engine, executed with a fixed mass quantity by separating them in time. The cycle is such that when the stages are performed in reverse order $(1 \rightarrow 4 \rightarrow 3 \rightarrow 2 \rightarrow 1)$, the transfers are exactly opposite.
+:alt: The four stages of the Carnot engine, executed with a fixed mass quantity by separating them in time. The cycle is such that when the stages are performed in reverse order (1 → 4 → 3 → 2 → 1), the transfers are exactly opposite.
 
 The four stages of the Carnot engine, executed with a fixed mass quantity by separating them in time. The cycle is such that when the stages are performed in reverse order $(1 \rightarrow 4 \rightarrow 3 \rightarrow 2 \rightarrow 1)$, the transfers are exactly opposite.
 :::
@@ -334,7 +334,7 @@ The four stages of the Carnot engine, executed with a fixed mass quantity by sep
 :::{figure} ../images/fig-7-9.jpg
 :label: fig-7-9
 :enumerator: 7.9
-:alt: The four stages of the Carnot engine, executed with a constant mass flow by separating them in space. Here too, the cycle is such that when the flow direction is reversed (becoming $1 \rightarrow 4 \rightarrow 3 \rightarrow 2 \rightarrow 1)$, the transfers are exactly opposite.
+:alt: The four stages of the Carnot engine, executed with a constant mass flow by separating them in space. Here too, the cycle is such that when the flow direction is reversed (becoming 1 → 4 → 3 → 2 → 1), the transfers are exactly opposite.
 
 The four stages of the Carnot engine, executed with a constant mass flow by separating them in space. Here too, the cycle is such that when the flow direction is reversed (becoming $1 \rightarrow 4 \rightarrow 3 \rightarrow 2 \rightarrow 1)$, the transfers are exactly opposite.
 :::
@@ -346,7 +346,7 @@ The Carnot engine cycle can be plotted on a pressure-volume diagram (for example
 :::{figure} ../images/fig-7-10.jpg
 :label: fig-7-10
 :enumerator: 7.10
-:alt: Pressure-volume diagram of the Carnot engine performed with a perfect gas. The processes $2 \rightarrow 3$ and $4 \rightarrow 1$ are done at $T_{H}$ and $T_{L}$, respectively.
+:alt: Pressure-volume diagram of the Carnot engine performed with a perfect gas. The processes 2 → 3 and 4 → 1 are done at T_H and T_L, respectively.
 
 Pressure-volume diagram of the Carnot engine performed with a perfect gas. The processes $2 \rightarrow 3$ and $4 \rightarrow 1$ are done at $T_{H}$ and $T_{L}$, respectively.
 :::
@@ -750,7 +750,7 @@ The second prototype developed at MAN by Rudolf Diesel, and the first to operate
 :::{figure} ../images/fig-7-15.jpg
 :label: fig-7-15
 :enumerator: 7.15
-:alt: Diesel's third prototype, and his first operational engine. The cylinder diameter was $25 cm$ and the stroke reached $40 cm$. It would be tested at the technical university of Munich where it achieved $26.2 \%$ efficiency in 1897. It is exhibited at the *Deutsches Museum*.
+:alt: Diesel's third prototype, and his first operational engine. The cylinder diameter was 25 cm and the stroke reached 40 cm. It would be tested at the technical university of Munich where it achieved 26.2 % efficiency in 1897. It is exhibited at the Deutsches Museum.
 
 Diesel's third prototype, and his first operational engine. The cylinder diameter was $25 cm$ and the stroke reached $40 cm$. It would be tested at the technical university of Munich where it achieved $26.2 \%$ efficiency in 1897. It is exhibited at the *Deutsches Museum*.
 :::

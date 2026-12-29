@@ -28,6 +28,9 @@ npm run convert
 
 - `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. `check:project` (`scripts/verify_book.py`) holds the checks that only this book needs: the outline, source counts and OCR residue.
 - `convert` (`sh scripts/build.sh`) rebuilds the book from the source edition. It is not part of `check`.
+- Chapters now hold hand corrections (figure captions, alternative text and small
+  text fixes) that `convert` does not know about. Running it overwrites them.
+  Convert into a copy and compare before replacing any chapter.
 - Front and back matter are split out of `chapters/`.
 
 ## Presentation gap

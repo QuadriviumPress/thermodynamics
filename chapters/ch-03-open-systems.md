@@ -184,7 +184,7 @@ where all terms are expressed in watts.
 :::{figure} ../images/fig-3-3.jpg
 :label: fig-3-3
 :enumerator: 3.3
-:alt: An arbitrary open system. The system (whose boundaries are dashed lines, in red) is crossed from left to right by the fluid flowing with a constant mass flow rate $\dot{m}$. It receives power $\dot{W}_{1\rightarrow 2}$ in the form of work and power $\dot{Q}_{1\rightarrow 2}$ in the form of heat.
+:alt: An arbitrary open system. The system (whose boundaries are dashed lines, in red) is crossed from left to right by the fluid flowing with a constant mass flow rate ṁ. It receives power Ẇ₁→₂ in the form of work and power Q̇₁→₂ in the form of heat.
 
 An arbitrary open system. The system (whose boundaries are dashed lines, in red) is crossed from left to right by the fluid flowing with a constant mass flow rate $\dot{m}$. It receives power $\dot{W}_{1\rightarrow 2}$ in the form of work and power $\dot{Q}_{1\rightarrow 2}$ in the form of heat.
 :::
@@ -343,7 +343,7 @@ during a reversible process, and where the notation δ is used to denote the inf
 :::{figure} ../images/fig-3-4.jpg
 :label: fig-3-4
 :enumerator: 3.4
-:alt: A fixed mass quantity 𝑚𝐴flows from left to right through a compressor. It is compressed: its properties change from 𝑝and 𝑣to 𝑝+ d𝑝and 𝑣+ d𝑣. If we consider the point of view of a closed system in transit, the work transfer is δ𝑤𝑚A = −𝑝d𝑣.
+:alt: A fixed mass quantity m_A flows from left to right through a compressor. It is compressed: its properties change from p and v to p + dp and v + dv. If we consider the point of view of a closed system in transit, the work transfer is δ𝑤𝑚A = −𝑝d𝑣.
 
 A fixed mass quantity $m_{A}$ flows from left to right through a compressor. It is compressed: its properties change from $p$ and $v$ to $p + dp$ and $v + dv$. If we consider the point of view of a closed system in transit, the work transfer is δ$w_{m_{\mathrm{A}}}= -pdv$.
 :::
@@ -353,7 +353,7 @@ Now, let’s observe the course of this *same* phenomenon from the point of view
 :::{figure} ../images/fig-3-5.jpg
 :label: fig-3-5
 :enumerator: 3.5
-:alt: The same flow as in figure 3.4, now observed from the viewpoint of a stationary open system crossed from left to right by a steady flow. We seek to quantify the work δ$w_{\mathrm{O.S}.}$ to be supplied to the system so that each mass quantity $m_{\mathrm{A}}$ receives work δ$w_{m_{\mathrm{A}}}$.
+:alt: The same flow as in figure 3.4, now observed from the viewpoint of a stationary open system crossed from left to right by a steady flow. We seek to quantify the work δw_O.S. to be supplied to the system so that each mass quantity m_A receives work δw_m_A.
 
 The same flow as in figure 3.4, now observed from the viewpoint of a stationary open system crossed from left to right by a steady flow. We seek to quantify the work δ$w_{\mathrm{O.S}.}$ to be supplied to the system so that each mass quantity $m_{\mathrm{A}}$ receives work δ$w_{m_{\mathrm{A}}}$.
 :::
@@ -441,7 +441,7 @@ On a pressure-volume diagram, we can visualize this work by adding the insertion
 :::{figure} ../images/fig-3-6.jpg
 :label: fig-3-6
 :enumerator: 3.6
-:alt: Work received by an open system crossed by a fluid, during a slow process. The system first receives the insertion work $(p_{\mathrm{ini}.}v_{\mathrm{ini}.}$, in orange, positive) to enter the system, then it spends compression work (hatched area, negative), and finally, it spends extraction work $(p_{\mathrm{fin}.}v_{\mathrm{fin}.}$, in blue, negative). The net sum of these three areas is the specific power to be supplied to the open system.
+:alt: Work received by an open system crossed by a fluid, during a slow process. The system first receives the insertion work (p_ini.v_ini., in orange, positive) to enter the system, then it spends compression work (hatched area, negative), and finally, it spends extraction work (p_fin.v_fin., in blue, negative). The net sum of these three areas is the specific power to be supplied to the open system.
 
 Work received by an open system crossed by a fluid, during a slow process. The system first receives the insertion work $(p_{\mathrm{ini}.}v_{\mathrm{ini}.}$, in orange, positive) to enter the system, then it spends compression work (hatched area, negative), and finally, it spends extraction work $(p_{\mathrm{fin}.}v_{\mathrm{fin}.}$, in blue, negative). The net sum of these three areas is the specific power to be supplied to the open system.
 :::
@@ -449,7 +449,7 @@ Work received by an open system crossed by a fluid, during a slow process. The s
 :::{figure} ../images/fig-3-7.jpg
 :label: fig-3-7
 :enumerator: 3.7
-:alt: Work measured in an open system, during a reversible process. The integral of $vdp$ is visualized by the area to the left of the curve. If the fluid returns to its initial state (having completed a *thermodynamic cycle*), the work done is visualized by the area enclosed within the curve. In this case, the quantification is the same for closed and open systems.
+:alt: Work measured in an open system, during a reversible process. The integral of vdp is visualized by the area to the left of the curve. If the fluid returns to its initial state (having completed a thermodynamic cycle), the work done is visualized by the area enclosed within the curve. In this case, the quantification is the same for closed and open systems.
 
 Work measured in an open system, during a reversible process. The integral of $vdp$ is visualized by the area to the left of the curve. If the fluid returns to its initial state (having completed a *thermodynamic cycle*), the work done is visualized by the area enclosed within the curve. In this case, the quantification is the same for closed and open systems.
 :::

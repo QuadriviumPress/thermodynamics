@@ -584,7 +584,7 @@ We can now use the same Steam Tables 2 and 3 to quantify what happens between th
 :::{figure} ../images/fig-5-13.jpg
 :label: fig-5-13
 :enumerator: 5.13
-:alt: Approximations used in calculating the volume occupied by a liquid-vapor mixture. It should be noted that the abscissa scale is logarithmic: $v_{L}$ is generally several hundred times smaller than $v_{V}$, and the approximation is not graphically emphasized.
+:alt: Approximations used in calculating the volume occupied by a liquid-vapor mixture. It should be noted that the abscissa scale is logarithmic: v_L is generally several hundred times smaller than v_V, and the approximation is not graphically emphasized.
 
 Approximations used in calculating the volume occupied by a liquid-vapor mixture. It should be noted that the abscissa scale is logarithmic: $v_{L}$ is generally several hundred times smaller than $v_{V}$, and the approximation is not graphically emphasized.
 :::
@@ -999,7 +999,7 @@ With this operating mode, the pressure difference obtained reaches a maximum of 
 :::{figure} ../images/fig-5-23.jpg
 :label: fig-5-23
 :enumerator: 5.23
-:alt: Cross-section diagram of one of the first steam engines (Newcomen engine, $\sim 1720)$. The condensation caused by water injection into the cylinder led to a drop in internal pressure.
+:alt: Cross-section diagram of one of the first steam engines (Newcomen engine, about 1720). The condensation caused by water injection into the cylinder led to a drop in internal pressure.
 
 Cross-section diagram of one of the first steam engines (Newcomen engine, $\sim 1720)$. The condensation caused by water injection into the cylinder led to a drop in internal pressure.
 :::
@@ -1080,7 +1080,7 @@ $T_{\mathrm{sat}.}= 56.8^{\circ}C = 134.2 ^{\circ} F$ (yuck!)
 :label: prob-5-2
 :enumerator: 5.2
 
-**Evaporation of Water 1. How much heat is needed to completely evaporate a pot of water (figure 5.27)? The container contains $2.5 L (0.66 US gal)$ of water at $50 ^{\circ} F (10^{\circ}C)$, and the ambient atmospheric pressure is $1 bar (14.5 psi)$. 2. Draw the process qualitatively (that is, without showing numerical values) on a temperature-volume diagram, showing the saturation curve. 3. The water is heated with an electric heating plate of $1500 W$. How long does it take to vaporize the water, and what is the cost incurred by the experiment? The operator charges $0.15$AC per $kW h$ and the losses from the plate to the room are around $10 \%$. *Photo* CC-by *by Indi Samarajiva***
+**Evaporation of Water 1. How much heat is needed to completely evaporate a pot of water (figure 5.27)? The container contains $2.5 L (0.66 US gal)$ of water at $50 ^{\circ} F (10^{\circ}C)$, and the ambient atmospheric pressure is $1 bar (14.5 psi)$. 2. Draw the process qualitatively (that is, without showing numerical values) on a temperature-volume diagram, showing the saturation curve. 3. The water is heated with an electric heating plate of $1500 W$. How long does it take to vaporize the water, and what is the cost incurred by the experiment? The operator charges $0.15$ € per $kW h$ and the losses from the plate to the room are around $10 \%$. *Photo* CC-by *by Indi Samarajiva***
 
 ```
 
@@ -1089,7 +1089,7 @@ $T_{\mathrm{sat}.}= 56.8^{\circ}C = 134.2 ^{\circ} F$ (yuck!)
 :class: dropdown
 
 1) To heat up the water until the boiling point (B) then complete evaporation (C): $Q_{\mathrm{A}\rightarrow \mathrm{C}}= m(q_{\mathrm{A}\rightarrow \mathrm{B}}+ q_{\mathrm{B}\rightarrow \mathrm{C}}) = \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} (h_{L 0.1 MPa}-h_{\mathrm{A}}+h_{LV 0.1 MPa}) = +6582 kJ$.
-3) $\Delta t = \frac{Q_{\mathrm{A}\rightarrow \mathrm{C}}}{\dot{Q}_{\mathrm{average}}} = 1 h 21 \min$ with a cost of $0.29$AC.
+3) $\Delta t = \frac{Q_{\mathrm{A}\rightarrow \mathrm{C}}}{\dot{Q}_{\mathrm{average}}} = 1 h 21 \min$ with a cost of $0.29$ €.
 
 ```
 
