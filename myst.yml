@@ -26,6 +26,8 @@ project:
   numbering:
     heading_2: false
     heading_3: false
+    # Only equations numbered in the source book (:enumerator:) show a number
+    equation: false
   toc:
     - file: index.md
     - file: front/introduction.md
