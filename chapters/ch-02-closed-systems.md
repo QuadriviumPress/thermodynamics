@@ -103,7 +103,7 @@ Thus, in the equations, we can systematically add the terms without needing to k
 (sec-2-3)=
 ## 2.3 The First Law in a Closed System
 
-The first law states that energy is indestructible (§1.1.2). If we supply $100 J$ of work to a closed system and it rejects $80 J$ in the form of heat, then “its” energy has increased by $20 J$. We call this increase the *change of internal energy*, $\Delta U$. In the form of an equation, the first law in a closed system is expressed by the equation:
+The first law states that energy is indestructible (§1.1.2). If we supply $100\,\mathrm{J}$ of work to a closed system and it rejects $80\,\mathrm{J}$ in the form of heat, then “its” energy has increased by $20\,\mathrm{J}$. We call this increase the *change of internal energy*, $\Delta U$. In the form of an equation, the first law in a closed system is expressed by the equation:
 
 :::{math}
 :label: eq-2-1
@@ -111,7 +111,7 @@ The first law states that energy is indestructible (§1.1.2). If we supply $100 
 Q_{1\rightarrow 2}+ W_{1\rightarrow 2}= \Delta U
 :::
 
-for a stationary closed system, where $\Delta U = U_{2}- U_{1}$ is the change of internal energy $(J)$, $W_{1\rightarrow 2}$ is the work received by the system $(J)$, and $Q_{1\rightarrow 2}$ is the heat received by the system $(J)$.
+for a stationary closed system, where $\Delta U = U_{2}- U_{1}$ is the change of internal energy $(\mathrm{J})$, $W_{1\rightarrow 2}$ is the work received by the system $(\mathrm{J})$, and $Q_{1\rightarrow 2}$ is the heat received by the system $(\mathrm{J})$.
 
 Unfortunately, internal energy $U$ is sometimes very difficult to measure. We shall see in chapters 4 and 5 that bodies store this internal energy in different ways, and that it is intimately related to temperature. By definition, internal energy $U$ is always positive, but its variation $\Delta U$ can also be negative.
 
@@ -123,7 +123,7 @@ Equation 2/1 can be expressed with specific quantities:
 q_{1\rightarrow 2}+ w_{1\rightarrow 2}= \Delta u
 :::
 
-for a stationary closed system, where $\Delta u = u_{2}- u_{1}$ is the change of specific internal energy $(J kg^{-1})$, $w_{1\rightarrow 2}$ is the specific work received by the system $(J kg^{-1})$, and $q_{1\rightarrow 2}$ is the specific heat received by the system $(J kg^{-1})$.
+for a stationary closed system, where $\Delta u = u_{2}- u_{1}$ is the change of specific internal energy $(\mathrm{J\,kg^{-1}})$, $w_{1\rightarrow 2}$ is the specific work received by the system $(\mathrm{J\,kg^{-1}})$, and $q_{1\rightarrow 2}$ is the specific heat received by the system $(\mathrm{J\,kg^{-1}})$.
 
 :::{aside}
 « Let therefore be $Q$ the whole quantity of heat which one must impart to a body while it transitions on a certain path from one state into another (whereby a withdrawn quantity of heat is counted as a negatively imparted heat quantity), so we divide this into three parts, of which the first comprehends the increase of the heat actually present in the body, the second the heat consumed for internal work and the third the heat consumed for external work. Of the first part, the same holds true as has already been said of the second, that it is independent of the manner in which the change has occurred, and therefore we can represent both parts together by a function $U$, of which, even if we do not yet know it more closely, we know at least this much beforehand, that it is fully determined by the initial and final state of the body. »
@@ -141,7 +141,7 @@ We can rewrite this equation 2/2 to express it in its *differential form*:
 \delta q + \delta w = du
 :::
 
-for a stationary closed system, where $du$ is the infinitesimal change of specific internal energy $(J kg^{-1})$, $\delta w$ is the (specific) infinitesimal work transfer $(J kg^{-1})$, and $\delta q$ is the (specific) infinitesimal heat transfer $(J kg^{-1})$.
+for a stationary closed system, where $du$ is the infinitesimal change of specific internal energy $(\mathrm{J\,kg^{-1}})$, $\delta w$ is the (specific) infinitesimal work transfer $(\mathrm{J\,kg^{-1}})$, and $\delta q$ is the (specific) infinitesimal heat transfer $(\mathrm{J\,kg^{-1}})$.
 
 In this equation 2/3, the mathematical operators $d$ and $\delta$ have slightly different meanings: $du$, an *exact differential*, represents an infinitesimal *change* that will integrate to $\Delta u = u_{2}-u_{1}$; on the other hand, a $\delta w$, *an inexact differential*, represents an infinitesimal *transfer* that will integrate to $w_{1\rightarrow 2}$. This distinction is further elaborated in Appendix A4 p. 316.
 
@@ -153,7 +153,7 @@ When a fluid is brought back to its initial state (same pressure, same volume, s
 Q_{\mathrm{cycle}}+ W_{\mathrm{cycle}}= 0
 :::
 
-for a complete thermodynamic cycle, where $W_{\mathrm{cycle}}$ is the work received by the system $(J)$, and $Q_{\mathrm{cycle}}$ is the heat received by the system $(J)$.
+for a complete thermodynamic cycle, where $W_{\mathrm{cycle}}$ is the work received by the system $(\mathrm{J})$, and $Q_{\mathrm{cycle}}$ is the heat received by the system $(\mathrm{J})$.
 
 This equation 2/4 is the reason why the first law is often stated—without adding much to our simple statement in chapter 1 — in the following way: “When a system has completed a full thermodynamic cycle, the algebraic sum of the heat it has supplied and the work it has done is zero.”
 
@@ -199,14 +199,14 @@ Initially, we model the fluid inside the system with a metal spring.
 p \equiv \frac{F}{A}
 :::
 
-where $p$ is the pressure $(Pa)$, $F$ is the force $(N)$, and $A$ is the area of the surface on which the force acts $(m^{2})$.
+where $p$ is the pressure $(\mathrm{Pa})$, $F$ is the force $(\mathrm{N})$, and $A$ is the area of the surface on which the force acts $(\mathrm{m^{2}})$.
 
 The SI unit of pressure is the *Pascal*,
 
 :::{math}
 :label: eq-2-6
 :enumerator: 2/6
-1 Pa \equiv 1 N m^{-2}
+1\,\mathrm{Pa} \equiv 1\,\mathrm{N\,m^{-2}}
 :::
 
 but three other units are commonly used instead:
@@ -216,7 +216,7 @@ but three other units are commonly used instead:
 :::{math}
 :label: eq-2-7
 :enumerator: 2/7
-1 bar \equiv 1 \times 10^{5}Pa
+1\,\mathrm{bar} \equiv 1 \times 10^{5}\,\mathrm{Pa}
 :::
 
 - the *kilogram-force per square centimeter*, which is almost equal to the *bar*:
@@ -224,7 +224,7 @@ but three other units are commonly used instead:
 :::{math}
 :label: eq-2-8
 :enumerator: 2/8
-1 kg_{f}/cm^{2}= 9.806 65 \times 10^{4}Pa
+1\,\mathrm{kg_{f}/cm^{2}}= 9.806 65 \times 10^{4}\,\mathrm{Pa}
 :::
 
 - and the *pound per square inch*:
@@ -232,10 +232,10 @@ but three other units are commonly used instead:
 :::{math}
 :label: eq-2-9
 :enumerator: 2/9
-1 psi = 6.894 757 \times 10^{3}Pa
+1\,\mathrm{psi} = 6.894 757 \times 10^{3}\,\mathrm{Pa}
 :::
 
-Note that atmospheric pressure at low altitude is of the order of one bar or one kilogram-force per square centimeter $(p_{\mathrm{atm.std}.}\equiv 1 atm \equiv 1.013 25 bar \approx 14.7 psi)$. Care is needed when reading pressure on measurement devices, which often indicate *gauge pressure* and not real pressure. This difference is described in Appendix A2 p. 314.
+Note that atmospheric pressure at low altitude is of the order of one bar or one kilogram-force per square centimeter $(p_{\mathrm{atm.std}.}\equiv 1\,\mathrm{atm} \equiv 1.013 25\,\mathrm{bar} \approx 14.7\,\mathrm{psi})$. Care is needed when reading pressure on measurement devices, which often indicate *gauge pressure* and not real pressure. This difference is described in Appendix A2 p. 314.
 
 **Volume** can also be easily expressed. If the system is deformed by a piston with area $A$, such that its length varies by $dl$, we have:
 
@@ -245,16 +245,16 @@ Note that atmospheric pressure at low altitude is of the order of one bar or one
 dV = Adl
 :::
 
-where $dV$ is the infinitesimal change in volume $(m^{3})$, $A$ is the area of the piston surface being displaced $(m^{2})$, and $dl$ is the infinitesimal change in length of the system corresponding to the piston displacement $(m)$.
+where $dV$ is the infinitesimal change in volume $(\mathrm{m^{3}})$, $A$ is the area of the piston surface being displaced $(\mathrm{m^{2}})$, and $dl$ is the infinitesimal change in length of the system corresponding to the piston displacement $(\mathrm{m})$.
 
-In the SI system of units, volume is measured in $m^{3}$, but the student is likely accustomed to using at least one of three common units:
+In the SI system of units, volume is measured in $\mathrm{m^{3}}$, but the student is likely accustomed to using at least one of three common units:
 
 - The liter
 
 :::{math}
 :label: eq-2-11
 :enumerator: 2/11
-1 L \equiv 10^{-3}m^{3}
+1\,\mathrm{L} \equiv 10^{-3}\,\mathrm{m^{3}}
 :::
 
 - The US gallon
@@ -262,7 +262,7 @@ In the SI system of units, volume is measured in $m^{3}$, but the student is lik
 :::{math}
 :label: eq-2-12
 :enumerator: 2/12
-1 US gal \equiv 3.785 411 784 \times 10^{-3}m^{3}
+1\,\mathrm{US\ gal} \equiv 3.785 411 784 \times 10^{-3}\,\mathrm{m^{3}}
 :::
 
 - The imperial gallon
@@ -270,7 +270,7 @@ In the SI system of units, volume is measured in $m^{3}$, but the student is lik
 :::{math}
 :label: eq-2-13
 :enumerator: 2/13
-1 imp gal \equiv 4.546 09 \times 10^{-3}m^{3}
+1\,\mathrm{imp\ gal} \equiv 4.546 09 \times 10^{-3}\,\mathrm{m^{3}}
 :::
 
 Let’s now express the work of a closed system in terms of volume and pressure. By inserting equations 2/5 and 2/10 into equation 1/11, we obtain:
@@ -285,9 +285,9 @@ W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int_{A}^{B} F dl = -\int_{A}^{B} \frac{F
 W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int_{A}^{B} pdV
 :::
 
-for a closed system modeled by a spring, where $W_{\mathrm{A}\rightarrow \mathrm{B}}$ is the work received by the system $(J)$, $p$ is the (uniform) internal pressure $(Pa)$,
+for a closed system modeled by a spring, where $W_{\mathrm{A}\rightarrow \mathrm{B}}$ is the work received by the system $(\mathrm{J})$, $p$ is the (uniform) internal pressure $(\mathrm{Pa})$,
 
-and $dV$ is the change in volume $(m^{3})$.
+and $dV$ is the change in volume $(\mathrm{m^{3}})$.
 
 In order to quantify the work done on or by the system, we only need to know the relationship between $p$ and $V$. In this case, this function $p_{(V)}$ is directly related to the characteristic $F_{(l)}$ of the spring. The spring stiffness and its geometry (regular or progressive coils) will ultimately determine the amount of work received or supplied by the system.
 
@@ -307,7 +307,7 @@ Pressure-volume diagram of a closed system modeled by a spring. In the case show
 :label: ex-2-1
 :enumerator: 2.1
 
-A closed system consists of an empty box in which there is a spring. The pressure exerted by the spring on the walls of the box is constant at $p = 10^{5}Pa$ regardless of its volume. The box is compressed from a volume $V_{\mathrm{A}}= 2 L$ to $V_{\mathrm{B}}= 1 L$. What is the work transfer?
+A closed system consists of an empty box in which there is a spring. The pressure exerted by the spring on the walls of the box is constant at $p = 10^{5}\,\mathrm{Pa}$ regardless of its volume. The box is compressed from a volume $V_{\mathrm{A}}= 2\,\mathrm{L}$ to $V_{\mathrm{B}}= 1\,\mathrm{L}$. What is the work transfer?
 
 The process can be drawn qualitatively (that is, without showing numerical values) on a pressure-volume diagram as follows:
 
@@ -319,7 +319,7 @@ The process can be drawn qualitatively (that is, without showing numerical value
 
 ````{prf:example}
 
-Starting from equation 2/14: $W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int ^{\mathrm{B}}_{\mathrm{A}}pdV = -p_{\mathrm{cst}.}\int ^{\mathrm{B}}_{\mathrm{A}}dV = p_{\mathrm{cst}.}[V]^{V_{\mathrm{B}}}_{V_{\mathrm{A}}}= -10^{5}(1 \times 10^{-3}- 2 \times 10^{-3}) = +100 J.$
+Starting from equation 2/14: $W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int ^{\mathrm{B}}_{\mathrm{A}}pdV = -p_{\mathrm{cst}.}\int ^{\mathrm{B}}_{\mathrm{A}}dV = p_{\mathrm{cst}.}[V]^{V_{\mathrm{B}}}_{V_{\mathrm{A}}}= -10^{5}(1 \times 10^{-3}- 2 \times 10^{-3}) = +100\,\mathrm{J}.$
 
 The sign is positive: the box (“the system”) receives work. We always explicitly specify the sign when quantifying transfers.
 
@@ -329,7 +329,7 @@ The sign is positive: the box (“the system”) receives work. We always explic
 :label: ex-2-2
 :enumerator: 2.2
 
-A closed system has an internal pressure related to its volume by the relation $p = 7\times 10^{5}-2\times 10^{8}V$ (in si units). The box is compressed from a volume $V_{\mathrm{A}}= 2 L$ to $V_{\mathrm{B}}= 1 L$. How much energy has been received or supplied as work?
+A closed system has an internal pressure related to its volume by the relation $p = 7\times 10^{5}-2\times 10^{8}V$ (in si units). The box is compressed from a volume $V_{\mathrm{A}}= 2\,\mathrm{L}$ to $V_{\mathrm{B}}= 1\,\mathrm{L}$. How much energy has been received or supplied as work?
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
@@ -341,7 +341,7 @@ The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
 ````{prf:example}
 
-Once again, starting from equation 2/14: $W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int ^{\mathrm{B}}_{\mathrm{A}}pdV = -\int _{\mathrm{A}}^{\mathrm{B}}(7 \times 10^{5}-2 \times 10^{8}V) dV = -[7 \times 10^{5}V - \frac{1}{2}2 \times 10^{8}V^{2}]^{V_{\mathrm{B}}}_{V_{\mathrm{A}}}= -(700 - 100 - 1400 + 400) = +400 J$ (positive: work received by the system).
+Once again, starting from equation 2/14: $W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int ^{\mathrm{B}}_{\mathrm{A}}pdV = -\int _{\mathrm{A}}^{\mathrm{B}}(7 \times 10^{5}-2 \times 10^{8}V) dV = -[7 \times 10^{5}V - \frac{1}{2}2 \times 10^{8}V^{2}]^{V_{\mathrm{B}}}_{V_{\mathrm{A}}}= -(700 - 100 - 1400 + 400) = +400\,\mathrm{J}$ (positive: work received by the system).
 
 ````
 
@@ -394,9 +394,9 @@ A B
 w_{\mathrm{A}\rightarrow \mathrm{B}}= -\int pdv
 :::
 
-A for a closed system when volume changes are infinitely slow; where $w_{\mathrm{A}\rightarrow \mathrm{B}}$ is the specific work received by the system $(J kg^{-1})$, $p$ is the (uniform) internal pressure $(Pa)$,
+A for a closed system when volume changes are infinitely slow; where $w_{\mathrm{A}\rightarrow \mathrm{B}}$ is the specific work received by the system $(\mathrm{J\,kg^{-1}})$, $p$ is the (uniform) internal pressure $(\mathrm{Pa})$,
 
-and $dv$ is the change in specific volume $(m^{3}kg^{-1})$.
+and $dv$ is the change in specific volume $(\mathrm{m^{3}\,kg^{-1}})$.
 
 On a diagram representing pressure as a function of specific volume, this work $w_{\mathrm{A}\rightarrow \mathrm{B}}$ is represented by the area under the curve from A to B, just like in figure 2.6. The shape of the curve, that is, the relationship between $p$ and $v$ as the fluid undergoes the process, will ultimately determine the quantity $w_{\mathrm{A}\rightarrow \mathrm{B}}$.
 
@@ -412,7 +412,7 @@ Properties of a gas when compressed, represented on a pressure-volume diagram. T
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-When heat is provided to the fluid while it is being compressed, its behavior becomes “stiffer”, and the pressure increases more rapidly (figure 2.10). Conversely, when heat is taken away from it during compression, the pressure increases less rapidly. These heat transfers therefore vary the amount of work required to compress the fluid between two given volumes. The case where no heat is added is called *adiabatic*: $Q = 0$. Care is needed here: adiabatic does not mean “at constant temperature”. When a fluid is compressed without heat input, its temperature increases. In a diesel engine, for example, the air in the cylinders can reach $900^{\circ}C$ before combustion – which is desirable, as we will see in chapter 7 (*the second law*).
+When heat is provided to the fluid while it is being compressed, its behavior becomes “stiffer”, and the pressure increases more rapidly (figure 2.10). Conversely, when heat is taken away from it during compression, the pressure increases less rapidly. These heat transfers therefore vary the amount of work required to compress the fluid between two given volumes. The case where no heat is added is called *adiabatic*: $Q = 0$. Care is needed here: adiabatic does not mean “at constant temperature”. When a fluid is compressed without heat input, its temperature increases. In a diesel engine, for example, the air in the cylinders can reach $900\,{}^{\circ}\mathrm{C}$ before combustion – which is desirable, as we will see in chapter 7 (*the second law*).
 
 :::{aside}
 « If it were true that the steam expended itself through the cylinder at a pressure equal to that of the boiler, or which stood in a fixed ratio to it as indicated by some coefficient, since it always takes the same locomotive the same number of wheel revolutions, or the same number of piston strokes to cover the same distance, it would follow that as long as these machines work at the same pressure, they should, in all cases, consume the same quantity of water for the same distance. »
@@ -440,7 +440,7 @@ Behavior of a fluid when infinitely slowly compressed. The more heat is supplied
 :label: ex-2-3
 :enumerator: 2.3
 
-A gas in a cylinder is slowly compressed by a piston. It is observed that its pressure is related to its volume by the relation $pv^{1.2}= k$ (in si units, with $k$ being a constant). At the beginning of compression, its properties are $p_{\mathrm{A}}= 1 bar$ and $v_{\mathrm{A}}= 1 m^{3}kg^{-1}$. It is compressed until its volume reaches $v_{\mathrm{B}}= 0.167 m^{3}kg^{-1}$. What amount of specific work has the gas received or supplied?
+A gas in a cylinder is slowly compressed by a piston. It is observed that its pressure is related to its volume by the relation $pv^{1.2}= k$ (in si units, with $k$ being a constant). At the beginning of compression, its properties are $p_{\mathrm{A}}= 1\,\mathrm{bar}$ and $v_{\mathrm{A}}= 1\,\mathrm{m^{3}\,kg^{-1}}$. It is compressed until its volume reaches $v_{\mathrm{B}}= 0.167\,\mathrm{m^{3}\,kg^{-1}}$. What amount of specific work has the gas received or supplied?
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
@@ -452,19 +452,19 @@ The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
 ````{prf:example}
 
-First, we need to calculate the value of $k$ to determine quantitatively the relation between $p$ and $v$. We obtain it with the initial conditions: $k = p_{\mathrm{A}}v^{1.2}_{\mathrm{A}}= 10^{5}\times 1^{1.2}= 10^{5}u.$si.
+First, we need to calculate the value of $k$ to determine quantitatively the relation between $p$ and $v$. We obtain it with the initial conditions: $k = p_{\mathrm{A}}v^{1.2}_{\mathrm{A}}= 10^{5}\times 1^{1.2}= 10^{5}\,\mathrm{u.si}$.
 
 ````
 
 ````{prf:example}
 
-The physical quantity represented by $k$ is confusing: it is measured in $Pa m^{3.6}kg^{-1.2}$. This is not important for us, and it is sufficient (after properly converting the input units to si!) to indicate “in si units” or $u.$si.
+The physical quantity represented by $k$ is confusing: it is measured in $\mathrm{Pa\,m^{3.6}\,kg^{-1.2}}$. This is not important for us, and it is sufficient (after properly converting the input units to si!) to indicate “in si units” or $u.$si.
 
 Now, we can describe $p$ as a function of $v$: $p = 10^{5}\times v^{-1.2}$. We just have to integrate starting from equation 2/15: $w_{\mathrm{A}\rightarrow \mathrm{B}}= -\int ^{\mathrm{B}}_{\mathrm{A}}p\,\mathrm{d}v = -\int _{\mathrm{A}}^{\mathrm{B}}k v^{-1.2}\,\mathrm{d}v = -k\left[\frac{1}{-1.2+1}v^{-1.2+1}\right]_{v_{\mathrm{A}}}^{v_{\mathrm{B}}}= \frac{10^{5}}{0.2}\left[v^{-0.2}\right]_{1}^{0.167}= +2.152 \times 10^{5}\,\mathrm{J\,kg^{-1}}= +215.2\,\mathrm{kJ\,kg^{-1}}$.
 
 The sign of $w_{\mathrm{A}\rightarrow \mathrm{B}}$ is positive: the gas has work done to it.
 
-The result may seem large, but it is important to remember that it is a mass-specific amount of work (§1.1.5) that needs to be multiplied by the mass of the gas to obtain a quantity in joules. At the initial conditions $(1 kg m^{-3})$, a volume of air of $1 L$ weighs just over one gram.
+The result may seem large, but it is important to remember that it is a mass-specific amount of work (§1.1.5) that needs to be multiplied by the mass of the gas to obtain a quantity in joules. At the initial conditions $(1\,\mathrm{kg\,m^{-3}})$, a volume of air of $1\,\mathrm{L}$ weighs just over one gram.
 
 ````
 
@@ -472,7 +472,7 @@ The result may seem large, but it is important to remember that it is a mass-spe
 :label: ex-2-4
 :enumerator: 2.4
 
-A mass of 0.3 grams of pressurized gas in a cylinder is slowly expanded as a piston moves. It is known that its pressure and volume are related by a relation of the form $pv^{k_{1}}= k_{2}$ (where $k_{1}$ and $k_{2}$ are two constants). At the beginning of the expansion, the pressure is at $12 bar (174 psi)$ and the volume is $0.25 L (0.22 gal imp)$. Once expanded, the gas reaches ambient pressure of $1 bar (14.5 psi)$ with a volume of $1.76 L (0.387 gal imp)$. What is the work done by the gas during the expansion?
+A mass of 0.3 grams of pressurized gas in a cylinder is slowly expanded as a piston moves. It is known that its pressure and volume are related by a relation of the form $pv^{k_{1}}= k_{2}$ (where $k_{1}$ and $k_{2}$ are two constants). At the beginning of the expansion, the pressure is at $12\,\mathrm{bar}\ (174\,\mathrm{psi})$ and the volume is $0.25\,\mathrm{L}\ (0.22\,\mathrm{gal\ imp})$. Once expanded, the gas reaches ambient pressure of $1\,\mathrm{bar}\ (14.5\,\mathrm{psi})$ with a volume of $1.76\,\mathrm{L}\ (0.387\,\mathrm{gal\ imp})$. What is the work done by the gas during the expansion?
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
@@ -484,7 +484,7 @@ The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
 ````{prf:example}
 
-First, we need to fully know the law relating $p$ to $v$; then we will proceed with the integration $-\int pdv$ during the process to calculate the work. Let us start by calculating the specific volumes at the start and end: $v_{\mathrm{A}}= \frac{V_{\mathrm{A}}}{m} = \frac{0.25\times 10^{-3}}{0.3\times 10^{-3}} = 0.833 m^{3}kg^{-1}$. Similarly, $v_{\mathrm{B}}= \frac{V_{\mathrm{B}}}{m} = 5.867 m^{3}kg^{-1}$.
+First, we need to fully know the law relating $p$ to $v$; then we will proceed with the integration $-\int pdv$ during the process to calculate the work. Let us start by calculating the specific volumes at the start and end: $v_{\mathrm{A}}= \frac{V_{\mathrm{A}}}{m} = \frac{0.25\times 10^{-3}}{0.3\times 10^{-3}} = 0.833\,\mathrm{m^{3}\,kg^{-1}}$. Similarly, $v_{\mathrm{B}}= \frac{V_{\mathrm{B}}}{m} = 5.867\,\mathrm{m^{3}\,kg^{-1}}$.
 
 Now, we can calculate $k_{1}$:
 
@@ -519,7 +519,7 @@ This calculation can be done more quickly without calculating the values of $v_{
 :label: ex-2-5
 :enumerator: 2.5
 
-A gas confined in a sealed container is slowly heated. Its volume remains at $12 L$, and its pressure changes from 1 bar to 40 bar. What is the work done?
+A gas confined in a sealed container is slowly heated. Its volume remains at $12\,\mathrm{L}$, and its pressure changes from 1 bar to 40 bar. What is the work done?
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
@@ -777,11 +777,11 @@ Different steam compound systems.
 
 *(An exercise simply designed to practice the sign conventions and vocabulary of the chapter.)*
 
-A mass of $400 g$ of water is placed in a sealed reservoir. It undergoes a process during which it receives $50 kJ kg^{-1}$ of heat, and so its internal energy increases by $4 kJ$.
+A mass of $400\,\mathrm{g}$ of water is placed in a sealed reservoir. It undergoes a process during which it receives $50\,\mathrm{kJ\,kg^{-1}}$ of heat, and so its internal energy increases by $4\,\mathrm{kJ}$.
 
 1. Did it receive or supply work, and how much?
 
-This same mass is then supplied with $800 J$ of work in an adiabatic manner.
+This same mass is then supplied with $800\,\mathrm{J}$ of work in an adiabatic manner.
 
 2. What is the change in its specific internal energy?
 ```
@@ -790,8 +790,8 @@ This same mass is then supplied with $800 J$ of work in an adiabatic manner.
 :label: sol-2-1
 :class: dropdown
 
-1) $W_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta U - mq_{\mathrm{A}\rightarrow \mathrm{B}}= -16 kJ$ (so the work is done)
-2) $\Delta u = q_{\mathrm{B}\rightarrow \mathrm{C}}+ w_{\mathrm{B}\rightarrow \mathrm{C}}= 0 + \frac{W_{\mathrm{B}\rightarrow \mathrm{C}}}{m} = +2 kJ kg^{-1}$.
+1) $W_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta U - mq_{\mathrm{A}\rightarrow \mathrm{B}}= -16\,\mathrm{kJ}$ (so the work is done)
+2) $\Delta u = q_{\mathrm{B}\rightarrow \mathrm{C}}+ w_{\mathrm{B}\rightarrow \mathrm{C}}= 0 + \frac{W_{\mathrm{B}\rightarrow \mathrm{C}}}{m} = +2\,\mathrm{kJ\,kg^{-1}}$.
 
 ```
 
@@ -801,7 +801,7 @@ This same mass is then supplied with $800 J$ of work in an adiabatic manner.
 
 **Arbitrary Processes of a Gas in the Laboratory**
 
-A mass of $80 g$ of helium is contained in a cylinder of $0.04 m^{3}$. The gas is first cooled reversibly at constant pressure until $0.02 m^{3}$ and $2 bar$; then heated at constant volume until $4 bar$.
+A mass of $80\,\mathrm{g}$ of helium is contained in a cylinder of $0.04\,\mathrm{m^{3}}$. The gas is first cooled reversibly at constant pressure until $0.02\,\mathrm{m^{3}}$ and $2\,\mathrm{bar}$; then heated at constant volume until $4\,\mathrm{bar}$.
 
 1. Plot the process on a pressure-volume diagram.
 
@@ -817,7 +817,7 @@ A mass of $80 g$ of helium is contained in a cylinder of $0.04 m^{3}$. The gas i
 :alt: Pressure against volume. A horizontal arrow runs left from A to B at constant pressure, then a vertical arrow rises from B to C at constant volume.
 :::
 
-2) $W_{\mathrm{A}\rightarrow \mathrm{C}}= W_{\mathrm{A}\rightarrow \mathrm{B}}+ W_{\mathrm{B}\rightarrow \mathrm{C}}= -p_{\mathrm{cst}.}\left[V\right]_{V_{\mathrm{A}}}^{V_{\mathrm{B}}} + 0 = +4 kJ$
+2) $W_{\mathrm{A}\rightarrow \mathrm{C}}= W_{\mathrm{A}\rightarrow \mathrm{B}}+ W_{\mathrm{B}\rightarrow \mathrm{C}}= -p_{\mathrm{cst}.}\left[V\right]_{V_{\mathrm{A}}}^{V_{\mathrm{B}}} + 0 = +4\,\mathrm{kJ}$
 
 ```
 
@@ -841,7 +841,7 @@ Schematic modeling of a truck pneumatic suspension system. The piston, at the ce
 
 Initially, the truck is loaded very gradually. The air inside the cylinder neither loses nor receives heat. Its characteristics then change according to the relationship $pv^{1.4}= 5.438 \times 10^{4}$ (in si units).
 
-The compression starts at $p_{\mathrm{A}}= 2.5 bar (36.26 psi)$. Once the loading has been completed, the pressure has risen to $p_{\mathrm{B}}= 10 bar (146 psi)$.
+The compression starts at $p_{\mathrm{A}}= 2.5\,\mathrm{bar}\ (36.26\,\mathrm{psi})$. Once the loading has been completed, the pressure has risen to $p_{\mathrm{B}}= 10\,\mathrm{bar}\ (146\,\mathrm{psi})$.
 
 1. Draw the process qualitatively (that is, without showing numerical values) on a pressure-volume diagram.
 
@@ -851,7 +851,7 @@ The compression starts at $p_{\mathrm{A}}= 2.5 bar (36.26 psi)$. Once the loadin
 
 4. How much energy would the gas give back if the truck were unloaded very gradually?
 
-The truck is unloaded abruptly and the piston rises quickly until the final pressure $p_{\mathrm{C}}$ drops back to its initial value $p_{\mathrm{C}}= p_{\mathrm{A}}= 2.5 bar$.
+The truck is unloaded abruptly and the piston rises quickly until the final pressure $p_{\mathrm{C}}$ drops back to its initial value $p_{\mathrm{C}}= p_{\mathrm{A}}= 2.5\,\mathrm{bar}$.
 
 5. Draw the process qualitatively on the previous pressure-volume diagram.
 
@@ -868,8 +868,8 @@ The truck is unloaded abruptly and the piston rises quickly until the final pres
 :::
 
 2) see §1.3 p. 16 & §2.4.1 p. 36
-3) $v_{\mathrm{A}}= 0.336 m^{3}kg^{-1}$ and $v_{\mathrm{B}}= 0.125 m^{3}kg^{-1}$; so
-$w_{\mathrm{A}\rightarrow \mathrm{B}}= -k[\frac{1}{-0.4} v^{-0.4}]^{v_{\mathrm{B}}}_{v_{\mathrm{A}}}= +102.1kJkg^{-1}.$
+3) $v_{\mathrm{A}}= 0.336\,\mathrm{m^{3}\,kg^{-1}}$ and $v_{\mathrm{B}}= 0.125\,\mathrm{m^{3}\,kg^{-1}}$; so
+$w_{\mathrm{A}\rightarrow \mathrm{B}}= -k[\frac{1}{-0.4} v^{-0.4}]^{v_{\mathrm{B}}}_{v_{\mathrm{A}}}= +102.1\,\mathrm{kJ\,kg^{-1}}.$
 4) $w_{\mathrm{B}\rightarrow \mathrm{A}}= -w_{\mathrm{A}\rightarrow \mathrm{B}}$
 
 % numbering gap
@@ -896,11 +896,11 @@ Cross-sectional diagram of a small piston air compressor. The intake and exhaust
 
 *Diagram* CC-by-sa *Christophe Dang Ngoc Chan & Olivier Cleynen*
 
-We spend $150 kJ kg^{-1}$ of work in order to compress the air.
+We spend $150\,\mathrm{kJ\,kg^{-1}}$ of work in order to compress the air.
 
 1. What is the heat transfer during compression?
 
-Before starting the compression, the air is at atmospheric pressure and density $(1 bar$; $1.2 kg m^{-3})$. The diameter of the cylinder is $5 cm (1.97 in)$ and its inner depth is $15 cm (5.91 in)$.
+Before starting the compression, the air is at atmospheric pressure and density $(1\,\mathrm{bar}$; $1.2\,\mathrm{kg\,m^{-3}})$. The diameter of the cylinder is $5\,\mathrm{cm}\ (1.97\,\mathrm{in})$ and its inner depth is $15\,\mathrm{cm}\ (5.91\,\mathrm{in})$.
 
 2. What is the mass of air included in the cylinder?
 
@@ -937,13 +937,13 @@ Cutaway view of pistons and cylinders of an automobile engine.
 
 *Photo* CC-by-sa *by Commons User:Mj-bird*
 
-The engine has a displacement of $1.1 L$; it is equipped with four cylinders of diameter $7 cm$ and has a compression ratio (ratio between maximum and minimum volumes in a cylinder) of $7.9$. Air enters the engine under atmospheric conditions $(14.5 psi$ or $1 bar, 0.84 m^{3}kg^{-1})$.
+The engine has a displacement of $1.1\,\mathrm{L}$; it is equipped with four cylinders of diameter $7\,\mathrm{cm}$ and has a compression ratio (ratio between maximum and minimum volumes in a cylinder) of $7.9$. Air enters the engine under atmospheric conditions $(14.5\,\mathrm{psi}$ or $1\,\mathrm{bar}, 0.84\,\mathrm{m^{3}\,kg^{-1}})$.
 
 We can describe a cycle inside a cylinder with the following four steps:
 
-**From A to B** the air is adiabatically compressed from the bottom dead center to the top dead center. During this process, we know that its properties are related by the relation $p v^{k_{1}}= k_{2}$. At B, the pressure has reached $246.1 psi (16.97 bar)$.
+**From A to B** the air is adiabatically compressed from the bottom dead center to the top dead center. During this process, we know that its properties are related by the relation $p v^{k_{1}}= k_{2}$. At B, the pressure has reached $246.1\,\mathrm{psi}\ (16.97\,\mathrm{bar})$.
 
-**From B to C** it is heated at constant volume (as if the piston were stationary) until the pressure reaches $1087.8 psi (75 bar)$. By measuring temperature, it is found that its specific internal energy increases by $1543.3 kJ kg^{-1}$.
+**From B to C** it is heated at constant volume (as if the piston were stationary) until the pressure reaches $1087.8\,\mathrm{psi}\ (75\,\mathrm{bar})$. By measuring temperature, it is found that its specific internal energy increases by $1543.3\,\mathrm{kJ\,kg^{-1}}$.
 
 **From C to D** the air is adiabatically expanded from the top dead center to the bottom dead center. Its properties are related by the relation $p v^{k_{1}}= k_{3}$.
 
@@ -963,7 +963,7 @@ We can describe a cycle inside a cylinder with the following four steps:
 
 7. What is the engine efficiency, that is, the ratio of the net work output during the cycle to the heat input during combustion?
 
-8. How many cycles must be performed each second for the engine to produce a power of $80 hp (58.84 kW)$?
+8. How many cycles must be performed each second for the engine to produce a power of $80\,\mathrm{hp}\ (58.84\,\mathrm{kW})$?
 ```
 
 ```{solution} prob-2-5
@@ -977,12 +977,12 @@ We can describe a cycle inside a cylinder with the following four steps:
 
 2) $V_{\mathrm{A}}= 3.149 \times 10^{-4}\,\mathrm{m^{3}}$; so $m_{\mathrm{A}}= \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} = 3.748 \times 10^{-4}\,\mathrm{kg}$
 3) $k_{1}= 1.3699$ and $k_{2}= 7.8753 \times 10^{4}\,\mathrm{u.si}$; so
-$w_{\mathrm{A}\rightarrow \mathrm{B}}= -k_{2}[\frac{1}{-k_{1}+1} v^{-k_{1}+1}]^{v_{\mathrm{B}}}_{v_{\mathrm{A}}}= +260.7kJkg^{-1}.$
-4) $q_{\mathrm{B}\rightarrow \mathrm{C}}= \Delta u-w_{\mathrm{B}\rightarrow \mathrm{C}}= \Delta u-0 = +1543.3 kJ kg^{-1}$
-5) $w_{\mathrm{C}\rightarrow \mathrm{D}}= -k_{3}[\frac{1}{-k_{1}+1} v^{-k_{1}+1}]^{v_{\mathrm{D}}}_{v_{\mathrm{C}}}= - \frac{k_{3}}{k_{2}} w_{\mathrm{A}\rightarrow \mathrm{B}}= - \frac{p_{\mathrm{C}}}{p_{\mathrm{B}}} w_{\mathrm{A}\rightarrow \mathrm{B}}= -1152.2kJkg^{-1}$
-6) $q_{\mathrm{D}\rightarrow \mathrm{A}}= -w_{\mathrm{A}\rightarrow \mathrm{B}}- q_{\mathrm{B}\rightarrow \mathrm{C}}- w_{\mathrm{C}\rightarrow \mathrm{D}}= -651.8 kJ kg^{-1}$
+$w_{\mathrm{A}\rightarrow \mathrm{B}}= -k_{2}[\frac{1}{-k_{1}+1} v^{-k_{1}+1}]^{v_{\mathrm{B}}}_{v_{\mathrm{A}}}= +260.7\,\mathrm{kJ\,kg^{-1}}.$
+4) $q_{\mathrm{B}\rightarrow \mathrm{C}}= \Delta u-w_{\mathrm{B}\rightarrow \mathrm{C}}= \Delta u-0 = +1543.3\,\mathrm{kJ\,kg^{-1}}$
+5) $w_{\mathrm{C}\rightarrow \mathrm{D}}= -k_{3}[\frac{1}{-k_{1}+1} v^{-k_{1}+1}]^{v_{\mathrm{D}}}_{v_{\mathrm{C}}}= - \frac{k_{3}}{k_{2}} w_{\mathrm{A}\rightarrow \mathrm{B}}= - \frac{p_{\mathrm{C}}}{p_{\mathrm{B}}} w_{\mathrm{A}\rightarrow \mathrm{B}}= -1152.2\,\mathrm{kJ\,kg^{-1}}$
+6) $q_{\mathrm{D}\rightarrow \mathrm{A}}= -w_{\mathrm{A}\rightarrow \mathrm{B}}- q_{\mathrm{B}\rightarrow \mathrm{C}}- w_{\mathrm{C}\rightarrow \mathrm{D}}= -651.8\,\mathrm{kJ\,kg^{-1}}$
 7) $\eta _{\mathrm{engine}}= \left|\frac{w_{\mathrm{A}\rightarrow \mathrm{B}}+w_{\mathrm{C}\rightarrow \mathrm{D}}}{q_{\mathrm{B}\rightarrow \mathrm{C}}}\right| = 57.8\%$ (very honorable)
-8) $f = \frac{\dot{W}_{\mathrm{engine}}}{m_{\mathrm{A}}(w_{\mathrm{A}\rightarrow \mathrm{B}}+w_{\mathrm{C}\rightarrow \mathrm{D}})} = 176.1 Hz$ (176 combustions per second), so approximately 5300 rotations per minute with a four-stroke, four-cylinder engine.
+8) $f = \frac{\dot{W}_{\mathrm{engine}}}{m_{\mathrm{A}}(w_{\mathrm{A}\rightarrow \mathrm{B}}+w_{\mathrm{C}\rightarrow \mathrm{D}})} = 176.1\,\mathrm{Hz}$ (176 combustions per second), so approximately 5300 rotations per minute with a four-stroke, four-cylinder engine.
 
 ```
 
@@ -1018,7 +1018,7 @@ Of course, the role of each cylinder changes twice per revolution. Here, we are 
 
 Even though cylinders B and C are not closed systems, for the purposes of this problem, we can model their processes as if they were, without introducing errors.
 
-The atmospheric conditions are 1 bar and $1.225 kg m^{-3}$. The engine displacement is $1.5 L$ and the compression ratio (that is, the ratio of the maximum to minimum volumes within each cylinder) is $22$.
+The atmospheric conditions are 1 bar and $1.225\,\mathrm{kg\,m^{-3}}$. The engine displacement is $1.5\,\mathrm{L}$ and the compression ratio (that is, the ratio of the maximum to minimum volumes within each cylinder) is $22$.
 
 1. Draw the process in each of the cylinders on the same pressure-volume diagram, qualitatively.
 
@@ -1026,7 +1026,7 @@ The atmospheric conditions are 1 bar and $1.225 kg m^{-3}$. The engine displacem
 
 3. What is the energy received by the gas in cylinder A?
 
-We want the engine to deliver a power of $30 kW$ at a speed of $2000 revolutions/\min$. Its mechanical losses are around $15 \%$.
+We want the engine to deliver a power of $30\,\mathrm{kW}$ at a speed of $2000\,\mathrm{revolutions/min}$. Its mechanical losses are around $15 \%$.
 
 4. What is the work that must be done by cylinder D during expansion?
 
@@ -1061,15 +1061,15 @@ $p_{\mathrm{D}1}= 194.8\,\mathrm{bar} = 2825\,\mathrm{psi}$.
 
 A student is conducting an experiment with a bit of air in a cylinder, controlling its volume with a piston. The goal is to extract heat from the outside, where the temperature is low, in order to reject it inside the room.
 
-The mass of air trapped in the cylinder is $6 \times 10^{-3}kg$.
+The mass of air trapped in the cylinder is $6 \times 10^{-3}\,\mathrm{kg}$.
 
-Initially, the air in the cylinder occupies a volume of $0.5 L (0.132 US gal)$. The pressure and temperature are room conditions $(1 bar$; $18^{\circ}C$ or $64.4 ^{\circ} F)$.
+Initially, the air in the cylinder occupies a volume of $0.5\,\mathrm{L}\ (0.132\,\mathrm{US\ gal})$. The pressure and temperature are room conditions $(1\,\mathrm{bar}$; $18\,{}^{\circ}\mathrm{C}$ or $64.4\,{}^{\circ}\mathrm{F})$.
 
-**From A to B** The student isolates the cylinder well with a thermal insulator, and slowly expands the gas by increasing its volume to $4.5 L (1.189 US gal)$. We know that during this type of expansion, pressure and volume are related by the equation $pv^{1.4}= k_{2}$ where $k_{2}$ is a constant (we will see where this relationship comes from and learn how to calculate the temperature $T_{\mathrm{B}}$ in chapter 4). The gas temperature drops dramatically during the expansion: at B, the thermometer finally reads $T_{\mathrm{B}}= 121 K$.
+**From A to B** The student isolates the cylinder well with a thermal insulator, and slowly expands the gas by increasing its volume to $4.5\,\mathrm{L}\ (1.189\,\mathrm{US\ gal})$. We know that during this type of expansion, pressure and volume are related by the equation $pv^{1.4}= k_{2}$ where $k_{2}$ is a constant (we will see where this relationship comes from and learn how to calculate the temperature $T_{\mathrm{B}}$ in chapter 4). The gas temperature drops dramatically during the expansion: at B, the thermometer finally reads $T_{\mathrm{B}}= 121\,\mathrm{K}$.
 
-**From B to C** The student ensures the cylinder volume remains constant by mechanically locking the piston, removes the thermal insulator, and places the cylinder outside the building (outside temperature: $-5^{\circ}C$ or $23 ^{\circ} F)$. The gas temperature and pressure slowly rise.
+**From B to C** The student ensures the cylinder volume remains constant by mechanically locking the piston, removes the thermal insulator, and places the cylinder outside the building (outside temperature: $-5\,{}^{\circ}\mathrm{C}$ or $23\,{}^{\circ}\mathrm{F})$. The gas temperature and pressure slowly rise.
 
-**From C to A** When the pressure reaches 1 bar precisely, the cylinder air temperature is indicated as $T_{\mathrm{C}}= 262 K$. The student wishes to return to the initial conditions (by reducing the volume to the initial volume) while keeping the pressure constant at 1 bar.
+**From C to A** When the pressure reaches 1 bar precisely, the cylinder air temperature is indicated as $T_{\mathrm{C}}= 262\,\mathrm{K}$. The student wishes to return to the initial conditions (by reducing the volume to the initial volume) while keeping the pressure constant at 1 bar.
 
 1. Sketch the process on a pressure-volume diagram.
 
@@ -1077,7 +1077,7 @@ Initially, the air in the cylinder occupies a volume of $0.5 L (0.132 US gal)$. 
 
 3. What is the work done by the gas during the expansion?
 
-4. The thermal capacity of air when its volume is fixed is $718 J kg^{-1}K^{-1}$. How much heat was transferred to or from the outside air?
+4. The thermal capacity of air when its volume is fixed is $718\,\mathrm{J\,kg^{-1}\,K^{-1}}$. How much heat was transferred to or from the outside air?
 
 5. How much work will be needed to perform the C $\rightarrow$ A return at constant pressure?
 
@@ -1095,11 +1095,11 @@ Initially, the air in the cylinder occupies a volume of $0.5 L (0.132 US gal)$. 
 :alt: Pressure against specific volume. The pressure falls along a curve from A to B, rises vertically from B to C, then a horizontal line returns left from C to A.
 :::
 
-3) After obtaining $p_{\mathrm{B}}= 4.61 \times 10^{-2}bar$, we calculate $W_{\mathrm{A}\rightarrow \mathrm{B}}= \frac{p_{\mathrm{B}}V_{\mathrm{B}}-p_{\mathrm{A}}V_{\mathrm{A}}}{k_{1}-1} = -73.14 J$.
-4) $Q_{\mathrm{B}\rightarrow \mathrm{C}}= mc_{v}\Delta T = +607.4 J$
-5) $W_{\mathrm{C}\rightarrow \mathrm{A}}= +400 J$ (easy!)
-6) $W_{\mathrm{cycle}}= +326.86 J$, so work done by the student.
-7) $Q_{\mathrm{C}\rightarrow \mathrm{A}}= -934.26 J$
+3) After obtaining $p_{\mathrm{B}}= 4.61 \times 10^{-2}\,\mathrm{bar}$, we calculate $W_{\mathrm{A}\rightarrow \mathrm{B}}= \frac{p_{\mathrm{B}}V_{\mathrm{B}}-p_{\mathrm{A}}V_{\mathrm{A}}}{k_{1}-1} = -73.14\,\mathrm{J}$.
+4) $Q_{\mathrm{B}\rightarrow \mathrm{C}}= mc_{v}\Delta T = +607.4\,\mathrm{J}$
+5) $W_{\mathrm{C}\rightarrow \mathrm{A}}= +400\,\mathrm{J}$ (easy!)
+6) $W_{\mathrm{cycle}}= +326.86\,\mathrm{J}$, so work done by the student.
+7) $Q_{\mathrm{C}\rightarrow \mathrm{A}}= -934.26\,\mathrm{J}$
 8) It is a matter of temperature...
 
 ```

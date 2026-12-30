@@ -39,6 +39,9 @@ npm run convert
   2.2 there (`art-p078-2.svg`), which does not match the problem.
 - In solutions, a `% numbering gap` comment marks a step without a written answer.
   Keep it: without the comment the page renumbers the steps that follow.
+- Units in formulas are upright, with thin spaces: `$500\,\mathrm{kJ\,kg^{-1}}$`,
+  `$20\,{}^{\circ}\mathrm{C}$`, `$3\,\mathrm{bar}\ (43.51\,\mathrm{psi})$`. The source
+  PDF prints units in gray, which tells a unit from a variable (`m`, `L`, `W`).
 - Front and back matter are split out of `chapters/`.
 
 ## Presentation gap

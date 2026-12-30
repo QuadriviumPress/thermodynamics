@@ -18,9 +18,9 @@ Indeed, it is common for a pressure instrument to be calibrated to atmospheric p
 p_{\mathrm{g}}\equiv p_{\mathrm{real}}- p_{\mathrm{atm}.} (A2/1)
 :::
 
-where $p_{\mathrm{g}}$ is gauge pressure, shown by the device $(Pa)$, $p_{\mathrm{real}}$ is the real pressure where the measurement is made, generally noted $p(Pa)$,
+where $p_{\mathrm{g}}$ is gauge pressure, shown by the device $(\mathrm{Pa})$, $p_{\mathrm{real}}$ is the real pressure where the measurement is made, generally noted $p(\mathrm{Pa})$,
 
-and $p_{\mathrm{atm}.}$ is the ambient atmospheric pressure $(Pa)$.
+and $p_{\mathrm{atm}.}$ is the ambient atmospheric pressure $(\mathrm{Pa})$.
 
 A pressure gauge left exposed to the atmosphere will therefore read 0 bar regardless of ambient pressure. The pressure indicated during a measurement will depend on the ambient atmospheric pressure; it can be positive (for example, in a car tire) or sometimes negative (for example, in a water or oil pipeline).
 

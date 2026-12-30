@@ -67,14 +67,14 @@ The *zeroth law* of thermodynamics states that if two bodies are in thermal equi
 (sec-7-2-1)=
 ### 7.2.1 All engines reject heat
 
-Let’s imagine that we want to generate work by taking heat from a “hot” object, that is, at a high temperature: for example, $100^{\circ}C (212 ^{\circ} F)$, as shown in figure 7.1. We connect a cylinder filled with a fluid to this object, and let the fluid push on a piston as it receives heat.
+Let’s imagine that we want to generate work by taking heat from a “hot” object, that is, at a high temperature: for example, $100\,{}^{\circ}\mathrm{C}\ (212\,{}^{\circ}\mathrm{F})$, as shown in figure 7.1. We connect a cylinder filled with a fluid to this object, and let the fluid push on a piston as it receives heat.
 
 :::{figure} ../images/fig-7-1.jpg
 :label: fig-7-1
 :enumerator: 7.1
 :alt: Production of work with heat from a body at 100 ◦C. The heat transfer allows work to be done, but also causes an increase in the fluid’s temperature.
 
-Production of work with heat from a body at $100^{\circ}C$. The heat transfer allows work to be done, but also causes an increase in the fluid’s temperature.
+Production of work with heat from a body at $100\,{}^{\circ}\mathrm{C}$. The heat transfer allows work to be done, but also causes an increase in the fluid’s temperature.
 :::
 
 *Diagram* CC-0 *Olivier Cleynen*
@@ -236,7 +236,7 @@ Rudolf Clausius, 1850 [[10](#ref-10), [11](#ref-11), [21](#ref-21)]
 :enumerator: 7.7
 :alt: Proof by contradiction that the best possible engine is reversible. A hypothetical engine (on the left) with higher efficiency than a reversible refrigerator (on the right) could simply power the latter. Thus, we would obtain a spontaneous net heat flow (here of 100 W) from the cold source to the hot source, without a net input of work: according to the second law, this is impossible.
 
-Proof by contradiction that the best possible engine is reversible. A hypothetical engine (on the left) with higher efficiency than a reversible refrigerator (on the right) could simply power the latter. Thus, we would obtain a spontaneous net heat flow (here of $100 W)$ from the cold source to the hot source, without a net input of work: according to the second law, this is impossible.
+Proof by contradiction that the best possible engine is reversible. A hypothetical engine (on the left) with higher efficiency than a reversible refrigerator (on the right) could simply power the latter. Thus, we would obtain a spontaneous net heat flow (here of $100\,\mathrm{W})$ from the cold source to the hot source, without a net input of work: according to the second law, this is impossible.
 :::
 
 *Diagram* CC-0 *Olivier Cleynen*
@@ -365,19 +365,19 @@ The perceptive student will have observed that in order for all these phases to 
 :label: ex-7-1
 :enumerator: 7.1
 
-Perform a Carnot cycle between temperatures of $600^{\circ}C (1112 ^{\circ} F)$ and $100^{\circ}C (212 ^{\circ} F)$. Use $100 g (0.22 lb)$ of air trapped in a cylinder at a pressure of 1 bar. What amount of work must be invested? What is the work that will be recovered? What is the efficiency?
+Perform a Carnot cycle between temperatures of $600\,{}^{\circ}\mathrm{C}\ (1112\,{}^{\circ}\mathrm{F})$ and $100\,{}^{\circ}\mathrm{C}\ (212\,{}^{\circ}\mathrm{F})$. Use $100\,\mathrm{g}\ (0.22\,\mathrm{lb})$ of air trapped in a cylinder at a pressure of 1 bar. What amount of work must be invested? What is the work that will be recovered? What is the efficiency?
 
-We start by raising the temperature to $600^{\circ}C$ with a reversible adiabatic process $(1 \rightarrow 2)$. The energetic cost for this will be $w_{1\rightarrow 2}= c_{v}\Delta T = 718\times (600-100) = +359 kJ kg^{-1}$ (equation 4/32) and $q_{1\rightarrow 2}= 0$. Equation 4/37 provides the final pressure: $p_{2}= p_{1}\left(\frac{T_{2}}{T_{1}}\right)^{\frac{\gamma}{\gamma -1}}= 1\times \left(\frac{600+273.15}{100+273.15}\right)^{\frac{1.4}{1.4-1}}= 19.6\,\mathrm{bar} = 284\,\mathrm{psi}$.
+We start by raising the temperature to $600\,{}^{\circ}\mathrm{C}$ with a reversible adiabatic process $(1 \rightarrow 2)$. The energetic cost for this will be $w_{1\rightarrow 2}= c_{v}\Delta T = 718\times (600-100) = +359\,\mathrm{kJ\,kg^{-1}}$ (equation 4/32) and $q_{1\rightarrow 2}= 0$. Equation 4/37 provides the final pressure: $p_{2}= p_{1}\left(\frac{T_{2}}{T_{1}}\right)^{\frac{\gamma}{\gamma -1}}= 1\times \left(\frac{600+273.15}{100+273.15}\right)^{\frac{1.4}{1.4-1}}= 19.6\,\mathrm{bar} = 284\,\mathrm{psi}$.
 
-This phase’s sole purpose is to raise the temperature so that we can later absorb heat reversibly, which would be impossible if the gas temperature were below $600^{\circ}C$.
+This phase’s sole purpose is to raise the temperature so that we can later absorb heat reversibly, which would be impossible if the gas temperature were below $600\,{}^{\circ}\mathrm{C}$.
 
 ````
 
 ````{prf:example}
 
-We can now absorb heat at constant temperature $(2 \rightarrow 3)$. We choose to expand the gas to $p_{3}= 4 bar$. Thus the heat transfer is $q_{2\rightarrow 3}= -R T_{2}\ln (\frac{p_{3}}{p_{2}} ) =$
+We can now absorb heat at constant temperature $(2 \rightarrow 3)$. We choose to expand the gas to $p_{3}= 4\,\mathrm{bar}$. Thus the heat transfer is $q_{2\rightarrow 3}= -R T_{2}\ln (\frac{p_{3}}{p_{2}} ) =$
 
-$-287 \times (600 + 273.15) \times \ln ( \frac{4}{19.6}) = +398.2 kJ kg^{-1}$ (4/27, received by the gas) and the work is $w_{2\rightarrow 3}= -q_{2\rightarrow 3}= -398.2 kJ kg^{-1}$ (4/28, supplied by the gas).
+$-287 \times (600 + 273.15) \times \ln ( \frac{4}{19.6}) = +398.2\,\mathrm{kJ\,kg^{-1}}$ (4/27, received by the gas) and the work is $w_{2\rightarrow 3}= -q_{2\rightarrow 3}= -398.2\,\mathrm{kJ\,kg^{-1}}$ (4/28, supplied by the gas).
 
 A promise has been kept: we had studied isothermal processes in sections §4.4.4 and §5.4.4 precisely in order to be able to use them here…
 
@@ -385,27 +385,27 @@ The choice of the pressure $p_{3}$ or its corresponding volume $v_{3}$
 
 is entirely arbitrary and does not affect any of the results obtained here.
 
-We proceed with the expansion of the gas, aiming to recover as much work as possible and to reduce its temperature $(3 \rightarrow 4)$. The process is adiabatic, therefore $w_{3\rightarrow 4}= c_{v}\Delta T = -w_{1\rightarrow 2}= -359 J kg^{-1}$ and $q_{3\rightarrow 4}= 0$. Using equation 4/37 we obtain the final pressure: $p_{4}=$
+We proceed with the expansion of the gas, aiming to recover as much work as possible and to reduce its temperature $(3 \rightarrow 4)$. The process is adiabatic, therefore $w_{3\rightarrow 4}= c_{v}\Delta T = -w_{1\rightarrow 2}= -359\,\mathrm{J\,kg^{-1}}$ and $q_{3\rightarrow 4}= 0$. Using equation 4/37 we obtain the final pressure: $p_{4}=$
 
 :::{math}
 \gamma
 :::
 
-$p_{3}(\frac{T_{4}}{T_{3}} )^{\gamma -1}= 0.2 bar = 2.9 psi$.
+$p_{3}(\frac{T_{4}}{T_{3}} )^{\gamma -1}= 0.2\,\mathrm{bar} = 2.9\,\mathrm{psi}$.
 
 The work recovered from 3 to 4 is exactly opposite to the one invested from 1 to 2. In a Carnot cycle, it is during the heat transfers that the work leads to the production of a net work.
 
-Finally, to bring the fluid back to its initial state (§6.2.1), we need to cool the gas $(4 \rightarrow 1)$. This cooling is done at constant temperature, so $q_{4\rightarrow 1}= -R T_{4}\ln (\frac{p_{1}}{p_{4}} ) = -170.2 kJ kg^{-1}$ (4/27, supplied by the gas) and the work is $w_{4\rightarrow 1}= -q_{4\rightarrow 1}= +170.2 kJ kg^{-1}$ (4/28, received by the gas).
+Finally, to bring the fluid back to its initial state (§6.2.1), we need to cool the gas $(4 \rightarrow 1)$. This cooling is done at constant temperature, so $q_{4\rightarrow 1}= -R T_{4}\ln (\frac{p_{1}}{p_{4}} ) = -170.2\,\mathrm{kJ\,kg^{-1}}$ (4/27, supplied by the gas) and the work is $w_{4\rightarrow 1}= -q_{4\rightarrow 1}= +170.2\,\mathrm{kJ\,kg^{-1}}$ (4/28, received by the gas).
 
 It is a complex process for such an inglorious step: the rejection of unusable heat! Not only do we need to proceed infinitely slowly with significant volume fluctuations, but we also need to *invest* considerable work to return to 1.
 
-What is the cycle’s balance? The compression phases required $w_{\mathrm{compression}}= w_{1\rightarrow 2}+ w_{4\rightarrow 1}= +529.2 kJ kg^{-1}$. In the expansion, we recovered $w_{\mathrm{expansion}}= w_{2\rightarrow 3}+ w_{3\rightarrow 4}= -757.2 kJ kg^{-1}$. The net work is $w_{\mathrm{net}}= w_{\mathrm{compression}}+ w_{\mathrm{expansion}}= -228 kJ kg^{-1}$; $W_{\mathrm{net}}= m w_{\mathrm{net}}= -22.8 kJ$.
+What is the cycle’s balance? The compression phases required $w_{\mathrm{compression}}= w_{1\rightarrow 2}+ w_{4\rightarrow 1}= +529.2\,\mathrm{kJ\,kg^{-1}}$. In the expansion, we recovered $w_{\mathrm{expansion}}= w_{2\rightarrow 3}+ w_{3\rightarrow 4}= -757.2\,\mathrm{kJ\,kg^{-1}}$. The net work is $w_{\mathrm{net}}= w_{\mathrm{compression}}+ w_{\mathrm{expansion}}= -228\,\mathrm{kJ\,kg^{-1}}$; $W_{\mathrm{net}}= m w_{\mathrm{net}}= -22.8\,\mathrm{kJ}$.
 
 We included the gas mass as late as possible. If we had studied a cycle carried out continuously as depicted in figure 7.9, we would only need to replace $m$ with $\dot{m}$ to obtain the sought powers in watts.
 
 Compared to the recovered quantity, a substantial amount of work must be invested, an undesirable characteristic that will be quantified in chapter 10 (*air-based power cycles*) under the name of *work ratio* (10/1).
 
-Although the cycle is already impracticable in reality, this meager efficiency is the greatest that can physically be attained between temperatures of $600^{\circ}C$ and $100^{\circ}C$.
+Although the cycle is already impracticable in reality, this meager efficiency is the greatest that can physically be attained between temperatures of $600\,{}^{\circ}\mathrm{C}$ and $100\,{}^{\circ}\mathrm{C}$.
 
 We could also have carried out these calculations using a liquid/vapor instead of air: this would not have altered the final results.
 
@@ -449,9 +449,9 @@ Kelvin defines a temperature scale, called *absolute temperature*. Within a Carn
 \left|\frac{\dot{Q}_{TH}}{\dot{Q}_{TL}}\right| \equiv \frac{T_{H}}{T_{L}}
 :::
 
-by definition, in a Carnot engine, where $\dot{Q}_{TH}$ is the heat transfer rate absorbed or rejected at high temperature $(\dot{Q}_{TL}$, at low temperature), and where the temperatures are absolute (measured in $K)$.
+by definition, in a Carnot engine, where $\dot{Q}_{TH}$ is the heat transfer rate absorbed or rejected at high temperature $(\dot{Q}_{TL}$, at low temperature), and where the temperatures are absolute (measured in $\mathrm{K})$.
 
-This equation 7/4 is a definition. Therefore, we can determine the temperature of a body without needing to use a specific fluid. Kelvin calibrates his scale such that $0^{\circ}C = 273.15 K$.
+This equation 7/4 is a definition. Therefore, we can determine the temperature of a body without needing to use a specific fluid. Kelvin calibrates his scale such that $0\,{}^{\circ}\mathrm{C} = 273.15\,\mathrm{K}$.
 
 The rest of this section §7.4 details the path that led to this definition. It is intended for curious readers, and can be safely skimmed by busy students or engineers.
 
@@ -479,9 +479,9 @@ At the beginning of the 19th century, the two temperature scales that we use tod
 
 • However, the scales of Celsius and Fahrenheit are strictly identical. In fact, to *measure* temperatures around their standards, both scientists measured the contraction and expansion of a liquid in a tube. Between his relative zero point and the boiling point of water at atmospheric pressure, Celsius drew 100 graduations; Fahrenheit, 212 graduations. As always, the history of thermodynamics is full of trivia: Celsius initially used a reversed scale, going from $100$ at freezing to $0$ at boiling! As for Fahrenheit, he likely chose 212 graduations in order to easily realign with his *first* graduation, calibrated on the freezing point of pure water (32) and the temperature of the human body (96), standards that were quite difficult to reproduce. We must not let ourselves be distracted: in a physical sense, these are only graduations and not a scale, which was already determined by using a liquid thermometer.
 
-The main problem with these two scales is that the temperature is well defined only in the range of existence of liquid thermometers. Whatever fluid is used (mercury, alcohol, water), it always ends up freezing or boiling at some point; and the graduations then no longer provide useful information. For example, Celsius could not *define* or even describe what allows recognizing a temperature of $1200^{\circ}C$.
+The main problem with these two scales is that the temperature is well defined only in the range of existence of liquid thermometers. Whatever fluid is used (mercury, alcohol, water), it always ends up freezing or boiling at some point; and the graduations then no longer provide useful information. For example, Celsius could not *define* or even describe what allows recognizing a temperature of $1200\,{}^{\circ}\mathrm{C}$.
 
-In addition to this, neither scale is intuitive in the negative range. If one were to admit, for example, that $40^{\circ}C$ could be “twice as much temperature” as $20^{\circ}C$, then what temperature would be twice as much as $-10^{\circ}C$? This amounts to asking the question: can we write $\frac{40^{\circ}C}{20^{\circ}C}$ and is it equal to $\frac{80^{\circ}C}{40^{\circ}C}$? As an inquisitive Scot would soon explain, the modern answer to this question is no.
+In addition to this, neither scale is intuitive in the negative range. If one were to admit, for example, that $40\,{}^{\circ}\mathrm{C}$ could be “twice as much temperature” as $20\,{}^{\circ}\mathrm{C}$, then what temperature would be twice as much as $-10\,{}^{\circ}\mathrm{C}$? This amounts to asking the question: can we write $\frac{40\,{}^{\circ}\mathrm{C}}{20\,{}^{\circ}\mathrm{C}}$ and is it equal to $\frac{80\,{}^{\circ}\mathrm{C}}{40\,{}^{\circ}\mathrm{C}}$? As an inquisitive Scot would soon explain, the modern answer to this question is no.
 
 (sec-7-4-4)=
 ### 7.4.4 William Thomson’s thermometer
@@ -504,14 +504,14 @@ Thomson’s proposition is as follows: consider a body at a temperature $T_{1}$ 
 
 [^ch7-fn2]: In fact, the records are again not that simple. Thomson initially proposed (in 1848 [[9](#ref-9)]) a scale in which $\frac{\dot{Q}_{TH}}{\dot{Q}_{TL}}$ is proportional to the *difference* of temperatures; making it a logarithmic scale from our current perspective. He revised this with the help of James Prescott Joule to arrive at proposition 7/4 six years later [[14](#ref-14)].
 
-in a Carnot engine (actually, for any machine performing a reversible transformation), where $\dot{Q}_{TH}$ is the heat transfer rate absorbed or rejected at high temperature $(\dot{Q}_{TL}$, at low temperature), and where the temperatures are *absolute* (measured in $K)$.
+in a Carnot engine (actually, for any machine performing a reversible transformation), where $\dot{Q}_{TH}$ is the heat transfer rate absorbed or rejected at high temperature $(\dot{Q}_{TL}$, at low temperature), and where the temperatures are *absolute* (measured in $\mathrm{K})$.
 
 :::{figure} ../images/fig-7-12.jpg
 :label: fig-7-12
 :enumerator: 7.12
 :alt: Experiment illustrating the absolute temperature scale proposed by William Thomson. A Carnot engine operating between 1000 K and 500 K rejects 500 = 50 % of the heat it receives. If the low temperature is four times lower, this rejection is four times lower ( 1000 250 ) than the heat received.
 
-Experiment illustrating the absolute temperature scale proposed by William Thomson. A Carnot engine operating between $1000 K$ and $500 K$ rejects
+Experiment illustrating the absolute temperature scale proposed by William Thomson. A Carnot engine operating between $1000\,\mathrm{K}$ and $500\,\mathrm{K}$ rejects
 :::
 
 $\frac{1000}{500} = 50 \%$ of the heat it receives. If the low temperature is four times lower, this rejection is four times lower ( $\frac{1000}{250}$ ) than the heat received. *Diagram* CC-0 *Olivier Cleynen*
@@ -527,7 +527,7 @@ Thomson therefore had a *scale* — a method of defining a temperature as “twi
 
 The zero of this scale corresponds well to the zero temperature point, since with the experiment in figure 7.12 one then has an “abyss” of zero temperature that allows gases to be infinitely expanded down to zero temperature (thus converting all the internal energy of a fluid into work).
 
-There remained the choice of a standard. Thomson returned to Celsius’s thermometer and took the same reference point (the freezing point of pure water at atmospheric pressure). Observing that the contraction and expansion of fluids remain proportional to the change in their absolute temperature, he assigned a value to this reference point that allows maintaining the same thermometric scale as Celsius. For this, the temperatures $100^{\circ}C$ and $0^{\circ}C$, which are known to allow a maximum efficiency of $26.8 \%$, must correspond to temperatures in $K$ spaced by 100 units. The calculation is simple – the student is encouraged to reproduce it – and Thomson obtained the relation:
+There remained the choice of a standard. Thomson returned to Celsius’s thermometer and took the same reference point (the freezing point of pure water at atmospheric pressure). Observing that the contraction and expansion of fluids remain proportional to the change in their absolute temperature, he assigned a value to this reference point that allows maintaining the same thermometric scale as Celsius. For this, the temperatures $100\,{}^{\circ}\mathrm{C}$ and $0\,{}^{\circ}\mathrm{C}$, which are known to allow a maximum efficiency of $26.8 \%$, must correspond to temperatures in $\mathrm{K}$ spaced by 100 units. The calculation is simple – the student is encouraged to reproduce it – and Thomson obtained the relation:
 
 :::{aside}
 « The particular convention is, that the difference of temperatures between the freezing- and boiling-points of water under standard atmospheric pressure shall be called 100 degrees. »
@@ -538,10 +538,10 @@ William Thomson, 1854 [[15](#ref-15)]
 :::{math}
 :label: eq-7-5
 :enumerator: 7/5
-0^{\circ}C = 273.15 K
+0\,{}^{\circ}\mathrm{C} = 273.15\,\mathrm{K}
 :::
 
-William Thomson, already embarked on a stunning scientific career, was thirty years old when he published his temperature scale in 1854. In 1892, he was ennobled as *First Baron Kelvin* (he even ought to write *The Right Honourable First Lord Kelvin of Largs, of the Order of Merit, the Royal Victorian Order, and of Her Majesty’s Most Honourable Privy Council*!); it is under this name that he is known today. The *Kelvin* unit $(K)$ was officially assigned to absolute temperature in 1948.
+William Thomson, already embarked on a stunning scientific career, was thirty years old when he published his temperature scale in 1854. In 1892, he was ennobled as *First Baron Kelvin* (he even ought to write *The Right Honourable First Lord Kelvin of Largs, of the Order of Merit, the Royal Victorian Order, and of Her Majesty’s Most Honourable Privy Council*!); it is under this name that he is known today. The *Kelvin* unit $(\mathrm{K})$ was officially assigned to absolute temperature in 1948.
 
 Kelvin’s work thus definitively separated the concept of temperature from real or imaginary fluids as previously done with the boiling point of water or the volume of perfect gases (§1.4.1 & §4.1.1); from here on it would be linked to a specific and quantitative physical experience.
 
@@ -549,15 +549,15 @@ Kelvin’s work thus definitively separated the concept of temperature from real
 :label: ex-7-2
 :enumerator: 7.2
 
-In order to illustrate the nature of the Kelvin scale, we carry out the following conceptual experiment. We have a Carnot engine and a standard: a solid titanium block that we know melts at $1668^{\circ}C$. We operate the machine between the standard temperature and an object whose temperature we want to measure. The machine absorbs $200 W$ and produces $45 W$ as work. What is the temperature of the object?
+In order to illustrate the nature of the Kelvin scale, we carry out the following conceptual experiment. We have a Carnot engine and a standard: a solid titanium block that we know melts at $1668\,{}^{\circ}\mathrm{C}$. We operate the machine between the standard temperature and an object whose temperature we want to measure. The machine absorbs $200\,\mathrm{W}$ and produces $45\,\mathrm{W}$ as work. What is the temperature of the object?
 
-$T_{B}= -\frac{Q_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}} T_{H}= -\frac{-155}{200} (1668 + 273.15) = 1504.4 K = 1231.2^{\circ}C$.
+$T_{B}= -\frac{Q_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}} T_{H}= -\frac{-155}{200} (1668 + 273.15) = 1504.4\,\mathrm{K} = 1231.2\,{}^{\circ}\mathrm{C}$.
 
 ````
 
 ````{prf:example}
 
-Here we see that Kelvin used the Carnot engine as a thermometer. In order to construct the scale, he carried out this experiment between the two standards of $100^{\circ}C$ and $0^{\circ}C$, and ensured they were separated by one hundred intervals in absolute units.
+Here we see that Kelvin used the Carnot engine as a thermometer. In order to construct the scale, he carried out this experiment between the two standards of $100\,{}^{\circ}\mathrm{C}$ and $0\,{}^{\circ}\mathrm{C}$, and ensured they were separated by one hundred intervals in absolute units.
 
 ````
 
@@ -585,7 +585,7 @@ In the case of a Carnot engine, with relation 7/4, this expression makes sense b
 \eta _{\mathrm{Carnot} \mathrm{engine}}= 1 - \frac{T_{L}}{T_{H}}
 :::
 
-for a reversible thermal engine, and where the temperatures are absolute $(K)$.
+for a reversible thermal engine, and where the temperatures are absolute $(\mathrm{K})$.
 
 This expression 7/6 is so remarkable that we must pause for a moment.
 
@@ -619,7 +619,7 @@ In summary, we can answer Carnot’s question as follows: heat loss from the eng
 :label: ex-7-3
 :enumerator: 7.3
 
-The maximum achievable temperature in an engine is $600^{\circ}C (1112 ^{\circ} F)$, and the temperature at which exhaust gases are discharged is $100^{\circ}C (212 ^{\circ} F)$. What is the maximum efficiency achievable by the engine?
+The maximum achievable temperature in an engine is $600\,{}^{\circ}\mathrm{C}\ (1112\,{}^{\circ}\mathrm{F})$, and the temperature at which exhaust gases are discharged is $100\,{}^{\circ}\mathrm{C}\ (212\,{}^{\circ}\mathrm{F})$. What is the maximum efficiency achievable by the engine?
 
 In order to achieve the most efficient conversion, the engine must be reversible. Thus, with equation 7/6: $\eta _{\mathrm{engine}}= \eta _{\mathrm{Carnot} \mathrm{engine}}= 1 - \frac{T_{L}}{T_{H}} = 1 - \frac{100+273.15}{600+273.15}= 57.3 \%$.
 
@@ -651,7 +651,7 @@ When it comes to a Carnot refrigerator, this efficiency is a function of tempera
 \eta _{\mathrm{Carnot\ refrigerator}}= \frac{1}{\dfrac{T_{H}}{T_{L}} - 1}
 :::
 
-for a reversible refrigerator, where temperatures are absolute $(K)$.
+for a reversible refrigerator, where temperatures are absolute $(\mathrm{K})$.
 
 The same remarks as above apply here: firstly, the efficiency of a refrigerator or an air conditioner never reaches infinity (an infinite cop refrigerator would operate without any work input). Secondly, this efficiency reduces when the refrigeration temperature $T_{L}$ is reduced. In other words, when cooling an object with an ideal refrigerator, selecting a lower temperature is more expensive, not merely because more heat needs to be extracted from the object, but also because the efficiency of the extraction decreases.
 
@@ -659,13 +659,13 @@ The same remarks as above apply here: firstly, the efficiency of a refrigerator 
 :label: ex-7-4
 :enumerator: 7.4
 
-A refrigerator must bring the cold chamber to $5 ^{\circ} F (-15^{\circ}C)$ in a room at $77 ^{\circ} F (25^{\circ}C)$. What is the maximum achievable efficiency?
+A refrigerator must bring the cold chamber to $5\,{}^{\circ}\mathrm{F}\ (-15\,{}^{\circ}\mathrm{C})$ in a room at $77\,{}^{\circ}\mathrm{F}\ (25\,{}^{\circ}\mathrm{C})$. What is the maximum achievable efficiency?
 
 The maximum efficiency would be achieved with a reversible refrigerator, allowing us to obtain, with equation 7/7, $\eta _{\mathrm{refrigerator}}= \eta _{\mathrm{Carnot\ refrigerator}}= \dfrac{1}{\dfrac{T_{H}}{T_{L}}-1} = \dfrac{1}{\dfrac{25+273.15}{-15+273.15}-1} = 6.45$.
 
 By carrying out the same calculation between temperatures of
 
-$365 ^{\circ} F$ and $437 ^{\circ} F (185^{\circ}C$ and $225^{\circ}C)$, we obtain an efficiency of $11.45$: this depends not only on the temperature difference but also on their absolute values.
+$365\,{}^{\circ}\mathrm{F}$ and $437\,{}^{\circ}\mathrm{F}\ (185\,{}^{\circ}\mathrm{C}$ and $225\,{}^{\circ}\mathrm{C})$, we obtain an efficiency of $11.45$: this depends not only on the temperature difference but also on their absolute values.
 
 ````
 
@@ -689,7 +689,7 @@ Using relation 7/4, when the machine is reversible, we can express this efficien
 \eta _{\mathrm{Carnot\ heat\ pump}}= \frac{1}{1 - \dfrac{T_{L}}{T_{H}}}
 :::
 
-for a reversible heat pump, where temperatures are absolute $(K)$.
+for a reversible heat pump, where temperatures are absolute $(\mathrm{K})$.
 
 As with a refrigerator, the cop of a heat pump cannot be infinite: it is bounded by the extreme temperatures reached in the cycle. The higher the temperature at which heat $Q_{\mathrm{out}}$ is delivered, the lower the efficiency that can be achieved.
 
@@ -697,7 +697,7 @@ As with a refrigerator, the cop of a heat pump cannot be infinite: it is bounded
 :label: ex-7-5
 :enumerator: 7.5
 
-A heat pump is used to heat water to $120^{\circ}C (248 ^{\circ} F)$ in an environment at $-5^{\circ}C (23 ^{\circ} F)$. What is the maximum achievable efficiency?
+A heat pump is used to heat water to $120\,{}^{\circ}\mathrm{C}\ (248\,{}^{\circ}\mathrm{F})$ in an environment at $-5\,{}^{\circ}\mathrm{C}\ (23\,{}^{\circ}\mathrm{F})$. What is the maximum achievable efficiency?
 
 The maximum efficiency would be achieved with a reversible heat pump, allowing us to obtain, with equation 7/8, $\eta _{\mathrm{heat} \mathrm{pump}}= \eta _{\mathrm{Carnot} \mathrm{heat} \mathrm{pump}}= \frac{1}{1- T_{L}/T_{H}} = \frac{1}{1-\frac{-5+273.15}{120+273.15}}= 3.15$.
 
@@ -713,7 +713,7 @@ This is the story of an engine born in the margin of thermodynamics lecture note
 
 In this way, the concept of a *rational heat engine* would mature over the years, an engine whose characteristics were finally published in 1893 [[23](#ref-23), [24](#ref-24)]. Rudolf Diesel is unequivocal: “an examination of their operating theory will show that gas and air engines operate on a defective principle, and no improvement will produce better results as long as this principle is retained”. He was no kinder to the designers of steam engines. The main features of the proposed engine strictly stemmed from physical precepts: it was about getting as close as possible to the Carnot cycle, by “*producing the highest temperature of the cycle (the combustion temperature) not through and during combustion, but before and independently of it, entirely through the compression of ordinary air*”. This was followed by combustion at constant temperature, controlled by progressive fuel injection. Only the exhaust and intake (done at constant pressure with a four-stroke cycle) deviated from the Carnot cycle.
 
-The characteristics announced on paper give food for thought: the maximum compression pressure must be at least $p_{2}= p_{1}(\frac{T_{\mathrm{combustion}}}{T_{\mathrm{initial}}} )^{\gamma -1}$ (equation 4/37), which lead Rudolf Diesel to $300 bar (4350 psi)$ – twenty times more than existing engines! The concept of direct injection, which is made necessary by the high temperatures reached during compression to avoid premature combustion, is convincing. However, many details were lacking on how to handle coal dust – the fuel chosen by Rudolf Diesel for its abundance and low cost – so as to allow its direct injection into the cylinders in practice.
+The characteristics announced on paper give food for thought: the maximum compression pressure must be at least $p_{2}= p_{1}(\frac{T_{\mathrm{combustion}}}{T_{\mathrm{initial}}} )^{\gamma -1}$ (equation 4/37), which lead Rudolf Diesel to $300\,\mathrm{bar}\ (4350\,\mathrm{psi})$ – twenty times more than existing engines! The concept of direct injection, which is made necessary by the high temperatures reached during compression to avoid premature combustion, is convincing. However, many details were lacking on how to handle coal dust – the fuel chosen by Rudolf Diesel for its abundance and low cost – so as to allow its direct injection into the cylinders in practice.
 
 :::{figure} ../images/fig-7-13.jpg
 :label: fig-7-13
@@ -725,7 +725,7 @@ Rudolf Diesel in 1883.
 
 *Photo by unknown author (public domain)*
 
-Despite everything, Rudolf Diesel, after a promising start in the design of refrigeration systems, managed to convince the *Maschinenfabrik Augsburg-Nürnberg* company, known today as MAN, to finance his research. His research would be challenging: the transition from theory to practice took four years. Many ambitions were scaled back: the maximum pressure decreased to $90$ and then $40 bar (580 psi)$, the coal dust was abandoned in favor of a crude oil for easier handling. Since the structural limits of the engine constrained the cycle, the isothermal combustion was replaced by isobaric combustion at maximum pressure. The second prototype, a single-cylinder engine nearly three meters tall (figure 7.14), was the first to operate autonomously: eight minutes in February 1894. The performance of the third prototype (figure 7.15) was independently measured in 1897: $17 hp$ at $154 rpm$, and an efficiency of $26.2 \%$.
+Despite everything, Rudolf Diesel, after a promising start in the design of refrigeration systems, managed to convince the *Maschinenfabrik Augsburg-Nürnberg* company, known today as MAN, to finance his research. His research would be challenging: the transition from theory to practice took four years. Many ambitions were scaled back: the maximum pressure decreased to $90$ and then $40\,\mathrm{bar}\ (580\,\mathrm{psi})$, the coal dust was abandoned in favor of a crude oil for easier handling. Since the structural limits of the engine constrained the cycle, the isothermal combustion was replaced by isobaric combustion at maximum pressure. The second prototype, a single-cylinder engine nearly three meters tall (figure 7.14), was the first to operate autonomously: eight minutes in February 1894. The performance of the third prototype (figure 7.15) was independently measured in 1897: $17\,\mathrm{hp}$ at $154\,\mathrm{rpm}$, and an efficiency of $26.2 \%$.
 
 This efficiency was twice that of its contemporaries with internal combustion, and four times that of the best steam engines!
 
@@ -742,7 +742,7 @@ The tragic disappearance of its creator would not suffice to slow down the progr
 :enumerator: 7.14
 :alt: The second prototype developed at MAN by Rudolf Diesel, and the first to operate independently, in February 1894. It has only one cylinder with a diameter of 22 cm, and the direct fuel injection is done by a compressed air circuit. The engine is now exhibited at the headquarters of the MAN company.
 
-The second prototype developed at MAN by Rudolf Diesel, and the first to operate independently, in February 1894. It has only one cylinder with a diameter of $22 cm$, and the direct fuel injection is done by a compressed air circuit. The engine is now exhibited at the headquarters of the MAN company.
+The second prototype developed at MAN by Rudolf Diesel, and the first to operate independently, in February 1894. It has only one cylinder with a diameter of $22\,\mathrm{cm}$, and the direct fuel injection is done by a compressed air circuit. The engine is now exhibited at the headquarters of the MAN company.
 :::
 
 *Photo* CC-by-sa *MAN SE*
@@ -752,7 +752,7 @@ The second prototype developed at MAN by Rudolf Diesel, and the first to operate
 :enumerator: 7.15
 :alt: Diesel's third prototype, and his first operational engine. The cylinder diameter was 25 cm and the stroke reached 40 cm. It would be tested at the technical university of Munich where it achieved 26.2 % efficiency in 1897. It is exhibited at the Deutsches Museum.
 
-Diesel's third prototype, and his first operational engine. The cylinder diameter was $25 cm$ and the stroke reached $40 cm$. It would be tested at the technical university of Munich where it achieved $26.2 \%$ efficiency in 1897. It is exhibited at the *Deutsches Museum*.
+Diesel's third prototype, and his first operational engine. The cylinder diameter was $25\,\mathrm{cm}$ and the stroke reached $40\,\mathrm{cm}$. It would be tested at the technical university of Munich where it achieved $26.2 \%$ efficiency in 1897. It is exhibited at the *Deutsches Museum*.
 :::
 
 *Photo* CC-by-sa *Olivier Cleynen*
@@ -762,14 +762,14 @@ Diesel's third prototype, and his first operational engine. The cylinder diamete
 :enumerator: 7.16
 :alt: A nine-cylinder Sulzer RTA76 Diesel engine producing 25 MW of power at 95 rpm. This unit is installed here in a factory but the model is commonly used to propel merchant ships.
 
-A nine-cylinder *Sulzer RTA76* Diesel engine producing $25 MW$ of power at $95 rpm$. This unit is installed here in a factory but the model is commonly used to propel merchant ships.
+A nine-cylinder *Sulzer RTA76* Diesel engine producing $25\,\mathrm{MW}$ of power at $95\,\mathrm{rpm}$. This unit is installed here in a factory but the model is commonly used to propel merchant ships.
 :::
 
 *Photo* CC-by-sa *by de:Wikipedia User:Sleipnir*
 
-Today, it is used wherever constraints of economy and durability take precedence over lightness and responsiveness. In merchant ships, Diesel engines several stories high operate on highly turbocharged two-stroke cycles. In these engines exceeding 2000 tons and $18 000 hp$ (figure 7.16), the cylinders move slowly on strokes of over two meters, allowing for nearly isothermal combustion at $80 rpm$ and an efficiency exceeding $50 \%$.
+Today, it is used wherever constraints of economy and durability take precedence over lightness and responsiveness. In merchant ships, Diesel engines several stories high operate on highly turbocharged two-stroke cycles. In these engines exceeding 2000 tons and $18 000\,\mathrm{hp}$ (figure 7.16), the cylinders move slowly on strokes of over two meters, allowing for nearly isothermal combustion at $80\,\mathrm{rpm}$ and an efficiency exceeding $50 \%$.
 
-At the other end of the spectrum, Diesels powering the smallest utility vehicles benefit from numerous systems to increase their responsiveness and extend their power and torque ranges. In these tiny machines of $80 hp$ rotating beyond $2000 rpm$, electronic control systems perform up to four fuel injections at 2000 bar directly into the cylinder for each combustion, optimizing combustion based on the demanded power [[46](#ref-46)].
+At the other end of the spectrum, Diesels powering the smallest utility vehicles benefit from numerous systems to increase their responsiveness and extend their power and torque ranges. In these tiny machines of $80\,\mathrm{hp}$ rotating beyond $2000\,\mathrm{rpm}$, electronic control systems perform up to four fuel injections at 2000 bar directly into the cylinder for each combustion, optimizing combustion based on the demanded power [[46](#ref-46)].
 
 Ultimately, there is probably not a product in today's industry that we manufacture whose materials or components have not been extracted, assembled, and transported without the contribution of power from a Diesel engine. A great achievement for a curious student!
 
@@ -782,9 +782,9 @@ The properties of water are tabulated in Steam Tables 1, 2, and 3 (see Appendix 
 
 Air is considered an ideal gas.
 
-$c_{v (\mathrm{air})}= 718 J kg^{-1}K^{-1} \qquad R_{\mathrm{air}}= 287 J kg^{-1}K^{-1}$
+$c_{v (\mathrm{air})}= 718\,\mathrm{J\,kg^{-1}\,K^{-1}} \qquad R_{\mathrm{air}}= 287\,\mathrm{J\,kg^{-1}\,K^{-1}}$
 
-$c_{p (\mathrm{air})}= 1005 J kg^{-1}K^{-1} \qquad \gamma _{\mathrm{air}}= 1.4$
+$c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}} \qquad \gamma _{\mathrm{air}}= 1.4$
 
 We assume that for a reversible adiabatic process (without heat transfer and infinitely slow), the properties of air are linked according to the following three relationships:
 
@@ -826,7 +826,7 @@ Finally, we assume that the efficiencies of thermal machines based on a Carnot c
 
 **Maximum Efficiency of an Engine**
 
-What is the maximum efficiency that a steam power plant can reach when operating in the atmosphere at room temperature $(15^{\circ}C$ or $59^{\circ} F)$, with a maximum temperature of $800^{\circ}C (1472^{\circ} F)$?
+What is the maximum efficiency that a steam power plant can reach when operating in the atmosphere at room temperature $(15\,{}^{\circ}\mathrm{C}$ or $59\,{}^{\circ}\mathrm{F})$, with a maximum temperature of $800\,{}^{\circ}\mathrm{C}\ (1472\,{}^{\circ}\mathrm{F})$?
 ```
 
 ```{solution} prob-7-1
@@ -843,7 +843,7 @@ $\eta _{\max.}= 73.1\%$ (eq. 7/6, see example 7.3 p. 196).
 
 **Maximum Efficiency of a Refrigerator**
 
-What is the theoretical maximum efficiency that a household freezer could reach when operating between temperatures of $-6^{\circ}C$ and $20^{\circ}C (21.2^{\circ} F$ and $68^{\circ} F)$?
+What is the theoretical maximum efficiency that a household freezer could reach when operating between temperatures of $-6\,{}^{\circ}\mathrm{C}$ and $20\,{}^{\circ}\mathrm{C}\ (21.2\,{}^{\circ}\mathrm{F}$ and $68\,{}^{\circ}\mathrm{F})$?
 
 For what reason(s) is the cop reached by conventional freezers (around $3)$ lower than this value?
 ```
@@ -863,7 +863,7 @@ For what reason(s) is the cop reached by conventional freezers (around $3)$ lowe
 
 **Maximum Efficiency of a Heat Pump**
 
-A person wants to install a heat pump to heat their home with a power of $10 kW$.
+A person wants to install a heat pump to heat their home with a power of $10\,\mathrm{kW}$.
 
 1. Explain briefly why the performance of a heat pump is expressed as:
 
@@ -872,9 +872,9 @@ A person wants to install a heat pump to heat their home with a power of $10 kW$
 \eta _{\mathrm{heat\ pump}}= \left|\frac{\dot{Q}_{\mathrm{out}}}{\dot{W}_{\mathrm{net}}}\right|
 :::
 
-2. Estimate the theoretical minimum consumption of the pump on a very cold evening $(T_{\mathrm{ext}.}= -12^{\circ}C = 10.4 ^{\circ} F$; $T_{\mathrm{int}.}= 20^{\circ}C = 68 ^{\circ} F)$.
+2. Estimate the theoretical minimum consumption of the pump on a very cold evening $(T_{\mathrm{ext}.}= -12\,{}^{\circ}\mathrm{C} = 10.4\,{}^{\circ}\mathrm{F}$; $T_{\mathrm{int}.}= 20\,{}^{\circ}\mathrm{C} = 68\,{}^{\circ}\mathrm{F})$.
 
-3. What will be the minimum consumption of the heat pump when the internal and external temperatures are $17^{\circ}C$ and $16^{\circ}C$ respectively?
+3. What will be the minimum consumption of the heat pump when the internal and external temperatures are $17\,{}^{\circ}\mathrm{C}$ and $16\,{}^{\circ}\mathrm{C}$ respectively?
 
 4. What will be the theoretical minimum consumption of the heat pump in the case where the internal and external temperatures are identical? What happens in theory if the external temperature is higher than inside?
 ```
@@ -884,8 +884,8 @@ A person wants to install a heat pump to heat their home with a power of $10 kW$
 :class: dropdown
 
 1) see §6.3.4;
-2) $\dot{W}_{\mathrm{net}}= \frac{\dot{Q}_{\mathrm{out}}}{\eta _{\max.}} = +1.09 kW$;
-3) $\dot{W}_{\mathrm{net}}= +34.5 W$ (!), $\dot{W}_{\mathrm{net}}= 0 W$; and when $T_{\mathrm{ext}.}> T_{\mathrm{int}.},\dot{W}_{\mathrm{net}}$ becomes negative: the heat pump operates as an engine…
+2) $\dot{W}_{\mathrm{net}}= \frac{\dot{Q}_{\mathrm{out}}}{\eta _{\max.}} = +1.09\,\mathrm{kW}$;
+3) $\dot{W}_{\mathrm{net}}= +34.5\,\mathrm{W}$ (!), $\dot{W}_{\mathrm{net}}= 0\,\mathrm{W}$; and when $T_{\mathrm{ext}.}> T_{\mathrm{int}.},\dot{W}_{\mathrm{net}}$ becomes negative: the heat pump operates as an engine…
 
 ```
 
@@ -923,7 +923,7 @@ Since this cycle plays a central role in thermodynamics, it is useful to be able
 
 **Carnot Steam Engine**
 
-An attempt is made to set up a steam power plant based on the Carnot cycle to generate electricity (figure 7.17). The boiler operates at a maximum temperature of $527 ^{\circ} F (275^{\circ}C)$ and admits water in the state of saturated liquid. When the water leaves the boiler and enters the turbine, it is in the state of saturated vapor.
+An attempt is made to set up a steam power plant based on the Carnot cycle to generate electricity (figure 7.17). The boiler operates at a maximum temperature of $527\,{}^{\circ}\mathrm{F}\ (275\,{}^{\circ}\mathrm{C})$ and admits water in the state of saturated liquid. When the water leaves the boiler and enters the turbine, it is in the state of saturated vapor.
 
 :::{figure} ../images/fig-7-17.jpg
 :label: fig-7-17
@@ -939,9 +939,9 @@ Schematic representation of a steam power plant operating with the Carnot cycle.
 
 2. At what pressure would the water need to be cooled to achieve an efficiency of $40 \%$?
 
-3. What would be the power supplied by the plant if its mass flow rate was $9 kg s^{-1}(19.8 lb/s)$?
+3. What would be the power supplied by the plant if its mass flow rate was $9\,\mathrm{kg\,s^{-1}}\ (19.8\,\mathrm{lb/s})$?
 
-4. What would the cycle and the machine look like if the steam were to be further heated at a constant temperature of $527 ^{\circ} F$ at the outlet of the boiler? How would the efficiency of the engine vary then?
+4. What would the cycle and the machine look like if the steam were to be further heated at a constant temperature of $527\,{}^{\circ}\mathrm{F}$ at the outlet of the boiler? How would the efficiency of the engine vary then?
 ```
 
 ```{solution} prob-7-5
@@ -955,8 +955,8 @@ Schematic representation of a steam power plant operating with the Carnot cycle.
 
 We see that when performed under the saturation curve, the Carnot cycle is already easier to perform in practice, since heat transfers occur at constant pressure (and thus do not require a moving part);
 
-2) $T_{B}= (1 - \eta)T_{H}= 55.74^{\circ}C$; thus by interpolation between $55$ and $60^{\circ}C$ we get $p_{\mathrm{sat}. 55.74^{\circ}C}= 0.1285 bar$. The condenser is thus depressurized;
-3) $q_{\mathrm{in}}= h_{\mathrm{LV} 275^{\circ}C}= +1574.3 kJ kg^{-1}$: we obtain $\dot{W}_{\mathrm{net}}= -\dot{m}\eta q_{\mathrm{in}}= -566.7 kW$;
+2) $T_{B}= (1 - \eta)T_{H}= 55.74\,{}^{\circ}\mathrm{C}$; thus by interpolation between $55$ and $60\,{}^{\circ}\mathrm{C}$ we get $p_{\mathrm{sat}. 55.74\,{}^{\circ}\mathrm{C}}= 0.1285\,\mathrm{bar}$. The condenser is thus depressurized;
+3) $q_{\mathrm{in}}= h_{\mathrm{LV} 275\,{}^{\circ}\mathrm{C}}= +1574.3\,\mathrm{kJ\,kg^{-1}}$: we obtain $\dot{W}_{\mathrm{net}}= -\dot{m}\eta q_{\mathrm{in}}= -566.7\,\mathrm{kW}$;
 4) The power ratio and the complexity of the machine will increase, but the efficiency will remain unchanged!
 
 ```
@@ -979,7 +979,7 @@ Briefly show that it is impossible to design a heat pump with efficiency higher 
 :alt: A Carnot engine drives a hypothetical heat pump between a high and a low temperature reservoir. The engine takes 100 W from the hot side, rejects 80 W and delivers 20 W. The pump uses those 20 W to carry 120 W from the cold side and deliver 140 W to the hot side.
 :::
 
-A heat pump like this could be powered by a Carnot engine; together, they would form a machine capable of carrying heat from $T_{L}$ to $T_{H}$ without the need for external work (with the arbitrary values shown here, $\dot{Q}_{\mathrm{out\ together}}= -40 W$).
+A heat pump like this could be powered by a Carnot engine; together, they would form a machine capable of carrying heat from $T_{L}$ to $T_{H}$ without the need for external work (with the arbitrary values shown here, $\dot{Q}_{\mathrm{out\ together}}= -40\,\mathrm{W}$).
 
 ```
 
@@ -991,7 +991,7 @@ A heat pump like this could be powered by a Carnot engine; together, they would 
 
 A group of engineers in an engineering company is working on an air engine concept, operating in a steady-flow state using turbines and compressors.
 
-The engineers are using the Carnot cycle as a starting point. They plan to be able to supply heat at a temperature of $600^{\circ}C$ and reject heat at a temperature of $20^{\circ}C$. The pressure is 1 bar at the inlet of the adiabatic compressor and 30 bar at the inlet of the adiabatic turbine. These characteristics give the engine a specific net power of $70 kJ kg^{-1}$.
+The engineers are using the Carnot cycle as a starting point. They plan to be able to supply heat at a temperature of $600\,{}^{\circ}\mathrm{C}$ and reject heat at a temperature of $20\,{}^{\circ}\mathrm{C}$. The pressure is 1 bar at the inlet of the adiabatic compressor and 30 bar at the inlet of the adiabatic turbine. These characteristics give the engine a specific net power of $70\,\mathrm{kJ\,kg^{-1}}$.
 
 1. Represent schematically the general arrangement of this hypothetical engine, showing the path followed by the air, and all heat and work transfers.
 
@@ -1025,14 +1025,14 @@ Of course, the Carnot cycle is impractical in an industrial application and the 
 
 1) This is the arrangement shown in fig. 7.9 p. 187;
 2) By starting from the definition 6/4: $\eta _{\mathrm{engine}}\equiv \left|\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}}\right| = -\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}} = -\frac{-\dot{Q}_{\mathrm{in}}-\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}} = 1+\frac{\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}} = 1-\left|\frac{\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}}\right| = 1-\left|\frac{\dot{Q}_{TH}}{\dot{Q}_{TL}}\right|$; with definition eq. 7/4 p. 192 we arrive at the requested equation 7/6;
-3) $q_{\mathrm{in}}= -\frac{w_{\mathrm{net}}}{\eta _{\mathrm{engine}}} = +105.4 kJ kg^{-1}$;
-4) $q_{\mathrm{out}}= -w_{\mathrm{net}}- q_{\mathrm{in}}= -35.4 kJ kg^{-1}$;
+3) $q_{\mathrm{in}}= -\frac{w_{\mathrm{net}}}{\eta _{\mathrm{engine}}} = +105.4\,\mathrm{kJ\,kg^{-1}}$;
+4) $q_{\mathrm{out}}= -w_{\mathrm{net}}- q_{\mathrm{in}}= -35.4\,\mathrm{kJ\,kg^{-1}}$;
 
 % numbering gap
 
-6) The isothermal compressor is removed; the adiabatic turbine is truncated. $T_{E}= T_{C}(\frac{p_{E}}{p_{C}} )^{\frac{\gamma -1}{\gamma}} = 330.4 K = 57.3^{\circ}C$ (eq. 4/37);
-7) $w_{\mathrm{lost}}= w_{\mathrm{isentropic\ turbine} 1}- w_{\mathrm{isentropic\ turbine} 2}= -37.54 kJ kg^{-1}$;
-8) $w_{\mathrm{saved}}= w_{\mathrm{isentropic\ compressor}}= +35.4 kJ kg^{-1}$;
+6) The isothermal compressor is removed; the adiabatic turbine is truncated. $T_{E}= T_{C}(\frac{p_{E}}{p_{C}} )^{\frac{\gamma -1}{\gamma}} = 330.4\,\mathrm{K} = 57.3\,{}^{\circ}\mathrm{C}$ (eq. 4/37);
+7) $w_{\mathrm{lost}}= w_{\mathrm{isentropic\ turbine} 1}- w_{\mathrm{isentropic\ turbine} 2}= -37.54\,\mathrm{kJ\,kg^{-1}}$;
+8) $w_{\mathrm{saved}}= w_{\mathrm{isentropic\ compressor}}= +35.4\,\mathrm{kJ\,kg^{-1}}$;
 9) $\eta _{\mathrm{engine} 2}= 64.4 \%$, which is a -2 point change,
 very honorable given the considerable simplification of the machine!
 
@@ -1083,11 +1083,11 @@ the cop $= \frac{q_{\mathrm{in}}}{w_{\mathrm{net}}}$ necessarily decreases.
 
 A chemical plant uses a refrigeration system to control the temperature of hazardous products. We aim to study the least inefficient refrigeration system to equip it, here based on the Carnot cycle with a perfect gas.
 
-The minimum refrigeration temperature is $-50^{\circ}C$ and the heat is rejected at $40^{\circ}C$.
+The minimum refrigeration temperature is $-50\,{}^{\circ}\mathrm{C}$ and the heat is rejected at $40\,{}^{\circ}\mathrm{C}$.
 
 While studying the characteristics of the Carnot cycle, a beginner engineer observes that the efficiency of the refrigerator increases if the heat rejection temperature is lowered (eq. 7/7 p. 196).
 
-S/he proposes to configure the refrigerator in such a way that it rejects heat at only $10^{\circ}C$. This heat at $10^{\circ}C$ would then be captured by a heat pump which would in turn bring it to $40^{\circ}C$.
+S/he proposes to configure the refrigerator in such a way that it rejects heat at only $10\,{}^{\circ}\mathrm{C}$. This heat at $10\,{}^{\circ}\mathrm{C}$ would then be captured by a heat pump which would in turn bring it to $40\,{}^{\circ}\mathrm{C}$.
 
 1. Show that if the refrigerator operates on a reversible cycle, the proposed modification can only increase (or at best, keep the same) the total consumption of the refrigeration system.
 
@@ -1106,7 +1106,7 @@ S/he proposes to configure the refrigerator in such a way that it rejects heat a
 :::
 
 Let’s bet that the student did better than the beginner engineer in the problem: with two reversible systems in series pumping a quantity
-$q_{\mathrm{in}}$ of heat at temperature $T_{1}= -50^{\circ}C$, with exchange temperature $T_{2}= 10^{\circ}C$ and final high temperature $T_{3}= 40^{\circ}C$, the necessary work
+$q_{\mathrm{in}}$ of heat at temperature $T_{1}= -50\,{}^{\circ}\mathrm{C}$, with exchange temperature $T_{2}= 10\,{}^{\circ}\mathrm{C}$ and final high temperature $T_{3}= 40\,{}^{\circ}\mathrm{C}$, the necessary work
 is $w_{\mathrm{total}}= w_{\mathrm{net}1}+ w_{\mathrm{net}2}= \eta _{1}q_{\mathrm{in}}+ \eta _{2}(q_{\mathrm{in}}+ w_{\mathrm{net}1})= \left(\frac{T_{2}}{T_{1}} - 1\right)q_{\mathrm{in}}+ \left(\frac{T_{3}}{T_{2}} - 1\right)\left(q_{\mathrm{in}}+ \left(\frac{T_{2}}{T_{1}} - 1\right)q_{\mathrm{in}}\right)= \left(\frac{T_{3}}{T_{1}} - 1\right)q_{\mathrm{in}}$, which is the work (and thus the inefficiency) of a single reversible machine operating between $T_{1}$ and $T_{3}$. Stacking two machines in series therefore brings no theoretical advantage.
 
 ```
@@ -1117,13 +1117,13 @@ is $w_{\mathrm{total}}= w_{\mathrm{net}1}+ w_{\mathrm{net}2}= \eta _{1}q_{\mathr
 
 **Gasoline Engine Based on a Carnot Cycle**
 
-We aim to quantify the minimum gasoline consumption that could result from a piston-cylinder automotive engine generating $100 kW$ of power (about $130 hp)$, given some practical constraints imposed by the limited available volume and weight limits:
+We aim to quantify the minimum gasoline consumption that could result from a piston-cylinder automotive engine generating $100\,\mathrm{kW}$ of power (about $130\,\mathrm{hp})$, given some practical constraints imposed by the limited available volume and weight limits:
 
 - The compression ratio (namely, the ratio $\frac{v_{\max.}}{v_{\min.}}$ ) is $12$ during the adiabatic phases (to limit mechanical constraints);
-- The maximum temperature is $1300 K$ (imposed by material resistance);
+- The maximum temperature is $1300\,\mathrm{K}$ (imposed by material resistance);
 - The engine has four cylinders, each performing $400$ cycles per minute.
 
-The engine is fueled by gasoline with a specific heat of combustion of $40 MJ kg^{-1}$.
+The engine is fueled by gasoline with a specific heat of combustion of $40\,\mathrm{MJ\,kg^{-1}}$.
 
 If we consider the best engine that can be designed:
 
@@ -1140,7 +1140,7 @@ If we consider the best engine that can be designed:
 :label: sol-7-10
 :class: dropdown
 
-1) At the outlet, $T_{1}= 208^{\circ}C$ (eq. 4/37);
+1) At the outlet, $T_{1}= 208\,{}^{\circ}\mathrm{C}$ (eq. 4/37);
 2) $\eta _{\mathrm{engine}}= 63 \%$;
 3) $\dot{Q}_{\mathrm{in}}= 158.8\,\mathrm{kW}$ so $Q_{\mathrm{combustion\ one\ cylinder}}= 5.955\,\mathrm{kJ}$ at each combustion. We obtain, for a cylinder, $m_{\mathrm{fuel\ combustion}}= \frac{Q_{\mathrm{combustion\ one\ cylinder}}}{q_{\mathrm{fuel}}} = 0.149\,\mathrm{g}$;
 4) $\dot{m}_{\mathrm{fuel}}= 14.3\,\mathrm{kg/h} = 31.5\,\mathrm{lb/h}$.

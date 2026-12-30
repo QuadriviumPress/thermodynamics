@@ -102,7 +102,7 @@ In general, the thermodynamic engineer wishes to capture heat from bodies that s
 :::{math}
 :label: eq-1-1
 :enumerator: 1/1
-1 W \equiv 1 J s^{-1}
+1\,\mathrm{W} \equiv 1\,\mathrm{J\,s^{-1}}
 :::
 
 Other units are often used, such as the horsepower. One horsepower is approximately the power that a strong horse can deliver as work in full effort (the story in §5.5 p. 141 reveals the name of the creator of this unit). Note that several definitions for horsepower exist (see Appendix A5 p. 317); here we refer to the din 66036 standard used in the automotive industry:
@@ -110,19 +110,19 @@ Other units are often used, such as the horsepower. One horsepower is approximat
 :::{math}
 :label: eq-1-2
 :enumerator: 1/2
-1 hp = 735.5 W
+1\,\mathrm{hp} = 735.5\,\mathrm{W}
 :::
 
 We will denote power by placing a dot above the symbol for energy; thus we write $\dot{E}$ as a power (for example, mechanical) delivering an amount of energy $E$ every second.
 
-In everyday language, the term “power” is used to quantify *the maximum useful power* of a system. For example, when we say that a car has “100 horsepower”, it means the car has an engine capable of providing it with a power of $\dot{W}_{\mathrm{mech}.}= 100 hp$ for a few moments—but for this, the engine receives about $\dot{Q}_{\mathrm{combustion}}= 300 hp$ in the form of heat. Furthermore, on the road, the average mechanical power supplied by the engine probably does not exceed $20 hp$.
+In everyday language, the term “power” is used to quantify *the maximum useful power* of a system. For example, when we say that a car has “100 horsepower”, it means the car has an engine capable of providing it with a power of $\dot{W}_{\mathrm{mech}.}= 100\,\mathrm{hp}$ for a few moments—but for this, the engine receives about $\dot{Q}_{\mathrm{combustion}}= 300\,\mathrm{hp}$ in the form of heat. Furthermore, on the road, the average mechanical power supplied by the engine probably does not exceed $20\,\mathrm{hp}$.
 
 :::{figure} ../images/fig-1-2.svg
 :label: fig-1-2
 :enumerator: 1.2
 :alt: A trailer, with zero power (Q̇ = 0 W) but capable of delivering a lot of energy. The combustion of 20 t of kerosene releases about Q = 800 GJ as heat; A Trent 900 turbofan engine, with very high power (able to supply Ẇ = 14 MW to a commercial aircraft) but devoid of energy (0 J).
 
-A trailer, with zero power $(\dot{Q} = 0 W)$ but capable of delivering a lot of energy. The combustion of $20 t$ of kerosene releases about $Q = 800 GJ$ as heat; A *Trent 900* turbofan engine, with very high power (able to supply $\dot{W} = 14 MW$ to a commercial aircraft) but devoid of energy $(0 J)$.
+A trailer, with zero power $(\dot{Q} = 0\,\mathrm{W})$ but capable of delivering a lot of energy. The combustion of $20\,\mathrm{t}$ of kerosene releases about $Q = 800\,\mathrm{GJ}$ as heat; A *Trent 900* turbofan engine, with very high power (able to supply $\dot{W} = 14\,\mathrm{MW}$ to a commercial aircraft) but devoid of energy $(0\,\mathrm{J})$.
 :::
 
 *Turbofan engine photo derived from a photo* CC-0 *by Commons User:Dr Brains Trailer photo derived from a photo* CC-by *by Thomas R Machnitzki*
@@ -132,7 +132,7 @@ A trailer, with zero power $(\dot{Q} = 0 W)$ but capable of delivering a lot of 
 
 In many thermodynamic applications, it is interesting to quantify energy transfers independently of the amount of mass inside the machine. For example, if we want to compare the *operation* of the engines of a motorcycle and of a truck, it will be wise to divide each of the energy transfers (during compression, combustion, expansion) by the quantity of air in the cylinders, to eliminate the scale effects. To this end, we use quantities called *specific* (sometimes called *mass-specific*); and we denote them in lowercase.
 
-**Specific energy** (sometimes called mass-specific energy) is measured in joules per kilogram ($J kg^{-1}$):
+**Specific energy** (sometimes called mass-specific energy) is measured in joules per kilogram ($\mathrm{J\,kg^{-1}}$):
 
 :::{math}
 :label: eq-1-3
@@ -140,17 +140,17 @@ In many thermodynamic applications, it is interesting to quantify energy transfe
 e \equiv \frac{E}{m}
 :::
 
-where $e$ is the specific energy $(J kg^{-1})$, $E$ is the energy $(J)$,
+where $e$ is the specific energy $(\mathrm{J\,kg^{-1}})$, $E$ is the energy $(\mathrm{J})$,
 
-and $m$ is the mass of the system under consideration $(kg)$.
+and $m$ is the mass of the system under consideration $(\mathrm{kg})$.
 
 ````{prf:example}
 :label: ex-1-1
 :enumerator: 1.1
 
-A fuel injector in a car engine must supply a specific heat $q_{\mathrm{comb}.}= 300 kJ kg^{-1}$ regardless of the quantity of air in the cylinder. What will be the energy supplied when $m_{\mathrm{air}}= 0.5 kg$ and when $m_{\mathrm{air}}= 1 kg$?
+A fuel injector in a car engine must supply a specific heat $q_{\mathrm{comb}.}= 300\,\mathrm{kJ\,kg^{-1}}$ regardless of the quantity of air in the cylinder. What will be the energy supplied when $m_{\mathrm{air}}= 0.5\,\mathrm{kg}$ and when $m_{\mathrm{air}}= 1\,\mathrm{kg}$?
 
-The heat required will be $Q_{\mathrm{comb}.1}= m_{1}q_{\mathrm{comb}.}= 0.5 \times 300 \times 10^{3}= 150 \times 10^{3}J = 150 kJ$ in the first case, and $Q_{\mathrm{comb}.2}= m_{2}q_{\mathrm{comb}.}= 300 kJ$ in the second case.
+The heat required will be $Q_{\mathrm{comb}.1}= m_{1}q_{\mathrm{comb}.}= 0.5 \times 300 \times 10^{3}= 150 \times 10^{3}\,\mathrm{J} = 150\,\mathrm{kJ}$ in the first case, and $Q_{\mathrm{comb}.2}= m_{2}q_{\mathrm{comb}.}= 300\,\mathrm{kJ}$ in the second case.
 
 ````
 
@@ -162,21 +162,21 @@ The heat required will be $Q_{\mathrm{comb}.1}= m_{1}q_{\mathrm{comb}.}= 0.5 \ti
 e \equiv \frac{\dot{E}}{\dot{m}}
 :::
 
-where $e$ is the specific power $(J kg^{-1})$, $\dot{E}$ is the power $(W)$, and $\dot{m}$ is the mass flow rate through the system $(kg s^{-1})$.
+where $e$ is the specific power $(\mathrm{J\,kg^{-1}})$, $\dot{E}$ is the power $(\mathrm{W})$, and $\dot{m}$ is the mass flow rate through the system $(\mathrm{kg\,s^{-1}})$.
 
 ````{prf:example}
 :label: ex-1-2
 :enumerator: 1.2
 
-A combustion chamber in a jet engine must supply a specific power $q_{\mathrm{comb}.}= 300 kJ kg^{-1}$ regardless of the air flow rate through the engine. What will be the power supplied when $m_{\mathrm{air}}= 0.5 kg s^{-1}$ and when $\dot{m}_{\mathrm{air}}= 1 kg s^{-1}$?
+A combustion chamber in a jet engine must supply a specific power $q_{\mathrm{comb}.}= 300\,\mathrm{kJ\,kg^{-1}}$ regardless of the air flow rate through the engine. What will be the power supplied when $m_{\mathrm{air}}= 0.5\,\mathrm{kg\,s^{-1}}$ and when $\dot{m}_{\mathrm{air}}= 1\,\mathrm{kg\,s^{-1}}$?
 
-A power $\dot{Q}_{\mathrm{comb}.1}=\dot{m}_{1}q_{\mathrm{comb}.}= 0.5 \times 300 \times 10^{3}= 150 \times 10^{3}W = 150 kW$ will be required in the first case, and $\dot{Q}_{\mathrm{comb}.2}=\dot{m}_{2}q_{\mathrm{comb}.}= 300 kW$ in the second case.
+A power $\dot{Q}_{\mathrm{comb}.1}=\dot{m}_{1}q_{\mathrm{comb}.}= 0.5 \times 300 \times 10^{3}= 150 \times 10^{3}\,\mathrm{W} = 150\,\mathrm{kW}$ will be required in the first case, and $\dot{Q}_{\mathrm{comb}.2}=\dot{m}_{2}q_{\mathrm{comb}.}= 300\,\mathrm{kW}$ in the second case.
 
 ````
 
 ````{prf:example}
 
-Power $\dot{Q}$ and mass flow $\dot{m}$ are written with a dot (flow in time) but not the specific power as heat $q$, which is measured in $J kg^{-1}$ just like specific heat.
+Power $\dot{Q}$ and mass flow $\dot{m}$ are written with a dot (flow in time) but not the specific power as heat $q$, which is measured in $\mathrm{J\,kg^{-1}}$ just like specific heat.
 
 Thanks to the concepts of specific energy and specific power, we can compare the same physical process (air heated up by combustion) in this example with the previous one, in two very different machines.
 
@@ -195,7 +195,7 @@ The student will have no difficulty quantifying *kinetic energy*:
 E_{k}= \frac{1}{2} m C^{2}
 :::
 
-where $E_{k}$ is the kinetic energy $(J)$, $m$ is the mass of the body $(kg)$, and $C$ is the velocity $(m s^{-1}$, see Appendix A6 p. 319 for other units).
+where $E_{k}$ is the kinetic energy $(\mathrm{J})$, $m$ is the mass of the body $(\mathrm{kg})$, and $C$ is the velocity $(\mathrm{m\,s^{-1}}$, see Appendix A6 p. 319 for other units).
 
 Of course, we also define *specific kinetic energy* correspondingly:
 
@@ -221,7 +221,7 @@ E_{p}= m g z
 e_{p}\equiv \frac{E_{p}}{m} = g z
 :::
 
-where $g$ is the gravitational acceleration (usually $9.81 m s^{-2})$, and $z$ is the altitude relative to the reference point $(m$, see Appendix A5 p. 317 for other units).
+where $g$ is the gravitational acceleration (usually $9.81\,\mathrm{m\,s^{-2}})$, and $z$ is the altitude relative to the reference point $(m$, see Appendix A5 p. 317 for other units).
 
 We will show that in machines, the change of the potential energy of the air due to altitude is always negligible, and that this is often also true for water. Kinetic energy and potential energy due to altitude are often combined into a single term, called *mechanical energy*:
 
@@ -235,7 +235,7 @@ e_{m}\equiv e_{k}+ e_{p}= \frac{1}{2} C^{2}+ g z
 :label: ex-1-3
 :enumerator: 1.3
 
-A student is coasting down a mountain road with a bicycle. At a point with an altitude of $540 m (1772 ft)$, his/her speed is $10 km/h (6.214 mph)$. A few moments later, passing a point at an altitude of $490 m (1608 ft)$, his/her speed is $45 km/h (27.96 mph)$. The mass of the cyclist together with his/her equipment is $70 kg (154.3 lb)$. How much energy has s/he dissipated in the form of friction?
+A student is coasting down a mountain road with a bicycle. At a point with an altitude of $540\,\mathrm{m}\ (1772\,\mathrm{ft})$, his/her speed is $10\,\mathrm{km/h}\ (6.214\,\mathrm{mph})$. A few moments later, passing a point at an altitude of $490\,\mathrm{m}\ (1608\,\mathrm{ft})$, his/her speed is $45\,\mathrm{km/h}\ (27.96\,\mathrm{mph})$. The mass of the cyclist together with his/her equipment is $70\,\mathrm{kg}\ (154.3\,\mathrm{lb})$. How much energy has s/he dissipated in the form of friction?
 
 The student’s mechanical energy changed by
 
@@ -243,11 +243,11 @@ $$
 \begin{aligned}
 \Delta E_{m}= E_{m2}- E_{m1}= m(e_{m2}- e_{m1}) &= m\bigl[g(z_{2}- z_{1}) + \tfrac{1}{2}(C_{2}^{2}- C_{1}^{2})\bigr] \\
 &= 70 \Bigl[9.81(490 - 540) + \tfrac{1}{2}\bigl(\bigl(\tfrac{45\times 10^{3}}{3600}\bigr)^{2} - \bigl(\tfrac{10\times 10^{3}}{3600}\bigr)^{2}\bigr)\Bigr] \\
-&= 70 [-490.5 + 74.3] = -2.91 \times 10^{4}J = -29.1 kJ.
+&= 70 [-490.5 + 74.3] = -2.91 \times 10^{4}\,\mathrm{J} = -29.1\,\mathrm{kJ}.
 \end{aligned}
 $$
 
-The student has lost $29.1 kJ$ of mechanical energy. This quantity was transferred to the atmosphere in the form of turbulence and heat, and to the bicycle’s bearings and tires in the form of heat.
+The student has lost $29.1\,\mathrm{kJ}$ of mechanical energy. This quantity was transferred to the atmosphere in the form of turbulence and heat, and to the bicycle’s bearings and tires in the form of heat.
 
 Energy changes may well be negative. Kinetic energy is however always positive.
 
@@ -268,7 +268,7 @@ The passage of the bicycle through the air causes observable disturbances on a m
 W \equiv \vec{F} \cdot \vec{l}
 :::
 
-where $W$ is the work $(J)$, $\vec{F}$ is the vector representing the force (of magnitude $F$ in $N)$, and $\vec{l}$ is the vector representing the displacement (of magnitude $l$ in $m)$.
+where $W$ is the work $(\mathrm{J})$, $\vec{F}$ is the vector representing the force (of magnitude $F$ in $\mathrm{N})$, and $\vec{l}$ is the vector representing the displacement (of magnitude $l$ in $\mathrm{m})$.
 
 In thermodynamics, we will use this equation 1/10 to quantify the work done by fluids. In order to do this, we will rewrite it by adding three particularities:
 
@@ -292,7 +292,7 @@ Since $\mathrm{d}\vec{l}$ is measured from the length of the object performing t
 W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int_{\mathrm{A}}^{\mathrm{B}} F\, dl
 :::
 
-where $W_{\mathrm{A}\rightarrow \mathrm{B}}$ is the work done between two points A and B $(J)$, $F$ is the force $(N)$, and $dl$ is the infinitesimal change in the length of the considered object $(m)$.
+where $W_{\mathrm{A}\rightarrow \mathrm{B}}$ is the work done between two points A and B $(\mathrm{J})$, $F$ is the force $(\mathrm{N})$, and $dl$ is the infinitesimal change in the length of the considered object $(\mathrm{m})$.
 
 On a diagram representing the force as a function of distance, this work $W_{\mathrm{A}\rightarrow \mathrm{B}}$ is represented by the area under the curve from A to B (figure 1.3). The shape of the curve, in other words, the relationship $F_{(l)}$ between $F$ and $l$ during the process, will determine the quantity $W_{\mathrm{A}\rightarrow \mathrm{B}}$.
 
@@ -310,7 +310,7 @@ On a force-distance diagram, the work done by an object can be visualized by the
 :label: ex-1-4
 :enumerator: 1.4
 
-A spring is compressed from a length of $30 cm (11.81 in)$ down to a length of $5 cm (1.968 in)$. The spring is such that it exerts a force (in newtons) independent of its length and equal to:
+A spring is compressed from a length of $30\,\mathrm{cm}\ (11.81\,\mathrm{in})$ down to a length of $5\,\mathrm{cm}\ (1.968\,\mathrm{in})$. The spring is such that it exerts a force (in newtons) independent of its length and equal to:
 
 :::{math}
 F_{(l)}= 6 \times 10^{3}\,\mathrm{N}
@@ -326,7 +326,7 @@ W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int_{\mathrm{A}}^{\mathrm{B}} F_{(l)}\, 
 &= -\int_{0.30}^{0.05} 6 \times 10^{3}\, dl
 = -6\times 10^{3}[l]_{0.30}^{0.05}
 = -6\times 10^{3}(0.05-0.30)
-= +1.5\times 10^{3}\,J = +1.5\,kJ.
+= +1.5\times 10^{3}\,\mathrm{J} = +1.5\,\mathrm{kJ}.
 \end{aligned}
 :::
 
@@ -339,7 +339,7 @@ Springs with such a characteristic (independent of their length) are often ribbo
 :label: ex-1-5
 :enumerator: 1.5
 
-Another spring is also compressed from a length of $30 cm$ down to a length of $5 cm$. It is such that it exerts a force (in $N$) related to its length $l$ (in $m$) by the relation:
+Another spring is also compressed from a length of $30\,\mathrm{cm}$ down to a length of $5\,\mathrm{cm}$. It is such that it exerts a force (in $\mathrm{N}$) related to its length $l$ (in $\mathrm{m}$) by the relation:
 
 :::{math}
 F_{(l)}= 9 \times 10^{3}- 14 \times 10^{3}l
@@ -355,7 +355,7 @@ W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int_{0.30}^{0.05} (9 \times 10^{3}- 14 \
 &= -\bigl[9 \times 10^{3}l - 7 \times 10^{3}l^{2}\bigr]_{0.30}^{0.05} \\
 &= -10^{3}\bigl[9l - 7l^{2}\bigr]_{0.30}^{0.05}
 = -10^{3}(0.4325 - 2.07)
-= +1.6375 \times 10^{3}\,J = +1.638\,kJ.
+= +1.6375 \times 10^{3}\,\mathrm{J} = +1.638\,\mathrm{kJ}.
 \end{aligned}
 :::
 
@@ -366,7 +366,7 @@ Springs with such a characteristic (force proportional to length) have regular c
 :label: ex-1-6
 :enumerator: 1.6
 
-One final spring is compressed from a length of $30 cm$ down to a length of $5 cm$. It is such that it exerts a force (in $N$) related to its length $l$ (in $m$) by the relation:
+One final spring is compressed from a length of $30\,\mathrm{cm}$ down to a length of $5\,\mathrm{cm}$. It is such that it exerts a force (in $\mathrm{N}$) related to its length $l$ (in $\mathrm{m}$) by the relation:
 
 :::{math}
 F_{(l)}= 14 \times 10^{3}- 12 \times 10^{3}l^{0.3}
@@ -381,7 +381,7 @@ The work done is still obtained using equation 1/11:
 W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int_{0.30}^{0.05} (14\times 10^{3}-12 \times 10^{3}l^{0.3})\, dl
 &= -10^{3}\Bigl[14 l - \frac{12}{1.3} l^{1.3}\Bigr]_{0.30}^{0.05} \\
 &= -10^{3}(0.5121 - 2.2703)
-= +1.7582 \times 10^{3}\,J = +1.758\,kJ.
+= +1.7582 \times 10^{3}\,\mathrm{J} = +1.758\,\mathrm{kJ}.
 \end{aligned}
 :::
 
@@ -402,36 +402,36 @@ When the molecules making up a body are perfectly stationary relative to each ot
 
 We cannot simply measure the “mean kinetic energy of the molecules” of a body, and as a result, it is very difficult to rigorously define a temperature scale (for example, what it means for a temperature to be “twice as large”). We will revisit the concept of temperature itself in chapter 4 (*the ideal gas*) and define it fully in chapter 7 (*the second law*). In the meantime, we will accept the definition given above.
 
-Temperature is measured in kelvins $(K)$, on a scale created for the needs of thermodynamics and rather immodestly referred to as *absolute*.
+Temperature is measured in kelvins $(\mathrm{K})$, on a scale created for the needs of thermodynamics and rather immodestly referred to as *absolute*.
 
 Students will likely be familiar with at least one of two temperature scales:
 
-• the Celsius scale $(^{\circ}C)$. Simply subtracting $273.15$ units from an absolute temperature (in kelvins) gives a temperature in degrees Celsius:
+• the Celsius scale $(^{\circ}\mathrm{C})$. Simply subtracting $273.15$ units from an absolute temperature (in kelvins) gives a temperature in degrees Celsius:
 
 :::{math}
 :label: eq-1-12
 :enumerator: 1/12
-T(^{\circ}C) \equiv T(K) - 273.15
+T(^{\circ}\mathrm{C}) \equiv T(\mathrm{K}) - 273.15
 :::
 
 :::{math}
 :label: eq-1-13
 :enumerator: 1/13
-T(K) = T(^{\circ}C) + 273.15
+T(\mathrm{K}) = T(^{\circ}\mathrm{C}) + 273.15
 :::
 
-• the Fahrenheit scale $(^{\circ} F)$. The translation to kelvins is a little more complex:
+• the Fahrenheit scale $(^{\circ}\mathrm{F})$. The translation to kelvins is a little more complex:
 
 :::{math}
 :label: eq-1-14
 :enumerator: 1/14
-T(^{\circ} F) = 1.8 \times [T(K) - 273.15] + 32
+T(^{\circ}\mathrm{F}) = 1.8 \times [T(\mathrm{K}) - 273.15] + 32
 :::
 
 :::{math}
 :label: eq-1-15
 :enumerator: 1/15
-T(K) = \frac{T(^{\circ} F) - 32}{1.8} + 273.15
+T(\mathrm{K}) = \frac{T(^{\circ}\mathrm{F}) - 32}{1.8} + 273.15
 :::
 
 Both of those scales precede the Kelvin scale, and they were cleverly redefined and synchronized with it in 1848 (we will have the opportunity to study this clever manipulation in chapter 7, see §7.4 p. 191). Purists will note that the absolute unit is named kelvin and not “degree Kelvin”. Some indicative temperatures are listed in table 1.1.
@@ -497,7 +497,7 @@ Heat, written $Q$, is **a form of energy** (measured in joules). On a macroscopi
 
 (especially the combustion of hydrocarbons with atmospheric oxygen).
 
-Just like we denote heat as $Q (J)$, we denote *specific heat* as $q (J kg^{-1})$.
+Just like we denote heat as $Q\ (\mathrm{J})$, we denote *specific heat* as $q\ (\mathrm{J\,kg^{-1}})$.
 
 The concept of heat is very difficult to understand. It was long believed to be a fluid (the *caloric*) of very low density, capable of permeating all materials.
 
@@ -520,9 +520,9 @@ The specific thermal capacity of a body is defined as the amount of heat require
 c \equiv \frac{\mathrm{δ}q}{dT} = \frac{1}{m} \frac{\mathrm{δ}Q}{dT}
 :::
 
-where $c$ is the *specific thermal capacity* of the substance $(J kg^{-1}K^{-1})$, δ$q$ is a (specific) infinitesimal quantity of heat $(J kg^{-1})$, δ$Q$ is an infinitesimal quantity of heat $(J)$, $m$ is the mass $(kg)$,
+where $c$ is the *specific thermal capacity* of the substance $(\mathrm{J\,kg^{-1}\,K^{-1}})$, δ$q$ is a (specific) infinitesimal quantity of heat $(\mathrm{J\,kg^{-1}})$, δ$Q$ is an infinitesimal quantity of heat $(\mathrm{J})$, $m$ is the mass $(\mathrm{kg})$,
 
-and $dT$ is an infinitesimal change in temperature $(K$ or $^{\circ}C)$.
+and $dT$ is an infinitesimal change in temperature $(\mathrm{K}$ or $^{\circ}\mathrm{C})$.
 
 In this equation 1/16, the infinitesimal transfer of heat is denoted by the symbol δ, while the infinitesimal change in temperature is denoted by the symbol $d$. This distinction is harmless and is detailed in Appendix A4 p. 316.
 
@@ -536,7 +536,7 @@ The specific thermal capacity of solids is generally invariant. However, for flu
 :label: ex-1-7
 :enumerator: 1.7
 
-The specific thermal capacity of solid steel is constant (independent of temperature) and has a value of $c_{\mathrm{steel}}= 475 J kg^{-1}K^{-1}$. How much heat is required to change the temperature of a $50 kg (110.2 lb)$ block of steel from a temperature of $T_{\mathrm{A}}= 5^{\circ}C$ to a temperature of $T_{\mathrm{B}}= 18^{\circ}C$?
+The specific thermal capacity of solid steel is constant (independent of temperature) and has a value of $c_{\mathrm{steel}}= 475\,\mathrm{J\,kg^{-1}\,K^{-1}}$. How much heat is required to change the temperature of a $50\,\mathrm{kg}\ (110.2\,\mathrm{lb})$ block of steel from a temperature of $T_{\mathrm{A}}= 5\,{}^{\circ}\mathrm{C}$ to a temperature of $T_{\mathrm{B}}= 18\,{}^{\circ}\mathrm{C}$?
 
 We use the definition 1/16 to write, in the general case:
 
@@ -552,7 +552,7 @@ c_{\mathrm{steel}}= \frac{1}{m_{\mathrm{steel}}} \frac{\mathrm{δ}Q}{dT}
 Q_{\mathrm{A}\rightarrow \mathrm{B}}= \int_{\mathrm{A}}^{\mathrm{B}} m_{\mathrm{steel}}c_{\mathrm{steel}}dT
 :::
 
-Since the capacity $c_{\mathrm{steel}}$ is independent of $T$, this integral becomes simply: $Q_{\mathrm{A}\rightarrow \mathrm{B}}= m_{\mathrm{steel}}c_{\mathrm{steel}}\int ^{\mathrm{B}}_{\mathrm{A}}dT = m_{\mathrm{steel}}c_{\mathrm{steel}}(T_{\mathrm{B}}-T_{\mathrm{A}}) = 50 \times 475 \times (18 - 5) = +3.0875 \times 10^{5}J = +308.8 kJ$.
+Since the capacity $c_{\mathrm{steel}}$ is independent of $T$, this integral becomes simply: $Q_{\mathrm{A}\rightarrow \mathrm{B}}= m_{\mathrm{steel}}c_{\mathrm{steel}}\int ^{\mathrm{B}}_{\mathrm{A}}dT = m_{\mathrm{steel}}c_{\mathrm{steel}}(T_{\mathrm{B}}-T_{\mathrm{A}}) = 50 \times 475 \times (18 - 5) = +3.0875 \times 10^{5}\,\mathrm{J} = +308.8\,\mathrm{kJ}$.
 
 During integration, $\int ^{\mathrm{B}}_{\mathrm{A}}dT$ becomes $\Delta T$ (a temperature difference), while $\int ^{\mathrm{B}}_{\mathrm{A}}$ δ$Q$ becomes simply $Q_{\mathrm{A}\rightarrow \mathrm{B}}$ (a transfer between two states). Heat, a *path quantity*, is transferred, while temperature, a *state quantity*, is increased (see Appendix A4 on this topic).
 
@@ -560,7 +560,7 @@ In this book, when we quantify energy transfers, we use the convention of making
 
 A conversion of the temperatures to kelvins would not have changed the value of $\Delta T$. The result would then have been the same.
 
-With an electrical resistance of the power of a standard domestic heater $(2 kW)$, it would take $\Delta t = \frac{Q_{\mathrm{A}\rightarrow \mathrm{B}}}{Q} = \frac{308.8\times 10^{3}}{2\times 10^{3}} = 154 s$ to warm up the steel, just over two minutes. We will see in chapter 4 (*the ideal gas*) that air at constant pressure has a specific thermal capacity three times greater than that of steel.
+With an electrical resistance of the power of a standard domestic heater $(2\,\mathrm{kW})$, it would take $\Delta t = \frac{Q_{\mathrm{A}\rightarrow \mathrm{B}}}{Q} = \frac{308.8\times 10^{3}}{2\times 10^{3}} = 154\,\mathrm{s}$ to warm up the steel, just over two minutes. We will see in chapter 4 (*the ideal gas*) that air at constant pressure has a specific thermal capacity three times greater than that of steel.
 
 ````
 
@@ -653,7 +653,7 @@ The transition from the subjective sensation of hot and cold to the objective me
 
 The issue of graduations remained. The number of graduations varied widely, with artisans merely attempting to reproduce what they had already created themselves; at best, thermometers built by the same person gave roughly similar results. Due to the lack of a universally accepted scale, it was impossible to make measurements in different locations with different instruments for comparison.
 
-In the early 18th century, the Frenchman Guillaume Amontons built an air thermometer based on the measurement of a pressure difference rather than volume. Having observed that if boiling water continued to be heated, its degree of heat did not increase, he used this as a fixed point of reference. Of course, the measurements needed to be corrected by simultaneously measuring atmospheric pressure. This system allowed Amontons to make a major discovery: if the gas pressure increases as the degree of heat increases, conversely, it decreases as the degree of heat decreases. At a minimum, this pressure must become zero, as well as the degree of heat. This extrapolated minimum corresponds to, in modern units, $-239.5^{\circ}\mathrm{C}$… A first measure of absolute zero!
+In the early 18th century, the Frenchman Guillaume Amontons built an air thermometer based on the measurement of a pressure difference rather than volume. Having observed that if boiling water continued to be heated, its degree of heat did not increase, he used this as a fixed point of reference. Of course, the measurements needed to be corrected by simultaneously measuring atmospheric pressure. This system allowed Amontons to make a major discovery: if the gas pressure increases as the degree of heat increases, conversely, it decreases as the degree of heat decreases. At a minimum, this pressure must become zero, as well as the degree of heat. This extrapolated minimum corresponds to, in modern units, $-239.5\,{}^{\circ}\mathrm{C}$… A first measure of absolute zero!
 
 ::::
 
@@ -666,11 +666,11 @@ In the early 18th century, the Frenchman Guillaume Amontons built an air thermom
 
 **Free-Wheeling Bicycle**
 
-A cyclist starts a free wheel descent. With their equipment and bike, their mass is $75 kg (165.3 lb)$. As they pass a point at an altitude of $1200 m (3937 ft)$, their speed is $50 km/h (31.1 mph)$. Exactly $7 \min$ later, as they pass a point at an altitude of $950 m$, their speed is $62 km/h$.
+A cyclist starts a free wheel descent. With their equipment and bike, their mass is $75\,\mathrm{kg}\ (165.3\,\mathrm{lb})$. As they pass a point at an altitude of $1200\,\mathrm{m}\ (3937\,\mathrm{ft})$, their speed is $50\,\mathrm{km/h}\ (31.1\,\mathrm{mph})$. Exactly $7\,\mathrm{min}$ later, as they pass a point at an altitude of $950\,\mathrm{m}$, their speed is $62\,\mathrm{km/h}$.
 
 1. How much energy has the cyclist dissipated in the form of friction between these two points?
 
-Further down the descent, still freewheeling, the cyclist sees their speed stabilize at $45 km/h$ on a slope of $4 \%$.
+Further down the descent, still freewheeling, the cyclist sees their speed stabilize at $45\,\mathrm{km/h}$ on a slope of $4 \%$.
 
 2. What is the power with which the cyclist dissipates energy in the form of friction?
 ```
@@ -679,8 +679,8 @@ Further down the descent, still freewheeling, the cyclist sees their speed stabi
 :label: sol-1-1
 :class: dropdown
 
-1) $\Delta E_{m}= E_{m2}- E_{m1}= -180 kJ$ (the $7 \min$ of time, of course, does not have any importance)
-2) $\dot{Q}_{\mathrm{friction}}= m g |\dot{z}| = 368 W$.
+1) $\Delta E_{m}= E_{m2}- E_{m1}= -180\,\mathrm{kJ}$ (the $7\,\mathrm{min}$ of time, of course, does not have any importance)
+2) $\dot{Q}_{\mathrm{friction}}= m g |\dot{z}| = 368\,\mathrm{W}$.
 
 ```
 
@@ -702,15 +702,15 @@ Simplified diagram of the water circuit inside a steam power plant. The water fo
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-**From A to B** the liquid water is compressed in the pump. It receives a specific work $w_{\mathrm{A}\rightarrow \mathrm{B}}= +50 kJ kg^{-1}$, with no heat transfer.
+**From A to B** the liquid water is compressed in the pump. It receives a specific work $w_{\mathrm{A}\rightarrow \mathrm{B}}= +50\,\mathrm{kJ\,kg^{-1}}$, with no heat transfer.
 
-**From B to C** the water is heated in the boiler, where it exits as steam. It receives a specific heat $q_{\mathrm{B}\rightarrow \mathrm{C}}= +450 kJ kg^{-1}$, without receiving any work.
+**From B to C** the water is heated in the boiler, where it exits as steam. It receives a specific heat $q_{\mathrm{B}\rightarrow \mathrm{C}}= +450\,\mathrm{kJ\,kg^{-1}}$, without receiving any work.
 
-**From C to D** the water expands in the turbine, where it delivers a specific work $w_{\mathrm{C}\rightarrow \mathrm{D}}= -194 kJ kg^{-1}$, without receiving or giving heat.
+**From C to D** the water expands in the turbine, where it delivers a specific work $w_{\mathrm{C}\rightarrow \mathrm{D}}= -194\,\mathrm{kJ\,kg^{-1}}$, without receiving or giving heat.
 
 **From D to A** the water is cooled in a condenser, with no work transfer. It returns to its original state and properties before returning to the pump to be compressed again.
 
-The water flow rate circulating in the plant is $15 kg s^{-1}$.
+The water flow rate circulating in the plant is $15\,\mathrm{kg\,s^{-1}}$.
 
 1. What is the specific power rejected in the form of heat in the condenser?
 
@@ -725,9 +725,9 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 :label: sol-1-2
 :class: dropdown
 
-1) In the end, the water has rejected as much energy as it has received, so $q_{\mathrm{D}\rightarrow \mathrm{A}}= -w_{\mathrm{A}\rightarrow \mathrm{B}}- q_{\mathrm{B}\rightarrow \mathrm{C}}- w_{\mathrm{C}\rightarrow \mathrm{D}}= -306 kJ kg^{-1}$ We ran engines for forty years before we understood this!
-2) $\dot{Q}_{\mathrm{D}\rightarrow \mathrm{A}}=\dot{m}q_{\mathrm{D}\rightarrow \mathrm{A}}= -4.59 MW$
-3) $\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}=\dot{m}w_{\mathrm{C}\rightarrow \mathrm{D}}= -2.91 MW$
+1) In the end, the water has rejected as much energy as it has received, so $q_{\mathrm{D}\rightarrow \mathrm{A}}= -w_{\mathrm{A}\rightarrow \mathrm{B}}- q_{\mathrm{B}\rightarrow \mathrm{C}}- w_{\mathrm{C}\rightarrow \mathrm{D}}= -306\,\mathrm{kJ\,kg^{-1}}$ We ran engines for forty years before we understood this!
+2) $\dot{Q}_{\mathrm{D}\rightarrow \mathrm{A}}=\dot{m}q_{\mathrm{D}\rightarrow \mathrm{A}}= -4.59\,\mathrm{MW}$
+3) $\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}=\dot{m}w_{\mathrm{C}\rightarrow \mathrm{D}}= -2.91\,\mathrm{MW}$
 4) $\eta _{\mathrm{plant}}= \left|\frac{w_{\mathrm{turbine}}+w_{\mathrm{pump}}}{q_{\mathrm{boiler}}}\right| = 32 \%$ (realistic value).
 
 ```
@@ -738,13 +738,13 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 
 **Compression of Springs**
 
-In the laboratory of a company manufacturing automotive suspension systems, an engineer compares the characteristics of three springs of different geometry. To do this, s/he measures the force $F$ (in $N)$ exerted by each spring as a function of its length $l$ (in $m)$, and models these behaviors as follows:
+In the laboratory of a company manufacturing automotive suspension systems, an engineer compares the characteristics of three springs of different geometry. To do this, s/he measures the force $F$ (in $\mathrm{N})$ exerted by each spring as a function of its length $l$ (in $\mathrm{m})$, and models these behaviors as follows:
 
 - $F_{\mathrm{A} (l)}= 8 \times 10^{3}- 2 \times 10^{3}l$
 - $F_{\mathrm{B} (l)}= 8 \times 10^{3}- 3 \times 10^{3}l^{1.6}$
 - $F_{\mathrm{C} (l)}= 0.1 \times 10^{3}l^{-3}$
 
-What is the amount of work required to compress each of these springs from a length of $40 cm (15.74 in)$ down to a length of $12 cm (4.724 in)$?
+What is the amount of work required to compress each of these springs from a length of $40\,\mathrm{cm}\ (15.74\,\mathrm{in})$ down to a length of $12\,\mathrm{cm}\ (4.724\,\mathrm{in})$?
 
 :::{figure} ../images/fig-1-9.jpg
 :label: fig-1-9
@@ -787,11 +787,11 @@ Experiment conducted with a powerful spring. The piston compresses the spring fr
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-**From 1 to 2:** The experimenter compresses a spring from a length of $25 cm$ to a length of $8 cm$. The spring exerts a force related to its length (in meters) by the relation: $F = 25.4 \times 10^{3}- 40 \times 10^{3}l$ where $F$ is the force (in $N)$; and $l$ is the length of the spring (in $m)$.
+**From 1 to 2:** The experimenter compresses a spring from a length of $25\,\mathrm{cm}$ to a length of $8\,\mathrm{cm}$. The spring exerts a force related to its length (in meters) by the relation: $F = 25.4 \times 10^{3}- 40 \times 10^{3}l$ where $F$ is the force (in $\mathrm{N})$; and $l$ is the length of the spring (in $\mathrm{m})$.
 
-**From 2 to 3:** When the length of the spring reaches $8 cm$, the experimenter blocks the piston’s movement. A solid block is then inserted between the piston wall and the spring. The force on the piston (which has not moved) increases until reaching $32 kN$.
+**From 2 to 3:** When the length of the spring reaches $8\,\mathrm{cm}$, the experimenter blocks the piston’s movement. A solid block is then inserted between the piston wall and the spring. The force on the piston (which has not moved) increases until reaching $32\,\mathrm{kN}$.
 
-**From 3 to 4:** Once the block has been inserted, the experimenter reverses the motion with the piston until the final length reaches again $25 cm$.
+**From 3 to 4:** Once the block has been inserted, the experimenter reverses the motion with the piston until the final length reaches again $25\,\mathrm{cm}$.
 
 **From 4 to 1:** The block is removed without moving the piston, and the force on the piston returns to the value it had at the beginning of the experiment.
 
@@ -807,7 +807,7 @@ We want to quantify the energy received and then rejected by the {spring + block
 
 5. In the end, how much energy did the experimenter receive or spend during the experiment?
 
-6. At what frequency should the experiment be repeated for the power to reach $25 hp$, that is, $18.4 kW$?
+6. At what frequency should the experiment be repeated for the power to reach $25\,\mathrm{hp}$, that is, $18.4\,\mathrm{kW}$?
 ```
 
 ```{solution} prob-1-4
@@ -819,11 +819,11 @@ We want to quantify the energy received and then rejected by the {spring + block
 :alt: Force F against length l. Compression runs up a sloping line from 1 to 2, the force jumps vertically to 3, the return runs down a parallel line to 4, then the force drops back to 1.
 :::
 
-2) $W_{1\rightarrow 2}= +3.196 kJ$
+2) $W_{1\rightarrow 2}= +3.196\,\mathrm{kJ}$
 3) $F_{(l)3\rightarrow 4}= 35.2 \times 10^{3}- 40 \times 10^{3}l$
-4) $W_{3\rightarrow 4}= -4.862 kJ$
-5) $W_{\mathrm{cycle}}= 1.666 kJ$
-6) $f = 11.04 s^{-1}$ (11 times per second)
+4) $W_{3\rightarrow 4}= -4.862\,\mathrm{kJ}$
+5) $W_{\mathrm{cycle}}= 1.666\,\mathrm{kJ}$
+6) $f = 11.04\,\mathrm{s^{-1}}$ (11 times per second)
 
 ```
 
@@ -835,19 +835,19 @@ We want to quantify the energy received and then rejected by the {spring + block
 
 A student exhausted from doing integral calculus with springs wishes to take a bath.
 
-Tap water arrives at a temperature of $10^{\circ}C (50 ^{\circ} F)$ in the electric water heater; it has a constant thermal capacity of $c_{\mathrm{liquid\ water}}= 4.2 kJ kg^{-1}K^{-1}$ and a constant density $\rho _{\mathrm{liquid\ water}}= 10^{3}kg m^{-3}$.
+Tap water arrives at a temperature of $10\,{}^{\circ}\mathrm{C}\ (50\,{}^{\circ}\mathrm{F})$ in the electric water heater; it has a constant thermal capacity of $c_{\mathrm{liquid\ water}}= 4.2\,\mathrm{kJ\,kg^{-1}\,K^{-1}}$ and a constant density $\rho _{\mathrm{liquid\ water}}= 10^{3}\,\mathrm{kg\,m^{-3}}$.
 
-1. How much energy is needed to heat the water to $40^{\circ}C (104 ^{\circ} F)$ in order to fill a bathtub of $270 L (10.57 US gal)$?
+1. How much energy is needed to heat the water to $40\,{}^{\circ}\mathrm{C}\ (104\,{}^{\circ}\mathrm{F})$ in order to fill a bathtub of $270\,\mathrm{L}\ (10.57\,\mathrm{US\ gal})$?
 
-2. How long will it take the heater to increase the temperature of the water if its heating power is $\dot{Q}= +2 kW$?
+2. How long will it take the heater to increase the temperature of the water if its heating power is $\dot{Q}= +2\,\mathrm{kW}$?
 ```
 
 ```{solution} prob-1-5
 :label: sol-1-5
 :class: dropdown
 
-1) $Q_{\mathrm{water}}= \rho _{\mathrm{water}}V_{\mathrm{water}}c_{\mathrm{water}}\Delta T = +34.02 MJ$
-2) $\Delta t = \frac{Q_{\mathrm{water}}}{\dot{Q}} = 4.7 h$
+1) $Q_{\mathrm{water}}= \rho _{\mathrm{water}}V_{\mathrm{water}}c_{\mathrm{water}}\Delta T = +34.02\,\mathrm{MJ}$
+2) $\Delta t = \frac{Q_{\mathrm{water}}}{\dot{Q}} = 4.7\,\mathrm{h}$
 
 ```
 
@@ -857,7 +857,7 @@ Tap water arrives at a temperature of $10^{\circ}C (50 ^{\circ} F)$ in the elect
 
 **Hydraulic Jack**
 
-We want to lift a vehicle with a mass of $1200 kg (2645.5 lb)$ using the hydraulic jack schematized in figure 1.11. The surface area of the left piston is $5 cm^{2} (0.775 sq in)$.
+We want to lift a vehicle with a mass of $1200\,\mathrm{kg}\ (2645.5\,\mathrm{lb})$ using the hydraulic jack schematized in figure 1.11. The surface area of the left piston is $5\,\mathrm{cm^{2}}\ (0.775\,\mathrm{sq\ in})$.
 
 :::{figure} ../images/fig-1-11.jpg
 :label: fig-1-11
@@ -873,11 +873,11 @@ The oil within the jack is assumed to be incompressible, meaning its volume is c
 
 The purpose of the setup is to allow an average-sized person to lift and hold the vehicle in place with the left piston (whose end is equipped with handles).
 
-1. Design the right piston (under the vehicle) so that the force in the left piston does not exceed $100 N (22.48 lbf)$.
+1. Design the right piston (under the vehicle) so that the force in the left piston does not exceed $100\,\mathrm{N}\ (22.48\,\mathrm{lbf})$.
 
 2. What is the power required to hold the vehicle in place?
 
-We want to lift the vehicle by $25 cm (9.843 in)$, in less than 30 seconds.
+We want to lift the vehicle by $25\,\mathrm{cm}\ (9.843\,\mathrm{in})$, in less than 30 seconds.
 
 3. How far would the left piston need to be pushed for this?
 
@@ -888,10 +888,10 @@ We want to lift the vehicle by $25 cm (9.843 in)$, in less than 30 seconds.
 :label: sol-1-6
 :class: dropdown
 
-1) $A_{2}\le \frac{F_{2}}{p_{2}} = \frac{F_{2}}{p_{1}} = 5.89 \times 10^{-2}m^{2}= 589\,\mathrm{cm^{2}}$ ($91.3\,\mathrm{sq\,in}$)
+1) $A_{2}\le \frac{F_{2}}{p_{2}} = \frac{F_{2}}{p_{1}} = 5.89 \times 10^{-2}\,\mathrm{m^{2}}= 589\,\mathrm{cm^{2}}$ ($91.3\,\mathrm{sq\,in}$)
 2) $\dot{W} = 0\,\mathrm{W}$ of course, since there is no movement…
-3) By calculating the swept oil volume $V$, $d_{1}= \frac{V_{1}}{A_{1}} = \frac{V_{2}}{A_{1}} = 29.43 m$, an impracticable length, which can be avoided by adding a pumping mechanism.
-4) $\dot{W}_{\mathrm{mean}}\le \frac{W_{\mathrm{A}\rightarrow \mathrm{B}}}{\Delta t} = 98.1 W$.
+3) By calculating the swept oil volume $V$, $d_{1}= \frac{V_{1}}{A_{1}} = \frac{V_{2}}{A_{1}} = 29.43\,\mathrm{m}$, an impracticable length, which can be avoided by adding a pumping mechanism.
+4) $\dot{W}_{\mathrm{mean}}\le \frac{W_{\mathrm{A}\rightarrow \mathrm{B}}}{\Delta t} = 98.1\,\mathrm{W}$.
 
 ```
 
@@ -901,7 +901,7 @@ We want to lift the vehicle by $25 cm (9.843 in)$, in less than 30 seconds.
 
 **Water Turbine**
 
-A constant flow rate of $1200 kg s^{-1}$ of water passes through a small hydraulic power plant represented in figure 1.12.
+A constant flow rate of $1200\,\mathrm{kg\,s^{-1}}$ of water passes through a small hydraulic power plant represented in figure 1.12.
 
 :::{figure} ../images/fig-1-12.jpg
 :label: fig-1-12
@@ -913,10 +913,10 @@ Schematic diagram of a water turbine. Water enters at the top left, rotates the 
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-- At point $1$, the water arrives at a speed of $3 m s^{-1}$ with a temperature of $T_{1}= 5^{\circ}C$ and an altitude $z_{1}= 75 m (246.1 ft)$.
-- At point $2$, it exits at a speed of $2.5 m s^{-1}$ with a temperature $T_{2}= 5.04^{\circ}C$ and an altitude $z_{2}= 4 m (13.12 ft)$.
+- At point $1$, the water arrives at a speed of $3\,\mathrm{m\,s^{-1}}$ with a temperature of $T_{1}= 5\,{}^{\circ}\mathrm{C}$ and an altitude $z_{1}= 75\,\mathrm{m}\ (246.1\,\mathrm{ft})$.
+- At point $2$, it exits at a speed of $2.5\,\mathrm{m\,s^{-1}}$ with a temperature $T_{2}= 5.04\,{}^{\circ}\mathrm{C}$ and an altitude $z_{2}= 4\,\mathrm{m}\ (13.12\,\mathrm{ft})$.
 
-The water pressure is the same at 1 and 2, and the velocity profile of the water at each point is approximately uniform. The water has a specific thermal capacity of $c_{\mathrm{liquid} \mathrm{water}}= 4.2 kJ kg^{-1}K^{-1}$.
+The water pressure is the same at 1 and 2, and the velocity profile of the water at each point is approximately uniform. The water has a specific thermal capacity of $c_{\mathrm{liquid} \mathrm{water}}= 4.2\,\mathrm{kJ\,kg^{-1}\,K^{-1}}$.
 
 1. What is the specific mechanical power received or supplied by the water as it passes through the power plant?
 
@@ -929,9 +929,9 @@ The water pressure is the same at 1 and 2, and the velocity profile of the water
 :label: sol-1-7
 :class: dropdown
 
-1) $\Delta e_{m}= -697.9 J kg^{-1}$ (so, a loss by water)
+1) $\Delta e_{m}= -697.9\,\mathrm{J\,kg^{-1}}$ (so, a loss by water)
 2) $q_{1\rightarrow 2}= +168\,\mathrm{J\,kg^{-1}}$
-3) $\dot{W}_{\mathrm{turbine}}=\dot{m}(\Delta e_{m}+ q_{1\rightarrow 2}) = -635.9 kW$.
+3) $\dot{W}_{\mathrm{turbine}}=\dot{m}(\Delta e_{m}+ q_{1\rightarrow 2}) = -635.9\,\mathrm{kW}$.
 
 ```
 
@@ -953,13 +953,13 @@ Schematic diagram of a boiler used for heating a building. The water (C $\righta
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-The water enters the boiler at a temperature $T_{\mathrm{C}}= 20^{\circ}C (68 ^{\circ} F)$ and exits at $T_{\mathrm{D}}= 70^{\circ}C (158 ^{\circ} F)$, with a flow rate $\dot{V}_{\mathrm{water}}= 0.25 L s^{-1}(0.054 99 imp gal)$.
+The water enters the boiler at a temperature $T_{\mathrm{C}}= 20\,{}^{\circ}\mathrm{C}\ (68\,{}^{\circ}\mathrm{F})$ and exits at $T_{\mathrm{D}}= 70\,{}^{\circ}\mathrm{C}\ (158\,{}^{\circ}\mathrm{F})$, with a flow rate $\dot{V}_{\mathrm{water}}= 0.25\,\mathrm{L\,s^{-1}}\ (0.054 99\,\mathrm{imp\ gal})$.
 
-The combustion chamber admits air at $T_{\mathrm{A}}= 8^{\circ}C (46.4 ^{\circ} F)$ and it exits through the chimney at a temperature $T_{\mathrm{B}}= 120^{\circ}C (248 ^{\circ} F)$; the air flow rate is $\dot{m}_{\mathrm{air}}= 0.5 kg s^{-1}$.
+The combustion chamber admits air at $T_{\mathrm{A}}= 8\,{}^{\circ}\mathrm{C}\ (46.4\,{}^{\circ}\mathrm{F})$ and it exits through the chimney at a temperature $T_{\mathrm{B}}= 120\,{}^{\circ}\mathrm{C}\ (248\,{}^{\circ}\mathrm{F})$; the air flow rate is $\dot{m}_{\mathrm{air}}= 0.5\,\mathrm{kg\,s^{-1}}$.
 
-- Specific heat of combustion of kerosene: $46.4 MJ kg^{-1}$
-- Specific thermal capacity of liquid water: $4.18 kJ kg^{-1}K^{-1}$
-- Specific thermal capacity of air at constant pressure: $1.15 kJ kg^{-1}K^{-1}$
+- Specific heat of combustion of kerosene: $46.4\,\mathrm{MJ\,kg^{-1}}$
+- Specific thermal capacity of liquid water: $4.18\,\mathrm{kJ\,kg^{-1}\,K^{-1}}$
+- Specific thermal capacity of air at constant pressure: $1.15\,\mathrm{kJ\,kg^{-1}\,K^{-1}}$
 
 1. What is the hourly consumption of kerosene by the boiler?
 
@@ -988,26 +988,26 @@ A helicopter is equipped with two turboshaft engines, namely, gas turbines whose
 :enumerator: 1.14
 :alt: A Sikorsky S-76B helicopter, equipped with two P&WC pt-6b turboshaft engines, each with 980 hp. The airflow through the engines is shown in a schematic diagram. We will study these engines in more detail in chapter 10 (air-based power cycles).
 
-A Sikorsky S-76B helicopter, equipped with two *P&WC* pt-6b turboshaft engines, each with $980 hp$. The airflow through the engines is shown in a schematic diagram. We will study these engines in more detail in chapter 10 (*air-based power cycles*).
+A Sikorsky S-76B helicopter, equipped with two *P&WC* pt-6b turboshaft engines, each with $980\,\mathrm{hp}$. The airflow through the engines is shown in a schematic diagram. We will study these engines in more detail in chapter 10 (*air-based power cycles*).
 :::
 
 *Helicopter photo* CC-by-sa *Maarten Visser (cropped)*; *Diagram* CC-by-sa *Olivier Cleynen*
 
-Each of the two engines admits atmospheric air at a temperature of $15^{\circ}C$. The air is compressed, heated, and then expanded, which allows work to be generated to rotate the rotors. At the engine outlet, the air is discharged at atmospheric pressure and a temperature of $360^{\circ}C (680 ^{\circ} F)$.
+Each of the two engines admits atmospheric air at a temperature of $15\,{}^{\circ}\mathrm{C}$. The air is compressed, heated, and then expanded, which allows work to be generated to rotate the rotors. At the engine outlet, the air is discharged at atmospheric pressure and a temperature of $360\,{}^{\circ}\mathrm{C}\ (680\,{}^{\circ}\mathrm{F})$.
 
-At constant pressure, the specific thermal capacity of air is approximately $c_{p \mathrm{air}}= 1050 J kg^{-1}K^{-1}$. The combustion of kerosene releases $q_{\mathrm{kerosene}}= 46 MJ kg^{-1}$.
+At constant pressure, the specific thermal capacity of air is approximately $c_{p \mathrm{air}}= 1050\,\mathrm{J\,kg^{-1}\,K^{-1}}$. The combustion of kerosene releases $q_{\mathrm{kerosene}}= 46\,\mathrm{MJ\,kg^{-1}}$.
 
 1. What is the specific power rejected by the engines in the form of heat to the atmosphere? *Hint: this is the specific heat that the rejected air must lose to return to its initial temperature.*
 
-The flight manual indicates that in the combustion chamber (the part of the engine where the fuel is burned), the air is admitted at a temperature of $250^{\circ}C$ and is heated by the combustion, at constant pressure, up to $776^{\circ}C (1428.8 ^{\circ} F)$.
+The flight manual indicates that in the combustion chamber (the part of the engine where the fuel is burned), the air is admitted at a temperature of $250\,{}^{\circ}\mathrm{C}$ and is heated by the combustion, at constant pressure, up to $776\,{}^{\circ}\mathrm{C}\ (1428.8\,{}^{\circ}\mathrm{F})$.
 
 2. What is the specific power generated by the engines in the form of work? *Hint: in the end, the net energy supplied by the air in the form of work and heat had been supplied to it in the combustion chamber.*
 
-In order to maintain the helicopter in stationary flight at full load, the rotors require a total power from the two engines in the form of work of $1.32 MW$ (approximately $1800 hp)$.
+In order to maintain the helicopter in stationary flight at full load, the rotors require a total power from the two engines in the form of work of $1.32\,\mathrm{MW}$ (approximately $1800\,\mathrm{hp})$.
 
 3. What is the total air flow rate that needs to be admitted to the two turboshaft engines?
 
-4. What is the total power (in $W)$ to be supplied in the two combustion chambers?
+4. What is the total power (in $\mathrm{W})$ to be supplied in the two combustion chambers?
 
 5. What is the hourly consumption of kerosene for the helicopter in stationary flight?
 ```
@@ -1016,15 +1016,15 @@ In order to maintain the helicopter in stationary flight at full load, the rotor
 :label: sol-1-9
 :class: dropdown
 
-1) $q_{\mathrm{rejected}}= +362.25 kJ kg^{-1}$
+1) $q_{\mathrm{rejected}}= +362.25\,\mathrm{kJ\,kg^{-1}}$
 2) $q_{\mathrm{chamber}}+ w_{\mathrm{shaft}}+ q_{\mathrm{atmospheric\ cooling}}= 0$ or
 $q_{\mathrm{chamber}}+ w_{\mathrm{shaft}}- q_{\mathrm{rejected}}= 0$; thus we have
-$w_{\mathrm{shaft}}= -q_{\mathrm{chamber}}+ q_{\mathrm{rejected}}= -190.1 kJ kg^{-1}$
+$w_{\mathrm{shaft}}= -q_{\mathrm{chamber}}+ q_{\mathrm{rejected}}= -190.1\,\mathrm{kJ\,kg^{-1}}$
 (these powers do not depend on the mass flow,
 and are independent of the number of engines
 taken into account).
-3) $\dot{m}_{\mathrm{air}}= 6.95 kg s^{-1}$
-4) $\dot{Q}_{\mathrm{chambers}}= 3.836 MW$
-5) $\dot{m}_{\mathrm{kerosene}}= \frac{\dot{Q}_{\mathrm{chambers}}}{q_{\mathrm{kerosene}}} = 300.2 kg h^{-1}$ (realistic value).
+3) $\dot{m}_{\mathrm{air}}= 6.95\,\mathrm{kg\,s^{-1}}$
+4) $\dot{Q}_{\mathrm{chambers}}= 3.836\,\mathrm{MW}$
+5) $\dot{m}_{\mathrm{kerosene}}= \frac{\dot{Q}_{\mathrm{chambers}}}{q_{\mathrm{kerosene}}} = 300.2\,\mathrm{kg\,h^{-1}}$ (realistic value).
 
 ```

@@ -54,7 +54,7 @@ We will call *ideal gas* a fluid in the gaseous state whose product of pressure 
 pv = RT
 :::
 
-by definition for an ideal gas, where $p$ is the pressure $(Pa)$, $v$ is the specific volume $(m^{3}kg^{-1})$, $T$ is the temperature $(K)$, and $R$ is the gas constant of the considered gas $(J K^{-1}kg^{-1})$.
+by definition for an ideal gas, where $p$ is the pressure $(\mathrm{Pa})$, $v$ is the specific volume $(\mathrm{m^{3}\,kg^{-1}})$, $T$ is the temperature $(\mathrm{K})$, and $R$ is the gas constant of the considered gas $(\mathrm{J\,K^{-1}\,kg^{-1}})$.
 
 Equation 4/1 is called the *equation of state of ideal gases*. It can also be expressed in terms of mass:
 
@@ -64,7 +64,7 @@ Equation 4/1 is called the *equation of state of ideal gases*. It can also be ex
 pV = mRT
 :::
 
-where $V$ is the volume $(m^{3})$, and $m$ is the mass of the gas considered $(kg)$.
+where $V$ is the volume $(\mathrm{m^{3}})$, and $m$ is the mass of the gas considered $(\mathrm{kg})$.
 
 :::{aside}
 « The change in temperature occasioned in gases by a change in volume may be regarded as one of the most important facts of physics, owing to the numerous consequences it entails, and at the same time as one of the most difficult to elucidate and to measure by decisive experiments. It appears in several circumstances to present singular anomalies. »
@@ -84,13 +84,13 @@ It is also possible to express Equation 4/2 in terms of the amount of substance 
 :label: ex-4-1
 :enumerator: 4.1
 
-A mass of $2 kg$ of gas with a constant $R = 100 J K^{-1}kg^{-1}$ is contained in a reservoir of $200 L (52.83 US gal)$ at a pressure of $3 bar (43.51 psi)$. What is its temperature?
+A mass of $2\,\mathrm{kg}$ of gas with a constant $R = 100\,\mathrm{J\,K^{-1}\,kg^{-1}}$ is contained in a reservoir of $200\,\mathrm{L}\ (52.83\,\mathrm{US\ gal})$ at a pressure of $3\,\mathrm{bar}\ (43.51\,\mathrm{psi})$. What is its temperature?
 
-We start from Equation 4/2 to express the temperature: $T = \frac{p V}{m R} = \frac{3\times 10^{5}\times 0.2}{2\times 100} = 300 K = 26.85^{\circ}C = 80.33 ^{\circ} F$.
+We start from Equation 4/2 to express the temperature: $T = \frac{p V}{m R} = \frac{3\times 10^{5}\times 0.2}{2\times 100} = 300\,\mathrm{K} = 26.85\,{}^{\circ}\mathrm{C} = 80.33\,{}^{\circ}\mathrm{F}$.
 
 Admirable Émile! The simplicity of this calculation will be missed in the next chapter.
 
-The only thorn in this equation concerns the units, which must be properly converted to SI: $200 L = 0.2 m^{3}$ and $3 bar = 3 \times 10^{5}Pa$. The temperature is always in kelvins.
+The only thorn in this equation concerns the units, which must be properly converted to SI: $200\,\mathrm{L} = 0.2\,\mathrm{m^{3}}$ and $3\,\mathrm{bar} = 3 \times 10^{5}\,\mathrm{Pa}$. The temperature is always in kelvins.
 
 ````
 
@@ -98,17 +98,17 @@ The only thorn in this equation concerns the units, which must be properly conve
 :label: ex-4-2
 :enumerator: 4.2
 
-Atmospheric air can be modeled as an ideal gas with $R_{\mathrm{air}}= 287 J kg^{-1}K^{-1}$. Under ambient conditions $(1 bar, 20^{\circ}C$, that is, $14.5 psi$ and $68 ^{\circ} F)$, what are the specific volume and the density of the atmosphere?
+Atmospheric air can be modeled as an ideal gas with $R_{\mathrm{air}}= 287\,\mathrm{J\,kg^{-1}\,K^{-1}}$. Under ambient conditions $(1\,\mathrm{bar}, 20\,{}^{\circ}\mathrm{C}$, that is, $14.5\,\mathrm{psi}$ and $68\,{}^{\circ}\mathrm{F})$, what are the specific volume and the density of the atmosphere?
 
-We start from Equation 4/1 to express the specific volume: $v = \frac{R T}{p} = \frac{287\times (20+273.15)}{1\times 10^{5}} = 0.841 m^{3}kg^{-1}$. The density then follows simply: $\rho = \frac{1}{v} = 1.189 kg m^{-3}$.
+We start from Equation 4/1 to express the specific volume: $v = \frac{R T}{p} = \frac{287\times (20+273.15)}{1\times 10^{5}} = 0.841\,\mathrm{m^{3}\,kg^{-1}}$. The density then follows simply: $\rho = \frac{1}{v} = 1.189\,\mathrm{kg\,m^{-3}}$.
 
-Once again, forgetting to convert the temperature units to kelvins would be fatal (try using $0^{\circ}C$ or $0 ^{\circ} F$).
+Once again, forgetting to convert the temperature units to kelvins would be fatal (try using $0\,{}^{\circ}\mathrm{C}$ or $0\,{}^{\circ}\mathrm{F}$).
 
-In one cubic meter $(220 gal imp)$, we have only $1.2 kg (2.6 lb)$ of air. This is very little, especially when compared to liquid water $(1000 kg$ for the same volume). Air machines typically operate with large volumetric flow rates.
+In one cubic meter $(220\,\mathrm{gal\ imp})$, we have only $1.2\,\mathrm{kg}\ (2.6\,\mathrm{lb})$ of air. This is very little, especially when compared to liquid water $(1000\,\mathrm{kg}$ for the same volume). Air machines typically operate with large volumetric flow rates.
 
 ````
 
-[^ch4-fn1]: Sometimes in other books, the constant in $J K^{-1}kg^{-1}$ is denoted as $r$. The quantity then denoted $R = 8.3143 J K^{-1}mol^{-1}$ is universal, and gases adopt different values of $r$ depending on their molar mass $M \equiv \frac{m}{n}$. In this book, we do not quantify amounts of substance.
+[^ch4-fn1]: Sometimes in other books, the constant in $\mathrm{J\,K^{-1}\,kg^{-1}}$ is denoted as $r$. The quantity then denoted $R = 8.3143\,\mathrm{J\,K^{-1}\,mol^{-1}}$ is universal, and gases adopt different values of $r$ depending on their molar mass $M \equiv \frac{m}{n}$. In this book, we do not quantify amounts of substance.
 
 (sec-4-1-3)=
 ### 4.1.3 What does an ideal gas represent?
@@ -155,7 +155,7 @@ For now, we will remember that the ideal gas model works better:
 These conditions ensure that the attractive forces between molecules can only play a minor role in the overall behavior of the gas. They are met for air in the vast majority of engineering applications. We will use the value
 
 :::{math}
-R_{\mathrm{air}}= 287 J kg^{-1}K^{-1} for pure air in our machines.
+R_{\mathrm{air}}= 287\,\mathrm{J\,kg^{-1}\,K^{-1}}\quad\text{for pure air in our machines.}
 :::
 
 (sec-4-1-5)=
@@ -195,7 +195,7 @@ We have already discussed the concept of thermal capacity in the first chapter (
 c = \frac{\mathrm{δ}q}{dT}
 :::
 
-where $c$ is the specific thermal capacity $(J K^{-1}kg^{-1})$, δ$q$ the (specific) infinitesimal heat transfer $(J kg^{-1})$, and $dT$ the produced infinitesimal change in temperature $(K)$.
+where $c$ is the specific thermal capacity $(\mathrm{J\,K^{-1}\,kg^{-1}})$, δ$q$ the (specific) infinitesimal heat transfer $(\mathrm{J\,kg^{-1}})$, and $dT$ the produced infinitesimal change in temperature $(\mathrm{K})$.
 
 Since the temperature of a gas also varies when work is done on it or by it, there are an infinite number of different ways to change its temperature by one degree, by combining heat and work (figure 4.2). Each of these requires a unique amount of heat; thus, there are *infinitely many thermal capacities* associated with it.
 
@@ -215,7 +215,7 @@ Among these, two particular values (figure 4.3) serve as references for describi
 
 **the thermal capacity at constant pressure:** $c_{p}$.
 
-These two quantities are properties (or state quantities, see Appendix A4 p. 316), and we will soon use them to quantify energy in gases. In an ideal gas, $c_{v}$ and $c_{p}$ are independent of temperature. In real gases, these capacities vary with temperature (figure 4.4), but for most hand-written engineering applications, it is reasonable to use average values. For air, we will take $c_{v (\mathrm{air})}= 718 J kg^{-1}K^{-1}$ and $c_{p (\mathrm{air})}= 1005 J kg^{-1}K^{-1}$.
+These two quantities are properties (or state quantities, see Appendix A4 p. 316), and we will soon use them to quantify energy in gases. In an ideal gas, $c_{v}$ and $c_{p}$ are independent of temperature. In real gases, these capacities vary with temperature (figure 4.4), but for most hand-written engineering applications, it is reasonable to use average values. For air, we will take $c_{v (\mathrm{air})}= 718\,\mathrm{J\,kg^{-1}\,K^{-1}}$ and $c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}}$.
 
 :::{figure} ../images/fig-4-3.jpg
 :label: fig-4-3
@@ -235,9 +235,9 @@ Definitions of heat capacities. On the left, the volume is fixed and the specifi
 Specific thermal capacity of air as a function of temperature. There is a noticeable change in values in the temperature range used in engineering, which we will neglect in the scope of this book.
 :::
 
-*Data from NBS Circular 564 “Tables of Thermal Properties of Gases” (1955) up to* $1000 K$*, calculated*
+*Data from NBS Circular 564 “Tables of Thermal Properties of Gases” (1955) up to* $1000\,\mathrm{K}$*, calculated*
 
-*according to the model of B. G. Kyle in “Chemical and Process Thermodynamics” (1984) above* $1000 K$*, and published by Israel Urieli*
+*according to the model of B. G. Kyle in “Chemical and Process Thermodynamics” (1984) above* $1000\,\mathrm{K}$*, and published by Israel Urieli*
 
 (sec-4-2-2)=
 ### 4.2.2 Difference of thermal capacities
@@ -356,7 +356,7 @@ Mathematically, we can write it as:
 u = f(T)
 :::
 
-The function $f$ can be evaluated with an experiment in which the change of $u$ is quantified. For example, during a process at constant volume $q = \Delta u$ and $q = c_{v}\Delta T$. We can thus assert that the function $f$ is a simple proportional relation. With the internal energy arbitrarily set to zero at zero temperature $(u = 0 J kg^{-1}$ when $T = 0 K)$, we obtain:
+The function $f$ can be evaluated with an experiment in which the change of $u$ is quantified. For example, during a process at constant volume $q = \Delta u$ and $q = c_{v}\Delta T$. We can thus assert that the function $f$ is a simple proportional relation. With the internal energy arbitrarily set to zero at zero temperature $(u = 0\,\mathrm{J\,kg^{-1}}$ when $T = 0\,\mathrm{K})$, we obtain:
 
 :::{math}
 :label: eq-4-11
@@ -364,9 +364,9 @@ The function $f$ can be evaluated with an experiment in which the change of $u$ 
 u = c_{v}T
 :::
 
-for any ideal gas, regardless of the process (reversible or not), where $u$ is the specific internal energy $(J kg^{-1})$; $T$ is the temperature $(K)$;
+for any ideal gas, regardless of the process (reversible or not), where $u$ is the specific internal energy $(\mathrm{J\,kg^{-1}})$; $T$ is the temperature $(\mathrm{K})$;
 
-and $c_{v}$ is the specific thermal capacity at constant volume $(J kg^{-1}K^{-1})$.
+and $c_{v}$ is the specific thermal capacity at constant volume $(\mathrm{J\,kg^{-1}\,K^{-1}})$.
 
 For a mass $m$ of ideal gas, we have of course:
 
@@ -384,9 +384,9 @@ On the other hand, it should be noted that this equation 4/11, which results fro
 :label: ex-4-3
 :enumerator: 4.3
 
-The specific thermal capacity at constant volume for air is measured at $c_{v (\mathrm{air})}= 718 J kg^{-1}K^{-1}$. We take a mass of $0.5 kg$ of air at $20^{\circ}C$ and transfer $+15 kJ$ as heat and $-10 kJ$ as work. What is its final temperature?
+The specific thermal capacity at constant volume for air is measured at $c_{v (\mathrm{air})}= 718\,\mathrm{J\,kg^{-1}\,K^{-1}}$. We take a mass of $0.5\,\mathrm{kg}$ of air at $20\,{}^{\circ}\mathrm{C}$ and transfer $+15\,\mathrm{kJ}$ as heat and $-10\,\mathrm{kJ}$ as work. What is its final temperature?
 
-We know that the energy has varied with the transfers: $\Delta U = W_{\mathrm{A}\rightarrow \mathrm{B}}+ Q_{\mathrm{A}\rightarrow \mathrm{B}}= m c_{v}\Delta T$. Thus, the temperature has varied proportionally: $T_{\mathrm{B}}= T_{\mathrm{A}}+ \frac{\Delta U}{m c_{v}} = T_{\mathrm{A}}+ \frac{W_{\mathrm{A}\rightarrow \mathrm{B}}+ Q_{\mathrm{A}\rightarrow \mathrm{B}}}{m c_{v}}= 20 + \frac{-10\times 10^{3}+(+15\times 10^{3})}{0.5\times 718}= 33.92^{\circ}C$.
+We know that the energy has varied with the transfers: $\Delta U = W_{\mathrm{A}\rightarrow \mathrm{B}}+ Q_{\mathrm{A}\rightarrow \mathrm{B}}= m c_{v}\Delta T$. Thus, the temperature has varied proportionally: $T_{\mathrm{B}}= T_{\mathrm{A}}+ \frac{\Delta U}{m c_{v}} = T_{\mathrm{A}}+ \frac{W_{\mathrm{A}\rightarrow \mathrm{B}}+ Q_{\mathrm{A}\rightarrow \mathrm{B}}}{m c_{v}}= 20 + \frac{-10\times 10^{3}+(+15\times 10^{3})}{0.5\times 718}= 33.92\,{}^{\circ}\mathrm{C}$.
 
 Good old James! We only need to quantify the energy changes to know the temperature, and vice versa.
 
@@ -421,15 +421,15 @@ Using the equation 4/8 that we developed earlier, we can simplify this expressio
 h = c_{p}T
 :::
 
-For any ideal gas, regardless of the process (reversible or not), where $h$ is the specific enthalpy $(J kg^{-1})$; $T$ is the temperature $(K)$; and $c_{p}$ is the specific thermal capacity at constant pressure $(J kg^{-1}K^{-1})$.
+For any ideal gas, regardless of the process (reversible or not), where $h$ is the specific enthalpy $(\mathrm{J\,kg^{-1}})$; $T$ is the temperature $(\mathrm{K})$; and $c_{p}$ is the specific thermal capacity at constant pressure $(\mathrm{J\,kg^{-1}\,K^{-1}})$.
 
 ````{prf:example}
 :label: ex-4-4
 :enumerator: 4.4
 
-The specific thermal capacity at constant pressure for air is measured at $c_{p (\mathrm{air})}= 1005 J kg^{-1}K^{-1}$. A flow rate of $2 kg s^{-1}$ of air passes through a compressor, where its temperature increases by $150^{\circ}C$. What is the power supplied by the compressor to the air?
+The specific thermal capacity at constant pressure for air is measured at $c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}}$. A flow rate of $2\,\mathrm{kg\,s^{-1}}$ of air passes through a compressor, where its temperature increases by $150\,{}^{\circ}\mathrm{C}$. What is the power supplied by the compressor to the air?
 
-We know that the change in energy is directly proportional to the change in temperature. Using equations 3/14 and 4/14, we obtain: $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}+\dot{Q}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m} \Delta h =\dot{m} c_{p}\Delta T = 2 \times 1005 \times (+150) = +301.5 kW$.
+We know that the change in energy is directly proportional to the change in temperature. Using equations 3/14 and 4/14, we obtain: $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}+\dot{Q}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m} \Delta h =\dot{m} c_{p}\Delta T = 2 \times 1005 \times (+150) = +301.5\,\mathrm{kW}$.
 
 With an ideal gas, a simple thermometer is enough to quantify energy…
 
@@ -567,11 +567,11 @@ during a reversible process at constant pressure, in an open system.
 :label: ex-4-5
 :enumerator: 4.5
 
-For air, we have $c_{p (\mathrm{air})}= 1005 J kg^{-1}K^{-1}, c_{v (\mathrm{air})}= 718 J kg^{-1}K^{-1}, R_{\mathrm{air}}= 287 J kg^{-1}K^{-1}$. How much energy is needed to heat the air in a $30 m^{2} (322.9 ft^{2})$ apartment from $10^{\circ}C$ to $20^{\circ}C (50 ^{\circ} F$ to $68 ^{\circ} F)$?
+For air, we have $c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}}, c_{v (\mathrm{air})}= 718\,\mathrm{J\,kg^{-1}\,K^{-1}}, R_{\mathrm{air}}= 287\,\mathrm{J\,kg^{-1}\,K^{-1}}$. How much energy is needed to heat the air in a $30\,\mathrm{m^{2}}\ (322.9\,\mathrm{ft^{2}})$ apartment from $10\,{}^{\circ}\mathrm{C}$ to $20\,{}^{\circ}\mathrm{C}\ (50\,{}^{\circ}\mathrm{F}$ to $68\,{}^{\circ}\mathrm{F})$?
 
-The heating will likely take place at constant pressure (unless the apartment is hermetically sealed, the pressure will be atmospheric everywhere and the air will “leak” under the doors). We assume a pressure of 1 bar and a ceiling height of $2.5 m$. We use a closed system encompassing all the heated air.
+The heating will likely take place at constant pressure (unless the apartment is hermetically sealed, the pressure will be atmospheric everywhere and the air will “leak” under the doors). We assume a pressure of 1 bar and a ceiling height of $2.5\,\mathrm{m}$. We use a closed system encompassing all the heated air.
 
-We have a volume of $75 m^{3}$, which leads to the total mass of air as $m_{\mathrm{A}}= \frac{p_{\mathrm{A}}V_{\mathrm{A}}}{R T_{\mathrm{A}}} = \frac{1\times 10^{5}\times 75}{287\times (10+273.15)}= 92.29\,\mathrm{kg} = 203.5\,\mathrm{lb}$. The heat required to heat this amount of air at constant pressure can be quantified with equation 4/17: $Q_{\mathrm{A}\rightarrow \mathrm{B}}= m c_{p}\Delta T = 93.29 \times 1005 \times (20 - 10) = +9.28 \times 10^{5}J = +928 kJ$.
+We have a volume of $75\,\mathrm{m^{3}}$, which leads to the total mass of air as $m_{\mathrm{A}}= \frac{p_{\mathrm{A}}V_{\mathrm{A}}}{R T_{\mathrm{A}}} = \frac{1\times 10^{5}\times 75}{287\times (10+273.15)}= 92.29\,\mathrm{kg} = 203.5\,\mathrm{lb}$. The heat required to heat this amount of air at constant pressure can be quantified with equation 4/17: $Q_{\mathrm{A}\rightarrow \mathrm{B}}= m c_{p}\Delta T = 93.29 \times 1005 \times (20 - 10) = +9.28 \times 10^{5}\,\mathrm{J} = +928\,\mathrm{kJ}$.
 
 This result represents the final *net* heat transfer to the air (after losses to walls and windows, as well as transfers that compensate for them).
 
@@ -680,13 +680,13 @@ during a reversible process at constant volume, in an open system.
 :label: ex-4-6
 :enumerator: 4.6
 
-For air, we measure $c_{p (\mathrm{air})}= 1005 J kg^{-1}K^{-1}, c_{v (\mathrm{air})}= 718 J kg^{-1}K^{-1}$, $R_{\mathrm{air}}= 287 J kg^{-1}K^{-1}$. In a cylinder of a gasoline engine, air is at a pressure of $17 bar (246.6 psi)$ with a density of $9.4 kg m^{-3}$. The combustion of the fuel (so fast that the volume does not have time to vary) results in the supply of $1450 kJ kg^{-1}$ of heat. What are the temperature and pressure values reached?
+For air, we measure $c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}}, c_{v (\mathrm{air})}= 718\,\mathrm{J\,kg^{-1}\,K^{-1}}$, $R_{\mathrm{air}}= 287\,\mathrm{J\,kg^{-1}\,K^{-1}}$. In a cylinder of a gasoline engine, air is at a pressure of $17\,\mathrm{bar}\ (246.6\,\mathrm{psi})$ with a density of $9.4\,\mathrm{kg\,m^{-3}}$. The combustion of the fuel (so fast that the volume does not have time to vary) results in the supply of $1450\,\mathrm{kJ\,kg^{-1}}$ of heat. What are the temperature and pressure values reached?
 
-Initially, the temperature is $T_{\mathrm{A}}= \frac{p_{\mathrm{A}}v_{\mathrm{A}}}{R} = \frac{p_{\mathrm{A}}}{\rho _{A}R} = \frac{17\times 10^{5}}{9.4\times 287} = 630.1 K = 357^{\circ}C = 674.5 ^{\circ} F$. We use a closed system consisting of the mass of air. Since the volume does not change, the work is zero (equation 4/21) and it is the heat transfer which changes the internal energy (equation 4/22): $q_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta u - w_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta u = c_{v}\Delta T$; thus $T_{\mathrm{B}}= T_{\mathrm{A}}+ \frac{q_{\mathrm{A}\rightarrow \mathrm{B}}}{c_{v}} = 630.1 + \frac{1450\times 10^{3}}{718} = 2649.6 K = 2376.5^{\circ}C = 4309.6 ^{\circ} F$. The final pressure is obtained by comparing the final condition and the initial condition (equation 4/20): $\frac{RT_{\mathrm{A}}}{p_{\mathrm{A}}} = v_{\mathrm{A}}= v_{\mathrm{B}}= \frac{RT_{\mathrm{B}}}{p_{\mathrm{B}}}$; thus $p_{\mathrm{B}}= \frac{T_{\mathrm{B}}}{T_{\mathrm{A}}} p_{\mathrm{A}}= \frac{2649.6}{630.1} \times 17 \times 10^{5}= 7.148 \times 10^{6}Pa = 71.5 bar = 1037 psi$.
+Initially, the temperature is $T_{\mathrm{A}}= \frac{p_{\mathrm{A}}v_{\mathrm{A}}}{R} = \frac{p_{\mathrm{A}}}{\rho _{A}R} = \frac{17\times 10^{5}}{9.4\times 287} = 630.1\,\mathrm{K} = 357\,{}^{\circ}\mathrm{C} = 674.5\,{}^{\circ}\mathrm{F}$. We use a closed system consisting of the mass of air. Since the volume does not change, the work is zero (equation 4/21) and it is the heat transfer which changes the internal energy (equation 4/22): $q_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta u - w_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta u = c_{v}\Delta T$; thus $T_{\mathrm{B}}= T_{\mathrm{A}}+ \frac{q_{\mathrm{A}\rightarrow \mathrm{B}}}{c_{v}} = 630.1 + \frac{1450\times 10^{3}}{718} = 2649.6\,\mathrm{K} = 2376.5\,{}^{\circ}\mathrm{C} = 4309.6\,{}^{\circ}\mathrm{F}$. The final pressure is obtained by comparing the final condition and the initial condition (equation 4/20): $\frac{RT_{\mathrm{A}}}{p_{\mathrm{A}}} = v_{\mathrm{A}}= v_{\mathrm{B}}= \frac{RT_{\mathrm{B}}}{p_{\mathrm{B}}}$; thus $p_{\mathrm{B}}= \frac{T_{\mathrm{B}}}{T_{\mathrm{A}}} p_{\mathrm{A}}= \frac{2649.6}{630.1} \times 17 \times 10^{5}= 7.148 \times 10^{6}\,\mathrm{Pa} = 71.5\,\mathrm{bar} = 1037\,\mathrm{psi}$.
 
 Care must be taken with temperatures in the fractions, where they must be expressed in kelvins.
 
-The maximum temperature, exceeding $2300^{\circ}C$, surpasses the melting temperature of most metals. In a gasoline engine, this temperature is only reached sporadically, with each combustion.
+The maximum temperature, exceeding $2300\,{}^{\circ}\mathrm{C}$, surpasses the melting temperature of most metals. In a gasoline engine, this temperature is only reached sporadically, with each combustion.
 
 The data in this example mimic those of problem 2.5 p. 54. This time, we can predict the final conditions without having to make any measurements.
 
@@ -817,9 +817,9 @@ during a reversible process at constant temperature, in an open system.
 :label: ex-4-7
 :enumerator: 4.7
 
-For air, we measure $c_{p (\mathrm{air})}= 1005 J kg^{-1}K^{-1}, c_{v (\mathrm{air})}= 718 J kg^{-1}K^{-1}$, $R_{\mathrm{air}}= 287 J kg^{-1}K^{-1}$. A mass of $2.5 kg (5.512 lb)$ of air in a reservoir is at a pressure of $2 bar (29.01 psi)$ and a temperature of $800^{\circ}C (1472 ^{\circ} F)$. We want to supply it with $100 kJ$ of heat without changing its temperature. What should be the transfer of work? What will be the volume and pressure in the end?
+For air, we measure $c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}}, c_{v (\mathrm{air})}= 718\,\mathrm{J\,kg^{-1}\,K^{-1}}$, $R_{\mathrm{air}}= 287\,\mathrm{J\,kg^{-1}\,K^{-1}}$. A mass of $2.5\,\mathrm{kg}\ (5.512\,\mathrm{lb})$ of air in a reservoir is at a pressure of $2\,\mathrm{bar}\ (29.01\,\mathrm{psi})$ and a temperature of $800\,{}^{\circ}\mathrm{C}\ (1472\,{}^{\circ}\mathrm{F})$. We want to supply it with $100\,\mathrm{kJ}$ of heat without changing its temperature. What should be the transfer of work? What will be the volume and pressure in the end?
 
-The work is easy to determine: $W_{\mathrm{A}\rightarrow \mathrm{B}}+ Q_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta U = 0$ here since the temperature does not change. Thus, $W_{\mathrm{A}\rightarrow \mathrm{B}}= -Q_{\mathrm{A}\rightarrow \mathrm{B}}= -100 kJ$ (the gas must provide as much work as it receives as heat). The final properties are obtained using equation 4/26:
+The work is easy to determine: $W_{\mathrm{A}\rightarrow \mathrm{B}}+ Q_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta U = 0$ here since the temperature does not change. Thus, $W_{\mathrm{A}\rightarrow \mathrm{B}}= -Q_{\mathrm{A}\rightarrow \mathrm{B}}= -100\,\mathrm{kJ}$ (the gas must provide as much work as it receives as heat). The final properties are obtained using equation 4/26:
 
 :::{math}
 w_{\mathrm{A}\rightarrow \mathrm{B}}= R T_{\mathrm{cst}.}\ln (\frac{v_{\mathrm{A}}}{v_{\mathrm{B}}}) = R T_{\mathrm{cst}.}\ln (\frac{V_{\mathrm{A}}}{V_{\mathrm{B}}})
@@ -833,7 +833,7 @@ w_{\mathrm{A}\rightarrow \mathrm{B}}= R T_{\mathrm{cst}.}\ln (\frac{v_{\mathrm{A
 = \exp [\frac{-100 \times 10^{3}}{2.5 \times 287 \times (800 + 273.15)}] = 0.878207
 :::
 
-And since $V_{\mathrm{A}}= \frac{m R T_{\mathrm{A}}}{p_{\mathrm{A}}}$, we obtain a final volume $V_{\mathrm{B}}= \frac{V_{\mathrm{A}}}{0.878207}= 4.384 m^{3}= 1158 US gal$. Finally, the final pressure is obtained by comparing the final and initial states: $p_{\mathrm{A}}V_{\mathrm{A}}= m R T_{\mathrm{A}}= m R T_{\mathrm{B}}= p_{\mathrm{B}}V_{\mathrm{B}}$ (or with equation 4/27): $p_{\mathrm{B}}= p_{\mathrm{A}} \frac{V_{\mathrm{A}}}{V_{\mathrm{B}}} = 2\times 10^{5}\times 0.878 207 = 1.756\times 10^{5}Pa = 1.756 bar = 25.47 psi$.
+And since $V_{\mathrm{A}}= \frac{m R T_{\mathrm{A}}}{p_{\mathrm{A}}}$, we obtain a final volume $V_{\mathrm{B}}= \frac{V_{\mathrm{A}}}{0.878207}= 4.384\,\mathrm{m^{3}}= 1158\,\mathrm{US\ gal}$. Finally, the final pressure is obtained by comparing the final and initial states: $p_{\mathrm{A}}V_{\mathrm{A}}= m R T_{\mathrm{A}}= m R T_{\mathrm{B}}= p_{\mathrm{B}}V_{\mathrm{B}}$ (or with equation 4/27): $p_{\mathrm{B}}= p_{\mathrm{A}} \frac{V_{\mathrm{A}}}{V_{\mathrm{B}}} = 2\times 10^{5}\times 0.878 207 = 1.756\times 10^{5}\,\mathrm{Pa} = 1.756\,\mathrm{bar} = 25.47\,\mathrm{psi}$.
 
 The volume increases and the pressure decreases, since the gas is doing work while it receives heat.
 
@@ -986,21 +986,21 @@ for any reversible adiabatic process.
 :label: ex-4-8
 :enumerator: 4.8
 
-For air, we have $c_{p (\mathrm{air})}= 1005 J kg^{-1}K^{-1}, c_{v (\mathrm{air})}= 718 J kg^{-1}K^{-1}, R_{\mathrm{air}}= 287 J kg^{-1}K^{-1}$, and $\gamma _{\mathrm{air}}= 1.4$. A compressed air tank of $200 L (52.83 US gal)$ contains air at 40 bar and $50^{\circ}C (580.2 psi$ and $122 ^{\circ} F)$. The ambient atmosphere is at $1 bar (14.5 psi)$. What is the maximum amount of work that can be extracted from the compressed air without supplying heat?
+For air, we have $c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}}, c_{v (\mathrm{air})}= 718\,\mathrm{J\,kg^{-1}\,K^{-1}}, R_{\mathrm{air}}= 287\,\mathrm{J\,kg^{-1}\,K^{-1}}$, and $\gamma _{\mathrm{air}}= 1.4$. A compressed air tank of $200\,\mathrm{L}\ (52.83\,\mathrm{US\ gal})$ contains air at 40 bar and $50\,{}^{\circ}\mathrm{C}\ (580.2\,\mathrm{psi}$ and $122\,{}^{\circ}\mathrm{F})$. The ambient atmosphere is at $1\,\mathrm{bar}\ (14.5\,\mathrm{psi})$. What is the maximum amount of work that can be extracted from the compressed air without supplying heat?
 
 The maximum work will be obtained if the expansion is reversible. Since we are not allowed to supply heat, our best option here is to perform a reversible adiabatic expansion from 40 bar to 1 bar. We want to calculate the final temperature, since it will give us the change in energy, thus the work done by the gas. Among the three daunting relations 4/36 to 4/38, it is the second one that interests us:
 
-We have $\left(\frac{T_{\mathrm{A}}}{T_{\mathrm{B}}}\right) = \left(\frac{p_{\mathrm{A}}}{p_{\mathrm{B}}}\right)^{\frac{\gamma-1}{\gamma}}$. Thus: $T_{\mathrm{B}}= T_{\mathrm{A}}\left(\frac{p_{\mathrm{A}}}{p_{\mathrm{B}}}\right) ^{-\frac{\gamma-1}{\gamma}}= (50 + 273.15) ( \frac{40}{1} )^{-\frac{1.4-1}{1.4}} = 112.6 K = -160.5^{\circ}C = -257 ^{\circ} F$. The work done by the closed system composed of the gas is therefore $w_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta u - q_{\mathrm{A}\rightarrow \mathrm{B}}= c_{v}\Delta T - 0 = 718 \times (-160.5 - 50) = -1.5115 \times 10^{5}J kg^{-1}= -151.1 kJ kg^{-1}$. By calculating the mass $m_{\mathrm{A}}= \frac{p_{\mathrm{A}}V_{\mathrm{A}}}{R T_{\mathrm{A}}} = \frac{40\times 10^{5}\times 0.2}{287\times (50+273.15)}= 8.626\,\mathrm{kg}$, we obtain $W_{\mathrm{A}\rightarrow \mathrm{B}}= m_{\mathrm{A}}w_{\mathrm{A}\rightarrow \mathrm{B}}= 8.626 \times -151.1 \times 10^{3}= -1.3038 \times 10^{6}J = -1.304 MJ$.
+We have $\left(\frac{T_{\mathrm{A}}}{T_{\mathrm{B}}}\right) = \left(\frac{p_{\mathrm{A}}}{p_{\mathrm{B}}}\right)^{\frac{\gamma-1}{\gamma}}$. Thus: $T_{\mathrm{B}}= T_{\mathrm{A}}\left(\frac{p_{\mathrm{A}}}{p_{\mathrm{B}}}\right) ^{-\frac{\gamma-1}{\gamma}}= (50 + 273.15) ( \frac{40}{1} )^{-\frac{1.4-1}{1.4}} = 112.6\,\mathrm{K} = -160.5\,{}^{\circ}\mathrm{C} = -257\,{}^{\circ}\mathrm{F}$. The work done by the closed system composed of the gas is therefore $w_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta u - q_{\mathrm{A}\rightarrow \mathrm{B}}= c_{v}\Delta T - 0 = 718 \times (-160.5 - 50) = -1.5115 \times 10^{5}\,\mathrm{J\,kg^{-1}}= -151.1\,\mathrm{kJ\,kg^{-1}}$. By calculating the mass $m_{\mathrm{A}}= \frac{p_{\mathrm{A}}V_{\mathrm{A}}}{R T_{\mathrm{A}}} = \frac{40\times 10^{5}\times 0.2}{287\times (50+273.15)}= 8.626\,\mathrm{kg}$, we obtain $W_{\mathrm{A}\rightarrow \mathrm{B}}= m_{\mathrm{A}}w_{\mathrm{A}\rightarrow \mathrm{B}}= 8.626 \times -151.1 \times 10^{3}= -1.3038 \times 10^{6}\,\mathrm{J} = -1.304\,\mathrm{MJ}$.
 
-This amount of energy is enough to accelerate, without friction, a vehicle weighing $1 t$ to a speed $C = \left[\frac{1.3038\times 10^{6}}{\frac{1}{2}\times 1000}\right]^{0.5} = 51.1 m s^{-1}\approx 180 km/h \approx 114 mph$.
+This amount of energy is enough to accelerate, without friction, a vehicle weighing $1\,\mathrm{t}$ to a speed $C = \left[\frac{1.3038\times 10^{6}}{\frac{1}{2}\times 1000}\right]^{0.5} = 51.1\,\mathrm{m\,s^{-1}}\approx 180\,\mathrm{km/h} \approx 114\,\mathrm{mph}$.
 
-The final temperature, $-160^{\circ}C$ (!), reminds us not to confuse
+The final temperature, $-160\,{}^{\circ}\mathrm{C}$ (!), reminds us not to confuse
 
 “adiabatic” with “constant temperature”.
 
-In the fractions, the pressures can be left in bars or $psi$, but the temperatures cannot remain in $^{\circ}C$ or $^{\circ} F$.
+In the fractions, the pressures can be left in bars or $\mathrm{psi}$, but the temperatures cannot remain in $^{\circ}\mathrm{C}$ or $^{\circ}\mathrm{F}$.
 
-The expansion corresponds to the maximum work because it is reversible. If it were not reversible, then the temperature of the gas would drop less and the work would be lower (we would still have $w = c_{v}\Delta T)$. In the most extreme case, that of Joule and Gay-Lussac’s expansion (§4.3.2), the temperature would remain at $50^{\circ}C$ and no work would be done.
+The expansion corresponds to the maximum work because it is reversible. If it were not reversible, then the temperature of the gas would drop less and the work would be lower (we would still have $w = c_{v}\Delta T)$. In the most extreme case, that of Joule and Gay-Lussac’s expansion (§4.3.2), the temperature would remain at $50\,{}^{\circ}\mathrm{C}$ and no work would be done.
 
 ````
 
@@ -1058,9 +1058,9 @@ At the time when this text was written, the atomic hypothesis remained largely s
 
 Air is considered an ideal gas.
 
-$c_{v (\mathrm{air})}= 718 J kg^{-1}K^{-1} \qquad R_{\mathrm{air}}= 287 J kg^{-1}K^{-1}$
+$c_{v (\mathrm{air})}= 718\,\mathrm{J\,kg^{-1}\,K^{-1}} \qquad R_{\mathrm{air}}= 287\,\mathrm{J\,kg^{-1}\,K^{-1}}$
 
-$c_{p (\mathrm{air})}= 1005 J kg^{-1}K^{-1} \qquad \gamma _{\mathrm{air}}= 1.4$
+$c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}} \qquad \gamma _{\mathrm{air}}= 1.4$
 
 We assume that for a reversible adiabatic process (without heat transfer and infinitely slow), the properties of air are linked according to the following three relationships:
 
@@ -1096,19 +1096,19 @@ w_{1\rightarrow 2}= RT_{\mathrm{cst}.}\ln \left(\frac{p_{2}}{p_{1}}\right) = RT_
 
 **Air Pressure**
 
-A mass of $5 kg (11 lb)$ of air is enclosed in a tank of $2 m^{3}(528.3 US gal)$.
+A mass of $5\,\mathrm{kg}\ (11\,\mathrm{lb})$ of air is enclosed in a tank of $2\,\mathrm{m^{3}}\ (528.3\,\mathrm{US\ gal})$.
 
 1. What are its specific volume and density?
 
-2. What is the pressure if the temperature is $20^{\circ}C$?
+2. What is the pressure if the temperature is $20\,{}^{\circ}\mathrm{C}$?
 ```
 
 ```{solution} prob-4-1
 :label: sol-4-1
 :class: dropdown
 
-1) $v_{1}= \frac{V_{1}}{m_{1}} = 0.4 m^{3}kg^{-1}$; $\rho _{1}= \frac{1}{v_{1}} = 2.5 kg m^{-3}$
-2) $p_{1}= \frac{RT_{1}}{v_{1}} = 2.103 bar$.
+1) $v_{1}= \frac{V_{1}}{m_{1}} = 0.4\,\mathrm{m^{3}\,kg^{-1}}$; $\rho _{1}= \frac{1}{v_{1}} = 2.5\,\mathrm{kg\,m^{-3}}$
+2) $p_{1}= \frac{RT_{1}}{v_{1}} = 2.103\,\mathrm{bar}$.
 
 ```
 
@@ -1118,17 +1118,17 @@ A mass of $5 kg (11 lb)$ of air is enclosed in a tank of $2 m^{3}(528.3 US gal)$
 
 **Heating of an Air Tank**
 
-A compressed air tank made out of sealed concrete has a fixed volume of $1.2 m^{3}$. Air is stored in it at a pressure of 2 bar.
+A compressed air tank made out of sealed concrete has a fixed volume of $1.2\,\mathrm{m^{3}}$. Air is stored in it at a pressure of 2 bar.
 
-The tank is placed in the sun and solar heating raises the temperature from $5^{\circ}C$ to $60^{\circ}C (41 ^{\circ} F$ to $140 ^{\circ} F)$.
+The tank is placed in the sun and solar heating raises the temperature from $5\,{}^{\circ}\mathrm{C}$ to $60\,{}^{\circ}\mathrm{C}\ (41\,{}^{\circ}\mathrm{F}$ to $140\,{}^{\circ}\mathrm{F})$.
 
 1. What are the mass, specific volume, density, and pressure inside the tank, before and after heating?
 
-When the temperature reaches $60^{\circ}C$, a valve opens and lets air escape to bring the pressure in the tank back down to the initial pressure of $2 bar (29 psi$. During the release, the temperature of the air inside the tank remains constant.
+When the temperature reaches $60\,{}^{\circ}\mathrm{C}$, a valve opens and lets air escape to bring the pressure in the tank back down to the initial pressure of $2\,\mathrm{bar}\ (29\,\mathrm{psi}$. During the release, the temperature of the air inside the tank remains constant.
 
 2. How much air mass should be allowed to escape?
 
-When the pressure has reached 2 bar, the valve closes and the tank, once again sealed, cools slowly at constant volume. The final temperature returns to $5^{\circ}C$.
+When the pressure has reached 2 bar, the valve closes and the tank, once again sealed, cools slowly at constant volume. The final temperature returns to $5\,{}^{\circ}\mathrm{C}$.
 
 3. What is the final pressure in the tank?
 ```
@@ -1137,10 +1137,10 @@ When the pressure has reached 2 bar, the valve closes and the tank, once again s
 :label: sol-4-2
 :class: dropdown
 
-1) $m_{1}= \frac{p_{1}V_{1}}{RT_{1}} = 3.006 kg$; $v_{1}= 0.3991 m^{3}kg^{-1}$;
-$\rho _{1}= 2.505 kg m^{-3}$; $p_{1}= 2 bar$;
-$m_{2}= m_{1}; v_{1}= v_{2}; \rho _{1}= \rho _{2}; p_{2}= \frac{RT_{2}}{v_{2}} = 2.395bar.$
-2) $m_{3}= 2.51 kg$, thus $m_{\mathrm{exhaust}}= m_{2}-m_{3}= 0.4959\,\mathrm{kg}$;
+1) $m_{1}= \frac{p_{1}V_{1}}{RT_{1}} = 3.006\,\mathrm{kg}$; $v_{1}= 0.3991\,\mathrm{m^{3}\,kg^{-1}}$;
+$\rho _{1}= 2.505\,\mathrm{kg\,m^{-3}}$; $p_{1}= 2\,\mathrm{bar}$;
+$m_{2}= m_{1}; v_{1}= v_{2}; \rho _{1}= \rho _{2}; p_{2}= \frac{RT_{2}}{v_{2}} = 2.395\,\mathrm{bar}.$
+2) $m_{3}= 2.51\,\mathrm{kg}$, thus $m_{\mathrm{exhaust}}= m_{2}-m_{3}= 0.4959\,\mathrm{kg}$;
 3) $p_{4}= \frac{RT_{4}m_{4}}{V_{4}} = 1.67\,\mathrm{bar}$.
 
 ```
@@ -1151,9 +1151,9 @@ $m_{2}= m_{1}; v_{1}= v_{2}; \rho _{1}= \rho _{2}; p_{2}= \frac{RT_{2}}{v_{2}} =
 
 **Energy and Temperature**
 
-There is air in a flexible compartment at a pressure of $3 bar (43.51 psi)$. Its internal energy is $836 kJ kg^{-1}$.
+There is air in a flexible compartment at a pressure of $3\,\mathrm{bar}\ (43.51\,\mathrm{psi})$. Its internal energy is $836\,\mathrm{kJ\,kg^{-1}}$.
 
-It is heated at constant pressure until $900^{\circ}C$; then it is cooled and expanded while its properties vary according to the relation $p v^{1.1}=$ const. until its temperature reaches $25^{\circ}C$.
+It is heated at constant pressure until $900\,{}^{\circ}\mathrm{C}$; then it is cooled and expanded while its properties vary according to the relation $p v^{1.1}=$ const. until its temperature reaches $25\,{}^{\circ}\mathrm{C}$.
 
 *[Trick question]* How much energy has it received or rejected since the beginning of the process?
 ```
@@ -1162,7 +1162,7 @@ It is heated at constant pressure until $900^{\circ}C$; then it is cooled and ex
 :label: sol-4-3
 :class: dropdown
 
-$\Delta u = c_{v}T_{3}- u_{1}= -622 kJ kg^{-1}$ (easily calculated with the final temperature and does not depend on the process or intermediate states).
+$\Delta u = c_{v}T_{3}- u_{1}= -622\,\mathrm{kJ\,kg^{-1}}$ (easily calculated with the final temperature and does not depend on the process or intermediate states).
 
 ```
 
@@ -1172,7 +1172,7 @@ $\Delta u = c_{v}T_{3}- u_{1}= -622 kJ kg^{-1}$ (easily calculated with the fina
 
 **Power of an Air Pump**
 
-An air pump (figure 4.15) compresses air adiabatically, with a steady flow. The air temperature increases from $15^{\circ}C$ to $100^{\circ}C$. What is the specific power input?
+An air pump (figure 4.15) compresses air adiabatically, with a steady flow. The air temperature increases from $15\,{}^{\circ}\mathrm{C}$ to $100\,{}^{\circ}\mathrm{C}$. What is the specific power input?
 
 :::{figure} ../images/fig-4-15.jpg
 :label: fig-4-15
@@ -1189,7 +1189,7 @@ A small electric compressor mounted on a portable air tank
 :label: sol-4-4
 :class: dropdown
 
-$w_{1\rightarrow 2}= \Delta h = c_{p}\Delta T = +85.4 kJ kg^{-1}$ (3/15 & 4/13)
+$w_{1\rightarrow 2}= \Delta h = c_{p}\Delta T = +85.4\,\mathrm{kJ\,kg^{-1}}$ (3/15 & 4/13)
 
 ```
 
@@ -1201,23 +1201,23 @@ $w_{1\rightarrow 2}= \Delta h = c_{p}\Delta T = +85.4 kJ kg^{-1}$ (3/15 & 4/13)
 
 A student disassembles the *Turboméca Marboré* turbojet engine from a Fouga Magister in order to study and modify its operation. S/he operates the engine on a test bench.
 
-At the inlet of the turbine, the conditions are measured at $110 m s^{-1}(246 mph)$ and $1000^{\circ}C (1832 ^{\circ} F)$.
+At the inlet of the turbine, the conditions are measured at $110\,\mathrm{m\,s^{-1}}\ (246\,\mathrm{mph})$ and $1000\,{}^{\circ}\mathrm{C}\ (1832\,{}^{\circ}\mathrm{F})$.
 
-At the outlet of the turbine, these properties are measured at $125 m s^{-1}(279.6 mph)$ and $650^{\circ}C (1202 ^{\circ} F)$.
+At the outlet of the turbine, these properties are measured at $125\,\mathrm{m\,s^{-1}}\ (279.6\,\mathrm{mph})$ and $650\,{}^{\circ}\mathrm{C}\ (1202\,{}^{\circ}\mathrm{F})$.
 
-The student also measures the heat losses from the turbine as $75 kJ kg^{-1}$.
+The student also measures the heat losses from the turbine as $75\,\mathrm{kJ\,kg^{-1}}$.
 
 1. What is the specific power delivered by the turbine?
 
-2. What condition must the student maintain to obtain a power of $1 MW$?
+2. What condition must the student maintain to obtain a power of $1\,\mathrm{MW}$?
 ```
 
 ```{solution} prob-4-5
 :label: sol-4-5
 :class: dropdown
 
-1) With equation 3/15, $w_{\mathrm{turbine}}= c_{p}(T_{\mathrm{B}}- T_{\mathrm{A}}) + \frac{1}{2}(C_{\mathrm{B}}^{2}- C_{\mathrm{A}}^{2}) - q_{\mathrm{A}\rightarrow \mathrm{B}}= -275 kJ kg^{-1}$
-2) $\dot{m}= \frac{\dot{W}_{\mathrm{turbine}}}{w_{\mathrm{turbine}}} = 3.64 kg s^{-1}$
+1) With equation 3/15, $w_{\mathrm{turbine}}= c_{p}(T_{\mathrm{B}}- T_{\mathrm{A}}) + \frac{1}{2}(C_{\mathrm{B}}^{2}- C_{\mathrm{A}}^{2}) - q_{\mathrm{A}\rightarrow \mathrm{B}}= -275\,\mathrm{kJ\,kg^{-1}}$
+2) $\dot{m}= \frac{\dot{W}_{\mathrm{turbine}}}{w_{\mathrm{turbine}}} = 3.64\,\mathrm{kg\,s^{-1}}$
 
 ```
 
@@ -1227,7 +1227,7 @@ The student also measures the heat losses from the turbine as $75 kJ kg^{-1}$.
 
 **Elementary Processes: Isothermal Compression**
 
-A mass of $3.5 kg (7.716 lb)$ of air is compressed reversibly in an isothermal manner (constant temperature) from $2 bar$ and $15^{\circ}C$ to $45 bar$ (from $29.01 psi$ and $59^{\circ} F$ to $652.7 psi)$.
+A mass of $3.5\,\mathrm{kg}\ (7.716\,\mathrm{lb})$ of air is compressed reversibly in an isothermal manner (constant temperature) from $2\,\mathrm{bar}$ and $15\,{}^{\circ}\mathrm{C}$ to $45\,\mathrm{bar}$ (from $29.01\,\mathrm{psi}$ and $59\,{}^{\circ}\mathrm{F}$ to $652.7\,\mathrm{psi})$.
 
 1. Draw the process qualitatively (that is, without showing numerical values) on a pressure-volume diagram.
 
@@ -1245,7 +1245,7 @@ A mass of $3.5 kg (7.716 lb)$ of air is compressed reversibly in an isothermal m
 :alt: Pressure against specific volume. An isothermal compression curve rises to the left from A to B, with the area under it shaded.
 :::
 
-2) With equation 4/26, $w_{1\rightarrow 2}= +257.58 kJ kg^{-1}$ (so, an amount of work received); $W_{1\rightarrow 2}= +901.2 kJ$; $Q_{1\rightarrow 2}= -W_{1\rightarrow 2}$ (so, an amount of heat expended)
+2) With equation 4/26, $w_{1\rightarrow 2}= +257.58\,\mathrm{kJ\,kg^{-1}}$ (so, an amount of work received); $W_{1\rightarrow 2}= +901.2\,\mathrm{kJ}$; $Q_{1\rightarrow 2}= -W_{1\rightarrow 2}$ (so, an amount of heat expended)
 3) Yes, we would have $v_{2 \mathrm{ad.rev}.}= v_{1}\left(\frac{p_{1}}{p_{2}}\right)^{\frac{1}{\gamma}} > v_{2 \mathrm{isoth}.}= v_{1}\left(\frac{p_{1}}{p_{2}}\right)$.
 
 ```
@@ -1256,9 +1256,9 @@ A mass of $3.5 kg (7.716 lb)$ of air is compressed reversibly in an isothermal m
 
 **Elementary Processes: Isobaric and Isochoric Coolings**
 
-A mass of $2 kg$ of air in a deformable reservoir is at a pressure of $4.5 bar (65.27 psi)$ and occupies a volume of $800 L (211.3 US gal)$. It is cooled, and the reservoir maintains constant pressure until the volume has been reduced by $40\%$.
+A mass of $2\,\mathrm{kg}$ of air in a deformable reservoir is at a pressure of $4.5\,\mathrm{bar}\ (65.27\,\mathrm{psi})$ and occupies a volume of $800\,\mathrm{L}\ (211.3\,\mathrm{US\ gal})$. It is cooled, and the reservoir maintains constant pressure until the volume has been reduced by $40\%$.
 
-After this, the cooling is continued at constant volume until the temperature reaches $25^{\circ}C (77 ^{\circ} F)$.
+After this, the cooling is continued at constant volume until the temperature reaches $25\,{}^{\circ}\mathrm{C}\ (77\,{}^{\circ}\mathrm{F})$.
 
 1. Sketch the process on a pressure-volume diagram.
 
@@ -1276,8 +1276,8 @@ After this, the cooling is continued at constant volume until the temperature re
 :alt: Pressure against specific volume. A horizontal line runs left from A to B at constant pressure, then a vertical arrow descends from B to C at constant volume. The area under A to B is shaded.
 :::
 
-2) $W_{1\rightarrow 3}= -\int_{1}^{2} pdV - \int_{2}^{3} pdV = -p_{\mathrm{cst}.}\Delta V - 0 = +144 kJ$
-3) $Q_{1\rightarrow 3}= U_{3}- U_{1}- W_{1\rightarrow 3}= mc_{v}\left(T_{3}- \frac{p_{1}V_{1}}{mR}\right) - W_{1\rightarrow 3}= -616.5 kJ$
+2) $W_{1\rightarrow 3}= -\int_{1}^{2} pdV - \int_{2}^{3} pdV = -p_{\mathrm{cst}.}\Delta V - 0 = +144\,\mathrm{kJ}$
+3) $Q_{1\rightarrow 3}= U_{3}- U_{1}- W_{1\rightarrow 3}= mc_{v}\left(T_{3}- \frac{p_{1}V_{1}}{mR}\right) - W_{1\rightarrow 3}= -616.5\,\mathrm{kJ}$
 
 ```
 
@@ -1287,7 +1287,7 @@ After this, the cooling is continued at constant volume until the temperature re
 
 **Elementary Processes: Isentropic Compression**
 
-What is the minimum amount of work required to compress $5 kg$ of air at $1 bar$ and $20^{\circ}C$ to $50 bar$ without heat transfer? Plot the process undergone by the air on a pressure-volume diagram, qualitatively (that is, without showing numerical values).
+What is the minimum amount of work required to compress $5\,\mathrm{kg}$ of air at $1\,\mathrm{bar}$ and $20\,{}^{\circ}\mathrm{C}$ to $50\,\mathrm{bar}$ without heat transfer? Plot the process undergone by the air on a pressure-volume diagram, qualitatively (that is, without showing numerical values).
 ```
 
 ```{solution} prob-4-8
@@ -1299,7 +1299,7 @@ What is the minimum amount of work required to compress $5 kg$ of air at $1 bar$
 :alt: Pressure against specific volume. An isentropic compression curve rises steeply to the left from A to B, with the area under it shaded.
 :::
 
-Optimal case: reversible adiabatic compression. Using equation 4/37, we calculate $T_{\mathrm{B}}= 896.4 K$; $W_{\mathrm{minimal}}= mc_{v}(T_{\mathrm{B}}- T_{\mathrm{A}}) = +2.166 MJ$.
+Optimal case: reversible adiabatic compression. Using equation 4/37, we calculate $T_{\mathrm{B}}= 896.4\,\mathrm{K}$; $W_{\mathrm{minimal}}= mc_{v}(T_{\mathrm{B}}- T_{\mathrm{A}}) = +2.166\,\mathrm{MJ}$.
 
 ```
 
@@ -1378,7 +1378,7 @@ Air intake of one of the four General Electric GEnx-2B turbofans equipping a Boe
 
 *Photo* CC-by-sa *Olivier Cleynen*
 
-During cruise at $33 000 ft$, the atmosphere is at $-50^{\circ}C (-58 ^{\circ} F)$ and $0.25 bar (3.626 psi)$. The fan is driven by the turbine through a mechanical shaft. It receives $55 kg s^{-1}$ of air at atmospheric conditions, and compresses this flow up until $8 bar (116 psi)$.
+During cruise at $33 000\,\mathrm{ft}$, the atmosphere is at $-50\,{}^{\circ}\mathrm{C}\ (-58\,{}^{\circ}\mathrm{F})$ and $0.25\,\mathrm{bar}\ (3.626\,\mathrm{psi})$. The fan is driven by the turbine through a mechanical shaft. It receives $55\,\mathrm{kg\,s^{-1}}$ of air at atmospheric conditions, and compresses this flow up until $8\,\mathrm{bar}\ (116\,\mathrm{psi})$.
 
 1. Starting from the following relation,
 
@@ -1421,14 +1421,14 @@ In reality, the compressor requires significantly more power to operate. We mode
 
 1) Replace $v_{2}$ with $\frac{RT_{2}}{p_{2}}$, do the same with $v_{1}$. Work
 out the algebra and the result will come naturally;
-2) With eq. 4/37, we obtain $T_{\mathrm{B}}= 600.7 K$, thus
-$\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= +20.87 MW$;
+2) With eq. 4/37, we obtain $T_{\mathrm{B}}= 600.7\,\mathrm{K}$, thus
+$\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= +20.87\,\mathrm{MW}$;
 3) see §4.4.5 p. 100;
 
 % numbering gap
 
-5) $T_{\mathrm{C}}= 279.8 K$; $T_{\mathrm{D}}= 753.1 K$; thus
-$\dot{W}_{\mathrm{real\ compressor}}=\dot{W}_{\mathrm{friction\ losses\ A}\rightarrow \mathrm{C}}+\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}= +29.29 MW (+40 \%)$.
+5) $T_{\mathrm{C}}= 279.8\,\mathrm{K}$; $T_{\mathrm{D}}= 753.1\,\mathrm{K}$; thus
+$\dot{W}_{\mathrm{real\ compressor}}=\dot{W}_{\mathrm{friction\ losses\ A}\rightarrow \mathrm{C}}+\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}= +29.29\,\mathrm{MW}\ (+40 \%)$.
 
 ```
 
@@ -1450,9 +1450,9 @@ Diesel Engine from 1898, manufactured under license by Sulzer in Switzerland
 
 *Photo* CC-by-sa *Sulzer AG*
 
-The piston inside the cylinder periodically varies the volume between $3 L$ (*bottom dead center*, piston at the bottom of its stroke) and $0.3 L$ (*top dead center*, piston at the top of its stroke).
+The piston inside the cylinder periodically varies the volume between $3\,\mathrm{L}$ (*bottom dead center*, piston at the bottom of its stroke) and $0.3\,\mathrm{L}$ (*top dead center*, piston at the top of its stroke).
 
-The engine starts its cycle at bottom dead center, when it is filled with air at $20^{\circ}C$ and $1 bar (68 ^{\circ} F$ and $14.5 psi)$. The piston compresses this air to top dead center.
+The engine starts its cycle at bottom dead center, when it is filled with air at $20\,{}^{\circ}\mathrm{C}$ and $1\,\mathrm{bar}\ (68\,{}^{\circ}\mathrm{F}$ and $14.5\,\mathrm{psi})$. The piston compresses this air to top dead center.
 
 The compression is done reversibly (very slowly), but non-adiabatically: the air receives heat through the walls throughout the process. The engineer predicted that its properties would vary according to the relation $p v^{1.5}=$ constant.
 
@@ -1462,13 +1462,13 @@ The compression is done reversibly (very slowly), but non-adiabatically: the air
 
 3. How much energy in the form of heat will the gas have received during compression?
 
-When the piston reaches the top of its stroke, fuel is progressively injected into the cylinder to allow for combustion to occur. The amount of injected fuel provides for a total heat input of $2 kJ$. The combustion takes place at constant pressure.
+When the piston reaches the top of its stroke, fuel is progressively injected into the cylinder to allow for combustion to occur. The amount of injected fuel provides for a total heat input of $2\,\mathrm{kJ}$. The combustion takes place at constant pressure.
 
 4. Draw the processes undergone by the gas during compression and combustion on a pressure-volume diagram, qualitatively (that is, without showing numerical values).
 
 5. What will be the maximum temperature reached within the engine?
 
-6. In order to avoid structural failure, the engineer must ensure that the force transmitted by the piston never exceeds $10 kN (2248 lbf)$. What constraint must be respected for this?
+6. In order to avoid structural failure, the engineer must ensure that the force transmitted by the piston never exceeds $10\,\mathrm{kN}\ (2248\,\mathrm{lbf})$. What constraint must be respected for this?
 ```
 
 ```{solution} prob-4-12
@@ -1481,14 +1481,14 @@ When the piston reaches the top of its stroke, fuel is progressively injected in
 :::
 
 1) see §1.3 p. 16 & §2.4.1 p. 36;
-2) $W_{\mathrm{A}\rightarrow \mathrm{B}}= -m\int ^{\mathrm{B}}_{\mathrm{A}}pdv = +1.298 kJ$
-3) $p_{\mathrm{B}}= kv_{\mathrm{B}}^{-1.5}= 31.6 bar$, we have $T_{\mathrm{B}}= 926.3 K$. Then, $Q_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta U -W_{\mathrm{A}\rightarrow \mathrm{B}}= +0.3254 kJ$.
+2) $W_{\mathrm{A}\rightarrow \mathrm{B}}= -m\int ^{\mathrm{B}}_{\mathrm{A}}pdv = +1.298\,\mathrm{kJ}$
+3) $p_{\mathrm{B}}= kv_{\mathrm{B}}^{-1.5}= 31.6\,\mathrm{bar}$, we have $T_{\mathrm{B}}= 926.3\,\mathrm{K}$. Then, $Q_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta U -W_{\mathrm{A}\rightarrow \mathrm{B}}= +0.3254\,\mathrm{kJ}$.
 
 % numbering gap
 
 5) With constant pressure, with equation 4/17,
-$T_{\mathrm{C}}= \frac{Q_{\mathrm{B}\rightarrow \mathrm{C}}}{m c_{p}} + T_{\mathrm{B}}= 1483.7 K (1211^{\circ}C)$.
-6) $A_{\max}= \frac{F_{\max}}{p_{\mathrm{B}}} = 3.164 \times 10^{-3}m^{2}$ (diameter $D_{\max}= 6.35 cm)$.
+$T_{\mathrm{C}}= \frac{Q_{\mathrm{B}\rightarrow \mathrm{C}}}{m c_{p}} + T_{\mathrm{B}}= 1483.7\,\mathrm{K}\ (1211\,{}^{\circ}\mathrm{C})$.
+6) $A_{\max}= \frac{F_{\max}}{p_{\mathrm{B}}} = 3.164 \times 10^{-3}\,\mathrm{m^{2}}$ (diameter $D_{\max}= 6.35\,\mathrm{cm})$.
 
 ```
 
@@ -1512,7 +1512,7 @@ Schematic of a turbojet engine. Air flows through the machine from left to right
 
 The engine is tested on a stationary test bench. When air passes through the turbojet engine, it goes through four components that we will model as if they were ideal:
 
-**The compressor** (figure 4.20) compresses the air adiabatically and reversibly. At the inlet, the air is at 0.9 bar and $5^{\circ}C$; at the outlet, the pressure is increased to 19 bar.
+**The compressor** (figure 4.20) compresses the air adiabatically and reversibly. At the inlet, the air is at 0.9 bar and $5\,{}^{\circ}\mathrm{C}$; at the outlet, the pressure is increased to 19 bar.
 
 :::{figure} ../images/fig-4-20.jpg
 :label: fig-4-20
@@ -1524,7 +1524,7 @@ Compressor of a dissected snecma Atar turbojet engine (1948). Air flows from the
 
 *Photo* CC-by-sa *Olivier Cleynen*
 
-**The combustion chamber** allows for the heating of air while maintaining its pressure constant. At the outlet of the combustion chamber, the temperature has been increased to $1100^{\circ}C$.
+**The combustion chamber** allows for the heating of air while maintaining its pressure constant. At the outlet of the combustion chamber, the temperature has been increased to $1100\,{}^{\circ}\mathrm{C}$.
 
 **The turbine** extracts energy from the air to power the compressor. In the turbine, the air expands adiabatically and reversibly.
 
@@ -1576,12 +1576,12 @@ valid for a reversible adiabatic process undergone by a perfect gas, show (witho
 :alt: Two pressure–specific volume diagrams. Left: compression from A to B, heating at constant pressure to C, then expansion through D to E. Right: the same cycle with a dashed real compression that reaches B at a larger volume, and a lower turbine outlet pressure at D.
 :::
 
-2) With equation 4/37, $T_{\mathrm{B}}= 664.83 K$;
-3) With equation 3/15, $w_{\mathrm{compressor}}= w_{\mathrm{A}\rightarrow \mathrm{B}}= +388.61 kJ kg^{-1}$;
-4) $T_{\mathrm{C}}= 1373.15 K$; thus $q_{\mathrm{combustion}}= q_{\mathrm{B}\rightarrow \mathrm{C}}= +711.86 kJ kg^{-1}$;
-5) Since $w_{\mathrm{turbine}}= -w_{\mathrm{compressor}}$, we have $T_{D}= 986.47 K$;
-6) With equation 4/37, $p_{\mathrm{D}}= 5.97 bar$;
-7) Idem, with equation 4/37, $T_{\mathrm{E}}= 574.49 K$;
-8) With equation 3/15, $C_{\mathrm{E}}= (-2\Delta h)^{\frac{1}{2}} = 909.98 m s^{-1}$. Of course, these values do not account for the irreversibilities in an actual turbojet. These effects are approached in problem 4.11 p. 108 and formalized in chapter 10 (*air-based power cycles*).
+2) With equation 4/37, $T_{\mathrm{B}}= 664.83\,\mathrm{K}$;
+3) With equation 3/15, $w_{\mathrm{compressor}}= w_{\mathrm{A}\rightarrow \mathrm{B}}= +388.61\,\mathrm{kJ\,kg^{-1}}$;
+4) $T_{\mathrm{C}}= 1373.15\,\mathrm{K}$; thus $q_{\mathrm{combustion}}= q_{\mathrm{B}\rightarrow \mathrm{C}}= +711.86\,\mathrm{kJ\,kg^{-1}}$;
+5) Since $w_{\mathrm{turbine}}= -w_{\mathrm{compressor}}$, we have $T_{D}= 986.47\,\mathrm{K}$;
+6) With equation 4/37, $p_{\mathrm{D}}= 5.97\,\mathrm{bar}$;
+7) Idem, with equation 4/37, $T_{\mathrm{E}}= 574.49\,\mathrm{K}$;
+8) With equation 3/15, $C_{\mathrm{E}}= (-2\Delta h)^{\frac{1}{2}} = 909.98\,\mathrm{m\,s^{-1}}$. Of course, these values do not account for the irreversibilities in an actual turbojet. These effects are approached in problem 4.11 p. 108 and formalized in chapter 10 (*air-based power cycles*).
 
 ```

@@ -47,7 +47,7 @@ Why, then, be interested in the operation of steam engines? The answer is that m
 
 Liquids have an excellent volumetric thermal capacity compared to that of air (as the student will find using both chapters 4 and 5, that of liquid water is approximately a thousand times higher): they are compact mediums for extracting heat from an external source. Among them, water is the most abundant and certainly the least difficult to handle. Thus, almost every time the heat input cannot be made within air, water is chosen as the engine’s working fluid.
 
-The sources of heat used by steam engines make their use in transportation difficult, so they are most often used in static installations to generate electricity: a configuration that allows economies of scale in energy storage and transport. All these factors justify the development of steam power plants with several gigawatts of electrical power $(1 GW = 10^{9}W)$, making them the most powerful thermal engines in the world.
+The sources of heat used by steam engines make their use in transportation difficult, so they are most often used in static installations to generate electricity: a configuration that allows economies of scale in energy storage and transport. All these factors justify the development of steam power plants with several gigawatts of electrical power $(1\,\mathrm{GW} = 10^{9}\,\mathrm{W})$, making them the most powerful thermal engines in the world.
 
 (sec-9-2)=
 ## 9.2 Engine Evaluation Criteria
@@ -94,9 +94,9 @@ In industry, it is more common to measure the inverse parameter, which we call *
 \mathrm{ssc} \equiv \frac{1}{|w_{\mathrm{net}}|}
 :::
 
-where ssc is the specific consumption $(kg J^{-1})$, and $w_{\mathrm{net}}$ is the specific power delivered by the machine $(J kg^{-1})$.
+where ssc is the specific consumption $(\mathrm{kg\,J^{-1}})$, and $w_{\mathrm{net}}$ is the specific power delivered by the machine $(\mathrm{J\,kg^{-1}})$.
 
-The unit of specific consumption is $kg J^{-1}$ (representing $kg s^{-1}$ of water per $W$ of power), but the common practice in industry is to measure it in $kg/(kW h)$ (kilograms per kilowatt-hour).
+The unit of specific consumption is $\mathrm{kg\,J^{-1}}$ (representing $\mathrm{kg\,s^{-1}}$ of water per $\mathrm{W}$ of power), but the common practice in industry is to measure it in $\mathrm{kg}/(\mathrm{kW\,h})$ (kilograms per kilowatt-hour).
 
 (sec-9-2-3)=
 ### 9.2.3 Environmental impact
@@ -181,12 +181,12 @@ Schematic diagram of a water pump
 :enumerator: 9.2
 :alt: A pump from the manufacturer ksb delivering 2500 t/h of water at 350 bar in a steam power plant. Liquid pumps are usually powered by an electric motor, but this model is mechanically driven by the turbine and must therefore operate over a wider speed range. Its maximum power is 38 MW; the power of the driven turbine exceeds 800 MW.
 
-A pump from the manufacturer ksb delivering $2500 t/h$ of water at 350 bar in a steam power plant. Liquid pumps are usually powered by an electric motor, but this model is mechanically driven by the turbine and must therefore operate over a wider speed range. Its maximum power is $38 MW$; the power of the driven turbine exceeds $800 MW$.
+A pump from the manufacturer ksb delivering $2500\,\mathrm{t/h}$ of water at 350 bar in a steam power plant. Liquid pumps are usually powered by an electric motor, but this model is mechanically driven by the turbine and must therefore operate over a wider speed range. Its maximum power is $38\,\mathrm{MW}$; the power of the driven turbine exceeds $800\,\mathrm{MW}$.
 :::
 
 *Photo* CC-by-sa *KSB Aktiengesellschaft, Frankenthal*
 
-The specific power required to compress a fluid flow from a pressure $p_{\mathrm{A}}$ to a pressure $p_{\mathrm{B}}$, in a reversible process, is expressed from the relation 3/22. Since the specific volume $v_{L}$ of pure saturated liquid water (approximately $v_{L}= 1 \times 10^{-3}m^{3}kg^{-1})$ varies very little with its pressure, we can write:
+The specific power required to compress a fluid flow from a pressure $p_{\mathrm{A}}$ to a pressure $p_{\mathrm{B}}$, in a reversible process, is expressed from the relation 3/22. Since the specific volume $v_{L}$ of pure saturated liquid water (approximately $v_{L}= 1 \times 10^{-3}\,\mathrm{m^{3}\,kg^{-1}})$ varies very little with its pressure, we can write:
 
 :::{math}
 :label: eq-9-4
@@ -200,7 +200,7 @@ in the case of an approximately reversible pump operating with liquid water.
 :label: ex-9-1
 :enumerator: 9.1
 
-In a power plant, a pump is fed with a mass flow of $35 kg s^{-1}(77.2 lb/s)$ of liquid saturated water at $0.5 bar (7.25 psi)$. The water is compressed in an approximately isentropic manner until $40 bar (580.2 psi$. What is the required power?
+In a power plant, a pump is fed with a mass flow of $35\,\mathrm{kg\,s^{-1}}\ (77.2\,\mathrm{lb/s})$ of liquid saturated water at $0.5\,\mathrm{bar}\ (7.25\,\mathrm{psi})$. The water is compressed in an approximately isentropic manner until $40\,\mathrm{bar}\ (580.2\,\mathrm{psi}$. What is the required power?
 
 The process can be drawn qualitatively on a temperature-entropy diagram as shown below.
 
@@ -208,13 +208,13 @@ The process can be drawn qualitatively on a temperature-entropy diagram as shown
 :alt: A short vertical line rises from A near the left edge of the saturation dome to B at the same entropy.
 :::
 
-In Steam Table 3 at $0.05 MPa$ we read the inlet enthalpy $h_{\mathrm{A}}= h_{L0.05 MPa}= 340.5 kJ kg^{-1}$. The specific volume will remain almost constant in the pump, at the value $v_{\mathrm{A}}= v_{L0.05 MPa}= 0.001 03 m^{3}kg^{-1}$.
+In Steam Table 3 at $0.05\,\mathrm{MPa}$ we read the inlet enthalpy $h_{\mathrm{A}}= h_{L0.05\,\mathrm{MPa}}= 340.5\,\mathrm{kJ\,kg^{-1}}$. The specific volume will remain almost constant in the pump, at the value $v_{\mathrm{A}}= v_{L0.05\,\mathrm{MPa}}= 0.001 03\,\mathrm{m^{3}\,kg^{-1}}$.
 
-Using equation 9/4 we calculate $\dot{W}_{\mathrm{pump}}\approx \dot{m} v_{L}(p_{\mathrm{B}}- p_{\mathrm{A}}) = 35 \times 0.001 03(40 \times 10^{5}- 0.5 \times 10^{5}) = +142.4 kW$.
+Using equation 9/4 we calculate $\dot{W}_{\mathrm{pump}}\approx \dot{m} v_{L}(p_{\mathrm{B}}- p_{\mathrm{A}}) = 35 \times 0.001 03(40 \times 10^{5}- 0.5 \times 10^{5}) = +142.4\,\mathrm{kW}$.
 
 Since the compression is assumed to be isentropic, we could also start from the fact that $s_{\mathrm{A}}= s_{\mathrm{B}}$ to obtain $h_{\mathrm{B}}$ by interpolation in Steam Table 1 and thus calculate the power of the pump. A calculation of $v_{\mathrm{B}}$ using this method allows us to see that the specific volume varies imperceptibly (less than $0.1 \%)$ during this process.
 
-Since we have calculated the pump power, we are able to calculate $h_{\mathrm{B}}=\frac{\dot{W}_{\mathrm{pump}}}{\dot{m}} + h_{\mathrm{A}}= 482.9 kJ kg^{-1}$, which is the enthalpy of the water at the boiler inlet, very useful information for later calculating the boiler power.
+Since we have calculated the pump power, we are able to calculate $h_{\mathrm{B}}=\frac{\dot{W}_{\mathrm{pump}}}{\dot{m}} + h_{\mathrm{A}}= 482.9\,\mathrm{kJ\,kg^{-1}}$, which is the enthalpy of the water at the boiler inlet, very useful information for later calculating the boiler power.
 
 ````
 
@@ -310,7 +310,7 @@ An important parameter that must be monitored is the dryness fraction of the wat
 :label: ex-9-2
 :enumerator: 9.2
 
-A turbine with an isentropic efficiency of $85 \%$ receives $35 kg s^{-1}$ of water at 40 bar and $600^{\circ}C$. It expands the water to 0.5 bar. What is the delivered power?
+A turbine with an isentropic efficiency of $85 \%$ receives $35\,\mathrm{kg\,s^{-1}}$ of water at 40 bar and $600\,{}^{\circ}\mathrm{C}$. It expands the water to 0.5 bar. What is the delivered power?
 
 The process can be drawn qualitatively on a temperature-entropy diagram as follows:
 
@@ -322,11 +322,11 @@ The process can be drawn qualitatively on a temperature-entropy diagram as follo
 
 ````{prf:example}
 
-We start by imagining that we are equipped –a thermodynamicist’s irrepressible dream!– with an isentropic turbine between these same pressures. In Steam Table 1 at $4 MPa$, we read $h_{\mathrm{A}}= 3674.9 kJ kg^{-1}$ and $s_{\mathrm{A}}= 7.3705 kJ K^{-1}kg^{-1}$. The steam at the outlet of this hypothetical turbine (at B’) has the same entropy: $s_{\mathrm{B}^{'}}= s_{\mathrm{A}}$, and we observe that $s_{\mathrm{B}^{'}}< s_{V0.05 MPa}$: the water is partially condensed. The calculation of the dryness fraction (§5.3.3) allows us to calculate the value of its enthalpy: $h_{\mathrm{B}^{'}}= h_{L0.05 MPa}+ ^{s_{\mathrm{B}'}-s_{L0.05 MPa}}_{s_{LV0.05 MPa}}h_{LV0.05 MPa}= 2566.3 kJ kg^{-1}$.
+We start by imagining that we are equipped –a thermodynamicist’s irrepressible dream!– with an isentropic turbine between these same pressures. In Steam Table 1 at $4\,\mathrm{MPa}$, we read $h_{\mathrm{A}}= 3674.9\,\mathrm{kJ\,kg^{-1}}$ and $s_{\mathrm{A}}= 7.3705\,\mathrm{kJ\,K^{-1}\,kg^{-1}}$. The steam at the outlet of this hypothetical turbine (at B’) has the same entropy: $s_{\mathrm{B}^{'}}= s_{\mathrm{A}}$, and we observe that $s_{\mathrm{B}^{'}}< s_{V0.05\,\mathrm{MPa}}$: the water is partially condensed. The calculation of the dryness fraction (§5.3.3) allows us to calculate the value of its enthalpy: $h_{\mathrm{B}^{'}}= h_{L0.05\,\mathrm{MPa}}+ ^{s_{\mathrm{B}'}-s_{L0.05\,\mathrm{MPa}}}_{s_{LV0.05\,\mathrm{MPa}}}h_{LV0.05\,\mathrm{MPa}}= 2566.3\,\mathrm{kJ\,kg^{-1}}$.
 
-We can now return to the painful reality: the actual turbine delivers only $85 \%$ of the power of this hypothetical turbine, so $\dot{W}_{\mathrm{real} \mathrm{turbine}}=\dot{m}\eta _{\mathrm{T}}(h_{\mathrm{B}^{'}}-h_{\mathrm{A}}) = 35\times 0.85\times (2566.3\times 10^{3}-3674.9\times 10^{3}) = -32 980 kW = -32.98 MW$.
+We can now return to the painful reality: the actual turbine delivers only $85 \%$ of the power of this hypothetical turbine, so $\dot{W}_{\mathrm{real} \mathrm{turbine}}=\dot{m}\eta _{\mathrm{T}}(h_{\mathrm{B}^{'}}-h_{\mathrm{A}}) = 35\times 0.85\times (2566.3\times 10^{3}-3674.9\times 10^{3}) = -32 980\,\mathrm{kW} = -32.98\,\mathrm{MW}$.
 
-[Equation 9/7](#eq-9-7) allows us to calculate the enthalpy $h_{\mathrm{B}}$ actually obtained at the outlet of the turbine: $h_{\mathrm{B}}=\frac{\dot{W}_{\mathrm{turbine}}}{\dot{m}} +h_{\mathrm{A}}= 2732.6 kJ kg^{-1}$, which is very useful for later calculating the power of the condenser. A glance at Steam Table 2 shows us that $h_{\mathrm{B}}> h_{V0.05 MPa}$: the steam is dry throughout its expansion.
+[Equation 9/7](#eq-9-7) allows us to calculate the enthalpy $h_{\mathrm{B}}$ actually obtained at the outlet of the turbine: $h_{\mathrm{B}}=\frac{\dot{W}_{\mathrm{turbine}}}{\dot{m}} +h_{\mathrm{A}}= 2732.6\,\mathrm{kJ\,kg^{-1}}$, which is very useful for later calculating the power of the condenser. A glance at Steam Table 2 shows us that $h_{\mathrm{B}}> h_{V0.05\,\mathrm{MPa}}$: the steam is dry throughout its expansion.
 
 The $15 \%$ of missing power in the mechanical shaft of the turbine is transferred as heat (through turbulence) to the water during its expansion in the turbine.
 
@@ -361,14 +361,14 @@ A condenser in which the heat is dissipated directly into the atmosphere, by for
 
 Technologically, the condenser is a simple element: the steam pipeline is simply brought into contact with a low-temperature circuit. Usually, this cooling circuit consists of external water from a river or the sea, which is then itself cooled by evaporation in the large towers seen around power plants. Using a secondary cooling circuit has two benefits. Firstly, the pressure in the condenser can be lowered to a level lower than atmospheric pressure, thereby reducing the minimum temperature of the cycle. Secondly, the water from the thermodynamic cycle, purified at considerable effort, is not lost to the atmosphere.
 
-Since the pressure of the steam inside the condenser is often very low (down to 0.1 bar or $0.15 psi)$ so as to reduce the minimum temperature of the power plant cycle, care must be taken to ensure the tightness of the condenser to prevent external air or water from entering the main circuit.
+Since the pressure of the steam inside the condenser is often very low (down to 0.1 bar or $0.15\,\mathrm{psi})$ so as to reduce the minimum temperature of the power plant cycle, care must be taken to ensure the tightness of the condenser to prevent external air or water from entering the main circuit.
 
 :::{figure} ../images/art-p250-1.jpg
 :label: fig-9-9
 :enumerator: 9.9
 :alt: Cooling towers of the Eggborough coal power plant (1967, 1960 MW) in the United Kingdom. In these towers, the heat extracted from the water in the condenser is dissipated into the atmosphere. This cooling is done through a secondary water circuit, which is brought into contact with the atmosphere and partially evaporates.
 
-Cooling towers of the Eggborough coal power plant ($1967$, $1960 MW$) in the United Kingdom. In these towers, the heat extracted from the water in the condenser is dissipated into the atmosphere. This cooling is done through a secondary water circuit, which is brought into contact with the atmosphere and partially evaporates.
+Cooling towers of the Eggborough coal power plant ($1967$, $1960\,\mathrm{MW}$) in the United Kingdom. In these towers, the heat extracted from the water in the condenser is dissipated into the atmosphere. This cooling is done through a secondary water circuit, which is brought into contact with the atmosphere and partially evaporates.
 :::
 
 *Photo* CC-by-sa *Steve Fareham*
@@ -463,7 +463,7 @@ In order to reduce the specific steam consumption (ssc, see §9.2.2 p. 242) of a
 
 • Increase the enthalpy (and thus the temperature of the steam) *after* its exit from the boiler.
 
-This allows for fully utilizing the turbine’s capacities, whose metallurgical limits (generally around $1000 K)$ often already exceed those of the boilers.
+This allows for fully utilizing the turbine’s capacities, whose metallurgical limits (generally around $1000\,\mathrm{K})$ often already exceed those of the boilers.
 
 It is this last option that is very often chosen. This modification is called *superheating*: the steam is superheated at the outlet of the boiler, at constant pressure, through a series of tubes heated to a higher temperature (figures 9.14 and 9.15). Superheating could theoretically be done in the boiler itself; however, since the density of dry steam is relatively low, it is easier to bring it in contact with the hottest gases outside (and below) the boiler.
 
@@ -593,17 +593,17 @@ A steam power plant circuit combining superheating, reheat, regeneration, and di
 
 At the beginning of the 20th century, the *turbine* replaced pistons and cylinders in all steam engines. A turbine has a complex geometry, sensitive to manufacturing imperfections, making its construction more delicate than that of cylindrical pistons. In return, it makes for an engine with a simple arrangement, little vibration, and with easier assembly, maintenance, and lubrication, allowing for increased power or reduced volume. The Anglo-Irish engineer Charles Parsons dramatically demonstrated this in 1897 with the *Turbinia* (figure 9.23), the first ship of its kind, which was so fast that no military vessel could catch up with it. Ten years later, the entire Royal Navy had switched to turbines for ship propulsion.
 
-Developing a gas turbine engine is much more challenging than developing a steam engine. Certainly, air (or burnt gases) and dry steam have very similar properties: thus a steam turbine works very well with compressed air. The difficulty lies at the other end of the engine. In steam engines, compressing water is done in the liquid state, which is very efficient. Compressing water at $10^{\circ}C$ from $1$ to 10 bar, for example, only requires
+Developing a gas turbine engine is much more challenging than developing a steam engine. Certainly, air (or burnt gases) and dry steam have very similar properties: thus a steam turbine works very well with compressed air. The difficulty lies at the other end of the engine. In steam engines, compressing water is done in the liquid state, which is very efficient. Compressing water at $10\,{}^{\circ}\mathrm{C}$ from $1$ to 10 bar, for example, only requires
 
 :::{math}
 :label: eq-9-4-example
-w_{\mathrm{A}\rightarrow \mathrm{B}}\approx v_{L}(p_{\mathrm{B}}-p_{\mathrm{A}}) = 0.001(10-1)\times 10^{5}= 900\,J\,kg^{-1}
+w_{\mathrm{A}\rightarrow \mathrm{B}}\approx v_{L}(p_{\mathrm{B}}-p_{\mathrm{A}}) = 0.001(10-1)\times 10^{5}= 900\,\mathrm{J\,kg^{-1}}
 :::
 
 (equation 9/4). In contrast, doing the same with air requires a minimum specific power of
 
 :::{math}
-w_{\mathrm{A}\rightarrow \mathrm{B}}= c_{p}\Delta T = c_{p}\bigl(T_{\mathrm{A}}(p_{\mathrm{B}}/p_{\mathrm{A}})^{\frac{\gamma-1}{\gamma}}- T_{\mathrm{A}}\bigr) = 1005 \bigl(283.15 \times 10^{\frac{0.4}{1.4}}- 283.15\bigr) = 265\,kJ\,kg^{-1}
+w_{\mathrm{A}\rightarrow \mathrm{B}}= c_{p}\Delta T = c_{p}\bigl(T_{\mathrm{A}}(p_{\mathrm{B}}/p_{\mathrm{A}})^{\frac{\gamma-1}{\gamma}}- T_{\mathrm{A}}\bigr) = 1005 \bigl(283.15 \times 10^{\frac{0.4}{1.4}}- 283.15\bigr) = 265\,\mathrm{kJ\,kg^{-1}}
 :::
 
 (equations 4/34 and 4/37), almost three hundred times more!
@@ -613,7 +613,7 @@ w_{\mathrm{A}\rightarrow \mathrm{B}}= c_{p}\Delta T = c_{p}\bigl(T_{\mathrm{A}}(
 :enumerator: 9.23
 :alt: The Turbinia, Charles Parsons’ yacht used as a demonstrator for his research in maritime propulsion. With its three steam turbines and nine propellers, it reached 60 km/h and allowed its owner to ridicule the Royal Navy during Queen Victoria’s jubilee parade in 1897.
 
-The *Turbinia*, Charles Parsons’ yacht used as a demonstrator for his research in maritime propulsion. With its three steam turbines and nine propellers, it reached $60 km/h$ and allowed its owner to ridicule the Royal Navy during Queen Victoria’s jubilee parade in 1897.
+The *Turbinia*, Charles Parsons’ yacht used as a demonstrator for his research in maritime propulsion. With its three steam turbines and nine propellers, it reached $60\,\mathrm{km/h}$ and allowed its owner to ridicule the Royal Navy during Queen Victoria’s jubilee parade in 1897.
 :::
 
 *Photo by Alfred John West, 1897 (public domain)*
@@ -625,7 +625,7 @@ In the realm of air-based engines, the situation was quite different: until the 
 :enumerator: 9.24
 :alt: Cross-section of a Pratt & Whitney Twin Wasp engine (1932), showing the internal arrangement with connecting rods and crankshafts connecting the two rows of seven pistons arranged in a star pattern. The engine, with a displacement of 30 L, produced over 1000 hp and was produced in over 170 000 units.
 
-Cross-section of a *Pratt & Whitney Twin Wasp* engine (1932), showing the internal arrangement with connecting rods and crankshafts connecting the two rows of seven pistons arranged in a star pattern. The engine, with a displacement of $30 L$, produced over $1000 hp$ and was produced in over $170 000$ units.
+Cross-section of a *Pratt & Whitney Twin Wasp* engine (1932), showing the internal arrangement with connecting rods and crankshafts connecting the two rows of seven pistons arranged in a star pattern. The engine, with a displacement of $30\,\mathrm{L}$, produced over $1000\,\mathrm{hp}$ and was produced in over $170 000$ units.
 :::
 
 *Photo* CC-by-sa *Olivier Cleynen*
@@ -662,7 +662,7 @@ The jet engine had two advantages to address this issue. Firstly, it was compact
 
 Thus, the graceful Lockheed *Constellation*, the culmination of the era of propeller aviation, was instantly rendered obsolete by the arrival of the much faster De Havilland *Comet* in 1949, a remarkable quad-jet of the same size (figure 9.26). Even though it was initially unable to cover the same distance and it featured higher fuel consumption per kilometer, the *Comet* left no chance for its competitors. Its speed was an obvious quality for passengers, but also for the airlines, significantly increasing their productivity.
 
-The *Comet*, after a serious design flaw was corrected, was itself surpassed by the Boeing *707* in 1957. Capable of flying further while carrying more payload, and even faster (at $900 km/h$, the speed that all airliners have adopted since, the air on the wing's upper surface barely reaches the speed of sound), the *707* marked the entry into the *jet age*, where airliners were no longer built by dozens but by thousands. Thus, in just twenty-five years, the gas turbine engine doubled the speed of aircraft and divided the price of tickets by four.
+The *Comet*, after a serious design flaw was corrected, was itself surpassed by the Boeing *707* in 1957. Capable of flying further while carrying more payload, and even faster (at $900\,\mathrm{km/h}$, the speed that all airliners have adopted since, the air on the wing's upper surface barely reaches the speed of sound), the *707* marked the entry into the *jet age*, where airliners were no longer built by dozens but by thousands. Thus, in just twenty-five years, the gas turbine engine doubled the speed of aircraft and divided the price of tickets by four.
 
 :::{aside}
 "Ready?" "Takeoff time!" The flight engineer pushes the throttle levers with me. NNggnniiiaavvrrooooooaaaaaaarrrrooouuummmmm... "N1s green." It's pushing hard, but accelerates ever so gently, given the weight of the behemoth. "Eighty knots" "Thrust set." I have the tips of my feet on the rudder pedals, a precision similar to a kickboxing move. I'm enjoying every bit of it. 120 knots. I'm in control, guys. 432 passengers and 15 crew members are strapped in the back, ears and senses alert. 140 knots. Two bursts of light beacons pass by on the sides. The rudder, precise. "V1." Another 20 knots to reach before the machine can fly. I can see the end of the runway coming up, over there ahead. "Rotate." At 170 knots, I pull gently, then more firmly. Five degrees of pitch. Ten degrees. It's no longer rolling, the needle is at 185 knots. Twelve-degree pitch. Come on, my dear, we must climb. "Positive climb." "Landing gear up." The truth lies tonight between twelve and thirteen degrees of pitch, where the airspeed indicator needle comes to a standstill. We pass the hill, and three hundred feet below, the *747* flying by must feel like an earthquake.
@@ -681,11 +681,11 @@ Nearly sixty years after the first flight of the *707*, airliners still fly at t
 
 From top to bottom:
 
-The 1943 Lockheed *Constellation*, the culmination of the propeller aircraft era: four Wright *Duplex-Cyclone* supercharged 18-cylinder engines, capable of covering $3700 km (2300 mi)$ at $500 km/h (310 mph)$.
+The 1943 Lockheed *Constellation*, the culmination of the propeller aircraft era: four Wright *Duplex-Cyclone* supercharged 18-cylinder engines, capable of covering $3700\,\mathrm{km}\ (2300\,\mathrm{mi})$ at $500\,\mathrm{km/h}\ (310\,\mathrm{mph})$.
 
-The 1949 De Havilland *Comet*, the first jet airliner: four Halford *Ghost* turbojet engines, capable of covering $2400 km (1500 mi)$ at $740 km/h (460 mph)$.
+The 1949 De Havilland *Comet*, the first jet airliner: four Halford *Ghost* turbojet engines, capable of covering $2400\,\mathrm{km}\ (1500\,\mathrm{mi})$ at $740\,\mathrm{km/h}\ (460\,\mathrm{mph})$.
 
-The 1957 Boeing *707*, with a configuration and performances anticipating those of all its successors: four Pratt & Whitney *JT3C* turbojet engines, capable of covering $4300 km (2700 mi)$ at $900 km/h (560 mph)$.
+The 1957 Boeing *707*, with a configuration and performances anticipating those of all its successors: four Pratt & Whitney *JT3C* turbojet engines, capable of covering $4300\,\mathrm{km}\ (2700\,\mathrm{mi})$ at $900\,\mathrm{km/h}\ (560\,\mathrm{mph})$.
 :::
 
 *Constellation Photo* CC-by-sa *by Bill Larkins*
@@ -699,9 +699,9 @@ The properties of water are tabulated in Steam Tables 1, 2, and 3 (see Appendix 
 
 Air is considered an ideal gas.
 
-$c_{v (\mathrm{air})}= 718Jkg^{-1}K^{-1} R_{\mathrm{air}}= 287Jkg^{-1}K^{-1}$
+$c_{v (\mathrm{air})}= 718\,\mathrm{J\,kg^{-1}\,K^{-1}} R_{\mathrm{air}}= 287\,\mathrm{J\,kg^{-1}\,K^{-1}}$
 
-$c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
+$c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}} \gamma _{\mathrm{air}}= 1.4$
 
 ```{exercise}
 :label: prob-9-1
@@ -721,7 +721,7 @@ The Porcheville power plant, running on coal until 1987, then on oil until 2017,
 
 *Photo* CC-0 *Olivier Cleynen*
 
-In the power plant, water cycled between the pressures of $0.1$ and $140 bar (0.15$ and $2031 psi)$. The steam reached $545^{\circ}C (1013 ^{\circ} F)$, and the turbines had an isentropic efficiency of $80 \%$.
+In the power plant, water cycled between the pressures of $0.1$ and $140\,\mathrm{bar}\ (0.15$ and $2031\,\mathrm{psi})$. The steam reached $545\,{}^{\circ}\mathrm{C}\ (1013\,{}^{\circ}\mathrm{F})$, and the turbines had an isentropic efficiency of $80 \%$.
 
 For the purposes of the problem, we consider that the cycle was based on a superheated Rankine cycle.
 
@@ -733,9 +733,9 @@ For the purposes of the problem, we consider that the cycle was based on a super
 
 4. What is the thermal efficiency of the power plant?
 
-5. What is the specific steam consumption of the power plant, namely, the mass of steam that must enter the turbine for the installation to supply $1 kWh$ of work?
+5. What is the specific steam consumption of the power plant, namely, the mass of steam that must enter the turbine for the installation to supply $1\,\mathrm{kWh}$ of work?
 
-6. What hourly steam flow rate is required in the circuit in order to achieve a net power of $60 MW$?
+6. What hourly steam flow rate is required in the circuit in order to achieve a net power of $60\,\mathrm{MW}$?
 ```
 
 ```{solution} prob-9-1
@@ -743,8 +743,8 @@ For the purposes of the problem, we consider that the cycle was based on a super
 :class: dropdown
 
 1) See figures 9.14 and 9.15 p. 256;
-2) With $s_{\mathrm{E}}= s_{\mathrm{D}}= 6.5399 kJ kg^{-1}$ and $\eta _{\mathrm{T}}= 80 \%$, we obtain $h_{\mathrm{E}}= 2287.7 kJ kg^{-1}$ as in example 9.2 p. 249;
-3) Using equation 9/4 we obtain $h_{\mathrm{B}}= 205.9 kJ kg^{-1}$ as in example 9.1;
+2) With $s_{\mathrm{E}}= s_{\mathrm{D}}= 6.5399\,\mathrm{kJ\,kg^{-1}}$ and $\eta _{\mathrm{T}}= 80 \%$, we obtain $h_{\mathrm{E}}= 2287.7\,\mathrm{kJ\,kg^{-1}}$ as in example 9.2 p. 249;
+3) Using equation 9/4 we obtain $h_{\mathrm{B}}= 205.9\,\mathrm{kJ\,kg^{-1}}$ as in example 9.1;
 4) $\eta _{\mathrm{thermal}}= \left|\frac{(h_{\mathrm{E}}-h_{\mathrm{D}})+(h_{\mathrm{B}}-h_{\mathrm{A}})}{(h_{\mathrm{D}}-h_{\mathrm{B}})}\right| = 35.29 \%$ (6/4);
 5) ssc = $3.15\,\mathrm{kg/(kW\,h)}$;
 6) $\dot{m}_{\mathrm{water}}= 52.5\,\mathrm{kg\,s^{-1}} = 116\,\mathrm{lb/s}$.
@@ -757,17 +757,17 @@ For the purposes of the problem, we consider that the cycle was based on a super
 
 **Implementation of a reheating process**
 
-The Porcheville power plant described in Problem 9.1 is modified to accommodate a series of reheating tubes. The water expansion is stopped at 18 bar in the turbines, and the steam is brought back to the maximum temperature of the cycle (that is, $545^{\circ}C)$.
+The Porcheville power plant described in Problem 9.1 is modified to accommodate a series of reheating tubes. The water expansion is stopped at 18 bar in the turbines, and the steam is brought back to the maximum temperature of the cycle (that is, $545\,{}^{\circ}\mathrm{C})$.
 
-The power plant is fueled by heavy fuel oil known as “ulsd”, with a density of $1050 kg m^{-3}$ and a heat of combustion of $40.2 MJ kg^{-1}$.
+The power plant is fueled by heavy fuel oil known as “ulsd”, with a density of $1050\,\mathrm{kg\,m^{-3}}$ and a heat of combustion of $40.2\,\mathrm{MJ\,kg^{-1}}$.
 
-The air used for combustion enters the boiler at a temperature of $15^{\circ}C$ and a pressure of 1 bar. It is heated to a temperature of $820^{\circ}C$ at constant pressure through combustion, before passing around the water pipes. When it leaves the boiler, its temperature is $180^{\circ}C$.
+The air used for combustion enters the boiler at a temperature of $15\,{}^{\circ}\mathrm{C}$ and a pressure of 1 bar. It is heated to a temperature of $820\,{}^{\circ}\mathrm{C}$ at constant pressure through combustion, before passing around the water pipes. When it leaves the boiler, its temperature is $180\,{}^{\circ}\mathrm{C}$.
 
 1. What is the new thermal efficiency of the power plant?
 
 2. What is its new specific steam consumption?
 
-3. What air flow rate must be admitted to the boiler in order to maintain a net power of $60 MW$?
+3. What air flow rate must be admitted to the boiler in order to maintain a net power of $60\,\mathrm{MW}$?
 
 4. What is the boiler efficiency?
 
@@ -780,7 +780,7 @@ The air used for combustion enters the boiler at a temperature of $15^{\circ}C$ 
 :label: sol-9-2
 :class: dropdown
 
-1) $h_{\mathrm{D}2}= 2960.8 kJ kg^{-1}, h_{\mathrm{E}2}= 3570.3 kJ kg^{-1}$, $h_{\mathrm{F}}= 2642.7 kJ kg^{-1}$, thus the efficiency reaches $\eta _{\mathrm{thermal} 2}= 36.31 \%$ (+1 point, already a significant improvement);
+1) $h_{\mathrm{D}2}= 2960.8\,\mathrm{kJ\,kg^{-1}}, h_{\mathrm{E}2}= 3570.3\,\mathrm{kJ\,kg^{-1}}$, $h_{\mathrm{F}}= 2642.7\,\mathrm{kJ\,kg^{-1}}$, thus the efficiency reaches $\eta _{\mathrm{thermal} 2}= 36.31 \%$ (+1 point, already a significant improvement);
 2) ssc = $2.576\,\mathrm{kg/(kW\,h)}$ ($-18\%$, good work);
 3) In the boiler, the heat rejected by the air is gained by the water: $\dot{m}_{\mathrm{air}}= \frac{-\dot{Q}_{\mathrm{water}}}{c_{p}\,\Delta T} = \frac{\dot{W}_{\mathrm{net}}}{\eta _{\mathrm{thermal}}} \frac{1}{c_{p}(T_{\mathrm{air}\,3}-T_{\mathrm{air}\,2})} = 256.9\,\mathrm{kg\,s^{-1}}$;
 4) $\eta _{\mathrm{boiler}}= \frac{\dot{Q}_{\mathrm{water}}}{\dot{Q}_{\mathrm{received\ by\ the\ air}}}= 79.5 \%$;
@@ -802,18 +802,18 @@ In a polar icebreaker ship (figure 9.28), the propellers are driven by a steam s
 :enumerator: 9.28
 :alt: The 50 Let Podeby, a 25,000-ton nuclear-turbo-electric powered icebreaker (two reactors of 171 MW_heat, three engines of 17.6 MW_mech.). Its construction started in 1989 but it only entered service in 2007.
 
-The *50 Let Podeby*, a 25,000-ton nuclear-turbo-electric powered icebreaker (two reactors of $171 MW_{\mathrm{heat}}$, three engines of $17.6 MW_{\mathrm{mech}.})$. Its construction started in 1989 but it only entered service in 2007.
+The *50 Let Podeby*, a 25,000-ton nuclear-turbo-electric powered icebreaker (two reactors of $171\,\mathrm{MW_{heat}}$, three engines of $17.6\,\mathrm{MW}_{\mathrm{mech}.})$. Its construction started in 1989 but it only entered service in 2007.
 :::
 
 *Photo* CC-by-sa *by Commons User:Kiselev d*
 
-The cycle is based on a superheated Rankine cycle between pressures of $30$ and 0.5 bar. The steam, heated by a secondary pressurized water system that passes through the reactor, reaches $310^{\circ}C (590 ^{\circ} F)$.
+The cycle is based on a superheated Rankine cycle between pressures of $30$ and 0.5 bar. The steam, heated by a secondary pressurized water system that passes through the reactor, reaches $310\,{}^{\circ}\mathrm{C}\ (590\,{}^{\circ}\mathrm{F})$.
 
 For the sake of not overloading this problem, we consider that the turbine is isentropic and perfectly insulated.
 
 1. What is the thermal efficiency of the power plant?
 
-2. We define the specific steam consumption as the inverse of the net power of the power plant: it is the mass of steam that has passed through the turbine when the power plant has generated $1 kWh$ of work. What is the specific consumption of the power plant?
+2. We define the specific steam consumption as the inverse of the net power of the power plant: it is the mass of steam that has passed through the turbine when the power plant has generated $1\,\mathrm{kWh}$ of work. What is the specific consumption of the power plant?
 
 An engineer proposes to modify the cycle and make it regenerative by extracting steam from the turbine to insert it into the compression circuit.
 
@@ -836,12 +836,12 @@ S/he suggests separating the compression into two stages, one from 0.5 bar to 6 
 
 The *50 Let Podeby* actually operates between 29 and 0.75 bar, but these values are not tabulated in the steam tables for this book.
 
-1) Using the diagram from figures 9.14 and 9.15 on page 256, $h_{\mathrm{A}}= 340.5 kJ kg^{-1}, h_{\mathrm{B}}= 343.54 kJ kg^{-1}$, $h_{\mathrm{D}}= 3017.4 kJ kg^{-1}, h_{\mathrm{E}}= 2284.5 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal}}= 27.294 \%$;
-2) ssc $= 4.93 kg/(kW h)$;
+1) Using the diagram from figures 9.14 and 9.15 on page 256, $h_{\mathrm{A}}= 340.5\,\mathrm{kJ\,kg^{-1}}, h_{\mathrm{B}}= 343.54\,\mathrm{kJ\,kg^{-1}}$, $h_{\mathrm{D}}= 3017.4\,\mathrm{kJ\,kg^{-1}}, h_{\mathrm{E}}= 2284.5\,\mathrm{kJ\,kg^{-1}}$, thus $\eta _{\mathrm{thermal}}= 27.294 \%$;
+2) ssc $= 4.93\,\mathrm{kg}/(\mathrm{kW\,h})$;
 3) See figure 9.20 p. 259;
 4) See figure 9.21 p. 259;
-5) $h_{\mathrm{bleed}}= 2673.9 kJ kg^{-1}, h_{\mathrm{pre-mix}}= 341.1 kJ kg^{-1}$, $h_{\mathrm{post-mix}}= 670.4 kJ kg^{-1}$: thus the proportion needed to saturate the water after mixing is $z = 14.1 \%$;
+5) $h_{\mathrm{bleed}}= 2673.9\,\mathrm{kJ\,kg^{-1}}, h_{\mathrm{pre-mix}}= 341.1\,\mathrm{kJ\,kg^{-1}}$, $h_{\mathrm{post-mix}}= 670.4\,\mathrm{kJ\,kg^{-1}}$: thus the proportion needed to saturate the water after mixing is $z = 14.1 \%$;
 6) $w_{\mathrm{net} 2}= -674.87\,\mathrm{kJ\,kg^{-1}}$ ($-9.2\%$: a tragedy!);
-7) $q_{\mathrm{boiler}}= 2344.4 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal} 2}= 28.786\%$ ($+1.49\,\mathrm{pt}$: is it really desirable in this application?).
+7) $q_{\mathrm{boiler}}= 2344.4\,\mathrm{kJ\,kg^{-1}}$, thus $\eta _{\mathrm{thermal} 2}= 28.786\%$ ($+1.49\,\mathrm{pt}$: is it really desirable in this application?).
 
 ```

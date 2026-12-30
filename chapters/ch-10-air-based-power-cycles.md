@@ -58,17 +58,17 @@ As we have already suggested in §9.2, thermal efficiency should not, however, b
 
 In a running engine, the irreversibility of compressions and expansions is not independent of speed. When they operate outside their optimal operating range, engines thus see their specific power decrease. Irreversibilities can even reduce efficiency to zero, with the engine running without producing useful work (as would a disengaged car engine). The *work ratio* is a concept that assesses the robustness of a cycle to the increase of these irreversibilities.
 
-In order to address this concept, let us first study the case of an engine whose arbitrarily-chosen energy flows are described in figure 10.1; in this engine, compressions and expansions are reversible. Now, if instead of being ideal, the turbine suddenly saw its isentropic efficiency drop down to $95 \%$, it would supply $95 W$. The net power of the engine would then decrease from $10$ to $5 W$ – a reduction of $50 \%$.
+In order to address this concept, let us first study the case of an engine whose arbitrarily-chosen energy flows are described in figure 10.1; in this engine, compressions and expansions are reversible. Now, if instead of being ideal, the turbine suddenly saw its isentropic efficiency drop down to $95 \%$, it would supply $95\,\mathrm{W}$. The net power of the engine would then decrease from $10$ to $5\,\mathrm{W}$ – a reduction of $50 \%$.
 
 :::{figure} ../images/fig-10-1.jpg
 :label: fig-10-1
 :enumerator: 10.1
 :alt: The cycle of a hypothetical engine with low work ratio. The net power is +90 + (−100) = −10 W, and with 20 W of heat supplied the efficiency is 50%.
 
-The cycle of a hypothetical engine with low work ratio. The delivered power is $\dot{W}_{\mathrm{net}}=\dot{W}_{\mathrm{compression}}+\dot{W}_{\mathrm{expansion}}= +90+(-100) = -10 W$, and the efficiency is $\eta _{\mathrm{engine}}= -\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}} = - \frac{-10}{20} = 50\%$. *Diagram* CC-0 *Olivier Cleynen*
+The cycle of a hypothetical engine with low work ratio. The delivered power is $\dot{W}_{\mathrm{net}}=\dot{W}_{\mathrm{compression}}+\dot{W}_{\mathrm{expansion}}= +90+(-100) = -10\,\mathrm{W}$, and the efficiency is $\eta _{\mathrm{engine}}= -\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}} = - \frac{-10}{20} = 50\%$. *Diagram* CC-0 *Olivier Cleynen*
 :::
 
-Let us now compare this case with an engine of the same efficiency, same power, but with a different cycle, as shown in figure 10.2. In that new engine, if the isentropic efficiency of the turbine went from $100 \%$ to $95 \%$, the net power would decrease from 10 to $9 W$ – a decrease of only $10 \%$.
+Let us now compare this case with an engine of the same efficiency, same power, but with a different cycle, as shown in figure 10.2. In that new engine, if the isentropic efficiency of the turbine went from $100 \%$ to $95 \%$, the net power would decrease from 10 to $9\,\mathrm{W}$ – a decrease of only $10 \%$.
 
 We can see here that the larger the share of the turbine power in the net power delivered, the less the cycle efficiency is affected by irreversibilities. We generalize and formalize this “turbine share” with the concept of *work ratio* $M_{w}$, defined as the ratio between the net power and the gross power of an engine:
 
@@ -87,7 +87,7 @@ and $W_{\mathrm{compressions}}$ is the shaft power received during compressions.
 :enumerator: 10.2
 :alt: The cycle of a second hypothetical engine, with a high work ratio. The net power is +10 + (−20) = −10 W, and with 20 W of heat supplied the efficiency is 50%.
 
-The cycle of a second (also hypothetical) engine, with a high work ratio. The delivered power $\dot{W}_{\mathrm{net}}= +10 + (-20) = -10 W$, and the efficiency $\eta _{\mathrm{engine}}= -\frac{-10}{20} = 50 \%$ are identical to those of the engine described in figure 10.1. *Diagram* CC-0 *Olivier Cleynen*
+The cycle of a second (also hypothetical) engine, with a high work ratio. The delivered power $\dot{W}_{\mathrm{net}}= +10 + (-20) = -10\,\mathrm{W}$, and the efficiency $\eta _{\mathrm{engine}}= -\frac{-10}{20} = 50 \%$ are identical to those of the engine described in figure 10.1. *Diagram* CC-0 *Olivier Cleynen*
 :::
 
 A machine with a large work ratio loses less of its efficiency when operating outside its optimal speed range: it is therefore more flexible in use. The work ratio is one of the indicators of an engine’s responsiveness, namely, its ability to change power and speed quickly. A parallel can be drawn with the concept of *net profit margin* in economics: all else being equal, it is more interesting to sell items bought at $2$ € for $3$ € than items bought at $100$ € for $101$ €, notably because the profit of $1$ € is then less sensitive to a change in price or cost imposed by the market.
@@ -218,7 +218,7 @@ In order to understand the interest of this cycle and the true difference betwee
 
 To achieve this, Diesel had to wait until the end of compression to inject the fuel, in order to avoid premature ignition. The isothermal heat addition requires a progressive combustion. Thus, the original Diesel engine is inherently equipped with *direct fuel injection*, independent of air intake. The Diesel cycle is interesting because it *enables* a higher compression ratio and combustion quality compared to the Otto cycle.
 
-Diesel’s engine evolved continuously from the impractical concept described in the 1893 *Theory and Construction of a Rational Heat Engine Intended to Replace the Steam Engines and Combustion Engines Known to Date* [[23](#ref-23), [24](#ref-24)] $(400 bar$ and isothermal combustion of coal powder) to the first production models he developed at the manufacturer MAN $(40 bar$ and isobaric combustion of petroleum). Like Otto, Diesel initially focused on stationary engines (his first prototypes were single-cylinder and over three meters high), but it was ultimately applications in commercial transportation, where its excellent efficiency and operating economics gave him the advantage over spark-ignition engines, that brought his work fame.
+Diesel’s engine evolved continuously from the impractical concept described in the 1893 *Theory and Construction of a Rational Heat Engine Intended to Replace the Steam Engines and Combustion Engines Known to Date* [[23](#ref-23), [24](#ref-24)] $(400\,\mathrm{bar}$ and isothermal combustion of coal powder) to the first production models he developed at the manufacturer MAN $(40\,\mathrm{bar}$ and isobaric combustion of petroleum). Like Otto, Diesel initially focused on stationary engines (his first prototypes were single-cylinder and over three meters high), but it was ultimately applications in commercial transportation, where its excellent efficiency and operating economics gave him the advantage over spark-ignition engines, that brought his work fame.
 
 (sec-10-3-4)=
 ### 10.3.4 Implementation of the cycles
@@ -257,7 +257,7 @@ An important drawback of reciprocating engines is that the irreversibility of co
 :enumerator: 10.6
 :alt: On the left, a 1950 Curtiss-Wright r-3350 Duplex-Cyclone of 3500 hp with 18 cylinders arranged in two successive rows. Four of these engines powered the long-range aircraft Lockheed Super Constellation. On the right, a 1991 Honda ra121e V12 engine. It powered the McLaren mp4/6 Formula 1 car.
 
-On the left, a 1950 Curtiss-Wright r-3350 *Duplex-Cyclone* of $3500 hp$ with 18 cylinders arranged in two successive rows. Four of these engines powered the long-range aircraft Lockheed *Super Constellation*. On the right, a 1991 Honda ra121e V12 engine. It powered the McLaren mp4/6 Formula 1 car.
+On the left, a 1950 Curtiss-Wright r-3350 *Duplex-Cyclone* of $3500\,\mathrm{hp}$ with 18 cylinders arranged in two successive rows. Four of these engines powered the long-range aircraft Lockheed *Super Constellation*. On the right, a 1991 Honda ra121e V12 engine. It powered the McLaren mp4/6 Formula 1 car.
 :::
 
 *Photo of the Duplex-Cyclone* CC-by-sa *by Frank C. Müller Photo of the V12* ra121e CC-by-sa *by Commons User:Morio*
@@ -273,7 +273,7 @@ Since the use of a turbocharger negatively affects the responsiveness of an engi
 :enumerator: 10.7
 :alt: A cutaway view of a turbo to show its internal arrangement. Atmospheric air enters from the right and is compressed as it is propelled outward by the centrifugal compressor; it is then fed into the engine. Exhaust gases enter from the center left and exit to the left after spinning the centripetal turbine, which powers the compressor via the central rotating shaft. Since the only moving part is very compact (about 20 cm here), very high rotation speeds can be achieved, typically exceeding 200 000 rpm.
 
-A cutaway view of a turbo to show its internal arrangement. Atmospheric air enters from the right and is compressed as it is propelled outward by the centrifugal compressor; it is then fed into the engine. Exhaust gases enter from the center left and exit to the left after spinning the centripetal turbine, which powers the compressor via the central rotating shaft. Since the only moving part is very compact (about $20 cm$ here), very high rotation speeds can be achieved, typically exceeding $200 000 rpm$.
+A cutaway view of a turbo to show its internal arrangement. Atmospheric air enters from the right and is compressed as it is propelled outward by the centrifugal compressor; it is then fed into the engine. Exhaust gases enter from the center left and exit to the left after spinning the centripetal turbine, which powers the compressor via the central rotating shaft. Since the only moving part is very compact (about $20\,\mathrm{cm}$ here), very high rotation speeds can be achieved, typically exceeding $200 000\,\mathrm{rpm}$.
 :::
 
 *Photo* nasa *(public domain)*
@@ -332,19 +332,19 @@ Like that of a turbine, the isentropic efficiency of a compressor is always less
 w_{\mathrm{compressor}}= c_{p}(T_{\mathrm{actual}}- T_{\mathrm{A}}) = \frac{1}{\eta _{\mathrm{C}}} c_{p}(T_{\mathrm{ideal}}- T_{\mathrm{A}})
 :::
 
-where $w_{\mathrm{compressor}}$ is the specific power of the compressor $(J kg^{-1})$, $T_{\mathrm{ideal}}$ is the ideal outlet temperature (isentropic compressor) $(K)$,
+where $w_{\mathrm{compressor}}$ is the specific power of the compressor $(\mathrm{J\,kg^{-1}})$, $T_{\mathrm{ideal}}$ is the ideal outlet temperature (isentropic compressor) $(\mathrm{K})$,
 
-and $T_{\mathrm{actual}}$ is the actual outlet temperature $(K)$.
+and $T_{\mathrm{actual}}$ is the actual outlet temperature $(\mathrm{K})$.
 
 ````{prf:example}
 :label: ex-10-1
 :enumerator: 10.1
 
-For air, we have $c_{p (\mathrm{air})}= 1005 J kg^{-1}K^{-1}, c_{v (\mathrm{air})}= 718 J kg^{-1}K^{-1}, R_{\mathrm{air}}= 287 J kg^{-1}K^{-1}$, and $\gamma _{\mathrm{air}}= 1.4$. The compressor of a turbofan jet engine has an isentropic efficiency of $85 \%$; it takes in air at a rate of $38 kg s^{-1}$ at 1 bar and $5^{\circ}C$. The outlet pressure is 40 bar. What is the required power?
+For air, we have $c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}}, c_{v (\mathrm{air})}= 718\,\mathrm{J\,kg^{-1}\,K^{-1}}, R_{\mathrm{air}}= 287\,\mathrm{J\,kg^{-1}\,K^{-1}}$, and $\gamma _{\mathrm{air}}= 1.4$. The compressor of a turbofan jet engine has an isentropic efficiency of $85 \%$; it takes in air at a rate of $38\,\mathrm{kg\,s^{-1}}$ at 1 bar and $5\,{}^{\circ}\mathrm{C}$. The outlet pressure is 40 bar. What is the required power?
 
 The process can be qualitatively represented on a $T - s$ diagram as shown below.
 
-We start by calculating the power of an ideal (isentropic) compressor; the outlet temperature in that case would be (4/37): $T_{\mathrm{B}^{'}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} ) ^{\frac{\gamma-1}{\gamma}}= (5 + 273.15) (40)^{\frac{0.4}{1.4}}= 798 K = 524.9^{\circ}C = 976.7 ^{\circ} F$. The ideal compressor would then receive $w_{\mathrm{isentropic} \mathrm{compressor}}= c_{p(\mathrm{air})}(T_{\mathrm{B}^{'}}-T_{\mathrm{A}}) = 1005 (798 - 278.15) = +5.225 \times 10^{5}J kg^{-1}= +522.5 kJ kg^{-1}$.
+We start by calculating the power of an ideal (isentropic) compressor; the outlet temperature in that case would be (4/37): $T_{\mathrm{B}^{'}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} ) ^{\frac{\gamma-1}{\gamma}}= (5 + 273.15) (40)^{\frac{0.4}{1.4}}= 798\,\mathrm{K} = 524.9\,{}^{\circ}\mathrm{C} = 976.7\,{}^{\circ}\mathrm{F}$. The ideal compressor would then receive $w_{\mathrm{isentropic} \mathrm{compressor}}= c_{p(\mathrm{air})}(T_{\mathrm{B}^{'}}-T_{\mathrm{A}}) = 1005 (798 - 278.15) = +5.225 \times 10^{5}\,\mathrm{J\,kg^{-1}}= +522.5\,\mathrm{kJ\,kg^{-1}}$.
 
 ````
 
@@ -354,11 +354,11 @@ We start by calculating the power of an ideal (isentropic) compressor; the outle
 
 ````{prf:example}
 
-With equation 10/5, the power of the compressor naturally comes as: $\dot{W}_{\mathrm{compressor}}=\dot{m} \frac{1}{\eta _{\mathrm{C}}} w_{\mathrm{isentropic} \mathrm{compressor}}= 38 \times \frac{1}{0.85} \times 5.225 \times 10^{5}= 2.336 \times 10^{7}W = 23.36 MW$.
+With equation 10/5, the power of the compressor naturally comes as: $\dot{W}_{\mathrm{compressor}}=\dot{m} \frac{1}{\eta _{\mathrm{C}}} w_{\mathrm{isentropic} \mathrm{compressor}}= 38 \times \frac{1}{0.85} \times 5.225 \times 10^{5}= 2.336 \times 10^{7}\,\mathrm{W} = 23.36\,\mathrm{MW}$.
 
 Note that unlike for turbines, the actual power is *greater* than the theoretical power, and we must divide by the efficiency in the final calculation.
 
-Equation 10/6 would allow us to calculate the actual outlet temperature: $T_{\mathrm{B} \mathrm{real}}= \frac{1}{\eta _{\mathrm{C}}} c_{p}(T_{\mathrm{B}^{'}}- T_{\mathrm{A}}) + T_{\mathrm{A}}= \frac{1}{0.85}(798 - 278.15) + 278.15 = 889.7 K = 616.6^{\circ}C = 1141.8 ^{\circ} F$. Here, the $92^{\circ}C (165 ^{\circ} F)$ difference from the isentropic case is the result of converting work into heat due to friction in the compressor, an unnecessary expense representing $\dot{m} c_{p}(T_{\mathrm{B}}- T_{\mathrm{B}^{'}}) = +3.5 MW$.
+Equation 10/6 would allow us to calculate the actual outlet temperature: $T_{\mathrm{B} \mathrm{real}}= \frac{1}{\eta _{\mathrm{C}}} c_{p}(T_{\mathrm{B}^{'}}- T_{\mathrm{A}}) + T_{\mathrm{A}}= \frac{1}{0.85}(798 - 278.15) + 278.15 = 889.7\,\mathrm{K} = 616.6\,{}^{\circ}\mathrm{C} = 1141.8\,{}^{\circ}\mathrm{F}$. Here, the $92\,{}^{\circ}\mathrm{C}\ (165\,{}^{\circ}\mathrm{F})$ difference from the isentropic case is the result of converting work into heat due to friction in the compressor, an unnecessary expense representing $\dot{m} c_{p}(T_{\mathrm{B}}- T_{\mathrm{B}^{'}}) = +3.5\,\mathrm{MW}$.
 
 ````
 
@@ -389,7 +389,7 @@ Schematic representation of a combustion chamber.
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-No work is done in the combustion chamber, and the pressure remains approximately constant. Since the heat input occurs within the gas itself, the maximum temperature of the cycle is not limited by heat transfer through a solid wall. The maximum temperature of the air can even exceed that of the melting point of the chamber walls, which are insulated with several layers of compressed air. Compared to steam power plants, this allows for a temperature increase of about $200 K$.
+No work is done in the combustion chamber, and the pressure remains approximately constant. Since the heat input occurs within the gas itself, the maximum temperature of the cycle is not limited by heat transfer through a solid wall. The maximum temperature of the air can even exceed that of the melting point of the chamber walls, which are insulated with several layers of compressed air. Compared to steam power plants, this allows for a temperature increase of about $200\,\mathrm{K}$.
 
 The power delivered in the combustion chamber is quantified rather easily by modifying equation 4/19 to account for the change in air properties during combustion, which increases the value of $c_{p}$ by about $10 \%$:
 
@@ -438,7 +438,7 @@ Louis Joseph Gay-Lussac, 1807 [[3](#ref-3)]
 :enumerator: 10.12
 :alt: Turbine of a gas generator. The photographed turbine, a Siemens sgt5, can accept an air and water flow rate of 690 kg s−1 (1521 lb/s). It delivers approximately 500 MW of shaft power.
 
-Turbine of a gas generator. The photographed turbine, a Siemens sgt5, can accept an air and water flow rate of $690 kg s^{-1}(1521 lb/s)$. It delivers approximately $500 MW$ of shaft power.
+Turbine of a gas generator. The photographed turbine, a Siemens sgt5, can accept an air and water flow rate of $690\,\mathrm{kg\,s^{-1}}\ (1521\,\mathrm{lb/s})$. It delivers approximately $500\,\mathrm{MW}$ of shaft power.
 :::
 
 *Photo* CC-by-sa *Siemens Pressebild*
@@ -506,9 +506,9 @@ Ideally, the nozzle expands the gases to ambient pressure and converts all the c
 :label: ex-10-2
 :enumerator: 10.2
 
-For burnt gases, we have $c_{p (\mathrm{gases})}= 1150 J kg^{-1}K^{-1}, c_{v (\mathrm{gases})}= 823 J kg^{-1}K^{-1}, R_{\mathrm{gases}}= 327 J kg^{-1}K^{-1}$, and $\gamma _{\mathrm{gases}}= 1.333$. A nozzle is fed with a steady flow of combustion gases at $2 bar, 10 m s^{-1}$, and $400^{\circ}C (29 psi, 33 ft/s, 752 ^{\circ} F)$. At what speed can it accelerate these gases when they are rejected at 1 bar, if we neglect irreversibilities?
+For burnt gases, we have $c_{p (\mathrm{gases})}= 1150\,\mathrm{J\,kg^{-1}\,K^{-1}}, c_{v (\mathrm{gases})}= 823\,\mathrm{J\,kg^{-1}\,K^{-1}}, R_{\mathrm{gases}}= 327\,\mathrm{J\,kg^{-1}\,K^{-1}}$, and $\gamma _{\mathrm{gases}}= 1.333$. A nozzle is fed with a steady flow of combustion gases at $2\,\mathrm{bar}, 10\,\mathrm{m\,s^{-1}}$, and $400\,{}^{\circ}\mathrm{C}\ (29\,\mathrm{psi}, 33\,\mathrm{ft/s}, 752\,{}^{\circ}\mathrm{F})$. At what speed can it accelerate these gases when they are rejected at 1 bar, if we neglect irreversibilities?
 
-The process which would allow the highest ejection speed is an isentropic expansion; therefore, $T_{\mathrm{B}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} ) ^{\frac{\gamma-1}{\gamma}}= (400 + 273.15) (\frac{1}{2})^{\frac{0.333}{1.333}} = 566.1 K = 293^{\circ}C = 559 ^{\circ} F$. Such a process can be qualitatively represented on a $T - s$ diagram as follows:
+The process which would allow the highest ejection speed is an isentropic expansion; therefore, $T_{\mathrm{B}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} ) ^{\frac{\gamma-1}{\gamma}}= (400 + 273.15) (\frac{1}{2})^{\frac{0.333}{1.333}} = 566.1\,\mathrm{K} = 293\,{}^{\circ}\mathrm{C} = 559\,{}^{\circ}\mathrm{F}$. Such a process can be qualitatively represented on a $T - s$ diagram as follows:
 
 ````
 
@@ -521,12 +521,12 @@ The process which would allow the highest ejection speed is an isentropic expans
 With equation 10/11, the outlet speed would therefore be:
 
 :::{math}
-C_{\mathrm{B}}= [-2 c_{p(\mathrm{gases})}(T_{\mathrm{B}}- T_{\mathrm{A}}) + C^{2}_{\mathrm{A}}]^{0.5}= [-2 \times 1150 \times (293 - 400) + 10^{2}]^{0.5} = 496.2 m s^{-1}= 1786 km/h = 1110 mph.
+C_{\mathrm{B}}= [-2 c_{p(\mathrm{gases})}(T_{\mathrm{B}}- T_{\mathrm{A}}) + C^{2}_{\mathrm{A}}]^{0.5}= [-2 \times 1150 \times (293 - 400) + 10^{2}]^{0.5} = 496.2\,\mathrm{m\,s^{-1}}= 1786\,\mathrm{km/h} = 1110\,\mathrm{mph}.
 :::
 
 In practice, the gases would never reach this speed. Indeed, a large part of the expansion takes place *downstream* of the nozzle, where it is very turbulent and therefore highly irreversible. This nevertheless does not influence the thrust generated by the nozzle, whose outlet orifice pressure is in fact higher than atmospheric pressure. The speed calculation performed here remains a good thermodynamic “indicator” of the phenomena at play. A full description of the fluid dynamics of the nozzle is outside of the scope of this book.
 
-In most cases, it is reasonable to consider that the kinetic energy of the gases at the outlet of the turbine (and therefore at the inlet of the nozzle) is negligible. The $10 m s^{-1}$ at A have no significant influence here.
+In most cases, it is reasonable to consider that the kinetic energy of the gases at the outlet of the turbine (and therefore at the inlet of the nozzle) is negligible. The $10\,\mathrm{m\,s^{-1}}$ at A have no significant influence here.
 
 ````
 
@@ -733,7 +733,7 @@ The outrageous loss of efficiency caused by the use of afterburners, as well as 
 
 Because an increase in combustion temperature increases efficiency and specific power, engine designers are driven to develop technologies to maximize the temperature at the outlet of the combustion chamber (tet, for *turbine entry temperature*).
 
-One of the strategies used is to cool the turbine with bleed air from the compressor (figure 10.25). The bleed air is passed through the turbine blades themselves, allowing for an increase in combustion temperature without risking damage to the blades. The most efficient and advanced cooling systems wrap the turbine blades with this cooler air. This allows, in modern engines, the tet temperature to exceed the melting temperature of the blades by more than $100^{\circ}C$, or $180 ^{\circ} F$!
+One of the strategies used is to cool the turbine with bleed air from the compressor (figure 10.25). The bleed air is passed through the turbine blades themselves, allowing for an increase in combustion temperature without risking damage to the blades. The most efficient and advanced cooling systems wrap the turbine blades with this cooler air. This allows, in modern engines, the tet temperature to exceed the melting temperature of the blades by more than $100\,{}^{\circ}\mathrm{C}$, or $180\,{}^{\circ}\mathrm{F}$!
 
 Such turbine cooling comes at a significant cost. First, in a real engine, less work is recovered from the expansion of this bleed air than was required for its compression (in the limiting case where compression and expansion
 
@@ -765,7 +765,7 @@ Thermodynamic circuit of a modern turbofan engine. The machine combines multiple
 
 **The Napier Nomad**
 
-At the end of the Second World War, the British government issued a call for tenders for the development of a highly efficient, $6000 hp$ aeronautical engine, in order to foster the development of military and civilian aircraft. The British engine manufacturer Napier & Son then carried out research that led to the development of a curious and remarkable device: the *Napier Nomad*.
+At the end of the Second World War, the British government issued a call for tenders for the development of a highly efficient, $6000\,\mathrm{hp}$ aeronautical engine, in order to foster the development of military and civilian aircraft. The British engine manufacturer Napier & Son then carried out research that led to the development of a curious and remarkable device: the *Napier Nomad*.
 
 Based on a twelve-cylinder two-stroke Diesel engine with direct injection, the *Nomad* also featured all the elements of a turboprop engine. In order to increase the pressure and temperature at which heat was supplied, the two units were mounted *in series*; however, in order to allow for a high efficiency at all speeds, each drove one of the two contra-rotating propellers (Figures 10.27 and 10.28). Finally, in order to achieve high powers and increase responsiveness throughout the flight envelope, an intercooler and reheat system were added. The result: an astonishing and extravagant mechanical-thermal assembly seemingly produced by the out-of-control fantasy of thermodynamic engineers on a quest for efficiency.
 
@@ -784,7 +784,7 @@ Schematic diagram of the thermodynamic circuit of the Napier *Nomad I*. The shaf
 :enumerator: 10.28
 :alt: The prototype of the Napier Nomad I. The displacement was 40 L and the weight exceeded 2 tons.
 
-The prototype of the *Napier Nomad I*. The displacement was $40 L$ and the weight exceeded 2 tons.
+The prototype of the *Napier Nomad I*. The displacement was $40\,\mathrm{L}$ and the weight exceeded 2 tons.
 :::
 
 *Images edited from photos (1 and 2)* CC-by-sa *by Nigel Ish*
@@ -803,9 +803,9 @@ Schematic diagram of the thermodynamic circuit of the *Napier Nomad II*. A varia
 
 *Diagram by users* $\cdot$ *Commons Tataroko-common, Aaa3-other & Nimbus227 (public domain)*
 
-The performance of the *Nomad II* was indeed impressive —with its efficiency of $40 \%$, it used a third less fuel than its contemporaries— but its commercial failure was brutal: the project was abandoned in 1955 without a single sale. The engine was terribly heavy (with over $1600 kg$ for $2 MW$, its power-to-weight ratio was three times lower than that of a turboprop), which erased a large part of the fuel savings it could have generated. Also, it was both too complex for regional aircraft and far too slow for jet airliners, and aircraft manufacturers were never interested.
+The performance of the *Nomad II* was indeed impressive —with its efficiency of $40 \%$, it used a third less fuel than its contemporaries— but its commercial failure was brutal: the project was abandoned in 1955 without a single sale. The engine was terribly heavy (with over $1600\,\mathrm{kg}$ for $2\,\mathrm{MW}$, its power-to-weight ratio was three times lower than that of a turboprop), which erased a large part of the fuel savings it could have generated. Also, it was both too complex for regional aircraft and far too slow for jet airliners, and aircraft manufacturers were never interested.
 
-The curious arrangement conceived by Napier & Son fell into obscurity but, sixty years later, it made a thunderous comeback in racing cars. In 2014, the International Automobile Federation, organizer of the Formula One races, sought to make it easier for new teams to join the sport, by limiting development expenses, increasing technological spin-offs applicable to the industry, and finding itself a (new-found) ecological conscience. The regulations were thus modified: turbocharging would be allowed, but the cars' fuel consumption was limited to $100 L/h$. Most importantly, engine manufacturers would be allowed to use the turbocharger to recover energy in the form of electricity, as well as, conversely, accelerate the turbo by reinvesting this electrical energy into it (figure 10.30). Thus, the engine efficiency (and therefore, given the regulatory consumption limit, its power) can be increased at all speeds without sacrificing responsiveness. The system is poetically named mgu-h, but one could say that it is the unexpected revenge of the Anglo-Saxon *turbo-compounding*!
+The curious arrangement conceived by Napier & Son fell into obscurity but, sixty years later, it made a thunderous comeback in racing cars. In 2014, the International Automobile Federation, organizer of the Formula One races, sought to make it easier for new teams to join the sport, by limiting development expenses, increasing technological spin-offs applicable to the industry, and finding itself a (new-found) ecological conscience. The regulations were thus modified: turbocharging would be allowed, but the cars' fuel consumption was limited to $100\,\mathrm{L/h}$. Most importantly, engine manufacturers would be allowed to use the turbocharger to recover energy in the form of electricity, as well as, conversely, accelerate the turbo by reinvesting this electrical energy into it (figure 10.30). Thus, the engine efficiency (and therefore, given the regulatory consumption limit, its power) can be increased at all speeds without sacrificing responsiveness. The system is poetically named mgu-h, but one could say that it is the unexpected revenge of the Anglo-Saxon *turbo-compounding*!
 
 :::{figure} ../images/fig-10-30.jpg
 :label: fig-10-30
@@ -881,8 +881,8 @@ The $300\,\mathrm{hp}$ six-cylinder gasoline fuel injection Continental io-550, 
 
 *Engine photo* CC-by-sa *by Commons User:FlugKerl2; Aircraft photo* CC-by-sa *by Commons User:Airman7474.*
 
-- At the beginning of the cycle, the air is at $21^{\circ}C$ and $1 bar (70 ^{\circ} F$ and $14.5 psi)$;
-- The specific heat supplied during each cycle in cruise flight is $500 kJ kg^{-1}$;
+- At the beginning of the cycle, the air is at $21\,{}^{\circ}\mathrm{C}$ and $1\,\mathrm{bar}\ (70\,{}^{\circ}\mathrm{F}$ and $14.5\,\mathrm{psi})$;
+- The specific heat supplied during each cycle in cruise flight is $500\,\mathrm{kJ\,kg^{-1}}$;
 - The compression ratio $\varepsilon \equiv \frac{V_{\max}}{V_{\min}}$ is $7$.
 
 In this study, we consider that compression and expansion are isentropic and that heat addition and rejection occur at constant volume.
@@ -905,9 +905,9 @@ In this study, we consider that compression and expansion are isentropic and tha
 :class: dropdown
 
 1) See figure 10.3 p. 273;
-2) $T_{\mathrm{B}}= T_{\mathrm{A}}\left(\frac{v_{\mathrm{A}}}{v_{\mathrm{B}}}\right)^{\gamma _{\mathrm{air}}-1} = 640.6\,\mathrm{K} = 367.5^{\circ}\mathrm{C}$ (equation 4/36) and $T_{\mathrm{C}}= \frac{q_{\mathrm{combustion}}}{c_{v (\mathrm{gas})}} + \frac{c_{v (\mathrm{air})}}{c_{v (\mathrm{gas})}} T_{\mathrm{B}}= 1166.3\,\mathrm{K} = 893.3^{\circ}\mathrm{C} = 1640^{\circ}\mathrm{F}$;
-3) $T_{\mathrm{D}}= 610.16 K = 337^{\circ}C = 638.6 ^{\circ} F$ (equation 4/36) so
-$q_{\mathrm{D}\rightarrow \mathrm{A}}= c_{v (\mathrm{gas})}(T_{\mathrm{D}}- T_{\mathrm{A}}) = -260.1 kJ kg^{-1}$;
+2) $T_{\mathrm{B}}= T_{\mathrm{A}}\left(\frac{v_{\mathrm{A}}}{v_{\mathrm{B}}}\right)^{\gamma _{\mathrm{air}}-1} = 640.6\,\mathrm{K} = 367.5\,{}^{\circ}\mathrm{C}$ (equation 4/36) and $T_{\mathrm{C}}= \frac{q_{\mathrm{combustion}}}{c_{v (\mathrm{gas})}} + \frac{c_{v (\mathrm{air})}}{c_{v (\mathrm{gas})}} T_{\mathrm{B}}= 1166.3\,\mathrm{K} = 893.3\,{}^{\circ}\mathrm{C} = 1640\,{}^{\circ}\mathrm{F}$;
+3) $T_{\mathrm{D}}= 610.16\,\mathrm{K} = 337\,{}^{\circ}\mathrm{C} = 638.6\,{}^{\circ}\mathrm{F}$ (equation 4/36) so
+$q_{\mathrm{D}\rightarrow \mathrm{A}}= c_{v (\mathrm{gas})}(T_{\mathrm{D}}- T_{\mathrm{A}}) = -260.1\,\mathrm{kJ\,kg^{-1}}$;
 4) $\eta _{\mathrm{engine}}= \frac{q_{\mathrm{net}}}{q_{\mathrm{in}}} = 47.99\%$ (purely theoretical value, since compressions and expansions are reversible: in practice, expect around $35\%$);
 5) See §10.3.4 p. 276;
 6) Power decreases since the air density of the atmosphere decreases with altitude. In order to increase $\dot{m}_{\mathrm{air}}$, one can, for example, install a turbocharging system (see §10.3.5) as shown in figure 10.31.
@@ -927,15 +927,15 @@ A piston-cylinder engine used to propel a ship (figure 10.32) is turbocharged by
 :enumerator: 10.32
 :alt: The two Diesel engines of an oil tanker: a six-cylinder generator (top) and a seven-cylinder propulsion engine (bottom).
 
-The two Diesel engines of a $290.000 t$ oil tanker: a six-cylinder $1100 kW$ generator (top) and a seven-cylinder $25 MW$ propulsion engine (bottom).
+The two Diesel engines of a $290.000\,\mathrm{t}$ oil tanker: a six-cylinder $1100\,\mathrm{kW}$ generator (top) and a seven-cylinder $25\,\mathrm{MW}$ propulsion engine (bottom).
 :::
 
 *Photos 1 and 2* CC-by-sa *by Hervé Cozanet*
 
 The engine has the following operating characteristics:
 
-- the air admitted to the cylinders is at $115^{\circ}C$ and $3 bar (239 ^{\circ} F$ and $45.3 psi$;
-- the specific heat supplied each cycle is $1250 kJ kg^{-1}$;
+- the air admitted to the cylinders is at $115\,{}^{\circ}\mathrm{C}$ and $3\,\mathrm{bar}\ (239\,{}^{\circ}\mathrm{F}$ and $45.3\,\mathrm{psi}$;
+- the specific heat supplied each cycle is $1250\,\mathrm{kJ\,kg^{-1}}$;
 - the compression ratio $\varepsilon \equiv \frac{V_{\max}}{V_{\min}}$ is $17$.
 
 We consider the optimal operating case, that is, following the Diesel cycle, according to the following characteristics:
@@ -968,10 +968,10 @@ We consider the optimal operating case, that is, following the Diesel cycle, acc
 :alt: Temperature against entropy. The cycle rises vertically from A to B, climbs to the right to C, drops vertically to D and slopes back to A. Arrows mark work in from A to B, heat in and work out from B to C, work out from C to D and heat out from D to A.
 :::
 
-2) $T_{\mathrm{B}}= 1205.5 K = 932.4^{\circ}C = 1710.2 ^{\circ} F$ (equation 4/36);
-3) $T_{\mathrm{C}}= \frac{q_{\mathrm{combustion}}}{c_{p(\mathrm{gases})}} + \frac{c_{p(\mathrm{air})}}{c_{p(\mathrm{gases})}} T_{\mathrm{B}}= 2140.5K = 1867.3^{\circ}C = 3393.2 ^{\circ} F$;
-4) $p_{\mathrm{C}}= p_{\mathrm{B}}= 158.4 bar = 2297.4 psi$;
-5) Using equation 4/36, $\frac{T_{\mathrm{D}}}{T_{\mathrm{C}}} = \left(\frac{v_{\mathrm{D}}}{v_{\mathrm{C}}}\right)^{\gamma _{\mathrm{gases}}-1}= \left(\frac{v_{\mathrm{A}}}{v_{\mathrm{B}}} \frac{v_{\mathrm{B}}}{v_{\mathrm{C}}}\right)^{\gamma _{\mathrm{gases}}-1}= \left[\varepsilon \frac{R_{\mathrm{air}}}{R_{\mathrm{gases}}} \frac{T_{\mathrm{B}}}{T_{\mathrm{C}}}\right]^{\gamma _{\mathrm{gases}}-1}$. Therefore $T_{\mathrm{D}}= 1053.6\,\mathrm{K} = 780.4^{\circ}\mathrm{C} = 1436.8^{\circ}\mathrm{F}$ (note that these
+2) $T_{\mathrm{B}}= 1205.5\,\mathrm{K} = 932.4\,{}^{\circ}\mathrm{C} = 1710.2\,{}^{\circ}\mathrm{F}$ (equation 4/36);
+3) $T_{\mathrm{C}}= \frac{q_{\mathrm{combustion}}}{c_{p(\mathrm{gases})}} + \frac{c_{p(\mathrm{air})}}{c_{p(\mathrm{gases})}} T_{\mathrm{B}}= 2140.5\,\mathrm{K} = 1867.3\,{}^{\circ}\mathrm{C} = 3393.2\,{}^{\circ}\mathrm{F}$;
+4) $p_{\mathrm{C}}= p_{\mathrm{B}}= 158.4\,\mathrm{bar} = 2297.4\,\mathrm{psi}$;
+5) Using equation 4/36, $\frac{T_{\mathrm{D}}}{T_{\mathrm{C}}} = \left(\frac{v_{\mathrm{D}}}{v_{\mathrm{C}}}\right)^{\gamma _{\mathrm{gases}}-1}= \left(\frac{v_{\mathrm{A}}}{v_{\mathrm{B}}} \frac{v_{\mathrm{B}}}{v_{\mathrm{C}}}\right)^{\gamma _{\mathrm{gases}}-1}= \left[\varepsilon \frac{R_{\mathrm{air}}}{R_{\mathrm{gases}}} \frac{T_{\mathrm{B}}}{T_{\mathrm{C}}}\right]^{\gamma _{\mathrm{gases}}-1}$. Therefore $T_{\mathrm{D}}= 1053.6\,\mathrm{K} = 780.4\,{}^{\circ}\mathrm{C} = 1436.8\,{}^{\circ}\mathrm{F}$ (note that these
 gases will still need to power the turbocharger’s turbine before being ejected into the atmosphere);
 6) $\eta _{\mathrm{engine}}= \frac{q_{\mathrm{net}}}{q_{\mathrm{in}}} = 56.19\%$ (close to reality since
 these engines are very slow);
@@ -1007,11 +1007,11 @@ A Pratt & Whitney Canada pwc123 turboprop engine powering a Bombardier*Dash 8*. 
 
 *Engine photo derived from a photo* CC-by *by Flickr User:cliff1066; Aircraft photo* CC-by-sa *by Flickr User:Björn*
 
-During cruise, the air flow within the engine is $12.3 lb/s (5.6 kg s^{-1})$, and the circuit is as follows:
+During cruise, the air flow within the engine is $12.3\,\mathrm{lb/s}\ (5.6\,\mathrm{kg\,s^{-1}})$, and the circuit is as follows:
 
-- Air at ambient pressure and temperature $(7.98 psi$ and $23 ^{\circ} F$, or 0.55 bar and $-5^{\circ}C)$ is admitted into the compressor;
-- The compressor raises the air pressure to $110.2 psi (7.6 bar)$ with an isentropic efficiency of $80 \%$;
-- The air is then heated in the combustion chamber to $2400 ^{\circ} F (1315^{\circ}C)$;
+- Air at ambient pressure and temperature $(7.98\,\mathrm{psi}$ and $23\,{}^{\circ}\mathrm{F}$, or 0.55 bar and $-5\,{}^{\circ}\mathrm{C})$ is admitted into the compressor;
+- The compressor raises the air pressure to $110.2\,\mathrm{psi}\ (7.6\,\mathrm{bar})$ with an isentropic efficiency of $80 \%$;
+- The air is then heated in the combustion chamber to $2400\,{}^{\circ}\mathrm{F}\ (1315\,{}^{\circ}\mathrm{C})$;
 - The combustion gases are then expanded in the turbine and ejected into the atmosphere; the turbine has an isentropic efficiency of $80 \%$.
 
 The turbine drives the compressor (through a shaft with negligible losses) and the propeller (through a transmission box with an efficiency of $83 \%)$.
@@ -1026,7 +1026,7 @@ We want to quantify the shaft power actually received by the propeller during fl
 
 4. What is the power supplied to the propeller?
 
-In order to de-ice the wings, a small gas bleed is carried out in the compressor. The extraction flow rate is $0.22 lb/s (0.1 kg s^{-1})$, and the air temperature is $392 ^{\circ} F (200^{\circ}C)$.
+In order to de-ice the wings, a small gas bleed is carried out in the compressor. The extraction flow rate is $0.22\,\mathrm{lb/s}\ (0.1\,\mathrm{kg\,s^{-1}})$, and the air temperature is $392\,{}^{\circ}\mathrm{F}\ (200\,{}^{\circ}\mathrm{C})$.
 
 5. Propose and quantify a modification to the engine operation so that it may supply the propeller with the same power.
 ```
@@ -1036,11 +1036,11 @@ In order to de-ice the wings, a small gas bleed is carried out in the compressor
 :class: dropdown
 
 1) See figure 3.17 p. 78;
-2) $T_{\mathrm{B}}= 642.8 K = 369.6^{\circ}C = 697.4 ^{\circ} F$ (4/37 & 10/6);
-3) $T_{\mathrm{D}}= 976.9 K = 703.8^{\circ}C = 1298.8 ^{\circ} F$ (4/37 &
+2) $T_{\mathrm{B}}= 642.8\,\mathrm{K} = 369.6\,{}^{\circ}\mathrm{C} = 697.4\,{}^{\circ}\mathrm{F}$ (4/37 & 10/6);
+3) $T_{\mathrm{D}}= 976.9\,\mathrm{K} = 703.8\,{}^{\circ}\mathrm{C} = 1298.8\,{}^{\circ}\mathrm{F}$ (4/37 &
 10/9);
-4) $\dot{W}_{\mathrm{propellers}}= -\dot{m}\eta _{\mathrm{transmission}}(w_{\mathrm{turbine}}+ w_{\mathrm{compressor}}) = +1.517 MW$ (with a thermal efficiency before transmission of $27.6 \%$, a value slightly lower than reality);
-5) One possibility: increase $\dot{m}_{\mathrm{engine\ air}}$ without modifying the temperatures. Then, $\dot{m}_{\mathrm{inlet\ engine} 2}= 12.729 lb/s = 5.774\,\mathrm{kg\,s^{-1}}$ ($+0.383\,\mathrm{lb/s}$ or $+0.174\,\mathrm{kg\,s^{-1}}$).
+4) $\dot{W}_{\mathrm{propellers}}= -\dot{m}\eta _{\mathrm{transmission}}(w_{\mathrm{turbine}}+ w_{\mathrm{compressor}}) = +1.517\,\mathrm{MW}$ (with a thermal efficiency before transmission of $27.6 \%$, a value slightly lower than reality);
+5) One possibility: increase $\dot{m}_{\mathrm{engine\ air}}$ without modifying the temperatures. Then, $\dot{m}_{\mathrm{inlet\ engine} 2}= 12.729\,\mathrm{lb/s} = 5.774\,\mathrm{kg\,s^{-1}}$ ($+0.383\,\mathrm{lb/s}$ or $+0.174\,\mathrm{kg\,s^{-1}}$).
 
 ```
 
@@ -1052,11 +1052,11 @@ In order to de-ice the wings, a small gas bleed is carried out in the compressor
 
 A turbojet operates with a single engine spool (single compressor and single turbine). Its operating characteristics are as follows:
 
-- Air flow rate: $4 kg s^{-1}$
-- Atmospheric temperature: $283 K$
-- Atmospheric pressure: $0.969 kg_{f}/cm^{2}(0.95 bar)$
+- Air flow rate: $4\,\mathrm{kg\,s^{-1}}$
+- Atmospheric temperature: $283\,\mathrm{K}$
+- Atmospheric pressure: $0.969\,\mathrm{kg_{f}/cm^{2}}\ (0.95\,\mathrm{bar})$
 - Pressure ratio $\frac{p_{\max.}}{p_{\min.}}$: $25$
-- Maximum temperature: $1300 K$
+- Maximum temperature: $1300\,\mathrm{K}$
 - Isentropic efficiencies of compressor and turbine: $85 \%$
 
 We are looking to quantify its performance before it is modified.
@@ -1094,13 +1094,13 @@ All other operating characteristics of the engine remain unchanged.
 :class: dropdown
 
 1) See figure 10.17 p. 286;
-2) $T_{\mathrm{B}}= 785.2 K$, thus $T_{\mathrm{D}}= 861.1 K$ and $T_{\mathrm{D}^{'}}= 783.6 K$: $p_{\mathrm{D}}= 3.91 kg_{f}/cm^{2}= 3.13 bar$;
+2) $T_{\mathrm{B}}= 785.2\,\mathrm{K}$, thus $T_{\mathrm{D}}= 861.1\,\mathrm{K}$ and $T_{\mathrm{D}^{'}}= 783.6\,\mathrm{K}$: $p_{\mathrm{D}}= 3.91\,\mathrm{kg_{f}/cm^{2}}= 3.13\,\mathrm{bar}$;
 3) Neglecting $C_{\mathrm{D}}$, and with complete and reversible
-expansion, $C_{\mathrm{E}}= 714.3 m s^{-1}$ (the same remarks as
+expansion, $C_{\mathrm{E}}= 714.3\,\mathrm{m\,s^{-1}}$ (the same remarks as
 in example 10.2 p. 283 apply here);
 4) The temperature at the start of combustion drops
-to $T_{3}= 774.2 K$, the temperature at the turbine outlet is $T_{6}= 870.7 K$, and thus the pressure at the nozzle inlet rises to $p_{6}= 4.776 kg_{f}/cm^{2}= 4.684 bar$;
-5) Cover your ears: $C_{7}= 811.3 m s^{-1}$ (the same
+to $T_{3}= 774.2\,\mathrm{K}$, the temperature at the turbine outlet is $T_{6}= 870.7\,\mathrm{K}$, and thus the pressure at the nozzle inlet rises to $p_{6}= 4.776\,\mathrm{kg_{f}/cm^{2}}= 4.684\,\mathrm{bar}$;
+5) Cover your ears: $C_{7}= 811.3\,\mathrm{m\,s^{-1}}$ (the same
 remarks apply here as well).
 
 ```
@@ -1143,12 +1143,12 @@ The turbofan engine has the following properties:
 - Maximum pressure ratio: $29.3$
 - Booster pressure ratio: $1.2$
 - Fan pressure ratio: $1.2$
-- Maximum temperature: $1300^{\circ}C$
+- Maximum temperature: $1300\,{}^{\circ}\mathrm{C}$
 - Isentropic efficiency of compressors: $85 \%$
 - Isentropic efficiency of turbines: $85 \%$
 - Exhaust gas discharge pressure: 1.1 bar
 
-In order to convert the turbofan into a turboshaft engine, you have the nacelle and the fan removed, and mechanically connect the low-pressure spool to the generator (figure 10.38). The turboshaft engine is started at atmospheric conditions of 1 bar and $18^{\circ}C$. At full throttle, it uses an air flow rate of $80 kg s^{-1}$.
+In order to convert the turbofan into a turboshaft engine, you have the nacelle and the fan removed, and mechanically connect the low-pressure spool to the generator (figure 10.38). The turboshaft engine is started at atmospheric conditions of 1 bar and $18\,{}^{\circ}\mathrm{C}$. At full throttle, it uses an air flow rate of $80\,\mathrm{kg\,s^{-1}}$.
 
 :::{figure} ../images/fig-10-38.jpg
 :label: fig-10-38
@@ -1170,7 +1170,7 @@ Top: schematic diagram of a turboshaft based on the cf6 from which the fan has b
 
 The client company receives your engine but wishes to increase its power. Since the engine is already operating at full capacity, you are unable to increase either the air mass flow rate or the combustion temperature.
 
-In order to increase the power, you install an intercooling system (figure 10.38). The air compression is interrupted at a pressure of 7 bar; the air is led into a large heat exchanger where it is cooled at constant pressure. Once its temperature has dropped back to $40^{\circ}C$, compression resumes in the compressor, which has not been modified.
+In order to increase the power, you install an intercooling system (figure 10.38). The air compression is interrupted at a pressure of 7 bar; the air is led into a large heat exchanger where it is cooled at constant pressure. Once its temperature has dropped back to $40\,{}^{\circ}\mathrm{C}$, compression resumes in the compressor, which has not been modified.
 
 5. Draw the new thermodynamic cycle on the pressure-volume diagram above, qualitatively.
 
@@ -1190,7 +1190,7 @@ In order to increase the power, you install an intercooling system (figure 10.38
 :alt: Temperature against entropy. In the basic cycle a dashed compression rises from A to B, heating leads to C, a dashed expansion falls to D, and cooling returns to A. With intercooling, the compression stops at E, the air is cooled to F, then compressed again to G before heating to C.
 :::
 
-2) $\dot{W}_{\mathrm{net}}=\dot{m}c_{p(\mathrm{gases})}(T_{\mathrm{D}}-T_{\mathrm{C}}) + c_{p(\mathrm{air})}(T_{\mathrm{B}}-T_{\mathrm{A}}) = -3.536 MW$ (approximately $3400 hp$, not too bad
+2) $\dot{W}_{\mathrm{net}}=\dot{m}c_{p(\mathrm{gases})}(T_{\mathrm{D}}-T_{\mathrm{C}}) + c_{p(\mathrm{air})}(T_{\mathrm{B}}-T_{\mathrm{A}}) = -3.536\,\mathrm{MW}$ (approximately $3400\,\mathrm{hp}$, not too bad
 for a machine first run in 1971... even after 15
 years of service hung under a wing, a cf6 still sells
 for several million euros);
@@ -1199,10 +1199,10 @@ for several million euros);
 
 % numbering gap
 
-6) $\dot{W}_{\mathrm{net}2}= -3.325 MW$, that is a remarkable increase of $31 \%$;
-7) $M_{w1}= 50 \%$, an increase of $+11.8 pt$;
-8) Power increases by $98.8 kJ kg^{-1}$, while consumption increases by $332.6 kJ kg^{-1}$, resulting in
-a marginal efficiency of $29.7 \%$. The overall efficiency decreases to $\eta _{2}= 31.04 \%$, only $-0.5 pt$...
+6) $\dot{W}_{\mathrm{net}2}= -3.325\,\mathrm{MW}$, that is a remarkable increase of $31 \%$;
+7) $M_{w1}= 50 \%$, an increase of $+11.8\,\mathrm{pt}$;
+8) Power increases by $98.8\,\mathrm{kJ\,kg^{-1}}$, while consumption increases by $332.6\,\mathrm{kJ\,kg^{-1}}$, resulting in
+a marginal efficiency of $29.7 \%$. The overall efficiency decreases to $\eta _{2}= 31.04 \%$, only $-0.5\,\mathrm{pt}$...
 an interesting compromise!
 
 ```

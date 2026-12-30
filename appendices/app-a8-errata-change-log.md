@@ -209,3 +209,9 @@ No other content-loss, garbling, or orphaned-artifact defects were found in chap
 **Split values and symbols.** "0.04 bar" (exercise 8.12) and "29 and 0.75 bar" (exercise 9.3) had been split by math delimiters, and the euro sign in exercise 6.10 was garbled. Missing spaces around inline math were added throughout the chapters.
 
 **Correction to the source (exercise 9.2, answer 5).** The PDF divides $\dot{Q}_{\mathrm{received\ by\ the\ air}}$ by $\rho _{\mathrm{fuel}}c_{\mathrm{fuel}}\eta _{\mathrm{boiler}}$. The heat received by the air is already the heat released by the fuel, and the printed result of $17.7\,\mathrm{m^{3}\,h^{-1}}$ is obtained only without $\eta _{\mathrm{boiler}}$, so this edition omits that factor. The result is unchanged.
+
+### Units (2026-12-30)
+
+**Upright, spaced units.** Units inside formulas had been set in italics and without spaces, so that they ran together and looked like variables. They are now upright and separated by thin spaces, as described in Appendix A6 and as printed in the PDF.
+
+**Steam table excerpts.** The column headings of Tables 5.2 and 8.1 were scrambled, and their $u$ and $h$ columns were merged. The units of $u$, $h$ and $v$ were missing from Tables 5.3 and 5.4. All were restored from the PDF.
