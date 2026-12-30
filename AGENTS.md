@@ -31,8 +31,14 @@ npm run convert
 - Chapters now hold hand corrections (figure captions, alternative text and small
   text fixes) that `convert` does not know about. Running it overwrites them.
   Convert into a copy and compare before replacing any chapter.
+- The converter drops the diagrams in the answers. They were placed by hand from
+  the source PDF, some with new crops (`art-p146-4`, `art-p172-*`, `art-p235-1`
+  and `art-p235-6`). An unused `art-p*` image may be missing content, so check it
+  against the PDF before deleting it.
+- Answer 3.2 has no diagram on purpose. The source repeats the diagram of answer
+  2.2 there (`art-p078-2.svg`), which does not match the problem.
 - Front and back matter are split out of `chapters/`.
 
 ## Presentation gap
 
-Worked examples use `{prf:example}`. Exercises retain their source labels and numbers. Each existing answer is a linked `{solution}` dropdown. Exercises 8.5 and 10.1 have no supplied answer in the converted chapters.
+Worked examples use `{prf:example}`. Exercises retain their source labels and numbers. Each existing answer is a linked `{solution}` dropdown. Exercise 10.1 has no supplied answer.

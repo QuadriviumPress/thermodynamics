@@ -413,9 +413,11 @@ def write_file(spec, known, vocab):
 # --------------------------------------------------------------------------
 
 
-def hero_image(blocks):
+def hero_image(blocks, opener):
+    """The image at the top of the chapter's own first page, if any."""
     for block in blocks:
-        if block["kind"] == "artwork" and block.get("image") and block["bbox"][1] < 100:
+        if block["page"] == opener and block["kind"] == "artwork" \
+                and block.get("image") and block["bbox"][1] < 100:
             return block
     return None
 
@@ -580,7 +582,7 @@ def build_specs(pages, outline, only_slug=None):
     for spec in specs:
         blocks = chapter_blocks(pages, spec["first"], spec["last"])
         blocks = merge_across_pages(blocks)
-        hero = hero_image(blocks)
+        hero = hero_image(blocks, spec["first"])
         if hero:
             spec["hero"] = hero["image"]
             blocks = [b for b in blocks if b is not hero]

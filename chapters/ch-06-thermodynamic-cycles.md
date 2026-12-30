@@ -654,6 +654,11 @@ The $50 MW$ expended by the fan are entirely dissipated as friction in the wind 
 :label: sol-6-8
 :class: dropdown
 
+:::{figure} ../images/art-p171-1.svg
+:width: 85%
+:alt: Two pressure–specific volume diagrams. Left: compression from A to B, heating at constant pressure to C, expansion to D, and cooling at atmospheric pressure back to A. Right: dashed curves show the irreversible compression ending at B2 and the irreversible expansion ending at D2, both at larger volumes.
+:::
+
 2) With equation 4/37, $T_{\mathrm{B}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{B}}} )^{\frac{\gamma -1}{\gamma}} = 774.7 K$;
 3) With equations 3/14 and 4/14, $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}c_{p}(T_{\mathrm{B}}- T_{\mathrm{A}}) = +242 kW$;
 4) With equation 4/37, $T_{\mathrm{D}}= T_{\mathrm{C}}(\frac{p_{\mathrm{D}}}{p_{\mathrm{C}}} )^{\frac{\gamma -1}{\gamma}} = T_{\mathrm{C}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} )^{-\frac{\gamma -1}{\gamma}} = 481.8 K$. Therefore, the rejected
@@ -688,6 +693,11 @@ efficiency also decreases.
 ```{solution} prob-6-9
 :label: sol-6-9
 :class: dropdown
+
+:::{figure} ../images/art-p171-2.svg
+:width: 85%
+:alt: The steam cycle on two diagrams with the saturation curve. Left, temperature against specific volume; right, pressure against specific volume. The pump raises the water from A to B, heating at 40 bar leads to C, the turbine expands the steam to D, and condensation at 0.5 bar returns it to A.
+:::
 
 1) To assist in constructing these diagrams, one
 can review figures 5.7 p. 121 and 5.9 p. 122, as well
@@ -731,6 +741,13 @@ must be compared to the required investment and the costs incurred (including th
 ```{solution} prob-6-11
 :label: sol-6-11
 :class: dropdown
+
+:::{figure} ../images/art-p172-2.svg
+:width: 85%
+:alt: Two pressure–specific volume diagrams of the air cycle, with arrows for work in, work out, heat in and heat out. Left, for summer: A to B to C to D. Right, for winter: the same loop in the same direction, relabeled so that the compressor runs from B2 to A2 and the turbine from D2 to C2.
+
+The labels in the diagram are in French: *été* is summer and *hiver* is winter.
+:::
 
 2) With equation 4/37, $\dfrac{p_{\mathrm{B}}}{p_{\mathrm{A}}} = \left(\dfrac{T_{\mathrm{B}}}{T_{\mathrm{A}}}\right)^{\frac{\gamma}{\gamma -1}} = 1.565$;
 
@@ -837,6 +854,37 @@ Finally, it is expanded in a turbine (in practice, this is the turbine used in c
 ```{solution} prob-6-12
 :label: sol-6-12
 :class: dropdown
+
+:::{figure} ../images/art-p172-1.svg
+:width: 70%
+:alt: Air conditioning pack. Valves from engine 1, the APU and engine 2 feed one line, which crosses a ram air heat exchanger and then divides through three valves into circuits A, B and C.
+:::
+
+:::{figure} ../images/art-p172-3.svg
+:width: 100%
+:alt: The full circuit. The APU compresses air from 1 to 2, and the ram air exchanger brings it to 3. Circuit A passes through a restriction to 4A. Circuit B passes through a turbine to 4B. Circuit C passes through a compressor to 4C, a second ram air exchanger to 5C and a turbine to 6C. All three lead to the cabin.
+:::
+
+:::{figure} ../images/art-p172-4.svg
+:width: 45%
+:alt: Pressure against specific volume for circuit A. Compression rises from 1A to 2A and cooling at constant pressure moves left to 3A. Dashed curves descend from 2A and from 3A to the initial pressure, the latter ending at 4A.
+
+Circuit A
+:::
+
+:::{figure} ../images/art-p172-5.svg
+:width: 45%
+:alt: Pressure against specific volume for circuit B. Compression rises from 1B to 2B, cooling at constant pressure moves left to 3B, and expansion descends to 4B at a smaller volume than 1B.
+
+Circuit B
+:::
+
+:::{figure} ../images/art-p172-6.svg
+:width: 45%
+:alt: Pressure against specific volume for circuit C. Compression from 1C to 2C, cooling to 3C, a second compression to 4C, cooling to 5C, then expansion to 6C at the initial pressure.
+
+Circuit C
+:::
 
 1) If the ram circuit is closed, then $T_{3\mathrm{A}}= T_{2\mathrm{A}}$; and since $T_{4\mathrm{A}}= T_{3\mathrm{A}}$ (§4.3.2) we obtain $T_{4\mathrm{A}}= T_{1\mathrm{A}}(\frac{p_{2\mathrm{B}}}{p_{1\mathrm{B}}} ) ^{\frac{\gamma -1}{\gamma}}= 377.19 K = 104.1^{\circ}C = 219.4 ^{\circ} F$.
 

@@ -4,10 +4,6 @@ short_title: "Chapter 3"
 label: ch-03-open-systems
 ---
 
-:::{figure} ../images/art-p078-1.svg
-:alt: Two expansion paths from A show pressure falling as specific volume increases. The dashed path lies above the solid one.
-:::
-
 # 3. Open Systems
 
 [Problems](#review-03-problems)
@@ -806,6 +802,11 @@ why it is never used on civilian aircraft)
 ```{solution} prob-3-8
 :label: sol-3-8
 :class: dropdown
+
+:::{figure} ../images/art-p078-1.svg
+:width: 45%
+:alt: Two expansion paths from A show pressure falling as specific volume increases. The dashed real path lies above the solid reversible one and ends at B, at the same final pressure but a larger volume.
+:::
 
 1) see §2.4.4 p. 49
 2) $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}\,k^{\frac{1}{1.4}}\left[\frac{1}{-\frac{1}{1.4}+1} p^{-\frac{1}{1.4}+1}\right]_{p_{\mathrm{A}}}^{p_{\mathrm{B}}}= -354.1\,\mathrm{kW}$

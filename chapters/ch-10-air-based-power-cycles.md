@@ -4,10 +4,6 @@ short_title: "Chapter 10"
 label: ch-10-air-based-power-cycles
 ---
 
-:::{figure} ../images/art-p277-1.jpg
-:alt: A cutaway shows a turbine and compressor connected by a common shaft inside a turbocharger.
-:::
-
 # 10. Air-Based Power Cycles
 
 [Problems](#review-10-problems)
@@ -867,6 +863,11 @@ since compressions and expansions are reversible: in practice, expect around $35
 :label: sol-10-3
 :class: dropdown
 
+:::{figure} ../images/art-p300-2.svg
+:width: 45%
+:alt: Temperature against entropy. The cycle rises vertically from A to B, climbs to the right to C, drops vertically to D and slopes back to A. Arrows mark work in from A to B, heat in and work out from B to C, work out from C to D and heat out from D to A.
+:::
+
 2) $T_{\mathrm{B}}= 1205.5 K = 932.4^{\circ}C = 1710.2 ^{\circ} F$ (equation 4/36);
 $3) T_{\mathrm{C}}= \frac{q_{\mathrm{combustion}}}{c_{p(\mathrm{gases})}} + \frac{c_{p(\mathrm{air})}}{c_{p(\mathrm{gases})}} T_{\mathrm{B}}= 2140.5K = 1867.3^{\circ}C = 3393.2 ^{\circ} F$;
 4) $p_{\mathrm{C}}= p_{\mathrm{B}}= 158.4 bar = 2297.4 psi$;
@@ -975,6 +976,11 @@ remarks apply here as well).
 ```{solution} prob-10-6
 :label: sol-10-6
 :class: dropdown
+
+:::{figure} ../images/art-p300-1.svg
+:width: 45%
+:alt: Temperature against entropy. In the basic cycle a dashed compression rises from A to B, heating leads to C, a dashed expansion falls to D, and cooling returns to A. With intercooling, the compression stops at E, the air is cooled to F, then compressed again to G before heating to C.
+:::
 
 2) $\dot{W}_{\mathrm{net}}=\dot{m}c_{p(\mathrm{gases})}(T_{\mathrm{D}}-T_{\mathrm{C}}) + c_{p(\mathrm{air})}(T_{\mathrm{B}}-T_{\mathrm{A}}) = -3.536 MW$ (approximately $3400 hp$, not too bad
 for a machine first run in 1971... even after 15
