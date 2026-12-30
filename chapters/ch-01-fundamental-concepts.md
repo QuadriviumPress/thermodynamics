@@ -34,7 +34,7 @@ We observe that in all phenomena, during all the transformations that we can obs
 
 We have learned to quantify the amount of energy present in any arbitrary volume, and we strive to control its transformation from one form to another. For example, the electrical energy stored in a battery can be transformed into work in an electric motor, which can be used to operate an elevator, which can lift a load. During all these processes, the total amount of energy remains the same (figure 1.1), a fact that allows us, for example, to quantify the minimum size of battery required to lift a given load.
 
-:::{figure} ../images/fig-1-1.jpg
+:::{figure} ../images/fig-1-1.avif
 :label: fig-1-1
 :enumerator: 1.1
 :alt: The chemical energy stored in the fuel that has been burned is exactly equal to the energy rejected by the exhaust pipe, plus the energy dissipated by friction, plus the kinetic energy of the moving car. All this energy is transformed into heat, *but never destroyed*, once the car is stopped (whichever the means!).
@@ -293,7 +293,7 @@ where $W_{\mathrm{A}\rightarrow \mathrm{B}}$ is the work done between two points
 
 On a diagram representing the force as a function of distance, this work $W_{\mathrm{A}\rightarrow \mathrm{B}}$ is represented by the area under the curve from A to B (figure 1.3). The shape of the curve, in other words, the relationship $F_{(l)}$ between $F$ and $l$ during the process, will determine the quantity $W_{\mathrm{A}\rightarrow \mathrm{B}}$.
 
-:::{figure} ../images/fig-1-3.jpg
+:::{figure} ../images/fig-1-3.avif
 :label: fig-1-3
 :enumerator: 1.3
 :alt: On a force-distance diagram, the work done by an object can be visualized by the area under the curve. In the case shown here, the object’s length l increases, and the work will be negative (done by the object).
@@ -606,7 +606,7 @@ In the case of thermodynamics, the English philosopher Francis Bacon, laying the
 
 It seems that the first thermometer was invented around 1605 by a Dutchman named Cornelis Drebbel [[39](#ref-39)]: based on ideas dating back to Hero of Alexandria (1st century CE), it consisted of a hollow glass sphere extended by a tube pointing downwards and immersed in a colored liquid. If the sphere was heated, the liquid was pushed downwards by the expansion of the air, and conversely, if it was cooled, the liquid rose in the tube. It was thus an air thermometer (figure 1.5). This thermometer was later used to monitor fever in patients (figure 1.6), but it had the drawback of being as sensitive to changes in atmospheric pressure as to temperature.
 
-:::{figure} ../images/fig-1-5.jpg
+:::{figure} ../images/fig-1-5.avif
 :label: fig-1-5
 :enumerator: 1.5
 :alt: An air thermometer from the early 17th century. The ball was filled with air whose volume varies with its temperature, pushing the water from the reservoir below whose surface is at atmospheric pressure. The liquid could be colored, and its changes in height were measured using a scale. Since atmospheric pressure varies with meteorological conditions, it affected the measurements: it was, in a way, a baro-thermometer.
@@ -616,7 +616,7 @@ An air thermometer from the early 17th century. The ball was filled with air who
 
 *Engraving by Robert Fludd (1626, public domain), selected by Lamouline 2005 [[45](#ref-45)]*
 
-:::{figure} ../images/fig-1-6.jpg
+:::{figure} ../images/fig-1-6.avif
 :label: fig-1-6
 :enumerator: 1.6
 :alt: A patient holds a thermometer bulb in the mouth. A long tube coils repeatedly on both sides of the patient.
@@ -628,7 +628,7 @@ A medical thermometer from the early 17th century. The gas bulb was placed in th
 
 In the middle of the century, liquid thermometers would prove to be much more reliable and easier to use. The glass bulb was now placed at the bottom of the device and filled with colored liquid that rose in a graduated tube; this tube was initially open, but it was found that by closing it, evaporation of the liquid could be prevented (figure 1.7). These improvements had been strongly supported by the Italian grand duke Ferdinando II de’ Medici, and these devices were thus called “Florence thermometers.”
 
-:::{figure} ../images/fig-1-7.jpg
+:::{figure} ../images/fig-1-7.avif
 :label: fig-1-7
 :enumerator: 1.7
 :alt: A Florence thermometer from the mid-17th century. This time, it was the liquid, contained in the lower bulb, that contracted and expanded with temperature. Its changes in volume were such that a long spiral-blown glass tube was needed to measure them.
@@ -687,7 +687,7 @@ Further down the descent, still freewheeling, the cyclist sees their speed stabi
 
 The path followed by the water in a steam power plant can be represented in a simplified way as follows (figure 1.8):
 
-:::{figure} ../images/fig-1-8.jpg
+:::{figure} ../images/fig-1-8.avif
 :label: fig-1-8
 :enumerator: 1.8
 :alt: Simplified diagram of the water circuit inside a steam power plant. The water follows a complete cycle through four processes. This circuit, called the Rankine cycle, is studied in more detail in chapter 9 (steam power cycles) (section 9.4.2 p. 252).
@@ -741,7 +741,7 @@ In the laboratory of a company manufacturing automotive suspension systems, an e
 
 What is the amount of work required to compress each of these springs from a length of $40\,\mathrm{cm}\ (15.74\,\mathrm{in})$ down to a length of $12\,\mathrm{cm}\ (4.724\,\mathrm{in})$?
 
-:::{figure} ../images/fig-1-9.jpg
+:::{figure} ../images/fig-1-9.avif
 :label: fig-1-9
 :enumerator: 1.9
 :alt: Conical springs, whose stiffness increases exponentially when compressed. We will see in chapter 2 (closed systems) that when fluids are compressed and expanded slowly, they behave similarly to spring C, which has a conical geometry like those shown here.
@@ -772,7 +772,7 @@ We model the operation of a gasoline engine by replacing the air in a cylinder w
 
 The experiment proceeds cyclically with the following four steps (figure 1.10):
 
-:::{figure} ../images/fig-1-10.jpg
+:::{figure} ../images/fig-1-10.avif
 :label: fig-1-10
 :enumerator: 1.10
 :alt: Experiment conducted with a powerful spring. The piston compresses the spring from 1 to 2, then the spring pushes back the piston from 3 to 4. On the return path, the force exerted by the spring is greater.
@@ -854,7 +854,7 @@ Tap water arrives at a temperature of $10\,{}^{\circ}\mathrm{C}\ (50\,{}^{\circ}
 
 We want to lift a vehicle with a mass of $1200\,\mathrm{kg}\ (2645.5\,\mathrm{lb})$ using the hydraulic jack schematized in figure 1.11. The surface area of the left piston is $5\,\mathrm{cm^{2}}\ (0.775\,\mathrm{sq\ in})$.
 
-:::{figure} ../images/fig-1-11.jpg
+:::{figure} ../images/fig-1-11.avif
 :label: fig-1-11
 :enumerator: 1.11
 :alt: Schematic diagram of a hydraulic jack.
@@ -898,7 +898,7 @@ We want to lift the vehicle by $25\,\mathrm{cm}\ (9.843\,\mathrm{in})$, in less 
 
 A constant flow rate of $1200\,\mathrm{kg\,s^{-1}}$ of water passes through a small hydraulic power plant represented in figure 1.12.
 
-:::{figure} ../images/fig-1-12.jpg
+:::{figure} ../images/fig-1-12.avif
 :label: fig-1-12
 :enumerator: 1.12
 :alt: Schematic diagram of a water turbine. Water enters at the top left, rotates the turbine blades, is heated by internal friction, and exits at the bottom right of the machine.
@@ -938,7 +938,7 @@ The water pressure is the same at 1 and 2, and the velocity profile of the water
 
 The boiler of the central heating system of a building, represented in figure 1.13, operates with the combustion of kerosene.
 
-:::{figure} ../images/fig-1-13.jpg
+:::{figure} ../images/fig-1-13.avif
 :label: fig-1-13
 :enumerator: 1.13
 :alt: Schematic diagram of a boiler used for heating a building. The water (C → D) enters from the right and is heated by the air (A → B) mixed with kerosene.

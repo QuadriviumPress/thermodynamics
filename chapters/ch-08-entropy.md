@@ -213,7 +213,7 @@ We can see that entropy is defined in a similar way, that is, as the variable $S
 
 where the subscript *rev.* indicates the calculation is done along a reversible path.
 
-:::{figure} ../images/fig-8-2.jpg
+:::{figure} ../images/fig-8-2.avif
 :label: fig-8-2
 :enumerator: 8.2
 :alt: Volume changes during adiabatic expansions. The increase in volume is calculable by integrating δW/p along a reversible path (1 → 2′), but not along an irreversible path (1 → 2).
@@ -241,7 +241,7 @@ for any process, where the subscript *rev.* indicates the calculation is done al
 
 In this way, we are able to represent the processes on a *temperature-entropy diagram*. As shown in figure 8.3, the area under the curve of a process will represent the heat transferred in cases where the process is reversible; but in cases where the process is irreversible, it does not.
 
-:::{figure} ../images/art-p213-1.jpg
+:::{figure} ../images/art-p213-1.avif
 :label: fig-8-3
 :enumerator: 8.3
 :alt: Temperature-entropy diagram. During a reversible process, the area under the curve of a T-s diagram represents the transmitted heat Q₁→₂′; but not when it is irreversible.
@@ -276,7 +276,7 @@ Note also that when a fluid completes a cycle, the temperature at which entropy 
 
 When the processes are reversible, this net heat is represented by the area enclosed by the path taken by the fluid on a temperature-entropy diagram (figure 8.5): a thermodynamic cycle during which heat has been absorbed, and therefore transformed into work; when the path is reversed, heat is rejected (and work absorbed) by the fluid.
 
-:::{figure} ../images/art-p215-1.jpg
+:::{figure} ../images/art-p215-1.avif
 :label: fig-8-5
 :enumerator: 8.5
 :alt: A closed loop on a temperature–entropy diagram. The hatched area enclosed by the path is the net heat absorbed and transformed into work.
@@ -377,7 +377,7 @@ These two equations 8/12 and 8/13 allow us to plot isochoric (at constant volume
 
 [^ch8-fn1]: This equation 8/9 is even true for any process, but this generalization is simpler to address after equations 8/10 and 8/11.
 
-:::{figure} ../images/fig-8-7.jpg
+:::{figure} ../images/fig-8-7.avif
 :label: fig-8-7
 :enumerator: 8.7
 :alt: Isobaric and isochoric curves on a T-s diagram, for an ideal gas. Here p₁ > p₂ and v₃ > v₄.
@@ -399,7 +399,7 @@ In order to calculate $\Delta S$, we start from equation 8/11, $\Delta s = c_{p}
 
 The change in entropy is $\Delta S = m \Delta s = 2 \times 277.4 = +554.8\,\mathrm{J\,K^{-1}}$.
 
-:::{figure} ../images/art-p217-1.jpg
+:::{figure} ../images/art-p217-1.avif
 :alt: Temperature increases from 10 to 100 degrees Celsius while specific entropy increases along a rising curve.
 :::
 
@@ -417,7 +417,7 @@ How much does the entropy of a mass of air of $0.5\,\mathrm{kg}$ change when it 
 
 The process can be drawn qualitatively on a temperature-entropy diagram as follows:
 
-:::{figure} ../images/art-p218-1.jpg
+:::{figure} ../images/art-p218-1.avif
 :alt: At 50 degrees Celsius the arrow runs left from A at 1 bar to B at 5 bar as entropy decreases.
 :::
 
@@ -437,7 +437,7 @@ How much does the temperature of air change when adiabatically and reversibly ex
 
 The process can be drawn qualitatively on a temperature-entropy diagram as follows:
 
-:::{figure} ../images/art-p218-2.jpg
+:::{figure} ../images/art-p218-2.avif
 :alt: A vertical line connects A at 30 bar to B at 1 bar. Temperature falls at constant specific entropy.
 :::
 
@@ -465,7 +465,7 @@ For a liquid/vapor mixture, the changes of $s$ cannot be predicted with a calcul
 
 In order to quantify changes in entropy, we will proceed exactly as we did with internal energy $u$ in chapter 5 (*liquids and vapors*): by tabulating values for $s$. Since there is no way to measure $s$ directly, all the tabulated values of entropy are relative to a reference point for which $s$ is arbitrarily set to $0\,\mathrm{J\,K^{-1}\,kg^{-1}}$; in our case, it is the triple point of water. This does not matter for our calculations, since we are only interested in the changes of entropy.
 
-:::{figure} ../images/fig-8-8.jpg
+:::{figure} ../images/fig-8-8.avif
 :label: fig-8-8
 :enumerator: 8.8
 :alt: Temperature-entropy diagram of a liquid/vapor mixture. This figure closely resembles fig. 5.7 p. 121.
@@ -521,7 +521,7 @@ A quick look at the steam tables allows us to draw the process qualitatively on 
 
 Upon arrival, the water is in a liquid-vapor mixture (because $u_{\mathrm{B}}< u_{V130\,{}^{\circ}\mathrm{C}})$, so we read from Steam Table 2 (equation 5/5): $x_{\mathrm{B}}= \frac{u_{\mathrm{B}}-u_{L}}{u_{LV}}= \frac{1000-546.1}{1993.5}= 0.228$; thus with equation 8/14 we can calculate the entropy: $s_{\mathrm{B}}= s_{L}+ x_{\mathrm{B}}s_{LV}= 1.6346 + 0.228 \times 5.3918 = 2.8623\,\mathrm{kJ\,K^{-1}\,kg^{-1}}$.
 
-:::{figure} ../images/art-p221-1.jpg
+:::{figure} ../images/art-p221-1.avif
 :alt: State A lies outside the saturation dome to the right. State B lies inside it at lower temperature and entropy.
 :::
 
@@ -539,7 +539,7 @@ We slowly heat $2\,\mathrm{kg}\ (4.4\,\mathrm{lb})$ of saturated liquid water at
 
 A quick look at the steam tables allows us to draw the process qualitatively on a temperature-entropy diagram as follows:
 
-:::{figure} ../images/art-p221-2.jpg
+:::{figure} ../images/art-p221-2.avif
 :alt: A horizontal line crosses the saturation dome from A on the liquid boundary to B in the superheated region.
 :::
 
@@ -559,7 +559,7 @@ In a turbine, steam undergoes a reversible adiabatic (isentropic) expansion. The
 
 A final look at the steam tables allows us to draw the process qualitatively on a temperature-entropy diagram as follows:
 
-:::{figure} ../images/art-p222-1.jpg
+:::{figure} ../images/art-p222-1.avif
 :alt: A vertical arrow descends from A outside the saturation dome to B inside it at constant entropy.
 :::
 
@@ -611,7 +611,7 @@ However, the temperature of the entire system [A+B] is not uniform at all: the p
 ds_{[\mathrm{A}\&\mathrm{B}]}= ds_{\mathrm{A}}+ ds_{\mathrm{B}}= \frac{\delta q}{T_{\mathrm{B}}} - \frac{\delta q}{T_{\mathrm{A}}}
 :::
 
-:::{figure} ../images/fig-8-9.jpg
+:::{figure} ../images/fig-8-9.avif
 :label: fig-8-9
 :enumerator: 8.9
 :alt: Creation of entropy by heat transfer. The process is internally reversible for each of the two bodies A and B, but irreversible for the system [A+B].
@@ -623,7 +623,7 @@ Creation of entropy by heat transfer. The process is internally reversible for e
 
 Since $T_{\mathrm{A}}> T_{\mathrm{B}}$, this change is *positive and non-zero*; entropy *has been created* during the irreversible heat transfer. The irreversibility occurs neither in cup A nor in bottle B, but at the thin material boundary separating them. The process can be represented rather convincingly on a $T-s$ diagram (figure 8.10).
 
-:::{figure} ../images/fig-8-10.jpg
+:::{figure} ../images/fig-8-10.avif
 :label: fig-8-10
 :enumerator: 8.10
 :alt: Entropy changes for bodies A and B. The two shaded areas are equal (representing the heat quantity δq), but the sum of the two entropies increases.
@@ -734,7 +734,7 @@ Therefore, we have $\Delta s > \int _{\mathrm{X}}^{\mathrm{Y}}\left(\frac{\delta
 
 The process can be drawn qualitatively on a temperature-entropy diagram as follows:
 
-:::{figure} ../images/art-p227-1.jpg
+:::{figure} ../images/art-p227-1.avif
 :alt: A dashed curve descends from X to Y as entropy increases and temperature drops.
 :::
 
@@ -760,7 +760,7 @@ Separately, we can calculate the integral $\int _{\mathrm{X}}^{\mathrm{Y}}\left(
 
 The process can be drawn qualitatively on a temperature-entropy diagram as follows:
 
-:::{figure} ../images/art-p228-1.jpg
+:::{figure} ../images/art-p228-1.avif
 :alt: From X on the liquid boundary the path runs right at constant temperature, then turns upward to Y on the vapor boundary.
 :::
 
@@ -860,7 +860,7 @@ The history of science also includes some rather romantic figures!
 
 He was actually named Benjamin Thompson (1753-1814) and was an American from Woburn, Massachusetts [[40](#ref-40)]. He initially had many diverse occupations: clerk in a store, teacher, medical student... However, when the American Revolution broke out, New England where he lived was at the heart of the conflict; Thompson chose the Loyalist side and became a secret agent for the British. At the time of the Declaration of Independence of the United States of America in 1776, cautiously, he left for England.
 
-:::{figure} ../images/fig-8-12.jpg
+:::{figure} ../images/fig-8-12.avif
 :label: fig-8-12
 :enumerator: 8.12
 :alt: Sir Benjamin Thompson of Rumford, militia fighter, secret agent, architect, Minister of War, bold experimenter, cosmopolitan seducer, and of course, thermodynamicist.
@@ -1097,7 +1097,7 @@ In this case $W_{\mathrm{B}\rightarrow \mathrm{C\ irr}.}> W_{\mathrm{B}\rightarr
 
 In the engine room of a large ship (figure 8.14), a steam flow rate of $250\,\mathrm{t/h}\ (\sim 550\,000\,\mathrm{lb/h})$ enters the turbine at 55 bar and $660\,{}^{\circ}\mathrm{C}\ (798\,\mathrm{psi}$ and $1220\,{}^{\circ}\mathrm{F})$.
 
-:::{figure} ../images/fig-8-14.jpg
+:::{figure} ../images/fig-8-14.avif
 :label: fig-8-14
 :enumerator: 8.14
 :alt: Inspection window of one of the low-pressure turbines (power approximately 25 MW) of the aircraft carrier USS Hornet launched in 1943.
@@ -1205,7 +1205,7 @@ With equation 8/11 we get $\Delta s = +39.77\,\mathrm{J\,K^{-1}\,kg^{-1}}$ but �
 
 Air enters a small centrifugal pump with a flow rate of $4\,\mathrm{kg/min}$ (figure 8.15). The pump is not isentropic, but its heat losses can be neglected.
 
-:::{figure} ../images/fig-8-15.jpg
+:::{figure} ../images/fig-8-15.avif
 :label: fig-8-15
 :enumerator: 8.15
 :alt: Public air compressor in Stockholm for cyclists. A heat exchanger integrated under the bodywork fortunately ensures the temperatures calculated in this problem are never attained.

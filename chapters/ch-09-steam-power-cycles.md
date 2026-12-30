@@ -176,7 +176,7 @@ Schematic diagram of a water pump
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-9-2.jpg
+:::{figure} ../images/fig-9-2.avif
 :label: fig-9-2
 :enumerator: 9.2
 :alt: A pump from the manufacturer ksb delivering 2500 t/h of water at 350 bar in a steam power plant. Liquid pumps are usually powered by an electric motor, but this model is mechanically driven by the turbine and must therefore operate over a wider speed range. Its maximum power is 38 MW; the power of the driven turbine exceeds 800 MW.
@@ -204,7 +204,7 @@ In a power plant, a pump is fed with a mass flow of $35\,\mathrm{kg\,s^{-1}}\ (7
 
 The process can be drawn qualitatively on a temperature-entropy diagram as shown below.
 
-:::{figure} ../images/art-p245-1.jpg
+:::{figure} ../images/art-p245-1.avif
 :alt: A short vertical line rises from A near the left edge of the saturation dome to B at the same entropy.
 :::
 
@@ -239,7 +239,7 @@ Q_{\mathrm{boiler}}=\dot{m} (h_{2}- h_{1})
 
 The difference in density between the two phases in the boiler makes it difficult to superheat the steam in the presence of liquid (the liquid, being
 
-:::{figure} ../images/fig-9-3.jpg
+:::{figure} ../images/fig-9-3.avif
 :label: fig-9-3
 :enumerator: 9.3
 :alt: Transport of the boiler for a wood power plant capable of withstanding a pressure of 100 bar.
@@ -249,7 +249,7 @@ Transport of the boiler for a wood power plant capable of withstanding a pressur
 
 *Photo* CC-by-sa *by Commons User:Sensenschmied*
 
-:::{figure} ../images/fig-9-4.jpg
+:::{figure} ../images/fig-9-4.avif
 :label: fig-9-4
 :enumerator: 9.4
 :alt: Schematic representation of a fire-tube boiler. Water enters in the liquid state on the left and exits at the top right in the form of saturated steam. In *fire-tube boilers*, the gas pipes pass through the heat exchanger filled with water. In more recent *water-tube boilers*, it is the water pipes that pass through the heat exchanger filled with hot gases. The latter technique is not detailed in this book, but its thermodynamic working principle is identical.
@@ -274,7 +274,7 @@ The efficiency of a turbine is measured by comparing its power with that of an i
 
 where $\dot{W}_{\mathrm{actual} \mathrm{turbine}}$ is the actual power supplied by the turbine, and $W_{\mathrm{isentropic} \mathrm{turbine}}$ is the power of an isentropic turbine operating with the same mass flow rate and between the same pressures.
 
-:::{figure} ../images/art-p247-1.jpg
+:::{figure} ../images/art-p247-1.avif
 :label: fig-9-5
 :enumerator: 9.5
 :alt: Turbine of a medium-sized steam power plant. As the water passes through the turbine, it loses energy in the form of work and its specific volume increases, requiring increasingly larger blades.
@@ -284,7 +284,7 @@ Turbine of a medium-sized steam power plant. As the water passes through the tur
 
 *Photo* CC-by-sa *MAN SE*
 
-:::{figure} ../images/fig-9-6.jpg
+:::{figure} ../images/fig-9-6.avif
 :label: fig-9-6
 :enumerator: 9.6
 :alt: Schematic representation of a steam turbine.
@@ -314,7 +314,7 @@ A turbine with an isentropic efficiency of $85 \%$ receives $35\,\mathrm{kg\,s^{
 
 The process can be drawn qualitatively on a temperature-entropy diagram as follows:
 
-:::{figure} ../images/art-p248-1.jpg
+:::{figure} ../images/art-p248-1.avif
 :alt: The vertical path from A reaches B prime inside the dome. The actual expansion curves right to B at greater entropy on the same isobar.
 :::
 
@@ -335,7 +335,7 @@ The power of the turbine is two hundred times greater than the power supplied to
 
 The condenser (figures 9.7, 9.8 and 9.9), the least glorious component of the power plant, is responsible for rejecting all the heat that the engineer no longer knows how to use (§7.2). The water is always cooled at constant pressure, which does not require any moving parts.
 
-:::{figure} ../images/fig-9-7.jpg
+:::{figure} ../images/fig-9-7.avif
 :label: fig-9-7
 :enumerator: 9.7
 :alt: Schematic representation of a condenser. Water from the thermodynamic cycle enters at the top, in a state close to saturated vapor. It exits at the bottom in the liquid state. The heat extraction is usually ensured by a secondary water circuit (illustrated in dark blue) which is in contact with the atmosphere.
@@ -345,7 +345,7 @@ Schematic representation of a condenser. Water from the thermodynamic cycle ente
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-:::{figure} ../images/fig-9-8.jpg
+:::{figure} ../images/fig-9-8.avif
 :label: fig-9-8
 :enumerator: 9.8
 :alt: A condenser in which the heat is dissipated directly into the atmosphere, by forced convection using fans.
@@ -359,7 +359,7 @@ Technologically, the condenser is a simple element: the steam pipeline is simply
 
 Since the pressure of the steam inside the condenser is often very low (down to 0.1 bar or $0.15\,\mathrm{psi})$ so as to reduce the minimum temperature of the power plant cycle, care must be taken to ensure the tightness of the condenser to prevent external air or water from entering the main circuit.
 
-:::{figure} ../images/art-p250-1.jpg
+:::{figure} ../images/art-p250-1.avif
 :label: fig-9-9
 :enumerator: 9.9
 :alt: Cooling towers of the Eggborough coal power plant (1967, 1960 MW) in the United Kingdom. In these towers, the heat extracted from the water in the condenser is dissipated into the atmosphere. This cooling is done through a secondary water circuit, which is brought into contact with the atmosphere and partially evaporates.
@@ -387,7 +387,7 @@ Since the Carnot cycle which we studied in §7.3 serves as a reference in the de
 
 The efficiency of the Carnot engine cycle (7/6) is only reached if the turbine and compressor operate isentropically. In practice, as we have seen, the power of the turbine is always lower, and that of the compressor always higher, than if they were isentropic.
 
-:::{figure} ../images/fig-9-10.jpg
+:::{figure} ../images/fig-9-10.avif
 :label: fig-9-10
 :enumerator: 9.10
 :alt: Diagram of a steam power plant operating on a Carnot cycle.
@@ -397,7 +397,7 @@ Diagram of a steam power plant operating on a Carnot cycle.
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-:::{figure} ../images/fig-9-11.jpg
+:::{figure} ../images/fig-9-11.avif
 :label: fig-9-11
 :enumerator: 9.11
 :alt: Temperature-entropy diagram of a steam power plant operating on a Carnot cycle. The dashed paths represent the real (irreversible) processes of the fluid during compressions and expansions.
@@ -418,7 +418,7 @@ In practice, using the Carnot cycle as described above poses several difficultie
 
 In 1859, English engineer William Rankine proposed a modification of the cycle by continuing the condensation until saturation and by compressing the water only in the liquid state. A machine based on this cycle is described in figures 9.12 and 9.13.
 
-:::{figure} ../images/fig-9-12.jpg
+:::{figure} ../images/fig-9-12.avif
 :label: fig-9-12
 :enumerator: 9.12
 :alt: Diagram of a steam power plant operating on a Rankine cycle. The water at the outlet of the condenser is in the form of saturated liquid; it enters the boiler at a lower temperature.
@@ -434,7 +434,7 @@ This energy saving, however, is not without consequence: at the outlet of the pu
 
 It can be noticed that a significant part of the heat supplied by the boiler (that is, $q_{\mathrm{boiler}}= h_{\mathrm{C}}- h_{\mathrm{B}})$ is no longer supplied at the maximum temperature of the cycle. We saw in chapters 7 and 8 that supplying heat at low temperature always results in a lower efficiency.
 
-:::{figure} ../images/fig-9-13.jpg
+:::{figure} ../images/fig-9-13.avif
 :label: fig-9-13
 :enumerator: 9.13
 :alt: Temperature-entropy diagram of a steam power plant operating on a Rankine cycle.
@@ -463,7 +463,7 @@ This allows for fully utilizing the turbine’s capacities, whose metallurgical 
 
 It is this last option that is very often chosen. This modification is called *superheating*: the steam is superheated at the outlet of the boiler, at constant pressure, through a series of tubes heated to a higher temperature (figures 9.14 and 9.15). Superheating could theoretically be done in the boiler itself; however, since the density of dry steam is relatively low, it is easier to bring it in contact with the hottest gases outside (and below) the boiler.
 
-:::{figure} ../images/fig-9-14.jpg
+:::{figure} ../images/fig-9-14.avif
 :label: fig-9-14
 :enumerator: 9.14
 :alt: Diagram of a steam power plant operating on a superheated Rankine cycle. The water at the outlet of the boiler is heated to a higher temperature (section C → D) before entering the turbine.
@@ -475,7 +475,7 @@ Diagram of a steam power plant operating on a superheated Rankine cycle. The wat
 
 The main advantage of this modification is that it allows for a reduction in specific consumption that is relatively simple to implement. Additionally, increasing the average temperature at which heat is supplied tends to increase thermodynamic efficiency. Finally, it becomes possible to shift the operating range of the turbine entirely into the realm of dry steam: erosion of the blades by liquid water is thus avoided. All modern steam power plants now use a superheating circuit.
 
-:::{figure} ../images/fig-9-15.jpg
+:::{figure} ../images/fig-9-15.avif
 :label: fig-9-15
 :enumerator: 9.15
 :alt: Temperature-entropy diagram of a steam power plant operating on a superheated Rankine cycle.
@@ -490,7 +490,7 @@ Temperature-entropy diagram of a steam power plant operating on a superheated Ra
 
 In order to again increase the power of the machine without increasing the steam flow rate (and therefore its overall size and the cost of the boiler), it is possible to heat the steam a second time before its exit from the turbine (figures 9.16 and 9.17). This is called *reheat*.
 
-:::{figure} ../images/fig-9-16.jpg
+:::{figure} ../images/fig-9-16.avif
 :label: fig-9-16
 :enumerator: 9.16
 :alt: Diagram of a steam power plant operating on a reheated Rankine cycle.
@@ -500,7 +500,7 @@ Diagram of a steam power plant operating on a reheated Rankine cycle.
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-:::{figure} ../images/fig-9-17.jpg
+:::{figure} ../images/fig-9-17.avif
 :label: fig-9-17
 :enumerator: 9.17
 :alt: Temperature-entropy diagram of a steam power plant operating on a reheated Rankine cycle.
@@ -523,7 +523,7 @@ In order to increase the reversibility of the cycle (and therefore its efficienc
 
 In the limit case where all the heat used during regeneration is transferred with an infinitely small temperature difference, the cycle is reversible and the Carnot engine efficiency is reached even if one does not strictly follow the Carnot cycle.
 
-:::{figure} ../images/fig-9-18.jpg
+:::{figure} ../images/fig-9-18.avif
 :label: fig-9-18
 :enumerator: 9.18
 :alt: Diagram of a steam power plant with regeneration. Heat is extracted from the turbine to heat the liquid water before it enters the boiler. Ideally, heat transfer is reversible.
@@ -533,7 +533,7 @@ Diagram of a steam power plant with regeneration. Heat is extracted from the tur
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-:::{figure} ../images/fig-9-19.jpg
+:::{figure} ../images/fig-9-19.avif
 :label: fig-9-19
 :enumerator: 9.19
 :alt: Temperature-entropy diagram of a steam power plant with regeneration.
@@ -547,7 +547,7 @@ In practice, such a device is difficult to implement, because it requires adding
 
 In order to implement regeneration, the *turbine bleed* technique is used. Steam is drawn off from the turbine and mixed with the liquid feedwater at the pump outlet (figures 9.20 and 9.21). This results in a heat transfer that is easier to implement.
 
-:::{figure} ../images/art-p258-1.jpg
+:::{figure} ../images/art-p258-1.avif
 :label: fig-9-20
 :enumerator: 9.20
 :alt: Diagram of a steam power plant with steam bleed. The steam prematurely extracted from the turbine is used to heat the liquid water during pumping.
@@ -557,7 +557,7 @@ Diagram of a steam power plant with steam bleed. The steam prematurely extracted
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-:::{figure} ../images/fig-9-21.jpg
+:::{figure} ../images/fig-9-21.avif
 :label: fig-9-21
 :enumerator: 9.21
 :alt: Temperature-entropy diagram of a power plant with steam bleed.
@@ -571,7 +571,7 @@ In practice, many bleeds (sometimes called *steam extractions*) are performed in
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-:::{figure} ../images/fig-9-22.jpg
+:::{figure} ../images/fig-9-22.avif
 :label: fig-9-22
 :enumerator: 9.22
 :alt: A steam power plant circuit combining superheating, reheat, regeneration, and discharge ducts. The curious student can trace the processes on a temperature-entropy diagram and imagine themselves at the controls of the machine supplying their coffee maker with electricity.
@@ -607,7 +607,7 @@ w_{\mathrm{A}\rightarrow \mathrm{B}}&= c_{p}\Delta T \\
 
 (equations 4/34 and 4/37), almost three hundred times more!
 
-:::{figure} ../images/fig-9-23.jpg
+:::{figure} ../images/fig-9-23.avif
 :label: fig-9-23
 :enumerator: 9.23
 :alt: The Turbinia, Charles Parsons’ yacht used as a demonstrator for his research in maritime propulsion. With its three steam turbines and nine propellers, it reached 60 km/h and allowed its owner to ridicule the Royal Navy during Queen Victoria’s jubilee parade in 1897.
@@ -619,7 +619,7 @@ The *Turbinia*, Charles Parsons’ yacht used as a demonstrator for his research
 
 In the realm of air-based engines, the situation was quite different: until the late 1930s, all engines were piston-cylinder based. Piston technology peaked in the aeronautical sector, where cylinders were arranged in a star pattern behind the propellers to reduce bulkiness and vibrations. In these machines, such as the *Twin Wasp* by Pratt & Whitney, the mechanical arrangement of cylinders, connecting rods, and crankshafts was absolutely phenomenal (figure 9.24), and the intake and exhaust systems going to and back from dozens of combustion chambers were labyrinthine.
 
-:::{figure} ../images/art-p260-1.jpg
+:::{figure} ../images/art-p260-1.avif
 :label: fig-9-24
 :enumerator: 9.24
 :alt: Cross-section of a Pratt & Whitney Twin Wasp engine (1932), showing the internal arrangement with connecting rods and crankshafts connecting the two rows of seven pistons arranged in a star pattern. The engine, with a displacement of 30 L, produced over 1000 hp and was produced in over 170 000 units.
@@ -637,7 +637,7 @@ Both Whittle and von Ohain focused their efforts on an ingenious aeronautical en
 
 ::::
 
-:::{figure} ../images/fig-9-25.jpg
+:::{figure} ../images/fig-9-25.avif
 :label: fig-9-25
 :enumerator: 9.25
 :alt: Cross-sectional diagram of the Heinkel He S-1, the first prototype tested by Hans von Ohain in 1937. The compressor consists of an axial stage and a centrifugal stage; the turbine is centripetal. There is only one moving part and its speed is invariant.
@@ -710,7 +710,7 @@ $c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}} \gamma _{\mathrm{air}}=
 
 The *Électricité de France* power plant in Porcheville (figure 9.27) received heat from the combustion of oil, and used a steam cycle to power an electric generator.
 
-:::{figure} ../images/fig-9-27.jpg
+:::{figure} ../images/fig-9-27.avif
 :label: fig-9-27
 :enumerator: 9.27
 :alt: The Porcheville power plant, running on coal until 1987, then on oil until 2017, when it closed down. It mainly served peak demands.
@@ -796,7 +796,7 @@ The air used for combustion enters the boiler at a temperature of $15\,{}^{\circ
 
 In a polar icebreaker ship (figure 9.28), the propellers are driven by a steam system, itself powered by a nuclear reactor.
 
-:::{figure} ../images/fig-9-28.jpg
+:::{figure} ../images/fig-9-28.avif
 :label: fig-9-28
 :enumerator: 9.28
 :alt: The 50 Let Podeby, a 25,000-ton nuclear-turbo-electric powered icebreaker (two reactors of 171 MW_heat, three engines of 17.6 MW_mech.). Its construction started in 1989 but it only entered service in 2007.

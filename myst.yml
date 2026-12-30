@@ -17,6 +17,12 @@ project:
     content: CC-BY-SA-4.0
   open_access: true
   github: QuadriviumPress/thermodynamics
+  thumbnail: images/social-card.png
+  subject: Physics
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
   keywords:
     - thermodynamics
     - heat engines
@@ -28,6 +34,80 @@ project:
     heading_3: false
     # Only equations numbered in the source book (:enumerator:) show a number
     equation: false
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/thermodynamics.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/thermodynamics.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/thermodynamics.pdf
+      articles:
+        - file: front/introduction.md
+          level: 0
+        - file: chapters/ch-01-fundamental-concepts.md
+          level: 0
+        - file: chapters/ch-02-closed-systems.md
+          level: 0
+        - file: chapters/ch-03-open-systems.md
+          level: 0
+        - file: chapters/ch-04-the-ideal-gas.md
+          level: 0
+        - file: chapters/ch-05-liquids-and-vapors.md
+          level: 0
+        - file: chapters/ch-06-thermodynamic-cycles.md
+          level: 0
+        - file: chapters/ch-07-the-second-law.md
+          level: 0
+        - file: chapters/ch-08-entropy.md
+          level: 0
+        - file: chapters/ch-09-steam-power-cycles.md
+          level: 0
+        - file: chapters/ch-10-air-based-power-cycles.md
+          level: 0
+        - title: "Appendices"
+          level: -1
+        - file: appendices/app-a1-steam-tables.md
+          level: 0
+        - file: appendices/app-a2-gauge-pressure-and-real-pressure.md
+          level: 0
+        - file: appendices/app-a3-additive-quantities.md
+          level: 0
+        - file: appendices/app-a4-state-quantities-and-process-quantities.md
+          level: 0
+        - file: appendices/app-a5-conversion-of-units-to-si.md
+          level: 0
+        - file: appendices/app-a6-notation.md
+          level: 0
+        - file: appendices/app-a7-mental-health-for-the-engineering-student.md
+          level: 0
+        - file: appendices/app-a8-errata-change-log.md
+          level: 0
+        - file: appendices/app-a9-contributors.md
+          level: 0
+        - file: appendices/app-a10-reusing-this-book.md
+          level: 0
+        - file: appendices/app-a11-citing-this-book.md
+          level: 0
+        - title: "Reference"
+          level: -1
+        - file: back/bibliography.md
+          level: 0
+        - file: back/list-of-symbols.md
+          level: 0
   abbreviations:
     SI: International System of Units
     MW: megawatt
@@ -78,3 +158,10 @@ site:
   actions:
     - title: Original textbook
       url: https://thermodynamicsbook.com
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/thermodynamics/issues/new?labels=correction

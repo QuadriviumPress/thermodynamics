@@ -33,7 +33,7 @@ Thanks to chapters 4 and 5, we have learned to quantify energy in fluids based o
 
 We start by agreeing on some graphical and notation conventions, which are summarized in figure 6.1.
 
-:::{figure} ../images/fig-6-1.jpg
+:::{figure} ../images/fig-6-1.avif
 :label: fig-6-1
 :enumerator: 6.1
 :alt: New graphical and notation conventions for energy transfers. The white arrows are oriented according to the physical direction of the transfers; The algebraic sum of all the work received and carried out is represented by a single transfer named *net work*.
@@ -102,7 +102,7 @@ In the end, the fluid has done more work when it was expanded than was done onto
 
 There are infinitely many possible cycles to perform this process, but they all involve at least four energy transfers: compression, heating, expansion, and cooling. We can separate these processes in space, as shown in figure 6.3, or in time, as illustrated in figure 6.2. Depending on technological and practical constraints, some of these transfers may be performed simultaneously.
 
-:::{figure} ../images/fig-6-2.jpg
+:::{figure} ../images/fig-6-2.avif
 :label: fig-6-2
 :enumerator: 6.2
 :alt: Engine thermodynamic cycle. The fluid absorbs heat supplied at high temperature T_H. The compression power is lower than the expansion power: the net power in the form of work Ẇ_net=Ẇᵢₙ+Ẇ_out is negative.
@@ -112,7 +112,7 @@ Engine thermodynamic cycle. The fluid absorbs heat supplied at high temperature 
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-6-3.jpg
+:::{figure} ../images/fig-6-3.avif
 :label: fig-6-3
 :enumerator: 6.3
 :alt: Engine thermodynamic cycle carried out by separating the stages in time (rather than in space as shown in figure 6.2). The fluid is heated by a high-temperature heat source T_H. The net work W_net= Wᵢₙ+ W_out is negative.
@@ -124,7 +124,7 @@ Engine thermodynamic cycle carried out by separating the stages in time (rather 
 
 It is possible to mechanically link the sections that receive and supply energy in the form of work. In the case where the fluid circulates continuously, the compressor and the turbine can be connected by the same shaft, as shown in figure 6.4. In the case where the processes are separated in time, such as in an internal combustion engine, the processes can be linked by performing multiple offset cycles simultaneously (with multiple cylinders) or by storing energy in a flywheel. The engine then does not receive external work, and the resulting output is a power $\dot{W}_{\mathrm{net}}$.
 
-:::{figure} ../images/fig-6-4.jpg
+:::{figure} ../images/fig-6-4.avif
 :label: fig-6-4
 :enumerator: 6.4
 :alt: An engine thermodynamic cycle in which the compressor and the turbine are mechanically coupled. Since the turbine supplies a power Ẇ_out greater than that absorbed by the compressor (Ẇᵢₙ), it is able to not only drive the compressor but also to provide an excess Ẇ_net sent outside of the engine.
@@ -149,7 +149,7 @@ In a refrigeration cycle, the fluid has a larger volume when compressed (after h
 
 In practice in refrigeration systems, a trick is often used to lower the temperature: instead of a turbine, a simple valve (sometimes called a *throttling valve*) is used. In this component without moving parts, the fluid does not do work (therefore the power to be supplied to the machine is increased), but it is much simpler to manufacture and use.
 
-:::{figure} ../images/fig-6-5.jpg
+:::{figure} ../images/fig-6-5.avif
 :label: fig-6-5
 :enumerator: 6.5
 :alt: A refrigeration cycle, for use in refrigerators, air conditioners, and heat pumps. A power Q̇ᵢₙ in the form of heat is absorbed at low temperature (the fluid is then heated) while a power Q̇_out is rejected at high temperature (the fluid is then cooled).
@@ -159,7 +159,7 @@ A refrigeration cycle, for use in refrigerators, air conditioners, and heat pump
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-6-6.jpg
+:::{figure} ../images/fig-6-6.avif
 :label: fig-6-6
 :enumerator: 6.6
 :alt: A refrigeration cycle carried out by separating the stages in time (rather than in space as shown in figure 6.5)
@@ -171,7 +171,7 @@ A refrigeration cycle carried out by separating the stages in time (rather than 
 
 The throttle valve, in thermodynamic terms, allows for a completely irreversible expansion, increasing the volume and reducing the pressure without extracting work. If a perfect gas were used, this would have no effect on the temperature (as in the experiments of Joule and Gay-Lussac studied in §4.3.2 p. 90) and therefore no interest; but when liquids/vapors are used, the throttling expansion is a technologically simple way to lower the temperature.
 
-:::{figure} ../images/fig-6-7.jpg
+:::{figure} ../images/fig-6-7.avif
 :label: fig-6-7
 :enumerator: 6.7
 :alt: A modified refrigeration cycle using a throttling valve. When using liquids/vapors, it is possible to avoid extracting work during expansion. The use of a simple valve is sufficient to lower the temperature of the fluid.
@@ -187,7 +187,7 @@ Refrigeration cycles have two main types of applications:
 
 **Refrigerators and air conditioners** (figure 6.9) are arranged to extract heat from a low-temperature body (a cold enclosure).
 
-:::{figure} ../images/fig-6-8.jpg
+:::{figure} ../images/fig-6-8.avif
 :label: fig-6-8
 :enumerator: 6.8
 :alt: Arrangement of a heat pump. The machine is configured to reject heat inside (where the temperature is higher) which it extracts from outside (where the temperature is lower).
@@ -197,7 +197,7 @@ Arrangement of a heat pump. The machine is configured to reject heat inside (whe
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-6-9.jpg
+:::{figure} ../images/fig-6-9.avif
 :label: fig-6-9
 :enumerator: 6.9
 :alt: Arrangement of a refrigerator or air conditioner. The machine is configured to reject heat outside (where the temperature is higher) which it extracts from the inside (where the temperature is lower). This is exactly the same machine as in figure 6.8.
@@ -211,7 +211,7 @@ In these two types of applications, it is exactly the same machine, operating wi
 
 The similarity between an air conditioner and a heat pump allows these two functions to be performed by a single machine, which is then referred to as *reversible* in the industry. In thermodynamics, the word “reversible” has a different meaning, as we will see in chapter 7 (*the second law*), and so we will call this kind of machine *bidirectional* here. Depending on the needs, the direction of fluid flow is reversed, which causes the inversion of heat transfers. This type of machine is shown in figure 6.10.
 
-:::{figure} ../images/fig-6-10.jpg
+:::{figure} ../images/fig-6-10.avif
 :label: fig-6-10
 :enumerator: 6.10
 :alt: Layout of a bidirectional (commonly called “reversible”) air conditioner. By rotating both valves 90 degrees counterclockwise, the function changes from a heat pump to an air conditioner.
@@ -242,7 +242,7 @@ By convention, the efficiency is always expressed as a positive number; thus we 
 
 The function of a thermal engine, like those found on board road vehicles or in power plants, is to supply work, meaning a negative quantity $\dot{W}_{\mathrm{net}}$ (figure 6.11). The expense incurred to generate this work is the heat it receives, namely the quantity $\dot{Q}_{\mathrm{in}}$ (usually originating from the combustion of fuel or the fission of atomic nuclei).
 
-:::{figure} ../images/fig-6-11.jpg
+:::{figure} ../images/fig-6-11.avif
 :label: fig-6-11
 :enumerator: 6.11
 :alt: Energy transfers associated with an engine. We aim to obtain a large transfer Ẇ_net (result) from the transfer Q̇ᵢₙ (cost). The rejection Q̇_out is undesirable.
@@ -303,7 +303,7 @@ According to the definition 6/3, the efficiency of a refrigerator or an air cond
 \eta _{\mathrm{refrigerator}}= \eta _{\mathrm{air} \mathrm{conditioner}}\equiv \left|\frac{\dot{Q}_{\mathrm{in}}}{\dot{W}_{\mathrm{net}}}\right|
 :::
 
-:::{figure} ../images/fig-6-12.jpg
+:::{figure} ../images/fig-6-12.avif
 :label: fig-6-12
 :enumerator: 6.12
 :alt: Energy transfers associated with a refrigerator or an air conditioner. We aim to obtain a large transfer Q̇ᵢₙ (result) from the transfer Ẇ_net (cost).
@@ -340,7 +340,7 @@ In order to prepare for the next chapter (§7.5.2 p. 196), and while paying atte
 
 A heat pump operates exactly the same way as an air conditioner. Its function is to generate a transfer $\dot{Q}_{\mathrm{out}}$ to the “hot” section (usually inside a building). This transfer, represented in figure 6.13, is made possible by supplying work to the heat pump, $\dot{W}_{\mathrm{net}}$, an “expense” that is necessarily positive.
 
-:::{figure} ../images/fig-6-13.jpg
+:::{figure} ../images/fig-6-13.avif
 :label: fig-6-13
 :enumerator: 6.13
 :alt: Energy transfers associated with a heat pump. We aim to obtain a large transfer Q̇_out (result) from the transfer Ẇ_net (cost).
@@ -407,7 +407,7 @@ Two- and four-stroke engines were developed at the same time, but two-stroke eng
 
 ::::
 
-:::{figure} ../images/fig-6-14.jpg
+:::{figure} ../images/fig-6-14.avif
 :label: fig-6-14
 :enumerator: 6.14
 :alt: The four steps of a four-stroke engine. The piston descends to admit fresh air coming from the right (*intake* stroke, 1); it then rises to increase the air temperature (*compression* stroke, 2); useful work production occurs during a descent (*power* stroke, 3); finally, the air is expelled to the outside during a fourth and last movement (*exhaust* stroke, 4) before starting the cycle again. Most current piston-cylinder engines follow this process.
@@ -417,7 +417,7 @@ The four steps of a four-stroke engine. The piston descends to admit fresh air c
 
 *Diagrams 1 2 3 4* CC-by *by Eric Pierce*
 
-:::{figure} ../images/fig-6-15.jpg
+:::{figure} ../images/fig-6-15.avif
 :label: fig-6-15
 :enumerator: 6.15
 :alt: Cycle of a two-stroke engine. The four necessary steps for operation are carried out in a single revolution of the crankshaft, that is, two piston movements. Intake (A) occurs during the passage at bottom dead center, compression (B) starts late, and expansion (C) is interrupted to allow scavenging (D) when the piston approaches bottom dead center again.
@@ -427,7 +427,7 @@ Cycle of a two-stroke engine. The four necessary steps for operation are carried
 
 *Diagram derived from a diagram* CC-by-sa *by Commons User:A7N8X*
 
-:::{figure} ../images/fig-6-16.jpg
+:::{figure} ../images/fig-6-16.avif
 :label: fig-6-16
 :enumerator: 6.16
 :alt: Schematic pressure-volume diagram of the cylinder of a two-stroke engine with crankcase intake. It is left to the student to determine which of the two ports (high or low) corresponds to intake and exhaust in the cylinder.
@@ -447,7 +447,7 @@ However, at the beginning of the 21st century, it becomes necessary to give up o
 
 One can wearily accept the irritating sound emitted by the two-stroke engine, but its polluting emissions are staggering. Lubrication by oil injection into the intake air causes the atmospheric discharge of smoke, odors, and harmful particles. In addition, the always incomplete scavenging of the cylinder greatly limits the efficiency of combustion and the thermal efficiency. The tightening of regulations controlling emissions gradually forces the replacement of these engines with four-stroke ones or electric systems — whose batteries are often charged with energy from power plants... powered by steam engines. We see that seemingly minor technological decisions can sometimes have consequences on a global scale!
 
-:::{figure} ../images/fig-6-17.jpg
+:::{figure} ../images/fig-6-17.avif
 :label: fig-6-17
 :enumerator: 6.17
 :alt: Tuned (sometimes called “harmonic”) expansion chamber mounted on a two-stroke engine. Since the flow is unsteady, it is possible to manipulate the pressure exerted by fixed amounts of exhaust gases on the exhaust port when they pass through the chamber. Passing through the expansive part reduces the pressure (thus facilitating scavenging during the piston descent), while passage through the contraction, on the contrary, increases this pressure (thus reducing gas losses during the piston ascent).
@@ -457,7 +457,7 @@ Tuned (sometimes called “harmonic”) expansion chamber mounted on a two-strok
 
 *Diagram* CC-by-sa *by Achim Agster*
 
-:::{figure} ../images/fig-6-18.jpg
+:::{figure} ../images/fig-6-18.avif
 :label: fig-6-18
 :enumerator: 6.18
 :alt: Crankcase intake system. The intake air, laden with fuel for combustion and oil for lubricating mechanical parts, first enters the crankcase. It is compressed and then inserted into the cylinder with the sole downward movement of the piston. There is no need for any valve or flap.
@@ -671,7 +671,7 @@ The $50\,\mathrm{MW}$ expended by the fan are entirely dissipated as friction in
 
 A gas turbine (in English the term *gas turbine* can be used to describe the engine as a whole) is set up to operate an electric generator (figure 6.21); it operates with a flow rate of $0.5\,\mathrm{kg\,s^{-1}}$ of atmospheric air.
 
-:::{figure} ../images/fig-6-21.jpg
+:::{figure} ../images/fig-6-21.avif
 :label: fig-6-21
 :enumerator: 6.21
 :alt: A static gas turbine engine, in this configuration named turboshaft, powering an electric generator. The gas is typically expanded (in the turbine, between C and D) to atmospheric pressure.
@@ -814,7 +814,7 @@ must be compared to the required investment and the costs incurred (including th
 
 An air conditioner operates according to the circuit schematized in figure 6.22. The fluid used in the circuit is air (in practice, fluids that liquefy and evaporate within the machine are often used instead, but the operating principle remains the same).
 
-:::{figure} ../images/fig-6-22.jpg
+:::{figure} ../images/fig-6-22.avif
 :label: fig-6-22
 :enumerator: 6.22
 :alt: Schematic diagram of an air conditioner. The air in the air conditioner circuit circulates in a steady flow (A → B → C → D → A), without ever leaving the machine.
@@ -885,7 +885,7 @@ $\dot{m}_{\mathrm{external\,air\,min.}}= \dfrac{-\dot{Q}_{\mathrm{out\,air\,cond
 
 A “conditioning pack” or simply “air pack” is a thermodynamic machine used in commercial aircraft to pressurize the fuselage and to maintain the temperature in the cockpit, cabin, and cargo holds at a comfortable level regardless of external conditions.
 
-:::{figure} ../images/fig-6-23.jpg
+:::{figure} ../images/fig-6-23.avif
 :label: fig-6-23
 :enumerator: 6.23
 :alt: An ecs intended for a Comac C919, approximately 1.5 m in length.
@@ -897,7 +897,7 @@ An ecs intended for a Comac C919, approximately $1.5\,\mathrm{m}$ in length.
 
 The packs (often called ecs or acm, for Environment Control System and Air Cycle Machine) are often placed around the wing box in the unpressurized area of aircraft (figure 6.27). An interesting feature of their operation is that it is the air from the thermodynamic circuit itself that is inserted into the cabin for the passengers.
 
-:::{figure} ../images/fig-6-27.jpg
+:::{figure} ../images/fig-6-27.avif
 :label: fig-6-27
 :enumerator: 6.27
 :alt: Air pack positioned at the wing root of a Sukhoi SuperJet SSJ100
@@ -913,7 +913,7 @@ The air intended for the cabin begins its journey at the inlet of the jet engine
 
 As it enters the pack, this air passes through a heat exchanger where it loses heat (figure 6.24). This heat is extracted by a separate air flow, called ram: it is air from outside at atmospheric conditions, extracted and discharged under the fuselage. The cabin air and ram air circuits are at very different pressures and are never mixed.
 
-:::{figure} ../images/fig-6-24.jpg
+:::{figure} ../images/fig-6-24.avif
 :label: fig-6-24
 :enumerator: 6.24
 :alt: Diagram representing the air arriving in the conditioning pack from the engines (en1 and en2) or the auxiliary power unit (apu) on the left.
@@ -923,7 +923,7 @@ Diagram representing the air arriving in the conditioning pack from the engines 
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-6-26.jpg
+:::{figure} ../images/fig-6-26.avif
 :label: fig-6-26
 :enumerator: 6.26
 :alt: The air intakes of the ram circuit at the wing box of a Boeing 747-8I.

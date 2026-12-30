@@ -37,7 +37,7 @@ Using an open system is very useful to account for energy in flows. Rather than 
 
 We call an *open system* an arbitrary subject of study whose boundaries are permeable to mass (figure 3.3). In general, its volume can change, and it can have multiple inlets and outlets, each with a different flow rate and pressure.
 
-:::{figure} ../images/fig-3-1.jpg
+:::{figure} ../images/fig-3-1.avif
 :label: fig-3-1
 :enumerator: 3.1
 :alt: Sign conventions for an open system. Inflows are positive, outflows are negative; they are all represented with inward arrows.
@@ -100,7 +100,7 @@ where $W_{\mathrm{insertion}}$ is the insertion work $(\mathrm{J})$, and $V_{\ma
 
 If such a volume of fluid enters the system every second, then the system receives power in the form of work, which we call *insertion power*, $\dot{W}_{\mathrm{insertion}}$.
 
-:::{figure} ../images/fig-3-2.jpg
+:::{figure} ../images/fig-3-2.avif
 :label: fig-3-2
 :enumerator: 3.2
 :alt: A fluid element of volume entering at pressure into the open system.
@@ -181,7 +181,7 @@ At this point, we have covered all of the energy forms that can be observed cros
 
 where all terms are expressed in watts.
 
-:::{figure} ../images/fig-3-3.jpg
+:::{figure} ../images/fig-3-3.avif
 :label: fig-3-3
 :enumerator: 3.3
 :alt: An arbitrary open system. The system (whose boundaries are dashed lines, in red) is crossed from left to right by the fluid flowing with a constant mass flow rate ṁ. It receives power Ẇ₁→₂ in the form of work and power Q̇₁→₂ in the form of heat.
@@ -340,7 +340,7 @@ To this end, let us first observe the process undergone by a fixed mass quantity
 
 during a reversible process, and where the notation δ is used to denote the infinitesimal transfer of work (work being a path quantity, see Appendix A4 p. 316).
 
-:::{figure} ../images/fig-3-4.jpg
+:::{figure} ../images/fig-3-4.avif
 :label: fig-3-4
 :enumerator: 3.4
 :alt: A fixed mass quantity m_A flows from left to right through a compressor. It is compressed: its properties change from p and v to p + dp and v + dv. If we consider the point of view of a closed system in transit, the work transfer is δ𝑤𝑚A = −𝑝d𝑣.
@@ -350,7 +350,7 @@ A fixed mass quantity $m_{A}$ flows from left to right through a compressor. It 
 
 Now, let’s observe the course of this *same* phenomenon from the point of view of an open system (figure 3.5). What specific power δ$w_{\mathrm{O.S}.}$ must be supplied to the compressor so that each fluid particle receives work δ$w_{m_{\mathrm{A}}}$?
 
-:::{figure} ../images/fig-3-5.jpg
+:::{figure} ../images/fig-3-5.avif
 :label: fig-3-5
 :enumerator: 3.5
 :alt: The same flow as in figure 3.4, now observed from the viewpoint of a stationary open system crossed from left to right by a steady flow. We seek to quantify the work δw_O.S. to be supplied to the system so that each mass quantity m_A receives work δw_m_A.
@@ -438,7 +438,7 @@ Thus, when we want to quantify reversible work in an open system, it is the inte
 
 On a pressure-volume diagram, we can visualize this work by adding the insertion work and extraction work to the compression work, as shown in figure 3.6. The reversible work done in steady, reversible flow is thus visualized by the area enclosed *to the left* of the curve, as shown in figure 3.7.
 
-:::{figure} ../images/fig-3-6.jpg
+:::{figure} ../images/fig-3-6.avif
 :label: fig-3-6
 :enumerator: 3.6
 :alt: Work received by an open system crossed by a fluid, during a slow process. The system first receives the insertion work (p_ini.v_ini., in orange, positive) to enter the system, then it spends compression work (hatched area, negative), and finally, it spends extraction work (p_fin.v_fin., in blue, negative). The net sum of these three areas is the specific power to be supplied to the open system.
@@ -446,7 +446,7 @@ On a pressure-volume diagram, we can visualize this work by adding the insertion
 Work received by an open system crossed by a fluid, during a slow process. The system first receives the insertion work $(p_{\mathrm{ini}.}v_{\mathrm{ini}.}$, in orange, positive) to enter the system, then it spends compression work (hatched area, negative), and finally, it spends extraction work $(p_{\mathrm{fin}.}v_{\mathrm{fin}.}$, in blue, negative). The net sum of these three areas is the specific power to be supplied to the open system.
 :::
 
-:::{figure} ../images/fig-3-7.jpg
+:::{figure} ../images/fig-3-7.avif
 :label: fig-3-7
 :enumerator: 3.7
 :alt: Work measured in an open system, during a reversible process. The integral of vdp is visualized by the area to the left of the curve. If the fluid returns to its initial state (having completed a thermodynamic cycle), the work done is visualized by the area enclosed within the curve. In this case, the quantification is the same for closed and open systems.
@@ -466,7 +466,7 @@ A pump slowly compresses $2\,\mathrm{kg\,s^{-1}}\ (4.41\,\mathrm{lb/s})$ of wate
 
 The process can be drawn qualitatively (that is, without showing numerical values) on a pressure-volume diagram as follows:
 
-:::{figure} ../images/art-p069-1.jpg
+:::{figure} ../images/art-p069-1.avif
 :alt: Pressure rises vertically from A to B at constant specific volume.
 :::
 
@@ -486,7 +486,7 @@ A compressor slowly compresses an air flow of $2\,\mathrm{kg\,s^{-1}}$ from 1 ba
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
-:::{figure} ../images/art-p069-2.jpg
+:::{figure} ../images/art-p069-2.avif
 :alt: The compression curve rises from A to B and steepens as specific volume decreases.
 :::
 
@@ -517,7 +517,7 @@ When the process is carried out rapidly (as is always the case in practice), we 
 
 Using an open system to account for energy transfers does not change the problem, of course. We do not have the means to predict analytically the work required for compression at a given speed. The problem –calculating the spatial distribution of pressure inside the fluid over time– falls within the scope of fluid mechanics, and will be solved on a case-by-case basis.
 
-:::{figure} ../images/fig-3-8.jpg
+:::{figure} ../images/fig-3-8.avif
 :label: fig-3-8
 :enumerator: 3.8
 :alt: Reversible (solid line) and irreversible (dashed line) compressions represented on a pressure-volume diagram. In an open system, work transfers can be visualized with the area to the left of the curve, but only when the processes are reversible.
@@ -539,13 +539,13 @@ What will be the shape of the processes on a pressure-volume diagram?
 
 If the processes occur infinitely slowly, the pressure and specific volume always pass through the same values during the back-and-forth movements:
 
-:::{figure} ../images/art-p071-1.jpg
+:::{figure} ../images/art-p071-1.avif
 :alt: Compression and expansion retrace one pressure–specific volume curve. A, C and E coincide, as do B, D and F.
 :::
 
 However, if the processes are carried out with realistic speed, at each trip the final specific volume is larger than it would have been during a slow trip:
 
-:::{figure} ../images/art-p071-2.jpg
+:::{figure} ../images/art-p071-2.avif
 :alt: Successive compression and expansion curves shift to the right. C has a greater specific volume than A at the same pressure.
 :::
 
@@ -598,7 +598,7 @@ Black continued his activities by conducting a whole series of calorimetry exper
 
 He did not make any assumptions about the nature of this heat that he characterized. For most of his contemporaries, however, its apparent conservation indicated that it was a material fluid devoid of mass which Lavoisier later named *caloric*. In this view, this substance could be transferred from one body to another to raise the temperature of the receiving body and lower that of the giving body: some bodies (such as water) contained more of it at a given temperature than others (like oil), resulting in different specific heats. On the other hand, Black believed that the fusion of a solid or the vaporization of a liquid could be a kind of chemical combination of the caloric fluid with the matter: the caloric would then disappear as such and become “latent”.
 
-:::{figure} ../images/fig-3-9.jpg
+:::{figure} ../images/fig-3-9.avif
 :label: fig-3-9
 :enumerator: 3.9
 :alt: Joseph Black stands beside a demonstration table with laboratory vessels as seated students watch the experiment.
@@ -669,7 +669,7 @@ The heat losses are negligible.
 
 In a portable electricity-generating power plant, the electric generator is driven by a mechanical shaft. Along this shaft, there is an air compressor and a turbine (figure 3.11). This type of device, sometimes simply called a “gas turbine”, is particularly compact and efficient; however, it requires the use of refined fuels.
 
-:::{figure} ../images/fig-3-11.jpg
+:::{figure} ../images/fig-3-11.avif
 :label: fig-3-11
 :enumerator: 3.11
 :alt: Schematic diagram of an electricity-generating turboshaft engine
@@ -740,7 +740,7 @@ A power plant provides electricity as well as industrial and domestic heat from 
 
 Water enters the boiler (figure 3.12) in a liquid state, pressurized at $71.89\,\mathrm{kg_{f}/cm^{2}}\ (70.5\,\mathrm{bar})$. Its internal energy is then $1160.2\,\mathrm{kJ\,kg^{-1}}$. We want to feed the turbine with $317\,\mathrm{t\,h^{-1}}$ of steam at an enthalpy of $3595.9\,\mathrm{kJ\,kg^{-1}}$.
 
-:::{figure} ../images/fig-3-12.jpg
+:::{figure} ../images/fig-3-12.avif
 :label: fig-3-12
 :enumerator: 3.12
 :alt: Schematic diagram of a boiler operating from the combustion of waste.
@@ -819,7 +819,7 @@ $1400\,\mathrm{mph}$...)
 
 An engineer is working on a small hydroelectric power plant project. The objective is to harness the flow of a river $(3170\,\mathrm{US\ gal/s}$ or $12\,\mathrm{m^{3}\,s^{-1}})$ with a turbine connected to an electric generator (figure 3.14).
 
-:::{figure} ../images/fig-3-14.jpg
+:::{figure} ../images/fig-3-14.avif
 :label: fig-3-14
 :enumerator: 3.14
 :alt: Schematic diagram of a hydroelectric power plant
@@ -837,7 +837,7 @@ The engineer first considers placing the turbine at the foot of a water reservoi
 
 The engineer then studies a different configuration (figure 3.15). The turbine would keep the same characteristics but would be positioned further downstream from the water reservoir (shifted horizontally and vertically by $25\,\mathrm{m}$, or $82\,\mathrm{ft}$, each).
 
-:::{figure} ../images/fig-3-15.jpg
+:::{figure} ../images/fig-3-15.avif
 :label: fig-3-15
 :enumerator: 3.15
 :alt: Schematic diagram of the modified power plant. A rigid pipe brings water to the turbine placed lower down.
@@ -867,7 +867,7 @@ Schematic diagram of the modified power plant. A rigid pipe brings water to the 
 
 In order to increase the thrust it generates, the nozzle from problem 3.4 is modified to add an *afterburning* device (later to be studied in §10.6.2 p. 291). It consists of a set of burners that allow a second combustion of fuel to occur in the engine, just before the air enters its expansion in the nozzle (figure 3.16). After the second combustion, the air goes through its expansion and acceleration until atmospheric pressure.
 
-:::{figure} ../images/fig-3-16.jpg
+:::{figure} ../images/fig-3-16.avif
 :label: fig-3-16
 :enumerator: 3.16
 :alt: Schematic diagram of an afterburner system. Its operation is studied in §10.6.2 p. 291.
@@ -982,7 +982,7 @@ energy), and maybe also higher kinetic energy.
 
 The compressor within a turboprop engine (figure 3.17) admits a constant flow of air at ambient conditions $(0.8\,\mathrm{bar}/11.6\,\mathrm{psi}$ and $1\,\mathrm{m^{3}\,kg^{-1}})$. It must bring this air to a final pressure of $11\,\mathrm{bar}\ (159.5\,\mathrm{psi})$, without any heat transfer.
 
-:::{figure} ../images/fig-3-17.jpg
+:::{figure} ../images/fig-3-17.avif
 :label: fig-3-17
 :enumerator: 3.17
 :alt: Schematic diagram of a turboprop engine. These engines are studied in more detail in §10.5.4 p. 286.

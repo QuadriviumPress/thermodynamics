@@ -60,7 +60,7 @@ In a running engine, the irreversibility of compressions and expansions is not i
 
 In order to address this concept, let us first study the case of an engine whose arbitrarily-chosen energy flows are described in figure 10.1; in this engine, compressions and expansions are reversible. Now, if instead of being ideal, the turbine suddenly saw its isentropic efficiency drop down to $95 \%$, it would supply $95\,\mathrm{W}$. The net power of the engine would then decrease from $10$ to $5\,\mathrm{W}$ – a reduction of $50 \%$.
 
-:::{figure} ../images/fig-10-1.jpg
+:::{figure} ../images/fig-10-1.avif
 :label: fig-10-1
 :enumerator: 10.1
 :alt: The cycle of a hypothetical engine with low work ratio. The net power is +90 + (−100) = −10 W, and with 20 W of heat supplied the efficiency is 50%.
@@ -82,7 +82,7 @@ where $M_{w}$ is the work ratio (dimensionless); $W_{\mathrm{expansions}}$ is th
 
 and $W_{\mathrm{compressions}}$ is the shaft power received during compressions.
 
-:::{figure} ../images/fig-10-2.jpg
+:::{figure} ../images/fig-10-2.avif
 :label: fig-10-2
 :enumerator: 10.2
 :alt: The cycle of a second hypothetical engine, with a high work ratio. The net power is +10 + (−20) = −10 W, and with 20 W of heat supplied the efficiency is 50%.
@@ -237,7 +237,7 @@ The two cycles described above are only idealizations – they serve as conceptu
 
 Once these factors, as well as the pursuit of objectives related to user comfort and control of air pollution, are taken into account, the cycle obtained inside a cylinder of a practical engine may for example resemble the one represented in figure 10.5. In the automotive sector in particular, the adoption of direct injection and the increase in compression ratios for gasoline engines to reduce fuel consumption and emissions has blurred the gasoline/Diesel distinction – gasoline engines are now closer to Rudolf Diesel’s concept than to Nikolaus Otto’s.
 
-:::{figure} ../images/fig-10-5.jpg
+:::{figure} ../images/fig-10-5.avif
 :label: fig-10-5
 :enumerator: 10.5
 :alt: A realistic representation of the pressure and volume changes during a cycle in a practical gasoline engine.
@@ -268,7 +268,7 @@ A commonly adopted solution for this is *turbocharging*. It involves delegating 
 
 Since the use of a turbocharger negatively affects the responsiveness of an engine, it is possible to allow the intake air to bypass it while the engine speed is changing. Furthermore, temperature changes in the turbo can be compensated for by cooling before insertion into the cylinders (this technique is studied further in §10.6.1). These processes make modern engines complex thermodynamic systems capable of performing a wide range of very different cycles depending on operating conditions.
 
-:::{figure} ../images/art-p277-1.jpg
+:::{figure} ../images/art-p277-1.avif
 :label: fig-10-7
 :enumerator: 10.7
 :alt: A cutaway view of a turbo to show its internal arrangement. Atmospheric air enters from the right and is compressed as it is propelled outward by the centrifugal compressor; it is then fed into the engine. Exhaust gases enter from the center left and exit to the left after spinning the centripetal turbine, which powers the compressor via the central rotating shaft. Since the only moving part is very compact (about 20 cm here), very high rotation speeds can be achieved, typically exceeding 200 000 rpm.
@@ -294,7 +294,7 @@ Sadi Carnot, 1824 [[4](#ref-4)]
 
 The compression and expansion phases in engines are often adiabatic, and always irreversible. It is difficult to achieve high-quality flow in the compressor, more so than in the turbine because the pressure gradient promotes boundary layer separation. It is a heavy, bulky component with complex geometry ([Figures 10.8](#fig-10-8) and [10.9](#fig-10-9)). Most compressors are *axial*, meaning that the air passes through them parallel to the axis of rotation, but sometimes *centrifugal* compressors are used, which sling the air radially; regardless of the method used, the thermodynamic process undergone by the air remains the same.
 
-:::{figure} ../images/fig-10-8.jpg
+:::{figure} ../images/fig-10-8.avif
 :label: fig-10-8
 :enumerator: 10.8
 :alt: The stator casing which houses the rotor (not shown) in an axial compressor of a turbojet engine.
@@ -304,7 +304,7 @@ The stator casing which houses the rotor (not shown) in an axial compressor of a
 
 *Photo* CC-by-sa *Olivier Cleynen*
 
-:::{figure} ../images/fig-10-9.jpg
+:::{figure} ../images/fig-10-9.avif
 :label: fig-10-9
 :enumerator: 10.9
 :alt: Schematic representation of an air compressor.
@@ -346,7 +346,7 @@ The process can be qualitatively represented on a $T - s$ diagram as shown below
 
 We start by calculating the power of an ideal (isentropic) compressor; the outlet temperature in that case would be (4/37): $T_{\mathrm{B}^{'}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} ) ^{\frac{\gamma-1}{\gamma}}= (5 + 273.15) (40)^{\frac{0.4}{1.4}}= 798\,\mathrm{K} = 524.9\,{}^{\circ}\mathrm{C} = 976.7\,{}^{\circ}\mathrm{F}$. The ideal compressor would then receive $w_{\mathrm{isentropic} \mathrm{compressor}}= c_{p(\mathrm{air})}(T_{\mathrm{B}^{'}}-T_{\mathrm{A}}) = 1005 (798 - 278.15) = +5.225 \times 10^{5}\,\mathrm{J\,kg^{-1}}= +522.5\,\mathrm{kJ\,kg^{-1}}$.
 
-:::{figure} ../images/art-p279-1.jpg
+:::{figure} ../images/art-p279-1.avif
 :alt: Compression from A at 1 bar to 40 bar reaches B at higher entropy and temperature than the ideal endpoint B prime.
 :::
 
@@ -365,7 +365,7 @@ In practice, several air bleeds can be made within the compressor to feed other 
 
 The heat input of turbomachines takes place in one or more combustion chambers (figures 10.10 and 10.11). The air is heated at constant pressure by combustion; its temperature and specific volume greatly increase.
 
-:::{figure} ../images/fig-10-10.jpg
+:::{figure} ../images/fig-10-10.avif
 :label: fig-10-10
 :enumerator: 10.10
 :alt: Section of an annular combustion chamber in which the flow was from left to right. The photo shows a section of a Rolls-Royce Turboméca Adour, a small turbofan engine designed in 1968.
@@ -429,7 +429,7 @@ As the gases flow downstream through the turbine, they expand and their specific
 Louis Joseph Gay-Lussac, 1807 [[3](#ref-3)]
 :::
 
-:::{figure} ../images/fig-10-12.jpg
+:::{figure} ../images/fig-10-12.avif
 :label: fig-10-12
 :enumerator: 10.12
 :alt: Turbine of a gas generator. The photographed turbine, a Siemens sgt5, can accept an air and water flow rate of 690 kg s−1 (1521 lb/s). It delivers approximately 500 MW of shaft power.
@@ -439,7 +439,7 @@ Turbine of a gas generator. The photographed turbine, a Siemens sgt5, can accept
 
 *Photo* CC-by-sa *Siemens Pressebild*
 
-:::{figure} ../images/fig-10-13.jpg
+:::{figure} ../images/fig-10-13.avif
 :label: fig-10-13
 :enumerator: 10.13
 :alt: Schematic representation of a gas turbine.
@@ -468,7 +468,7 @@ q_{\mathrm{A}\rightarrow \mathrm{B}}+ w_{\mathrm{A}\rightarrow \mathrm{B}}= \Del
 h_{\mathrm{A}}+ \tfrac{1}{2} C_{\mathrm{A}}^{2}= h_{\mathrm{B}}+ \tfrac{1}{2} C_{\mathrm{B}}^{2}
 :::
 
-:::{figure} ../images/fig-10-14.jpg
+:::{figure} ../images/fig-10-14.avif
 :label: fig-10-14
 :enumerator: 10.14
 :alt: The nozzles of two General Electric f404 engines equipping a fighter aircraft. The geometry of the nozzle (not covered in this book) is programmed to adapt to the engine mass flow and whether or not afterburning is used.
@@ -478,7 +478,7 @@ The nozzles of two *General Electric* f404 engines equipping a fighter aircraft.
 
 *Photo* CC-by-sa *by Peng Chen*
 
-:::{figure} ../images/fig-10-15.jpg
+:::{figure} ../images/fig-10-15.avif
 :label: fig-10-15
 :enumerator: 10.15
 :alt: Schematic representation of a nozzle.
@@ -506,7 +506,7 @@ For burnt gases, we have $c_{p (\mathrm{gases})}= 1150\,\mathrm{J\,kg^{-1}\,K^{-
 
 The process which would allow the highest ejection speed is an isentropic expansion; therefore, $T_{\mathrm{B}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} ) ^{\frac{\gamma-1}{\gamma}}= (400 + 273.15) (\frac{1}{2})^{\frac{0.333}{1.333}} = 566.1\,\mathrm{K} = 293\,{}^{\circ}\mathrm{C} = 559\,{}^{\circ}\mathrm{F}$. Such a process can be qualitatively represented on a $T - s$ diagram as follows:
 
-:::{figure} ../images/art-p283-1.jpg
+:::{figure} ../images/art-p283-1.avif
 :alt: A vertical arrow from A at 7 bar to B at 1 bar shows a temperature drop at constant entropy.
 :::
 
@@ -614,7 +614,7 @@ From a thermodynamic point of view, a *turbofan* (figure 10.19) is equivalent to
 
 There are two separate air flows within a turbofan:
 
-:::{figure} ../images/fig-10-19.jpg
+:::{figure} ../images/fig-10-19.avif
 :label: fig-10-19
 :enumerator: 10.19
 :alt: Schematic diagram of a turbofan. The engine’s thermodynamic core (A → E) mechanically powers the fan, which allows the bypass flow (A → G) to provide the majority of the thrust.
@@ -673,11 +673,11 @@ It is sometimes desirable to increase the work ratio and specific power, even at
 
 In order to reduce the power absorbed by the compressor, *intercooling* is sometimes used. The compression is interrupted and the air is cooled before the compression process is completed (figure 10.22).
 
-:::{figure} ../images/art-p289-1.jpg
+:::{figure} ../images/art-p289-1.avif
 :alt: The compressor and turbine each have two stages. Cooling separates the compressor stages and reheating separates the turbine stages.
 :::
 
-:::{figure} ../images/fig-10-22.jpg
+:::{figure} ../images/fig-10-22.avif
 :label: fig-10-22
 :enumerator: 10.22
 :alt: A turboshaft generator with intercooler and reheat system (schematic and temperature-entropy diagram). The intercooler cools the air in the midst of compression; while the second combustion chamber reheats the gases in the midst of the expansion. The two modifications are independent of each other and each can be installed alone.
@@ -695,7 +695,7 @@ It will not have escaped the student that the efficiency is inevitably reduced b
 
 In order to partially offset the loss of efficiency in stationary engines, it is sometimes possible to recover heat from the exhaust gases and use it to heat the air at the compressor outlet, thus relieving the combustion chamber. The heat exchanger is sometimes called an *economizer* (figure 10.23); it is left to the student to trace the cycle followed on a temperature-entropy diagram and to find the conditions required for its operation.
 
-:::{figure} ../images/fig-10-23.jpg
+:::{figure} ../images/fig-10-23.avif
 :label: fig-10-23
 :enumerator: 10.23
 :alt: Turboshaft generator with an intercooler and an economizer heat exchanger. The exhaust gases are redirected inside the engine to supply heat to the gases at the entrance of the combustion chamber. It is left to the student to determine the limits of the process.
@@ -747,7 +747,7 @@ Turbine cooling is a major research area in aeronautical propulsion. Techniques 
 
 On twin-engine aircraft qualified for etops flights, each engine must be able to alone maintain the aircraft flying while supplying many systems (pressurization, de-icing, heating, electrical and pneumatic generation) for several hours with demonstrated reliability.
 
-:::{figure} ../images/fig-10-26.jpg
+:::{figure} ../images/fig-10-26.avif
 :label: fig-10-26
 :enumerator: 10.26
 :alt: Thermodynamic circuit of a modern turbofan engine. The machine combines multiple spools, mechanical and pneumatic power extractions, compressor bleeds for turbine cooling, and two main air flows. It is left to the student to trace the cycle on a temperature-entropy diagram.
@@ -765,7 +765,7 @@ At the end of the Second World War, the British government issued a call for ten
 
 Based on a twelve-cylinder two-stroke Diesel engine with direct injection, the *Nomad* also featured all the elements of a turboprop engine. In order to increase the pressure and temperature at which heat was supplied, the two units were mounted *in series*; however, in order to allow for a high efficiency at all speeds, each drove one of the two contra-rotating propellers (Figures 10.27 and 10.28). Finally, in order to achieve high powers and increase responsiveness throughout the flight envelope, an intercooler and reheat system were added. The result: an astonishing and extravagant mechanical-thermal assembly seemingly produced by the out-of-control fantasy of thermodynamic engineers on a quest for efficiency.
 
-:::{figure} ../images/fig-10-27.jpg
+:::{figure} ../images/fig-10-27.avif
 :label: fig-10-27
 :enumerator: 10.27
 :alt: Schematic diagram of the thermodynamic circuit of the Napier Nomad I. The shafts of the turboshaft and of the Diesel engine each drove one propeller. However, the two units were mounted in series: the air first passed through the compressors, then through the cylinders, and finally through the turbine(s). The engine power, as was customary in 1950, was controlled using a single mechanical control lever!
@@ -789,7 +789,7 @@ Napier & Son rapidly corrected course: the second prototype of the engine, the *
 
 In an enlightening paper from 1954 [[28](#ref-28)], the engine designers showed a very clear vision and design approach. According to them, a simple turbocharged Diesel engine could only benefit from turbocharging over a very narrow power range — outside of this range, the turbine power would be either in surplus (and therefore lost) or insufficient to power the compressor. A different arrangement, in which the propeller would be driven solely by the turbine (with the Diesel engine then only providing supercharging and heat supply) would be far too inefficient at low power and unnecessarily strain the Diesel engine at high power. The simple turboprop, unable to reach the high pressures and temperatures of a Diesel engine, would be too inefficient. Only in the chosen arrangement, called *Diesel turbo-compound*, could the cylinder engine and the turboprop unit both contribute at all power levels, each always running at its optimal speed.
 
-:::{figure} ../images/fig-10-29.jpg
+:::{figure} ../images/fig-10-29.avif
 :label: fig-10-29
 :enumerator: 10.29
 :alt: Schematic diagram of the thermodynamic circuit of the Napier Nomad II. A variable-ratio mechanical-hydraulic reducer connected the two units, which now drove the same propeller.
@@ -803,7 +803,7 @@ The performance of the *Nomad II* was indeed impressive —with its efficiency o
 
 The curious arrangement conceived by Napier & Son fell into obscurity but, sixty years later, it made a thunderous comeback in racing cars. In 2014, the International Automobile Federation, organizer of the Formula One races, sought to make it easier for new teams to join the sport, by limiting development expenses, increasing technological spin-offs applicable to the industry, and finding itself a (new-found) ecological conscience. The regulations were thus modified: turbocharging would be allowed, but the cars' fuel consumption was limited to $100\,\mathrm{L/h}$. Most importantly, engine manufacturers would be allowed to use the turbocharger to recover energy in the form of electricity, as well as, conversely, accelerate the turbo by reinvesting this electrical energy into it (figure 10.30). Thus, the engine efficiency (and therefore, given the regulatory consumption limit, its power) can be increased at all speeds without sacrificing responsiveness. The system is poetically named mgu-h, but one could say that it is the unexpected revenge of the Anglo-Saxon *turbo-compounding*!
 
-:::{figure} ../images/fig-10-30.jpg
+:::{figure} ../images/fig-10-30.avif
 :label: fig-10-30
 :enumerator: 10.30
 :alt: Thermodynamic circuit of the air in a 2014 Formula 1 engine. The shaft of the compressor (left) is not connected to the six-cylinder engine (center block) or the car's wheels. However, an electric motor/generator (named mgu-h) allows for extraction or addition of electrical energy. During high power phases, the power of the turbine (right) is in surplus and can be used to charge onboard batteries or drive the wheels with an electric motor. During low power phases, the turbine power is in deficit and the turbo can be driven by the generator to maintain the compression ratio and increase responsiveness.
@@ -867,7 +867,7 @@ We assume that for a reversible adiabatic process (without heat transfer and inf
 
 We propose to study the basic operation of the piston/cylinder engine of a private plane (figure 10.31). The engine is referred to as a “gasoline engine” and is based on the theoretical Otto cycle.
 
-:::{figure} ../images/fig-10-31.jpg
+:::{figure} ../images/fig-10-31.avif
 :label: fig-10-31
 :enumerator: 10.31
 :alt: Top: a six-cylinder piston engine on display, with large metal intake pipes. Bottom: a light aircraft with a single propeller in flight.
@@ -983,7 +983,7 @@ these engines are very slow);
 
 A regional airliner is powered by two turboprop engines (figure 10.34). In each of them, a single turbine drives an axial compressor, as well as the propeller through a gearbox (figure 10.33).
 
-:::{figure} ../images/fig-10-33.jpg
+:::{figure} ../images/fig-10-33.avif
 :label: fig-10-33
 :enumerator: 10.33
 :alt: Internal arrangement of a turboprop.
@@ -1065,7 +1065,7 @@ We are looking to quantify its performance before it is modified.
 
 The team of engineers in charge of designing the components proposes to modify the engine by using two spools instead of one (figure 10.35). The rotating assembly closest to the center of the engine can operate at higher speeds, increasing the isentropic efficiency of the components:
 
-:::{figure} ../images/fig-10-35.jpg
+:::{figure} ../images/fig-10-35.avif
 :label: fig-10-35
 :enumerator: 10.35
 :alt: A turbojet with twin spools Pratt & Whitney j52 (or jt8a), built in units. It still equips the ea-6b Prowler.
@@ -1109,7 +1109,7 @@ remarks apply here as well).
 
 You are tasked by a small company to develop an engine that will be used to generate electricity in a factory. It is decided to base the engine on a turbofan jet engine from a retired commercial aircraft: it is a venerable General Electric cf6 (figures 10.36 and 10.37).
 
-:::{figure} ../images/fig-10-36.jpg
+:::{figure} ../images/fig-10-36.avif
 :label: fig-10-36
 :enumerator: 10.36
 :alt: Cutaway diagram of a General Electric cf6-6. The engine propelled all major long-haul aircraft families of the 1970s and 1980s.
@@ -1119,7 +1119,7 @@ Cutaway diagram of a *General Electric* cf6-6. The engine propelled all major lo
 
 *Diagram public domain U.S. FAA*
 
-:::{figure} ../images/fig-10-37.jpg
+:::{figure} ../images/fig-10-37.avif
 :label: fig-10-37
 :enumerator: 10.37
 :alt: Schematic diagram of the arrangement of the General Electric cf6.
@@ -1146,7 +1146,7 @@ The turbofan engine has the following properties:
 
 In order to convert the turbofan into a turboshaft engine, you have the nacelle and the fan removed, and mechanically connect the low-pressure spool to the generator (figure 10.38). The turboshaft engine is started at atmospheric conditions of 1 bar and $18\,{}^{\circ}\mathrm{C}$. At full throttle, it uses an air flow rate of $80\,\mathrm{kg\,s^{-1}}$.
 
-:::{figure} ../images/fig-10-38.jpg
+:::{figure} ../images/fig-10-38.avif
 :label: fig-10-38
 :enumerator: 10.38
 :alt: Top: schematic diagram of a turboshaft based on the cf6 from which the fan has been removed. Bottom: the same turboshaft engine modified by the addition of an intercooling system.

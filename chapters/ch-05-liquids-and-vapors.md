@@ -44,7 +44,7 @@ Compared to gases, liquids have two important differences:
 
 • They are subject to the effects of surface tension, which delights aesthetes and fluid mechanicists (figure 5.1), but is inconsequential in thermodynamics.
 
-:::{figure} ../images/fig-5-1.jpg
+:::{figure} ../images/fig-5-1.avif
 :label: fig-5-1
 :enumerator: 5.1
 :alt: Surface tension gives liquids fascinating visual properties but has no consequence in thermodynamics. For us, it is the “same water” whether in the gaseous or liquid state.
@@ -88,7 +88,7 @@ This simplistic model is a good initial approach to describe the phenomenon of c
 
 Any gas can thus be liquefied by cooling it and reducing its volume. The temperature and pressure required for liquefaction depend on the size and
 
-:::{figure} ../images/fig-5-2.jpg
+:::{figure} ../images/fig-5-2.avif
 :label: fig-5-2
 :enumerator: 5.2
 :alt: Two magnetized billiard balls colliding without friction at high speed. The mutual attractive force alters the trajectory and behavior of the two balls, but only for a brief moment and over a short distance.
@@ -98,7 +98,7 @@ Two magnetized billiard balls colliding without friction at high speed. The mutu
 
 *Diagram* CC-by-sa *by Commons User:Sharayanan & Olivier Cleynen*
 
-:::{figure} ../images/fig-5-3.jpg
+:::{figure} ../images/fig-5-3.avif
 :label: fig-5-3
 :enumerator: 5.3
 :alt: Two magnetized billiard balls colliding without friction at low speed. Below a threshold speed, the two balls will continue their trajectory together.
@@ -162,7 +162,7 @@ As we slow down and bring the molecules of a gas closer together, the ideal gas 
 
 Let’s observe the temperature and volume of a mass of a liquid, here water, that is steadily heated while it is placed in a container at constant pressure (figure 5.4). Then we measure the temperature of the water as a function of its volume (figure 5.5).
 
-:::{figure} ../images/fig-5-4.jpg
+:::{figure} ../images/fig-5-4.avif
 :label: fig-5-4
 :enumerator: 5.4
 :alt: Heating of a fixed quantity of water at constant pressure. A: subcooled liquid; B: liquid-vapor mixture; C: saturated vapor; D: superheated vapor.
@@ -186,7 +186,7 @@ François-Marie Guyonneau de Pambour, 1839
 *Diagram* CC-0 *Olivier Cleynen*
 :::
 
-:::{figure} ../images/fig-5-5.jpg
+:::{figure} ../images/fig-5-5.avif
 :label: fig-5-5
 :enumerator: 5.5
 :alt: Vocabulary: states of the water during a process at constant pressure.
@@ -212,7 +212,7 @@ François-Marie Guyonneau de Pambour, 1835
 *Traité théorique et pratique des machines locomotives* [[6](#ref-6)]
 :::
 
-:::{figure} ../images/fig-5-6.jpg
+:::{figure} ../images/fig-5-6.avif
 :label: fig-5-6
 :enumerator: 5.6
 :alt: Properties of water plotted on a temperature-volume diagram, when conducting the experiment described in figure 5.4 at different pressures. It can be observed that the higher the pressure, the smaller the boiling range becomes.
@@ -226,7 +226,7 @@ Above a certain pressure called *critical pressure* $p_{\mathrm{cr}.}$, the phas
 
 At the end, we can connect all the phase change points, at all different pressures: we obtain a curve called *saturation curve*. All this information can be gathered on a temperature-volume $(T-v)$ diagram represented in figure 5.7, which well describes the properties of liquid-vapor mixtures. The student is encouraged to practice reproducing it.
 
-:::{figure} ../images/fig-5-7.jpg
+:::{figure} ../images/fig-5-7.avif
 :label: fig-5-7
 :enumerator: 5.7
 :alt: Temperature-volume diagram of water, represented with a constant pressure (isobaric) process. The saturation curve is represented in blue.
@@ -249,7 +249,7 @@ If we replicate the experiment at different temperatures, we observe that the hi
 
 The behavior of a liquid-vapor in this experiment can be described on a pressure-volume $(p - v)$ diagram as shown in figure 5.9. The student is also encouraged to reconstruct this diagram.
 
-:::{figure} ../images/fig-5-8.jpg
+:::{figure} ../images/fig-5-8.avif
 :label: fig-5-8
 :enumerator: 5.8
 :alt: Properties of water plotted on a pressure-volume diagram, when maintaining constant temperature by varying the volume.
@@ -259,7 +259,7 @@ Properties of water plotted on a pressure-volume diagram, when maintaining const
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-5-9.jpg
+:::{figure} ../images/fig-5-9.avif
 :label: fig-5-9
 :enumerator: 5.9
 :alt: Pressure-volume diagram of water, represented with a constant temperature (isothermal) process. The saturation curve is represented in blue.
@@ -303,7 +303,7 @@ The phenomena we describe here are easily observable and reproducible with water
 
 • Water vapor is transparent and almost invisible. What is observed above a boiling pot of water or in the form of clouds is *liquid* water suspended in the air (figure 5.10). These fine liquid droplets can gather to form drops (as a droplet grows, the surface area offering frictional resistance increases less rapidly than its weight, and its falling velocity increases) or evaporate again and become invisible once more.
 
-:::{figure} ../images/fig-5-10.jpg
+:::{figure} ../images/fig-5-10.avif
 :label: fig-5-10
 :enumerator: 5.10
 :alt: The visible water above a container of hot liquid, sometimes called “steam”, is in the liquid state and not gaseous. These droplets are observable to the naked eye.
@@ -501,7 +501,7 @@ In order to “position” a liquid-vapor mixture between the two saturation poi
 
 For example, a mass of $1\,\mathrm{kg}$ of water with a dryness fraction of $0.2$ contains $0.8\,\mathrm{kg}$ of saturated liquid and $0.2\,\mathrm{kg}$ of saturated vapor. This $0.2\,\mathrm{kg}$ does occupy the majority of the available volume. We could say that the dryness fraction quantifies the progression of a liquid-vapor mixture between its two saturation points (figure 5.11). The concept of dryness fraction applies only to two-phase mixtures, thus we always have $0 \le x \le 1$.
 
-:::{figure} ../images/fig-5-11.jpg
+:::{figure} ../images/fig-5-11.avif
 :label: fig-5-11
 :enumerator: 5.11
 :alt: The vapor dryness fraction represented by the point position on a diagram.
@@ -531,7 +531,7 @@ h_{x}= h_{L}+ x h_{LV}
 
 where $h_{x}$ is the specific enthalpy of the mixture at hand $(\mathrm{J\,kg^{-1}})$, $x$ is its dryness fraction (unitless), and $h_{LV}\equiv \Delta h_{L)V}\equiv h_{V}- h_{L}$ (tabulated value) is the specific enthalpy of vaporization at its temperature $(\mathrm{J\,kg^{-1}})$.
 
-:::{figure} ../images/fig-5-12.jpg
+:::{figure} ../images/fig-5-12.avif
 :label: fig-5-12
 :enumerator: 5.12
 :alt: Enthalpy of a mixture as a function of the enthalpies in the saturated state and of vaporization.
@@ -571,7 +571,7 @@ This approximation is illustrated in figure 5.13.
 
 We can now use the same Steam Tables 2 and 3 to quantify what happens between the saturation points.
 
-:::{figure} ../images/fig-5-13.jpg
+:::{figure} ../images/fig-5-13.avif
 :label: fig-5-13
 :enumerator: 5.13
 :alt: Approximations used in calculating the volume occupied by a liquid-vapor mixture. It should be noted that the abscissa scale is logarithmic: v_L is generally several hundred times smaller than v_V, and the approximation is not graphically emphasized.
@@ -672,7 +672,7 @@ w_{1\rightarrow 2}= \int_{1}^{2} vdp
 w_{1\rightarrow 2}= 0
 :::
 
-:::{figure} ../images/fig-5-14.jpg
+:::{figure} ../images/fig-5-14.avif
 :label: fig-5-14
 :enumerator: 5.14
 :alt: Constant-pressure (isobaric) process undergone by a liquid/vapor. In a closed system (on the left), the piston exerts a constant force throughout the process. In an open system (on the right), no work is done.
@@ -682,7 +682,7 @@ Constant-pressure (isobaric) process undergone by a liquid/vapor. In a closed sy
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-:::{figure} ../images/fig-5-15.jpg
+:::{figure} ../images/fig-5-15.avif
 :label: fig-5-15
 :enumerator: 5.15
 :alt: Heating at constant pressure of a liquid/vapor, represented on a pressure-volume diagram.
@@ -741,7 +741,7 @@ It is possible to transfer heat to or from a liquid/vapor while maintaining its 
 
 • with a fluid in steady flow (open system), carry out a more complex process: the liquid-vapor must be compressed while heating it to prevent its volume from increasing; similarly, to prevent its volume from decreasing when cooling it, it must be expanded.
 
-:::{figure} ../images/fig-5-16.jpg
+:::{figure} ../images/fig-5-16.avif
 :label: fig-5-16
 :enumerator: 5.16
 :alt: A constant-volume (isochoric) process undergone by a liquid-vapor. In a closed system (left), the volume is fixed and no work is done. In an open system (right), the fluid must be compressed while being heated and expanded while being cooled, in order to maintain constant specific volume.
@@ -751,7 +751,7 @@ A constant-volume (isochoric) process undergone by a liquid-vapor. In a closed s
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-:::{figure} ../images/fig-5-17.jpg
+:::{figure} ../images/fig-5-17.avif
 :label: fig-5-17
 :enumerator: 5.17
 :alt: Heating at constant volume of a liquid-vapor, represented on a pressure-volume diagram.
@@ -828,7 +828,7 @@ However, as soon as we cross the saturation curve, things change. Once the satur
 
 The consequence is that for now, we cannot quantify the work and heat involved when evolving steam at constant temperature! We must wait until chapter 8, where we will use the concept of *entropy* to tackle the problem.
 
-:::{figure} ../images/fig-5-18.jpg
+:::{figure} ../images/fig-5-18.avif
 :label: fig-5-18
 :enumerator: 5.18
 :alt: A constant-temperature (isothermal) process undergone by a liquid-vapor. In a closed system (left), the gas is allowed to do work on a piston while being heated, and conversely, work is done on it when cooling. In an open system (right), the same manipulations are carried out continuously.
@@ -838,7 +838,7 @@ A constant-temperature (isothermal) process undergone by a liquid-vapor. In a cl
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-:::{figure} ../images/fig-5-19.jpg
+:::{figure} ../images/fig-5-19.avif
 :label: fig-5-19
 :enumerator: 5.19
 :alt: Expansion (heating) at constant temperature of a liquid-vapor, represented on a pressure-volume diagram.
@@ -895,7 +895,7 @@ Rudolf Clausius, 1856
 *On the Application of the Mechanical Theory of Heat to the Steam Engine* [[16](#ref-16), [18](#ref-18), [20](#ref-20)]
 :::
 
-:::{figure} ../images/fig-5-20.jpg
+:::{figure} ../images/fig-5-20.avif
 :label: fig-5-20
 :enumerator: 5.20
 :alt: A reversible adiabatic (isentropic) process undergone by a liquid-vapor. In a closed system (left) as well as in an open system (right), the enclosure is perfectly insulated, so that there is no heat transfer, even if its temperature varies.
@@ -925,7 +925,7 @@ w_{1\rightarrow 2}= \Delta u
 
 for any adiabatic process in a closed system;
 
-:::{figure} ../images/fig-5-21.jpg
+:::{figure} ../images/fig-5-21.avif
 :label: fig-5-21
 :enumerator: 5.21
 :alt: Reversible adiabatic expansion of a liquid-vapor, represented on a pressure-volume diagram.
@@ -962,7 +962,7 @@ One must keep in mind that in practice, the properties of a liquid-vapor can be 
 
 We have focused on four specific processes, because each plays an important role, for physicists and engineers, in the design of thermal machines. By cleverly controlling heat and work transfers, of course, we can change the fluid properties any way we would like.
 
-:::{figure} ../images/fig-5-22.jpg
+:::{figure} ../images/fig-5-22.avif
 :label: fig-5-22
 :enumerator: 5.22
 :alt: A completely arbitrary process undergone by a liquid-vapor represented on a pressure-volume diagram. In addition to a deplorable sense of humor, such a process requires an extremely complex combination of heat and work transfers, which the student is invited to imagine.
@@ -986,7 +986,7 @@ For these engines, water is an excellent choice for a working fluid. When steam 
 
 With this operating mode, the pressure difference obtained reaches a maximum of 1 bar, and the pace is lamentably slow. But these machines operated at reasonable temperatures and pressures, and the operators lacked neither coal nor water. The level of development of metallurgy (cylinders were made of copper, by hand) and mechanical technology (valves had to be successively opened and closed by hand, one by one, to let the engine operate) meant that these engines could only operate with very low pressures.
 
-:::{figure} ../images/fig-5-23.jpg
+:::{figure} ../images/fig-5-23.avif
 :label: fig-5-23
 :enumerator: 5.23
 :alt: Cross-section diagram of one of the first steam engines (Newcomen engine, about 1720). The condensation caused by water injection into the cylinder led to a drop in internal pressure.
@@ -1000,7 +1000,7 @@ It is a young employee of the University of Manchester who first realized the tr
 
 The first and most important of these modifications was to separate in space the heating and cooling phases of the steam. Previously, condensation by injection of cold water also lowered the temperature of the metallic piston and cylinder, which had to be heated again at each cycle, with a significant energy cost. Now instead, the steam was cooled in a chamber maintained at low temperature by immersion in water (figure 5.24), while the engine cylinder was kept at a high temperature above the boiler.
 
-:::{figure} ../images/fig-5-24.jpg
+:::{figure} ../images/fig-5-24.avif
 :label: fig-5-24
 :enumerator: 5.24
 :alt: The Boulton & Watt engine with separate condensation and double-acting piston.
@@ -1014,7 +1014,7 @@ The second modification consisted of exploiting the two faces of the piston. By 
 
 Finally, a series of mechanical devices reduced the attention that had to be paid to the formidable machinery thus assembled. A large flywheel maintained speed, valve openings were mechanically linked to the engine’s advancement, and the centrifugal ball governor, a technology imported from water mills, prevented engine runaway or stalling (figure 5.25).
 
-:::{figure} ../images/fig-5-25.jpg
+:::{figure} ../images/fig-5-25.avif
 :label: fig-5-25
 :enumerator: 5.25
 :alt: The ball governor, a mechanism originating from windmills and integrated into steam engines by James Watt.
@@ -1047,7 +1047,7 @@ The properties of water are tabulated in Steam Tables 1, 2, and 3 (see Appendix 
 
 A student is traveling on a commercial flight and is served a hot drink by the cabin crew (figure 5.26); the drink is almost boiling. S/he measures the temperature to be $190.8\,{}^{\circ}\mathrm{F}\ (88.2\,{}^{\circ}\mathrm{C})$.
 
-:::{figure} ../images/fig-5-26.jpg
+:::{figure} ../images/fig-5-26.avif
 :label: fig-5-26
 :enumerator: 5.26
 :alt: An aerial hot drink with an unidentified taste
@@ -1087,7 +1087,7 @@ $T_{\mathrm{sat}.}= 56.8\,{}^{\circ}\mathrm{C} = 134.2\,{}^{\circ}\mathrm{F}$ (y
 
 3. The water is heated with an electric heating plate of $1500\,\mathrm{W}$. How long does it take to vaporize the water, and what is the cost incurred by the experiment? The operator charges $0.15$ € per $\mathrm{kW\,h}$ and the losses from the plate to the room are around $10 \%$.
 
-:::{figure} ../images/fig-5-27.jpg
+:::{figure} ../images/fig-5-27.avif
 :label: fig-5-27
 :enumerator: 5.27
 :alt: An ordinary physics experiment
@@ -1166,7 +1166,7 @@ An industrial chemical process requires a steam flow rate of $2\,\mathrm{kg\,s^{
 
 A student decides to maintain a balanced diet, and to do so, cooks food in a pressure cooker (figure 5.28).
 
-:::{figure} ../images/fig-5-28.jpg
+:::{figure} ../images/fig-5-28.avif
 :label: fig-5-28
 :enumerator: 5.28
 :alt: A pressure cooker, in which the increased pressure results in higher boiling temperature and thus faster cooking. It is affectionately known as a cocotte minute in France.
@@ -1200,7 +1200,7 @@ $T_{\mathrm{sat}.p=2.0797\,\mathrm{bar}}= 121.37\,{}^{\circ}\mathrm{C} = 250.47\
 
 An engineer conducts an experiment with water vapor, aiming to develop a very simple, small steam engine (figure 5.29).
 
-:::{figure} ../images/fig-5-29.jpg
+:::{figure} ../images/fig-5-29.avif
 :label: fig-5-29
 :enumerator: 5.29
 :alt: A very basic concept of a steam engine
@@ -1251,7 +1251,7 @@ lead to follow here...)
 
 A pump is installed to draw liquid water at $5\,{}^{\circ}\mathrm{C}$ up from a lower tank (figure 5.30).
 
-:::{figure} ../images/fig-5-30.jpg
+:::{figure} ../images/fig-5-30.avif
 :label: fig-5-30
 :enumerator: 5.30
 :alt: Water pumping from a reservoir located below. The first observation of the height limit calculated in this problem was made in 1630 by Giovanni Battista Baliani.
@@ -1353,7 +1353,7 @@ barrel will of course be crushed before that);
 
 In their time, around 1720, Newcomen engines (figure 5.23) were at the forefront of technology. Slightly overheated steam $(1\,\mathrm{bar}, 250\,{}^{\circ}\mathrm{C})$ was injected into a large cylinder (height $1\,\mathrm{m}$, diameter $1.5\,\mathrm{m})$.
 
-:::{figure} ../images/fig-5-31.jpg
+:::{figure} ../images/fig-5-31.avif
 :label: fig-5-31
 :enumerator: 5.31
 :alt: The ingenious atmospheric engine by Newcomen, the first true success in steam power.
@@ -1428,7 +1428,7 @@ $\dot{m}_{\mathrm{secondary}}\ge 1062.4\,\mathrm{kg\,s^{-1}}$ or $2342.2\,\mathr
 
 An aircraft catapult is mounted on a military ship (figures 5.32 and 5.33). It consists of a steam reservoir connected to a long cylinder, in which a piston slides to propel the aircraft during takeoff.
 
-:::{figure} ../images/fig-5-32.jpg
+:::{figure} ../images/fig-5-32.avif
 :label: fig-5-32
 :enumerator: 5.32
 :alt: Cylinder of a steam catapult from the USS Abraham Lincoln
@@ -1438,7 +1438,7 @@ Cylinder of a steam catapult from the *USS Abraham Lincoln*
 
 *Photo by Geoffrey Lewis, U.S. Navy (public domain)*
 
-:::{figure} ../images/fig-5-33.jpg
+:::{figure} ../images/fig-5-33.avif
 :label: fig-5-33
 :enumerator: 5.33
 :alt: Piston of a steam catapult from the aircraft carrier Charles de Gaulle.

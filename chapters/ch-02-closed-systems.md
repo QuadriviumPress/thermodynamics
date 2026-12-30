@@ -39,7 +39,7 @@ Of course, these two methods are equivalent: they will produce the same results.
 
 The use of a closed system is appropriate for analyzing machines with reciprocating motion (automotive engines, pumps and compressors, and generally all piston/cylinder machines). These machines divide the fluid into small quantities that are trapped in a chamber, where they are heated, cooled, compressed, or expanded (figure 2.1). It is then easy to identify a given mass quantity and quantify the transfers it undergoes.
 
-:::{figure} ../images/fig-2-1.jpg
+:::{figure} ../images/fig-2-1.avif
 :label: fig-2-1
 :enumerator: 2.1
 :alt: A cutaway in a truck engine reveals three pistons in their cylinders. A closed system is a useful tool for studying the air trapped in a cylinder. The photographed engine is a diesel V8 from MAN.
@@ -53,7 +53,7 @@ On the contrary, to study what happens in a jet engine nozzle, for example, we w
 
 Concretely, in this chapter, we want to quantify the work that can be done by a fluid in a cylinder. A car engine provides work because the air in the cylinders provides more work by expanding on the return stroke than it received by being compressed on the intake stroke (figure 2.2). How can we generate this? In order to answer this question, we need a robust method to quantify energy transfers.
 
-:::{figure} ../images/fig-2-2.jpg
+:::{figure} ../images/fig-2-2.avif
 :label: fig-2-2
 :enumerator: 2.2
 :alt: Operating principle of an engine. When heat is supplied to a fluid in a closed reservoir, it increases the forces it exerts on the walls of the reservoir. By allowing the reservoir to deform, we let the fluid perform work.
@@ -71,7 +71,7 @@ Operating principle of an engine. When heat is supplied to a fluid in a closed r
 
 We refer to a *closed system* as an arbitrary study subject with boundaries impermeable to mass: a given set of particles, with fixed mass. All properties of this set (pressure, temperature, volume, etc.) can change, but it always involves the same molecules, not mixed with others. For example, a gas trapped in a cylinder and compressed by a piston (figure 2.3) is perfectly described with a closed system.
 
-:::{figure} ../images/fig-2-3.jpg
+:::{figure} ../images/fig-2-3.avif
 :label: fig-2-3
 :enumerator: 2.3
 :alt: A typical closed system: a fixed mass quantity in a closed reservoir. A movable wall allows us to compress it; we will also allow it to receive and lose heat.
@@ -90,7 +90,7 @@ In order to quantify transfers, we will use the following sign convention, illus
 
 • Conversely, when they are negative, transfers $Q$ and $W$ indicate a *loss* from the system. The system then supplies work $W$ and rejects heat $Q$.
 
-:::{figure} ../images/fig-2-4.jpg
+:::{figure} ../images/fig-2-4.avif
 :label: fig-2-4
 :enumerator: 2.4
 :alt: Sign conventions for a closed system. Incoming flows are positive, outgoing flows are negative; they are all represented with inward-pointing arrows. The mass quantity is constant.
@@ -181,7 +181,7 @@ W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int F dl
 
 Today, since we are using a fluid, we want to express work in terms of *pressure* and *volume* rather than force and length.
 
-:::{figure} ../images/fig-2-5.jpg
+:::{figure} ../images/fig-2-5.avif
 :label: fig-2-5
 :enumerator: 2.5
 :alt: Initially, we model the fluid inside the system with a metal spring.
@@ -293,7 +293,7 @@ In order to quantify the work done on or by the system, we only need to know the
 
 A powerful tool for understanding and analyzing work transfers is the *pressure-volume diagram*. In the case where the fluid is modeled by a spring, work can be visualized by the area under the curve (figure 2.6).
 
-:::{figure} ../images/fig-2-6.jpg
+:::{figure} ../images/fig-2-6.avif
 :label: fig-2-6
 :enumerator: 2.6
 :alt: Pressure-volume diagram of a closed system modeled by a spring. In the case shown here, the volume is increasing (the piston moves away). The quantity dV remains positive, and the work is negative: the system loses energy by doing work on the piston. This figure represents the same phenomenon as in fig. 1.3 p. 17, using different physical quantities.
@@ -311,7 +311,7 @@ A closed system consists of an empty box in which there is a spring. The pressur
 
 The process can be drawn qualitatively (that is, without showing numerical values) on a pressure-volume diagram as follows:
 
-:::{figure} ../images/art-p038-1.jpg
+:::{figure} ../images/art-p038-1.avif
 :alt: A horizontal arrow from A to B points left as volume decreases at constant pressure.
 :::
 
@@ -329,7 +329,7 @@ A closed system has an internal pressure related to its volume by the relation $
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
-:::{figure} ../images/art-p038-2.jpg
+:::{figure} ../images/art-p038-2.avif
 :alt: Pressure increases linearly as volume decreases from A to B.
 :::
 
@@ -342,7 +342,7 @@ Once again, starting from equation 2/14: $W_{\mathrm{A}\rightarrow \mathrm{B}}= 
 
 When a fluid is compressed, the molecules it is made of are brought closer to each other (figure 2.7) and the collisions between them and against the walls become more frequent. On a macroscopic scale, this increase results in an increase in pressure.
 
-:::{figure} ../images/fig-2-7.jpg
+:::{figure} ../images/fig-2-7.avif
 :label: fig-2-7
 :enumerator: 2.7
 :alt: A simplistic representation of a fluid being infinitely slowly compressed without heating it. The fluid sees its temperature and pressure increase.
@@ -360,7 +360,7 @@ Benoît Paul Émile Clapeyron, 1834 (the first $p - v$ diagram…)
 *Mémoire sur la puissance motrice de la chaleur* [[5](#ref-5)]
 :::
 
-:::{figure} ../images/fig-2-8.jpg
+:::{figure} ../images/fig-2-8.avif
 :label: fig-2-8
 :enumerator: 2.8
 :alt: When the piston motion is infinitely slow, the fluid behaves like a spring being compressed.
@@ -394,7 +394,7 @@ On a diagram representing pressure as a function of specific volume, this work $
 
 How exactly do fluids behave when they are compressed – in other words, by what type of “spring” can they be modeled? Experimentally, it is observed that when compressed, most gases have their pressure and volume related by a relation of the form $p v^{k}=$ cst. with $k$ being a constant (figure 2.9). (An exception to this trend is found with liquid/vapors when they change phase, as we will see in chapter 5.)
 
-:::{figure} ../images/fig-2-9.jpg
+:::{figure} ../images/fig-2-9.avif
 :label: fig-2-9
 :enumerator: 2.9
 :alt: Properties of a gas when compressed, represented on a pressure-volume diagram. The relationship is similar to what would be obtained with a spring with progressive coils.
@@ -418,7 +418,7 @@ In the three processes of figure 2.10, the relation of the form $pv^{k}=$ cst. r
 
 Conversely, if heat is taken away during compression, the pressure increases less rapidly and a curve closer to the horizontal (with a lower exponent $k)$ is obtained. By removing enough heat, one can even maintain a constant pressure, as we will see in chapters 4 and 5. The exponent $k$ is then zero and we have $p = p_{\mathrm{cst}.}$.
 
-:::{figure} ../images/fig-2-10.jpg
+:::{figure} ../images/fig-2-10.avif
 :label: fig-2-10
 :enumerator: 2.10
 :alt: Behavior of a fluid when infinitely slowly compressed. The more heat is supplied during compression, the more rapidly the pressure increases. The adiabatic curve represents the case where no heat transfer occurs (Q = 0).
@@ -436,7 +436,7 @@ A gas in a cylinder is slowly compressed by a piston. It is observed that its pr
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
-:::{figure} ../images/art-p041-1.jpg
+:::{figure} ../images/art-p041-1.avif
 :alt: The compression curve from A to B steepens as volume decreases and pressure rises.
 :::
 
@@ -460,7 +460,7 @@ A mass of 0.3 grams of pressurized gas in a cylinder is slowly expanded as a pis
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
-:::{figure} ../images/art-p042-1.jpg
+:::{figure} ../images/art-p042-1.avif
 :alt: The expansion curve descends from A to B. Pressure falls most rapidly at small volumes.
 :::
 
@@ -507,7 +507,7 @@ A gas confined in a sealed container is slowly heated. Its volume remains at $12
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
-:::{figure} ../images/art-p043-1.jpg
+:::{figure} ../images/art-p043-1.avif
 :alt: A vertical arrow from A to B shows pressure rising at constant volume.
 :::
 
@@ -520,7 +520,7 @@ The work is zero, of course. Since the volume does not change, $dV$ is zero thro
 
 Things get more complicated when we compress and expand our fluid rapidly (figure 2.11). A complex and critically important phenomenon in thermodynamics occurs: **the pressure on the wall differs from the “average pressure” inside the fluid**.
 
-:::{figure} ../images/fig-2-11.jpg
+:::{figure} ../images/fig-2-11.avif
 :label: fig-2-11
 :enumerator: 2.11
 :alt: Irreversible compression and expansion. When a fluid is rapidly compressed (left), the pressure on the piston wall is increased. During a rapid expansion (right), this pressure is decreased.
@@ -550,7 +550,7 @@ François-Marie Guyonneau de Pambour, 1835
 *Diagram* CC-by-sa *Olivier Cleynen*
 :::
 
-:::{figure} ../images/fig-2-12.jpg
+:::{figure} ../images/fig-2-12.avif
 :label: fig-2-12
 :enumerator: 2.12
 :alt: A solid object being moved in a water tank, with slow motion (above) and with fast motion (below). During fast motion, the pressure forces aiding the movement are weaker, and the forces opposing the movement are greater. In the limit of infinitely slow motion, these forces are equal.
@@ -560,7 +560,7 @@ A solid object being moved in a water tank, with slow motion (above) and with fa
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-2-13.jpg
+:::{figure} ../images/fig-2-13.avif
 :label: fig-2-13
 :enumerator: 2.13
 :alt: Compressed fluid abruptly. The local pressure at the piston surface is higher than it would have been with slow movement.
@@ -574,7 +574,7 @@ The process traced on a pressure-volume diagram (figure 2.14) is much more compl
 
 During expansion, the opposite phenomenon occurs (figure 2.15): a zone of lower pressure forms in front of the piston wall, and the work done by the fluid on the piston is less than it would have been in the reversible case.
 
-:::{figure} ../images/fig-2-14.jpg
+:::{figure} ../images/fig-2-14.avif
 :label: fig-2-14
 :enumerator: 2.14
 :alt: Irreversible adiabatic compression on a pressure-volume diagram. We draw the curve with dashes: it is not a continuous series of states because the fluid pressure is not homogeneous during the process. The path the fluid would have followed if the compression had been infinitely slow is represented with a solid line. During compression, the “surplus” of work supplied by the piston is converted into heat, even though the gas is perfectly isolated.
@@ -584,7 +584,7 @@ Irreversible adiabatic compression on a pressure-volume diagram. We draw the cur
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-2-15.jpg
+:::{figure} ../images/fig-2-15.avif
 :label: fig-2-15
 :enumerator: 2.15
 :alt: Irreversible adiabatic expansion on a pressure-volume diagram. The work received by the piston is less than it would have been with a slow motion. The path followed by the fluid is represented with dashes, because the pressure is not homogeneous during the movement.
@@ -608,13 +608,13 @@ What will the processes look like on a pressure-volume diagram?
 
 During slow processes, the pressure always passes through the same values during the back-and-forth movements:
 
-:::{figure} ../images/art-p047-1.jpg
+:::{figure} ../images/art-p047-1.avif
 :alt: Compression and expansion retrace one pressure–specific volume curve. A, C and E coincide, as do B, D and F.
 :::
 
 However, when the movements are fast, at the end of each trip the final pressure is greater than it would have been with a slow movement:
 
-:::{figure} ../images/art-p047-2.jpg
+:::{figure} ../images/art-p047-2.avif
 :alt: Each rapid compression and expansion follows a different curve. The pressure at C is higher than at A for the same specific volume.
 :::
 
@@ -676,7 +676,7 @@ The entire difficulty in quantifying a heat transfer is now to predict and quant
 
 In the 1830s, the steam engine had just revolutionized the landscape and the economic network of Great Britain. Almost everything traveled by rail: passengers, crops, coal, industrial products. These trains were hauled by steam engines, of monumental dimensions and deplorable efficiency — ninety-seven percent of the energy released by coal was lost in the chimneys. This was not a big issue: coal and water were abundant, and it was sufficient to make punctual stops along the railway lines to replenish the machines.
 
-:::{figure} ../images/fig-2-16.jpg
+:::{figure} ../images/fig-2-16.avif
 :label: fig-2-16
 :enumerator: 2.16
 :alt: SS Savannah, in the first steam-powered transatlantic crossing in 1819, which was completed under sail.
@@ -714,7 +714,7 @@ On the other hand, increasing the piston travel lengthens the pistons and makes 
 
 The *compound* engine addresses this issue by using multiple cylinders *in series* (see figure 2.17). The high-pressure steam first drives a piston of small diameter (thus limiting the force exerted on the mechanism). It is then transferred to another cylinder of larger diameter. This cylinder allows for the same force to be obtained with a lower pressure; it sweeps a larger volume.
 
-:::{figure} ../images/fig-2-17.jpg
+:::{figure} ../images/fig-2-17.avif
 :label: fig-2-17
 :enumerator: 2.17
 :alt: Cylinders in series, known as compound.
@@ -805,7 +805,7 @@ A mass of $80\,\mathrm{g}$ of helium is contained in a cylinder of $0.04\,\mathr
 
 The pneumatic suspension system of a truck trailer can be modeled with an air cylinder. When the trailer is loaded, the piston attached to the trailer descends inside the cylinder attached to the wheel axle, compressing the air trapped inside (figure 2.19).
 
-:::{figure} ../images/fig-2-19.jpg
+:::{figure} ../images/fig-2-19.avif
 :label: fig-2-19
 :enumerator: 2.19
 :alt: Schematic modeling of a truck pneumatic suspension system. The piston, at the center, compresses a mass of air (in blue) when the trailer is loaded.
@@ -862,7 +862,7 @@ $w_{\mathrm{A}\rightarrow \mathrm{B}}= -k[\frac{1}{-0.4} v^{-0.4}]^{v_{\mathrm{B
 
 In a small air compressor (figure 2.20), a piston compresses a fixed mass of air slowly and without friction. The cylinder is equipped with fins, which are designed for heat dissipation. Thus, the compression is done at constant internal energy.
 
-:::{figure} ../images/fig-2-20.jpg
+:::{figure} ../images/fig-2-20.avif
 :label: fig-2-20
 :enumerator: 2.20
 :alt: Cross-sectional diagram of a small piston air compressor. The intake and exhaust valves are not shown.
@@ -903,7 +903,7 @@ During compression, it is observed that pressure and specific volume are related
 
 We want to study the operation of a four-cylinder gasoline engine (figure 2.21). Like all reciprocating heat engines, it supplies work by varying the pressure and volume of small amounts of air trapped in its cylinders. Here, we simplify the details of its operation to reduce it to the ideal case, where all processes are reversible.
 
-:::{figure} ../images/fig-2-21.jpg
+:::{figure} ../images/fig-2-21.avif
 :label: fig-2-21
 :enumerator: 2.21
 :alt: Cutaway view of pistons and cylinders of an automobile engine.
@@ -980,7 +980,7 @@ Inside the engine block schematized in figure 2.22, four pistons linked to the e
 
 **Cylinder D:** expansion. The high-pressure, high-temperature air is trapped in the cylinder; its properties are also related by the equation $pV^{1.3}= k_{2}$.
 
-:::{figure} ../images/fig-2-22.jpg
+:::{figure} ../images/fig-2-22.avif
 :label: fig-2-22
 :enumerator: 2.22
 :alt: Schematic representation of the operation of a four-cylinder engine. Pistons A and C are going up, and pistons B and D are going down. They are all connected to the same motor shaft, not shown here.

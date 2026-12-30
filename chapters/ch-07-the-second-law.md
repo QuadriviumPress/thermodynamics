@@ -69,7 +69,7 @@ The *zeroth law* of thermodynamics states that if two bodies are in thermal equi
 
 Let’s imagine that we want to generate work by taking heat from a “hot” object, that is, at a high temperature: for example, $100\,{}^{\circ}\mathrm{C}\ (212\,{}^{\circ}\mathrm{F})$, as shown in figure 7.1. We connect a cylinder filled with a fluid to this object, and let the fluid push on a piston as it receives heat.
 
-:::{figure} ../images/fig-7-1.jpg
+:::{figure} ../images/fig-7-1.avif
 :label: fig-7-1
 :enumerator: 7.1
 :alt: Production of work with heat from a body at 100 ◦C. The heat transfer allows work to be done, but also causes an increase in the fluid’s temperature.
@@ -89,7 +89,7 @@ Unfortunately, *the only way* to extract heat from the gas is to put it in conta
 Sadi Carnot, 1824 [[4](#ref-4)]
 :::
 
-:::{figure} ../images/fig-7-2.jpg
+:::{figure} ../images/fig-7-2.avif
 :label: fig-7-2
 :enumerator: 7.2
 :alt: The inevitable cooling of the engine. The only way to return the fluid to its initial state (A) in the experiment in figure 7.1 is by extracting heat from it, which can only be done with a “heat sink” at a lower temperature. The heat and work transfers here are smaller than on the outward journey, but both are non-zero.
@@ -122,7 +122,7 @@ Regardless of the operation mode and efficiency of the machine, it cannot create
 \dot{Q}_{TH}+\dot{Q}_{TL}+\dot{W}_{\mathrm{net}}= 0
 :::
 
-:::{figure} ../images/fig-7-3.jpg
+:::{figure} ../images/fig-7-3.avif
 :label: fig-7-3
 :enumerator: 7.3
 :alt: A thermal machine transforming work and heat in its most general representation.
@@ -136,7 +136,7 @@ The second law has particular consequences for each of the two main types of the
 
 **An engine** takes heat from a high-temperature source $(\dot{Q}_{TH}> 0)$ and produces work $(\dot{W}_{\mathrm{net}}< 0$, figure 7.4). We have just seen that if we want to carry out this transformation continuously, we have no choice but to reject heat into a low-temperature reservoir $(\dot{Q}_{TL}< 0)$.
 
-:::{figure} ../images/fig-7-4.jpg
+:::{figure} ../images/fig-7-4.avif
 :label: fig-7-4
 :enumerator: 7.4
 :alt: An example of energy transfers to a thermal engine.
@@ -164,7 +164,7 @@ for any thermal engine.
 
 **A refrigerator, an air conditioner, or a heat pump** operates in the opposite way to engines. These machines extract heat from a low-temperature source $(\dot{Q}_{TL}> 0)$ to reject it into a reservoir at a higher temperature $(\dot{Q}_{TH}< 0$, figure 7.5). An inevitable consequence is that they must receive work for this $(\dot{W}_{\mathrm{net}}> 0)$.
 
-:::{figure} ../images/fig-7-5.jpg
+:::{figure} ../images/fig-7-5.avif
 :label: fig-7-5
 :enumerator: 7.5
 :alt: An example of energy transfers in a refrigerator, air conditioner, or heat pump in operation.
@@ -213,7 +213,7 @@ In thermodynamic terms, the machine he conceptualized is not only *bidirectional
 
 [^ch7-fn1]: Carnot figured out the second law correctly, but not the first law: he still used Antoine Lavoisier’s *caloric theory*, which was to be dismantled by James Prescott Joule twenty years later.
 
-:::{figure} ../images/fig-7-6.jpg
+:::{figure} ../images/fig-7-6.avif
 :label: fig-7-6
 :enumerator: 7.6
 :alt: Two Carnot machines, an engine (left) and a refrigerator (right). The first powers the second, and since they are reversible (in the thermodynamic sense of the word), the heat flows are balanced.
@@ -231,7 +231,7 @@ Why would such a machine be the most efficient one that can be designed? It can 
 Rudolf Clausius, 1850 [[10](#ref-10), [11](#ref-11), [21](#ref-21)]
 :::
 
-:::{figure} ../images/fig-7-7.jpg
+:::{figure} ../images/fig-7-7.avif
 :label: fig-7-7
 :enumerator: 7.7
 :alt: Proof by contradiction that the best possible engine is reversible. A hypothetical engine (on the left) with higher efficiency than a reversible refrigerator (on the right) could simply power the latter. Thus, we would obtain a spontaneous net heat flow (here of 100 W) from the cold source to the hot source, without a net input of work: according to the second law, this is impossible.
@@ -321,7 +321,7 @@ This quantity of work $W_{\mathrm{net}}$ represents the maximum that can be obta
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-7-8.jpg
+:::{figure} ../images/fig-7-8.avif
 :label: fig-7-8
 :enumerator: 7.8
 :alt: The four stages of the Carnot engine, executed with a fixed mass quantity by separating them in time. The cycle is such that when the stages are performed in reverse order (1 → 4 → 3 → 2 → 1), the transfers are exactly opposite.
@@ -331,7 +331,7 @@ The four stages of the Carnot engine, executed with a fixed mass quantity by sep
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-7-9.jpg
+:::{figure} ../images/fig-7-9.avif
 :label: fig-7-9
 :enumerator: 7.9
 :alt: The four stages of the Carnot engine, executed with a constant mass flow by separating them in space. Here too, the cycle is such that when the flow direction is reversed (becoming 1 → 4 → 3 → 2 → 1), the transfers are exactly opposite.
@@ -343,7 +343,7 @@ The four stages of the Carnot engine, executed with a constant mass flow by sepa
 
 The Carnot engine cycle can be plotted on a pressure-volume diagram (for example in figure 7.10 with a perfect gas). It can be observed that the compression phases occur at lower pressure and volume than the expansion phases: the cycle is work-producing. Since all processes are reversible, the area enclosed in the path 1-2-3-4-1 represents the net work quantity $W_{\mathrm{net}}$ produced.
 
-:::{figure} ../images/fig-7-10.jpg
+:::{figure} ../images/fig-7-10.avif
 :label: fig-7-10
 :enumerator: 7.10
 :alt: Pressure-volume diagram of the Carnot engine performed with a perfect gas. The processes 2 → 3 and 4 → 1 are done at T_H and T_L, respectively.
@@ -413,7 +413,7 @@ By reversing the operating direction of the engine described above, we create a 
 
 This cycle allows obtaining the maximum efficiency (the “least bad” efficiency, since it is not infinite) of an air conditioning system or a heat pump operating between two given temperatures $T_{H}$ and $T_{L}$.
 
-:::{figure} ../images/fig-7-11.jpg
+:::{figure} ../images/fig-7-11.avif
 :label: fig-7-11
 :enumerator: 7.11
 :alt: Pressure-volume diagram for a reversed Carnot cycle, namely, in refrigeration mode (refrigerator or heat pump), with a perfect gas.
@@ -492,7 +492,7 @@ Thomson’s proposition is as follows: consider a body at a temperature $T_{1}$ 
 
 in a Carnot engine (actually, for any machine performing a reversible transformation), where $\dot{Q}_{TH}$ is the heat transfer rate absorbed or rejected at high temperature $(\dot{Q}_{TL}$, at low temperature), and where the temperatures are *absolute* (measured in $\mathrm{K})$.
 
-:::{figure} ../images/fig-7-12.jpg
+:::{figure} ../images/fig-7-12.avif
 :label: fig-7-12
 :enumerator: 7.12
 :alt: Experiment illustrating the absolute temperature scale proposed by William Thomson. A Carnot engine operating between 1000 K and 500 K rejects 500 = 50 % of the heat it receives. If the low temperature is four times lower, this rejection is four times lower ( 1000 250 ) than the heat received.
@@ -697,7 +697,7 @@ In this way, the concept of a *rational heat engine* would mature over the years
 
 The characteristics announced on paper give food for thought: the maximum compression pressure must be at least $p_{2}= p_{1}(\frac{T_{\mathrm{combustion}}}{T_{\mathrm{initial}}} )^{\gamma -1}$ (equation 4/37), which lead Rudolf Diesel to $300\,\mathrm{bar}\ (4350\,\mathrm{psi})$ – twenty times more than existing engines! The concept of direct injection, which is made necessary by the high temperatures reached during compression to avoid premature combustion, is convincing. However, many details were lacking on how to handle coal dust – the fuel chosen by Rudolf Diesel for its abundance and low cost – so as to allow its direct injection into the cylinders in practice.
 
-:::{figure} ../images/fig-7-13.jpg
+:::{figure} ../images/fig-7-13.avif
 :label: fig-7-13
 :enumerator: 7.13
 :alt: Rudolf Diesel in 1883.
@@ -719,7 +719,7 @@ Despite the remarkable success achieved in fifteen years, Rudolf Diesel struggle
 
 The tragic disappearance of its creator would not suffice to slow down the progression of the Diesel engine. The technological obstacles to its adoption in transportation, in particular the delicate fuel injection system, were overcome one by one.
 
-:::{figure} ../images/fig-7-14.jpg
+:::{figure} ../images/fig-7-14.avif
 :label: fig-7-14
 :enumerator: 7.14
 :alt: The second prototype developed at MAN by Rudolf Diesel, and the first to operate independently, in February 1894. It has only one cylinder with a diameter of 22 cm, and the direct fuel injection is done by a compressed air circuit. The engine is now exhibited at the headquarters of the MAN company.
@@ -729,7 +729,7 @@ The second prototype developed at MAN by Rudolf Diesel, and the first to operate
 
 *Photo* CC-by-sa *MAN SE*
 
-:::{figure} ../images/fig-7-15.jpg
+:::{figure} ../images/fig-7-15.avif
 :label: fig-7-15
 :enumerator: 7.15
 :alt: Diesel's third prototype, and his first operational engine. The cylinder diameter was 25 cm and the stroke reached 40 cm. It would be tested at the technical university of Munich where it achieved 26.2 % efficiency in 1897. It is exhibited at the Deutsches Museum.
@@ -739,7 +739,7 @@ Diesel's third prototype, and his first operational engine. The cylinder diamete
 
 *Photo* CC-by-sa *Olivier Cleynen*
 
-:::{figure} ../images/fig-7-16.jpg
+:::{figure} ../images/fig-7-16.avif
 :label: fig-7-16
 :enumerator: 7.16
 :alt: A nine-cylinder Sulzer RTA76 Diesel engine producing 25 MW of power at 95 rpm. This unit is installed here in a factory but the model is commonly used to propel merchant ships.
@@ -907,7 +907,7 @@ Since this cycle plays a central role in thermodynamics, it is useful to be able
 
 An attempt is made to set up a steam power plant based on the Carnot cycle to generate electricity (figure 7.17). The boiler operates at a maximum temperature of $527\,{}^{\circ}\mathrm{F}\ (275\,{}^{\circ}\mathrm{C})$ and admits water in the state of saturated liquid. When the water leaves the boiler and enters the turbine, it is in the state of saturated vapor.
 
-:::{figure} ../images/fig-7-17.jpg
+:::{figure} ../images/fig-7-17.avif
 :label: fig-7-17
 :enumerator: 7.17
 :alt: Schematic representation of a steam power plant operating with the Carnot cycle.
@@ -956,7 +956,7 @@ Briefly show that it is impossible to design a heat pump with efficiency higher 
 :label: sol-7-6
 :class: dropdown
 
-:::{figure} ../images/art-p203-1.jpg
+:::{figure} ../images/art-p203-1.avif
 :width: 65%
 :alt: A Carnot engine drives a hypothetical heat pump between a high and a low temperature reservoir. The engine takes 100 W from the hot side, rejects 80 W and delivers 20 W. The pump uses those 20 W to carry 120 W from the cold side and deliver 140 W to the hot side.
 :::

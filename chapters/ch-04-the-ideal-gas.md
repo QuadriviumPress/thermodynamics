@@ -117,7 +117,7 @@ The ideal gas is the simplest model one can imagine to represent the behavior of
 
 According to this model, molecules behave like spheres bouncing off each other (figure 4.1). One can imagine a large number of very small billiard balls in chaotic motion, colliding and bouncing off each other without attracting one another or dissipating their energy through friction.
 
-:::{figure} ../images/fig-4-1.jpg
+:::{figure} ../images/fig-4-1.avif
 :label: fig-4-1
 :enumerator: 4.1
 :alt: An ideal gas can be visualized as a set of balls in random motion. They collide without friction and without mutual attraction. The speed of each ball changes with each collision.
@@ -199,7 +199,7 @@ where $c$ is the specific thermal capacity $(\mathrm{J\,K^{-1}\,kg^{-1}})$, δ$q
 
 Since the temperature of a gas also varies when work is done on it or by it, there are an infinite number of different ways to change its temperature by one degree, by combining heat and work (figure 4.2). Each of these requires a unique amount of heat; thus, there are *infinitely many thermal capacities* associated with it.
 
-:::{figure} ../images/fig-4-2.jpg
+:::{figure} ../images/fig-4-2.avif
 :label: fig-4-2
 :enumerator: 4.2
 :alt: Two identical quantities of gas receive the same amount of heat Q. The temperature increase will be lower on the right due to the work done on the piston.
@@ -217,7 +217,7 @@ Among these, two particular values (figure 4.3) serve as references for describi
 
 These two quantities are properties (or state quantities, see Appendix A4 p. 316), and we will soon use them to quantify energy in gases. In an ideal gas, $c_{v}$ and $c_{p}$ are independent of temperature. In real gases, these capacities vary with temperature (figure 4.4), but for most hand-written engineering applications, it is reasonable to use average values. For air, we will take $c_{v (\mathrm{air})}= 718\,\mathrm{J\,kg^{-1}\,K^{-1}}$ and $c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}}$.
 
-:::{figure} ../images/fig-4-3.jpg
+:::{figure} ../images/fig-4-3.avif
 :label: fig-4-3
 :enumerator: 4.3
 :alt: Definitions of heat capacities. On the left, the volume is fixed and the specific thermal capacity will be cᵥ. On the right, the pressure is constant and the capacity will be cₚ.
@@ -227,7 +227,7 @@ Definitions of heat capacities. On the left, the volume is fixed and the specifi
 
 *Diagram* CC-0
 
-:::{figure} ../images/fig-4-4.jpg
+:::{figure} ../images/fig-4-4.avif
 :label: fig-4-4
 :enumerator: 4.4
 :alt: Specific thermal capacity of air as a function of temperature. There is a noticeable change in values in the temperature range used in engineering, which we will neglect in the scope of this book.
@@ -332,7 +332,7 @@ Louis Joseph Gay-Lussac, 1807 [[3](#ref-3)]
 
 In their most remarkable experiment, Joule and Gay-Lussac were seeking to vary the pressure and volume of a gas *without transferring heat or work to it*. For this, they let a compressed gas in a container expand into a second, empty container (figure 4.5). The work done was zero, since no surface had been moved – the process was entirely irreversible. The temperature was measured and... nothing happened! Joule and Gay-Lussac measured neither heat transfer nor temperature variation.
 
-:::{figure} ../images/fig-4-5.jpg
+:::{figure} ../images/fig-4-5.avif
 :label: fig-4-5
 :enumerator: 4.5
 :alt: The expansion of Joule and Gay-Lussac. A gas is initially trapped in a reservoir on the left; it is allowed to expand by opening the valve (in the center) which separates it from a completely empty reservoir on the right. Joule and Gay-Lussac are interested in the temperature changes measured in each reservoir. The closer the gas properties resemble the behavior predicted by the ideal gas model (§4.1.4), the smaller the temperature changes they measure, becoming undetectable for some simple gases at high temperatures.
@@ -479,7 +479,7 @@ When the pressure is constant, the properties of the gas vary according to the r
 \frac{T}{v} = \mathrm{constant}
 :::
 
-:::{figure} ../images/fig-4-6.jpg
+:::{figure} ../images/fig-4-6.avif
 :label: fig-4-6
 :enumerator: 4.6
 :alt: A constant-pressure (isobaric) process undergone by an ideal gas. In a closed system (left), the piston exerts a constant force throughout the process. In an open system (right), no work is done.
@@ -489,7 +489,7 @@ A constant-pressure (isobaric) process undergone by an ideal gas. In a closed sy
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-4-7.jpg
+:::{figure} ../images/fig-4-7.avif
 :label: fig-4-7
 :enumerator: 4.7
 :alt: Heating at constant pressure of an ideal gas, represented on a pressure-volume diagram.
@@ -614,7 +614,7 @@ w_{1\rightarrow 2}= 0
 
 during a reversible process at constant volume, in a closed system.
 
-:::{figure} ../images/fig-4-8.jpg
+:::{figure} ../images/fig-4-8.avif
 :label: fig-4-8
 :enumerator: 4.8
 :alt: A constant-volume (isochoric) process undergone by an ideal gas. In a closed system (left), the volume is fixed and no work is done. In an open system (right), the gas must be compressed while heating and expanded while cooling, to maintain the specific volume constant.
@@ -624,7 +624,7 @@ A constant-volume (isochoric) process undergone by an ideal gas. In a closed sys
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-4-9.jpg
+:::{figure} ../images/fig-4-9.avif
 :label: fig-4-9
 :enumerator: 4.9
 :alt: Cooling of an ideal gas at constant volume, represented on a pressure-volume diagram.
@@ -719,7 +719,7 @@ p v = constant
 
 In a closed system, we have $q_{1\rightarrow 2}+w_{1\rightarrow 2}= \Delta u$, and if the process is reversible, heat and work can be related to the properties of the gas, although not without some difficulty.
 
-:::{figure} ../images/fig-4-10.jpg
+:::{figure} ../images/fig-4-10.avif
 :label: fig-4-10
 :enumerator: 4.10
 :alt: A constant-temperature (isothermal) process undergone by an ideal gas. In a closed system (left), the gas is allowed to do work on a piston while being heated, and conversely, work is done on the gas when it is cooled. In an open system (right), the same manipulations are carried out continuously.
@@ -729,7 +729,7 @@ A constant-temperature (isothermal) process undergone by an ideal gas. In a clos
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-:::{figure} ../images/fig-4-11.jpg
+:::{figure} ../images/fig-4-11.avif
 :label: fig-4-11
 :enumerator: 4.11
 :alt: Expansion (heating) at constant temperature of an ideal gas, represented on a pressure-volume diagram.
@@ -846,7 +846,7 @@ It is difficult to hide that this type of process is rarely used in practice, bu
 
 An *adiabatic* process is one where there is no heat transfer (figure 4.12). This can be achieved by wrapping the gas container or duct with a thick layer of thermal insulation.
 
-:::{figure} ../images/fig-4-12.jpg
+:::{figure} ../images/fig-4-12.avif
 :label: fig-4-12
 :enumerator: 4.12
 :alt: A reversible adiabatic (isentropic) process undergone by an ideal gas. In a closed system (left) as well as in an open system (right), the apparatus is perfectly insulated, so that there is no heat transfer, even if the gas temperature varies.
@@ -892,7 +892,7 @@ w_{1\rightarrow 2}= c_{p}\Delta T
 
 during a reversible adiabatic process, in an open system.
 
-:::{figure} ../images/fig-4-13.jpg
+:::{figure} ../images/fig-4-13.avif
 :label: fig-4-13
 :enumerator: 4.13
 :alt: Reversible adiabatic expansion of an ideal gas, represented on a pressure-volume diagram.
@@ -1009,7 +1009,7 @@ The expansion corresponds to the maximum work because it is reversible. If it we
 
 It is important to keep in mind that in practice, the properties of a gas can be *changed in any arbitrary manner* (figure 4.14).
 
-:::{figure} ../images/fig-4-14.jpg
+:::{figure} ../images/fig-4-14.avif
 :label: fig-4-14
 :enumerator: 4.14
 :alt: An entirely arbitrary process undergone by an ideal gas represented on a pressure-volume diagram. Such a process requires a complex combination of heat and work transfers, which the student is invited to conceptualize.
@@ -1174,7 +1174,7 @@ $\Delta u = c_{v}T_{3}- u_{1}= -622\,\mathrm{kJ\,kg^{-1}}$ (easily calculated wi
 
 An air pump (figure 4.15) compresses air adiabatically, with a steady flow. The air temperature increases from $15\,{}^{\circ}\mathrm{C}$ to $100\,{}^{\circ}\mathrm{C}$. What is the specific power input?
 
-:::{figure} ../images/fig-4-15.jpg
+:::{figure} ../images/fig-4-15.avif
 :label: fig-4-15
 :enumerator: 4.15
 :alt: A small electric compressor mounted on a portable air tank
@@ -1368,7 +1368,7 @@ reversible adiabatic, isochoric $(v$ constant).
 
 Inside one of the engines of a commercial aircraft, the compressor (figure 4.17) is almost adiabatic.
 
-:::{figure} ../images/fig-4-17.jpg
+:::{figure} ../images/fig-4-17.avif
 :label: fig-4-17
 :enumerator: 4.17
 :alt: Air intake of one of the four General Electric GEnx-2B turbofans equipping a Boeing 747-8. The two-color fan blades are visible in the foreground; behind, the air flow is divided between the compressor inlet (internal) and the cold flow rectifier stators (external).
@@ -1440,7 +1440,7 @@ $\dot{W}_{\mathrm{real\ compressor}}=\dot{W}_{\mathrm{friction\ losses\ A}\right
 
 In 1890, a young German engineer with a passion for thermodynamics (§7.6) developed a low-power, low-speed, and high-efficiency engine in a laboratory (figure 4.18). The engine was designed to be robust and simple; it had only one cylinder. Here, we study part of its operating cycle.
 
-:::{figure} ../images/fig-4-18.jpg
+:::{figure} ../images/fig-4-18.avif
 :label: fig-4-18
 :enumerator: 4.18
 :alt: Diesel Engine from 1898, manufactured under license by Sulzer in Switzerland
@@ -1514,7 +1514,7 @@ The engine is tested on a stationary test bench. When air passes through the tur
 
 **The compressor** (figure 4.20) compresses the air adiabatically and reversibly. At the inlet, the air is at 0.9 bar and $5\,{}^{\circ}\mathrm{C}$; at the outlet, the pressure is increased to 19 bar.
 
-:::{figure} ../images/fig-4-20.jpg
+:::{figure} ../images/fig-4-20.avif
 :label: fig-4-20
 :enumerator: 4.20
 :alt: Compressor of a dissected snecma Atar turbojet engine (1948). Air flows from the left to the center of the image.
