@@ -659,14 +659,15 @@ The $50 MW$ expended by the fan are entirely dissipated as friction in the wind 
 :alt: Two pressure–specific volume diagrams. Left: compression from A to B, heating at constant pressure to C, expansion to D, and cooling at atmospheric pressure back to A. Right: dashed curves show the irreversible compression ending at B2 and the irreversible expansion ending at D2, both at larger volumes.
 :::
 
-2) With equation 4/37, $T_{\mathrm{B}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{B}}} )^{\frac{\gamma -1}{\gamma}} = 774.7 K$;
+2) With equation 4/37, $T_{\mathrm{B}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} )^{\frac{\gamma -1}{\gamma}} = 774.7 K$;
 3) With equations 3/14 and 4/14, $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}c_{p}(T_{\mathrm{B}}- T_{\mathrm{A}}) = +242 kW$;
 4) With equation 4/37, $T_{\mathrm{D}}= T_{\mathrm{C}}(\frac{p_{\mathrm{D}}}{p_{\mathrm{C}}} )^{\frac{\gamma -1}{\gamma}} = T_{\mathrm{C}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} )^{-\frac{\gamma -1}{\gamma}} = 481.8 K$. Therefore, the rejected
 air must lose $\dot{Q}_{\mathrm{D}\rightarrow \mathrm{A}}= c_{p}\Delta T = -94.8 kW$ in order
 to return to its initial state (§6.2.1);
+5) $\eta _{\mathrm{engine}}\equiv \left|\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}}\right| = \left|\frac{\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}+\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}}{\dot{Q}_{\mathrm{B}\rightarrow \mathrm{C}}}\right| = 62.3\%$ (quite honorable, only attainable with perfect turbine and compressor);
 6) With a real compressor $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}_{2}}>\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}$ and
 $T_{\mathrm{B}_{2}}> T_{\mathrm{B}}$. It follows that if $T_{\mathrm{C}}$ is kept constant, $\dot{Q}_{\mathrm{B}\rightarrow \mathrm{C}_{2}}<\dot{Q}_{\mathrm{B}\rightarrow \mathrm{C}}$. Nevertheless, we still have
-$W_{\mathrm{C}\rightarrow \mathrm{D}_{2}}<\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}$ and $T_{\mathrm{D}_{2}}> T_{\mathrm{D}}$ in the turbine. The
+$\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}_{2}}<\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}$ and $T_{\mathrm{D}_{2}}> T_{\mathrm{D}}$ in the turbine. The
 power $\dot{W}_{\mathrm{net}}$ decreases, the rejection $\dot{Q}_{\mathrm{out}}$ increases.
 We will see in chapter 7 (*the second law*) that the
 efficiency also decreases.
@@ -888,21 +889,29 @@ Circuit C
 
 1) If the ram circuit is closed, then $T_{3\mathrm{A}}= T_{2\mathrm{A}}$; and since $T_{4\mathrm{A}}= T_{3\mathrm{A}}$ (§4.3.2) we obtain $T_{4\mathrm{A}}= T_{1\mathrm{A}}(\frac{p_{2\mathrm{B}}}{p_{1\mathrm{B}}} ) ^{\frac{\gamma -1}{\gamma}}= 377.19 K = 104.1^{\circ}C = 219.4 ^{\circ} F$.
 
-3) In the ram exchanger we have $\dot{Q}_{\mathrm{cabin} \mathrm{air}}= -\dot{Q}_{\mathrm{ram} \mathrm{air}}$ so $\dot{m}_{\mathrm{cabin} \mathrm{air}}q_{\mathrm{cabin} \mathrm{air}}= -\dot{m}_{\mathrm{ram} \mathrm{air}}q_{\mathrm{ram} \mathrm{air}}$ or $\dot{m}_{\mathrm{cabin} \mathrm{air}}c_{p}(T_{3\mathrm{A}}- T_{2\mathrm{A}}) = -\dot{m}_{\mathrm{ram} \mathrm{air}}c_{p}(T_{\mathrm{ram} \mathrm{outlet}}- T_{\mathrm{ram} \mathrm{inlet}})$. Thus, $\dot{m}_{\mathrm{ram} \mathrm{air}}$ is minimized when $T_{\mathrm{ram} \mathrm{outlet}}$ is maximized; now we necessarily have $T_{\mathrm{ram} \mathrm{outlet}}\le T_{2\mathrm{C}}$. Thus, $\dot{m}_{\mathrm{ram} \mathrm{air} \min.}= -\dot{m}_{\mathrm{cabin} \mathrm{air}}\frac{T_{3\mathrm{A}}-T_{2\mathrm{A}}}{T_{2\mathrm{C}}-T_{\mathrm{ram} \mathrm{inlet}}}= 0.29 kg s^{-1}$ (so about $200 L s^{-1}$ or $424 CFM$ at the inlet).
+% numbering gap
+
+3) In the ram exchanger we have $\dot{Q}_{\mathrm{cabin\ air}}= -\dot{Q}_{\mathrm{ram\ air}}$ so $\dot{m}_{\mathrm{cabin\ air}}q_{\mathrm{cabin\ air}}= -\dot{m}_{\mathrm{ram\ air}}q_{\mathrm{ram\ air}}$ or $\dot{m}_{\mathrm{cabin\ air}}c_{p}(T_{3\mathrm{A}}- T_{2\mathrm{A}}) = -\dot{m}_{\mathrm{ram\ air}}c_{p}(T_{\mathrm{ram\ outlet}}- T_{\mathrm{ram\ inlet}})$. Thus, $\dot{m}_{\mathrm{ram\ air}}$ is minimized when $T_{\mathrm{ram\ outlet}}$ is maximized; now we necessarily have $T_{\mathrm{ram\ outlet}}\le T_{2\mathrm{C}}$. Thus, $\dot{m}_{\mathrm{ram\ air} \min.}= -\dot{m}_{\mathrm{cabin\ air}}\frac{T_{3\mathrm{A}}-T_{2\mathrm{A}}}{T_{2\mathrm{C}}-T_{\mathrm{ram\ inlet}}}= 0.29 kg s^{-1}$ (so about $200 L s^{-1}$ or $424 CFM$ at the inlet).
+
+% numbering gap
 
 5) If the ram circuit is closed, then $T_{3\mathrm{B}}= T_{2\mathrm{B}}$; we have $T_{4\mathrm{B}}= T_{3\mathrm{B}}\left(\frac{p_{4\mathrm{B}}}{p_{3\mathrm{B}}}\right)^{\frac{\gamma -1}{\gamma}}= T_{2\mathrm{B}}\left(\frac{p_{1\mathrm{B}}}{p_{2\mathrm{B}}}\right)^{\frac{\gamma -1}{\gamma}}= T_{1\mathrm{B}}= 293.15\,\mathrm{K} = 20^{\circ}\mathrm{C} = 68^{\circ}\mathrm{F}$.
 
-6) $w_{\mathrm{turbine} \mathrm{B}}= c_{p}(T_{4\mathrm{B}}- T_{3\mathrm{B}}) = -w_{\mathrm{compression} \mathrm{B}}= -172 kJ kg^{-1}$
+6) $w_{\mathrm{turbine\ B}}= c_{p}(T_{4\mathrm{B}}- T_{3\mathrm{B}}) = -w_{\mathrm{compression\ B}}= -172 kJ kg^{-1}$
+
+% numbering gap
 
 8) We obtain $T_{4\mathrm{Bmin}.}$ when $T_{3\mathrm{B}}= T_{3\mathrm{Bmin}.}= T_{\mathrm{external}}$. Then $T_{4\mathrm{Bmin}.}= T_{3\mathrm{Bmin}.}\left(\frac{p_{4\mathrm{B}}}{p_{3\mathrm{B}}}\right)^{\frac{\gamma -1}{\gamma}}= 185.1\,\mathrm{K} = -88.1^{\circ}\mathrm{C} = -127^{\circ}\mathrm{F}$ (a purely theoretical result, of course);
 
-9) It decreases: $w_{\mathrm{turbine} \mathrm{B}2}= c_{p}(T_{4\mathrm{Bmin}.}-T_{3\mathrm{Bmin}.}) = -108.6 kJ kg^{-1}$.
+9) It decreases: $w_{\mathrm{turbine\ B}2}= c_{p}(T_{4\mathrm{Bmin}.}-T_{3\mathrm{Bmin}.}) = -108.6 kJ kg^{-1}$.
+
+% numbering gap
 
 12) $T_{5\mathrm{C}}= T_{6\mathrm{C}}(\frac{p_{5\mathrm{B}}}{p_{6\mathrm{B}}} )^{\frac{\gamma -1}{\gamma}} = 654.6 K = 381.5^{\circ}C = 718.7 ^{\circ} F$.
 
-13) We first calculate $T_{4\mathrm{C}}= T_{3\mathrm{C}}(\frac{p_{4\mathrm{C}}}{p_{3\mathrm{C}}} )^{\frac{\gamma -1}{\gamma}} = 728.4 K$. In the pack, the work transfers are $w_{\mathrm{pack}}= w_{\mathrm{pack} \mathrm{compressor}}+ w_{\mathrm{pack} \mathrm{turbine}}= c_{p}(T_{4\mathrm{C}}- T_{3\mathrm{C}}) + c_{p}(T_{6\mathrm{C}}- T_{5\mathrm{C}}) = -138.9 kJ kg^{-1}$; Thus, the air supplies net work in the pack, which in this case has a net surplus of shaft power.
+13) We first calculate $T_{4\mathrm{C}}= T_{3\mathrm{C}}(\frac{p_{4\mathrm{C}}}{p_{3\mathrm{C}}} )^{\frac{\gamma -1}{\gamma}} = 728.4 K$. In the pack, the work transfers are $w_{\mathrm{pack}}= w_{\mathrm{pack\ compressor}}+ w_{\mathrm{pack\ turbine}}= c_{p}(T_{4\mathrm{C}}- T_{3\mathrm{C}}) + c_{p}(T_{6\mathrm{C}}- T_{5\mathrm{C}}) = -138.9 kJ kg^{-1}$; Thus, the air supplies net work in the pack, which in this case has a net surplus of shaft power.
 
-14) In order to calculate these cop values, the cycles must be completed by returning the air from the cabin condition back to the inlet condition (§6.2.1). In question 3 we have $\eta _{\mathrm{heat} \mathrm{pump}}= \left|\frac{q_{\mathrm{out}}}{w_{\mathrm{in}}}\right| = -\frac{c_{p}(T_{4\mathrm{A}}-T_{1\mathrm{A}})}{c_{p}(T_{2\mathrm{A}}-T_{1\mathrm{A}})} = 0.424$ (a rare application where a cop less than $100 \%$ is acceptable).
+14) In order to calculate these cop values, the cycles must be completed by returning the air from the cabin condition back to the inlet condition (§6.2.1). In question 3 we have $\eta _{\mathrm{heat\ pump}}= \left|\frac{q_{\mathrm{out}}}{w_{\mathrm{in}}}\right| = -\frac{c_{p}(T_{4\mathrm{A}}-T_{1\mathrm{A}})}{c_{p}(T_{2\mathrm{A}}-T_{1\mathrm{A}})} = 0.424$ (a rare application where a cop less than $100 \%$ is acceptable).
 
 15) In question 12 we have $\eta_{\mathrm{conditioner}}= \left|\frac{q_{\mathrm{in}}}{w_{\mathrm{in}}}\right|= \frac{c_{p}(T_{1\mathrm{C}}-T_{6\mathrm{C}})}{c_{p}(T_{2\mathrm{C}}-T_{1\mathrm{C}}+T_{4\mathrm{C}}-T_{3\mathrm{C}}+T_{6\mathrm{C}}-T_{5\mathrm{C}})} = 0.842$. In practice, however, the net work done by the air in the pack is not recovered: it is dissipated through friction into the ram air. We thus have $w_{\mathrm{net}}= c_{p}(T_{2\mathrm{C}}- T_{1\mathrm{C}})$ and the cop is decreased.
 

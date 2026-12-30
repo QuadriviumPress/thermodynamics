@@ -628,7 +628,8 @@ Joseph Black conducting an experiment on latent heat during a university lecture
 :label: sol-3-1
 :class: dropdown
 
-1) $w_{\mathrm{A}\rightarrow \mathrm{B}}= -730.3 kJ kg^{-1} 2)\dot{m} =\frac{\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}}{\dot{w}_{\mathrm{A}\rightarrow \mathrm{B}}} = 5.477kgs^{-1}$
+1) $w_{\mathrm{A}\rightarrow \mathrm{B}}= -730.3\,\mathrm{kJ\,kg^{-1}}$
+2) $\dot{m} =\frac{\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}}{w_{\mathrm{A}\rightarrow \mathrm{B}}} = 5.477\,\mathrm{kg\,s^{-1}}$
 
 ```
 
@@ -652,7 +653,13 @@ Joseph Black conducting an experiment on latent heat during a university lecture
 :label: sol-3-2
 :class: dropdown
 
-$1)\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= +4.219 MW 2)\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}= -6.349 MW 3)\dot{E}_{\mathrm{generator}}= \eta _{\mathrm{generator}}\eta _{\mathrm{transmission}}(\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}+\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}) = -1.774 MW 5)\dot{Q}_{\mathrm{cooling}}= -\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}-\dot{Q}_{\mathrm{combustion}}-\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}= -2.897 MW$ (so more than half of the combustion heat… )
+1) $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= +4.219\,\mathrm{MW}$
+2) $\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}= -6.349\,\mathrm{MW}$
+3) $\dot{E}_{\mathrm{generator}}= \eta _{\mathrm{generator}}\eta _{\mathrm{transmission}}(\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}+\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}) = -1.774\,\mathrm{MW}$
+
+% numbering gap
+
+5) $\dot{Q}_{\mathrm{cooling}}= -\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}-\dot{Q}_{\mathrm{combustion}}-\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}= -2.897\,\mathrm{MW}$ (so more than half of the combustion heat… )
 
 ```
 
@@ -676,7 +683,7 @@ $1)\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= +4.219 MW 2)\dot{W}_{\mathrm{C}\r
 :label: sol-3-3
 :class: dropdown
 
-$1)\dot{m}_{\mathrm{waste}}\ge 92.1 t/h \approx 203 000 lb/h$
+1) $\dot{m}_{\mathrm{waste}}\ge 92.1\,\mathrm{t/h} \approx 203\,000\,\mathrm{lb/h}$
 
 ```
 
@@ -702,7 +709,7 @@ $1)\dot{m}_{\mathrm{waste}}\ge 92.1 t/h \approx 203 000 lb/h$
 
 1) $C_{2}= 624 m s^{-1}$ (about $2250 km/h$ or
 $1400 mph$...)
-$2)\dot{V}_{1}=\dot{m} v_{1}= 35.4 m^{3}s^{-1}\&\dot{V}_{2}= 66.3 m^{3}s^{-1}$.
+2) $\dot{V}_{1}=\dot{m} v_{1}= 35.4\,\mathrm{m^{3}\,s^{-1}}$ & $\dot{V}_{2}= 66.3\,\mathrm{m^{3}\,s^{-1}}$.
 
 ```
 
@@ -726,7 +733,8 @@ $2)\dot{V}_{1}=\dot{m} v_{1}= 35.4 m^{3}s^{-1}\&\dot{V}_{2}= 66.3 m^{3}s^{-1}$.
 :label: sol-3-5
 :class: dropdown
 
-$1)\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= -3.74 MW 2)\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}2}= -6.68 MW$
+1) $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= -3.74\,\mathrm{MW}$
+2) $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}2}= -6.68\,\mathrm{MW}$
 
 ```
 
@@ -810,6 +818,9 @@ why it is never used on civilian aircraft)
 
 1) see §2.4.4 p. 49
 2) $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}\,k^{\frac{1}{1.4}}\left[\frac{1}{-\frac{1}{1.4}+1} p^{-\frac{1}{1.4}+1}\right]_{p_{\mathrm{A}}}^{p_{\mathrm{B}}}= -354.1\,\mathrm{kW}$
+
+% numbering gap
+
 4) In the form of $\Delta h$ – the outlet air will have
 higher specific volume and temperature (internal
 energy), and maybe also higher kinetic energy.
@@ -829,7 +840,8 @@ energy), and maybe also higher kinetic energy.
 :class: dropdown
 
 1) $w_{\mathrm{A}\rightarrow \mathrm{B}}\ge \int ^{\mathrm{B}}_{\mathrm{A}}vdp = +312 kJ kg^{-1}$
-2) & 3) see fig. 3.8 p. 71;
+2) see fig. 3.8 p. 71;
+3) see fig. 3.8 p. 71;
 4) $w_{\mathrm{C}\rightarrow \mathrm{D}}= -729.3\,\mathrm{kJ\,kg^{-1}}$
 5) $\dot{m}_{\mathrm{air}}= \frac{\dot{W}_{\mathrm{propeller}}}{w_{\mathrm{propeller}}} = \frac{\dot{W}_{\mathrm{propeller}}}{w_{\mathrm{A}\rightarrow \mathrm{B}}+w_{\mathrm{C}\rightarrow \mathrm{D}}}= 1.438\,\mathrm{kg\,s^{-1}}$.
 

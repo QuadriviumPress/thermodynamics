@@ -843,11 +843,12 @@ Thermodynamic circuit of the air in a 2014 Formula 1 engine. The shaft of the co
 :class: dropdown
 
 1) See figure 10.3 p. 273;
-$(24)/3T6^{\mathrm{B}}) \mathrm{a}=\mathrm{nd} TT_{\mathrm{CA}}(=$^{\frac{v_{\mathrm{A}}}{v_{\mathrm{B}}}}$ \frac{q)_{\mathrm{co}}^{\gamma _{\mathrm{maibru}}-_{\mathrm{st}}1_{\mathrm{ion}}}}{c_{v (\mathrm{gaz})}} =+ \frac{c6_{v (}4_{\mathrm{air}}0_{)}}{c_{v (\mathrm{gaz})}}.T6_{\mathrm{B}}K==116366.37.K5^{\circ}=C 893.3^{\circ}C = 1640 ^{\circ} F$;
+2) $T_{\mathrm{B}}= T_{\mathrm{A}}\left(\frac{v_{\mathrm{A}}}{v_{\mathrm{B}}}\right)^{\gamma _{\mathrm{air}}-1} = 640.6\,\mathrm{K} = 367.5^{\circ}\mathrm{C}$ (equation 4/36) and $T_{\mathrm{C}}= \frac{q_{\mathrm{combustion}}}{c_{v (\mathrm{gas})}} + \frac{c_{v (\mathrm{air})}}{c_{v (\mathrm{gas})}} T_{\mathrm{B}}= 1166.3\,\mathrm{K} = 893.3^{\circ}\mathrm{C} = 1640^{\circ}\mathrm{F}$;
 3) $T_{\mathrm{D}}= 610.16 K = 337^{\circ}C = 638.6 ^{\circ} F$ (equation 4/36) so
-$q_{\mathrm{D}\rightarrow \mathrm{A}}= c_{v (\mathrm{gaz})}(T_{\mathrm{D}}- T_{\mathrm{A}}) = -260.1 kJ kg^{-1}$;
-$4)\eta _{\mathrm{engine}}= \frac{q_{\mathrm{net}}}{q_{\mathrm{in}}} = 47.99\%(\mathrm{purely theoretical value},$
-since compressions and expansions are reversible: in practice, expect around $35 \%)$; 5) See §10.3.4 p. 276; 6)Power decreases since the air density of the atmosphere decreases with altitude. In order to increase $m_{\mathrm{air}}$, one can, for example, install a turbocharging system (see §10.3.5) as shown in figure 10.31.
+$q_{\mathrm{D}\rightarrow \mathrm{A}}= c_{v (\mathrm{gas})}(T_{\mathrm{D}}- T_{\mathrm{A}}) = -260.1 kJ kg^{-1}$;
+4) $\eta _{\mathrm{engine}}= \frac{q_{\mathrm{net}}}{q_{\mathrm{in}}} = 47.99\%$ (purely theoretical value, since compressions and expansions are reversible: in practice, expect around $35\%$);
+5) See §10.3.4 p. 276;
+6) Power decreases since the air density of the atmosphere decreases with altitude. In order to increase $\dot{m}_{\mathrm{air}}$, one can, for example, install a turbocharging system (see §10.3.5) as shown in figure 10.31.
 
 ```
 
@@ -869,12 +870,13 @@ since compressions and expansions are reversible: in practice, expect around $35
 :::
 
 2) $T_{\mathrm{B}}= 1205.5 K = 932.4^{\circ}C = 1710.2 ^{\circ} F$ (equation 4/36);
-$3) T_{\mathrm{C}}= \frac{q_{\mathrm{combustion}}}{c_{p(\mathrm{gases})}} + \frac{c_{p(\mathrm{air})}}{c_{p(\mathrm{gases})}} T_{\mathrm{B}}= 2140.5K = 1867.3^{\circ}C = 3393.2 ^{\circ} F$;
+3) $T_{\mathrm{C}}= \frac{q_{\mathrm{combustion}}}{c_{p(\mathrm{gases})}} + \frac{c_{p(\mathrm{air})}}{c_{p(\mathrm{gases})}} T_{\mathrm{B}}= 2140.5K = 1867.3^{\circ}C = 3393.2 ^{\circ} F$;
 4) $p_{\mathrm{C}}= p_{\mathrm{B}}= 158.4 bar = 2297.4 psi$;
-$5) \mathrm{Using} \mathrm{equation} 4/36, \frac{T_{\mathrm{D}}}{T_{\mathrm{C}}} = (\frac{v_{\mathrm{D}}}{v_{\mathrm{C}}})^{\gamma _{\mathrm{gases}}-1}= (\frac{v_{\mathrm{A}}}{v_{\mathrm{B}}} \frac{v_{\mathrm{B}}}{v_{\mathrm{C}}})^{\gamma _{\mathrm{gases}}-1}= [\varepsilon \frac{R_{\mathrm{air}}}{R_{\mathrm{gases}}} \frac{T_{\mathrm{B}}}{T_{\mathrm{C}}}] \mathrm{Therefore} T_{\mathrm{D}}= \gamma _{\mathrm{gases}}-1 1053.6 K = 780.4^{\circ}C = 1436.8 ^{\circ} F$ (note that these
+5) Using equation 4/36, $\frac{T_{\mathrm{D}}}{T_{\mathrm{C}}} = \left(\frac{v_{\mathrm{D}}}{v_{\mathrm{C}}}\right)^{\gamma _{\mathrm{gases}}-1}= \left(\frac{v_{\mathrm{A}}}{v_{\mathrm{B}}} \frac{v_{\mathrm{B}}}{v_{\mathrm{C}}}\right)^{\gamma _{\mathrm{gases}}-1}= \left[\varepsilon \frac{R_{\mathrm{air}}}{R_{\mathrm{gases}}} \frac{T_{\mathrm{B}}}{T_{\mathrm{C}}}\right]^{\gamma _{\mathrm{gases}}-1}$. Therefore $T_{\mathrm{D}}= 1053.6\,\mathrm{K} = 780.4^{\circ}\mathrm{C} = 1436.8^{\circ}\mathrm{F}$ (note that these
 gases will still need to power the turbocharger’s turbine before being ejected into the atmosphere);
-$6) \eta _{\mathrm{engine}}= \frac{q_{\mathrm{net}}}{q_{\mathrm{in}}} = 56.19\% (\mathrm{close} \mathrm{to} \mathrm{reality} \mathrm{since}$
-these engines are very slow); 7) See sections §10.3.3 p. 274 and §10.3.4 p. 276.
+6) $\eta _{\mathrm{engine}}= \frac{q_{\mathrm{net}}}{q_{\mathrm{in}}} = 56.19\%$ (close to reality since
+these engines are very slow);
+7) See sections §10.3.3 p. 274 and §10.3.4 p. 276.
 
 ```
 
@@ -912,8 +914,8 @@ these engines are very slow); 7) See sections §10.3.3 p. 274 and §10.3.4 p. 27
 2) $T_{\mathrm{B}}= 642.8 K = 369.6^{\circ}C = 697.4 ^{\circ} F$ (4/37 & 10/6);
 3) $T_{\mathrm{D}}= 976.9 K = 703.8^{\circ}C = 1298.8 ^{\circ} F$ (4/37 &
 10/9);
-4) $\dot{W}_{\mathrm{propellers}}= -\dot{m}\eta _{\mathrm{transmission}}(w_{\mathrm{turbine}}+ w_{\mathrm{compressor}}) = +1.517 MW$ (with a thermal efficiency before transmission of $27.6 \%$, a value slightly lower than reality); 5) One possibility: increase $\dot{m}_{\mathrm{engine} \mathrm{air}}$ without modifying the temperatures. Then, $\dot{m}_{\mathrm{inlet} \mathrm{engine} 2}= 12.729 lb/s = 5.774 kg s^{-1}(+0.383 lb/s$ or
-$+0.174 kg s^{-1})$.
+4) $\dot{W}_{\mathrm{propellers}}= -\dot{m}\eta _{\mathrm{transmission}}(w_{\mathrm{turbine}}+ w_{\mathrm{compressor}}) = +1.517 MW$ (with a thermal efficiency before transmission of $27.6 \%$, a value slightly lower than reality);
+5) One possibility: increase $\dot{m}_{\mathrm{engine\ air}}$ without modifying the temperatures. Then, $\dot{m}_{\mathrm{inlet\ engine} 2}= 12.729 lb/s = 5.774\,\mathrm{kg\,s^{-1}}$ ($+0.383\,\mathrm{lb/s}$ or $+0.174\,\mathrm{kg\,s^{-1}}$).
 
 ```
 
@@ -988,7 +990,10 @@ years of service hung under a wing, a cf6 still sells
 for several million euros);
 3) $M_{w1}= 38.2 \%$;
 4) $\eta _{1}= 31.49 \%$;
-$6)\dot{W}_{\mathrm{net}2}= -3.325 MW$, that is a remarkable increase of $31 \%$;
+
+% numbering gap
+
+6) $\dot{W}_{\mathrm{net}2}= -3.325 MW$, that is a remarkable increase of $31 \%$;
 7) $M_{w1}= 50 \%$, an increase of $+11.8 pt$;
 8) Power increases by $98.8 kJ kg^{-1}$, while consumption increases by $332.6 kJ kg^{-1}$, resulting in
 a marginal efficiency of $29.7 \%$. The overall efficiency decreases to $\eta _{2}= 31.04 \%$, only $-0.5 pt$...

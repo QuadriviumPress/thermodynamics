@@ -915,6 +915,7 @@ $\eta _{\max.}= 73.1\%$ (eq. 7/6, see example 7.3 p. 196).
 :::
 
 We see that when performed under the saturation curve, the Carnot cycle is already easier to perform in practice, since heat transfers occur at constant pressure (and thus do not require a moving part);
+
 2) $T_{B}= (1 - \eta)T_{H}= 55.74^{\circ}C$; thus by interpolation between $55$ and $60^{\circ}C$ we get $p_{\mathrm{sat}. 55.74^{\circ}C}= 0.1285 bar$. The condenser is thus depressurized;
 3) $q_{\mathrm{in}}= h_{\mathrm{LV} 275^{\circ}C}= +1574.3 kJ kg^{-1}$: we obtain $\dot{W}_{\mathrm{net}}= -\dot{m}\eta q_{\mathrm{in}}= -566.7 kW$;
 4) The power ratio and the complexity of the machine will increase, but the efficiency will remain unchanged!
@@ -971,9 +972,12 @@ A heat pump like this could be powered by a Carnot engine; together, they would 
 2) By starting from the definition 6/4: $\eta _{\mathrm{engine}}\equiv \left|\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}}\right| = -\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}} = -\frac{-\dot{Q}_{\mathrm{in}}-\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}} = 1+\frac{\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}} = 1-\left|\frac{\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}}\right| = 1-\left|\frac{\dot{Q}_{TH}}{\dot{Q}_{TL}}\right|$; with definition eq. 7/4 p. 192 we arrive at the requested equation 7/6;
 3) $q_{\mathrm{in}}= -\frac{w_{\mathrm{net}}}{\eta _{\mathrm{engine}}} = +105.4 kJ kg^{-1}$;
 4) $q_{\mathrm{out}}= -w_{\mathrm{net}}- q_{\mathrm{in}}= -35.4 kJ kg^{-1}$;
+
+% numbering gap
+
 6) The isothermal compressor is removed; the adiabatic turbine is truncated. $T_{E}= T_{C}(\frac{p_{E}}{p_{C}} )^{\frac{\gamma -1}{\gamma}} = 330.4 K = 57.3^{\circ}C$ (eq. 4/37);
-7) $w_{\mathrm{lost}}= w_{\mathrm{isentropic} \mathrm{turbine} 1}- w_{\mathrm{isentropic} \mathrm{turbine} 2}= -37.54 kJ kg^{-1}$;
-8) $w_{\mathrm{saved}}= w_{\mathrm{isentropic} \mathrm{compressor}}= +35.4 kJ kg^{-1}$;
+7) $w_{\mathrm{lost}}= w_{\mathrm{isentropic\ turbine} 1}- w_{\mathrm{isentropic\ turbine} 2}= -37.54 kJ kg^{-1}$;
+8) $w_{\mathrm{saved}}= w_{\mathrm{isentropic\ compressor}}= +35.4 kJ kg^{-1}$;
 9) $\eta _{\mathrm{engine} 2}= 64.4 \%$, which is a -2 point change,
 very honorable given the considerable simplification of the machine!
 
@@ -1040,7 +1044,7 @@ is $w_{\mathrm{total}}= w_{\mathrm{net}1}+ w_{\mathrm{net}2}= \eta _{1}q_{\mathr
 
 1) At the outlet, $T_{1}= 208^{\circ}C$ (eq. 4/37);
 2) $\eta _{\mathrm{engine}}= 63 \%$;
-$3)\dot{Q}_{\mathrm{in}}= 158.8 kW$ so $Q_{\mathrm{combustion} \mathrm{one} \mathrm{cylinder}}= 5.955kJ \mathrm{at} \mathrm{each} \mathrm{combustion.a} \mathrm{cylinder}, m_{\mathrm{fuel} \mathrm{combustion}}= \frac{Q_{\mathrm{combustion} \mathrm{one} \mathrm{cylinder}}\mathrm{We} \mathrm{obtain},}{q_{\mathrm{fuel}}} \mathrm{for}= 0.149 g$;
-$4)\dot{m}_{\mathrm{fuel}}= 14.3 kg/h = 31.5 lb/h$.
+3) $\dot{Q}_{\mathrm{in}}= 158.8\,\mathrm{kW}$ so $Q_{\mathrm{combustion\ one\ cylinder}}= 5.955\,\mathrm{kJ}$ at each combustion. We obtain, for a cylinder, $m_{\mathrm{fuel\ combustion}}= \frac{Q_{\mathrm{combustion\ one\ cylinder}}}{q_{\mathrm{fuel}}} = 0.149\,\mathrm{g}$;
+4) $\dot{m}_{\mathrm{fuel}}= 14.3\,\mathrm{kg/h} = 31.5\,\mathrm{lb/h}$.
 
 ```

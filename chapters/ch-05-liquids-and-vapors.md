@@ -1094,6 +1094,9 @@ $T_{\mathrm{sat}.}= 56.8^{\circ}C = 134.2 ^{\circ} F$ (yuck!)
 :::
 
 1) To heat up the water until the boiling point (B) then complete evaporation (C): $Q_{\mathrm{A}\rightarrow \mathrm{C}}= m(q_{\mathrm{A}\rightarrow \mathrm{B}}+ q_{\mathrm{B}\rightarrow \mathrm{C}}) = \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} (h_{L 0.1 MPa}-h_{\mathrm{A}}+h_{LV 0.1 MPa}) = +6582 kJ$.
+
+% numbering gap
+
 3) $\Delta t = \frac{Q_{\mathrm{A}\rightarrow \mathrm{C}}}{\dot{Q}_{\mathrm{average}}} = 1 h 21 \min$ with a cost of $0.29$ €.
 
 ```
@@ -1187,7 +1190,8 @@ $T_{\mathrm{sat}.p=2.0797 bar}= 121.37^{\circ}C = 250.47 ^{\circ} F$.
 
 2) $W_{\mathrm{A}\rightarrow \mathrm{B}}\approx 0$ (equation 5/11); with $m = \frac{V_{\mathrm{B}}}{v_{\mathrm{B}}}$ and $v_{\mathrm{D}}= \frac{V_{\mathrm{D}}}{m}$,
 we calculate $W_{\mathrm{B}\rightarrow \mathrm{D}}= -mp_{\mathrm{cst}.}(v_{\mathrm{D}}-v_{\mathrm{B}}) = -59.6 kJ$
-(equation 5/7). 3) With $v_{\mathrm{D}}$ we calculate the dryness fraction $x_{\mathrm{D}}\approx \frac{v_{\mathrm{D}}}{v_{V0.2MPa}} = 0.1697$. Thus, $Q_{\mathrm{B}\rightarrow \mathrm{D}}= m(h_{\mathrm{D}}- h_{\mathrm{B}}) = m(h_{L}+ x_{\mathrm{D}}h_{LV}-h_{\mathrm{B}}) = +1585.2 kJ$ (equation 5/8), so twenty-five times more...
+(equation 5/7).
+3) With $v_{\mathrm{D}}$ we calculate the dryness fraction $x_{\mathrm{D}}\approx \frac{v_{\mathrm{D}}}{v_{V0.2MPa}} = 0.1697$. Thus, $Q_{\mathrm{B}\rightarrow \mathrm{D}}= m(h_{\mathrm{D}}- h_{\mathrm{B}}) = m(h_{L}+ x_{\mathrm{D}}h_{LV}-h_{\mathrm{B}}) = +1585.2 kJ$ (equation 5/8), so twenty-five times more...
 4) The relationships are identical and yield
 $W_{\mathrm{B}\rightarrow \mathrm{E}}= -899.6 kJ$ and $Q_{\mathrm{B}\rightarrow \mathrm{E}}= +7694.3 kJ$ (the
 efficiency jumps from $3.8$ to $11.7 \%$... there is a
@@ -1318,7 +1322,8 @@ we calculate $Q_{\mathrm{A}\rightarrow \mathrm{B}}= m\Delta h = +2154 kJ$ (equat
 :class: dropdown
 
 1) $x_{\mathrm{A}}= 96.44 \% \& x_{\mathrm{B}}= 0$; thus $\dot{Q}_{\mathrm{A}\rightarrow \mathrm{B}}= -111.13 MW$, which is the reason why we need
-$m_{\mathrm{secondary}}\ge 1062.4 kg s^{-1}$ or $2342.2 lb/s$. 2) Into the atmosphere, through the secondary water which is released through the large towers...
+$\dot{m}_{\mathrm{secondary}}\ge 1062.4 kg s^{-1}$ or $2342.2 lb/s$.
+2) Into the atmosphere, through the secondary water which is released through the large towers...
 
 ```
 
@@ -1334,7 +1339,8 @@ $m_{\mathrm{secondary}}\ge 1062.4 kg s^{-1}$ or $2342.2 lb/s$. 2) Into the atmos
 :label: sol-5-12
 :class: dropdown
 
-1) $\Delta u = -433.1 kJ kg^{-1}(= w_{\mathrm{A}\rightarrow \mathrm{B}}$ if we suppose that the process is adiabatic); 2) $D_{\min.}= 32.26 cm$ (care must be taken to take atmospheric pressure into account); $m = \frac{V_{\max}-V_{\min}}{v_{\max}-v_{\min}} = 5.243 kg$. Nota: the data given in this problem is hypothetical, for lack of reliable published data.
+1) $\Delta u = -433.1 kJ kg^{-1}(= w_{\mathrm{A}\rightarrow \mathrm{B}}$ if we suppose that the process is adiabatic);
+2) $D_{\min.}= 32.26 cm$ (care must be taken to take atmospheric pressure into account); $m = \frac{V_{\max}-V_{\min}}{v_{\max}-v_{\min}} = 5.243 kg$. Nota: the data given in this problem is hypothetical, for lack of reliable published data.
 
 ```
 
@@ -1366,7 +1372,7 @@ $m_{\mathrm{secondary}}\ge 1062.4 kg s^{-1}$ or $2342.2 lb/s$. 2) Into the atmos
 :label: sol-5-13
 :class: dropdown
 
-$W_{\mathrm{turbine}}= -71 MW$.
+$\dot{W}_{\mathrm{turbine}}= -71 MW$.
 
 ```
 

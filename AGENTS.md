@@ -37,6 +37,8 @@ npm run convert
   against the PDF before deleting it.
 - Answer 3.2 has no diagram on purpose. The source repeats the diagram of answer
   2.2 there (`art-p078-2.svg`), which does not match the problem.
+- In solutions, a `% numbering gap` comment marks a step without a written answer.
+  Keep it: without the comment the page renumbers the steps that follow.
 - Front and back matter are split out of `chapters/`.
 
 ## Presentation gap

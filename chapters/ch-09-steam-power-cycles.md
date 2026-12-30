@@ -715,7 +715,9 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 :label: sol-9-1
 :class: dropdown
 
-1) See figures 9.14 and 9.15 p. 256; 2) With $s_{\mathrm{E}}= s_{\mathrm{D}}= 6.5399 kJ kg^{-1}$ and $\eta _{\mathrm{T}}= 80 \%$, we obtain $h_{\mathrm{E}}= 2287.7 kJ kg^{-1}$ as in example 9.2 p. 249; 3) Using equation 9/4 we obtain $h_{\mathrm{B}}= 205.9 kJ kg^{-1}$ as in example 9.1;
+1) See figures 9.14 and 9.15 p. 256;
+2) With $s_{\mathrm{E}}= s_{\mathrm{D}}= 6.5399 kJ kg^{-1}$ and $\eta _{\mathrm{T}}= 80 \%$, we obtain $h_{\mathrm{E}}= 2287.7 kJ kg^{-1}$ as in example 9.2 p. 249;
+3) Using equation 9/4 we obtain $h_{\mathrm{B}}= 205.9 kJ kg^{-1}$ as in example 9.1;
 4) $\eta _{\mathrm{thermal}}= \left|\frac{(h_{\mathrm{E}}-h_{\mathrm{D}})+(h_{\mathrm{B}}-h_{\mathrm{A}})}{(h_{\mathrm{D}}-h_{\mathrm{B}})}\right| = 35.29 \%$ (6/4);
 5) ssc = $3.15\,\mathrm{kg/(kW\,h)}$;
 6) $\dot{m}_{\mathrm{water}}= 52.5\,\mathrm{kg\,s^{-1}} = 116\,\mathrm{lb/s}$.
@@ -741,7 +743,9 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 :label: sol-9-2
 :class: dropdown
 
-1) $h_{\mathrm{D}2}= 2960.8 kJ kg^{-1}, h_{\mathrm{E}2}= 3570.3 kJ kg^{-1}$, $h_{\mathrm{F}}= 2642.7 kJ kg^{-1}$, thus the efficiency reaches $\eta _{\mathrm{thermal} 2}= 36.31 \%$ (+1 point, already a significant improvement); 2) ssc = $2.576 kg/(kW h) (-18 \%$, good work); 3) In the boiler, the heat rejected by the air is gained by the water: $\dot{m}_{\mathrm{air}}= \frac{-\dot{Q}_{\mathrm{water}}}{c_{p}\,\Delta T} = \frac{\dot{W}_{\mathrm{net}}}{\eta _{\mathrm{thermal}}} \frac{1}{c_{p}(T_{\mathrm{air}\,3}-T_{\mathrm{air}\,2})} = 256.9\,\mathrm{kg\,s^{-1}}$;
+1) $h_{\mathrm{D}2}= 2960.8 kJ kg^{-1}, h_{\mathrm{E}2}= 3570.3 kJ kg^{-1}$, $h_{\mathrm{F}}= 2642.7 kJ kg^{-1}$, thus the efficiency reaches $\eta _{\mathrm{thermal} 2}= 36.31 \%$ (+1 point, already a significant improvement);
+2) ssc = $2.576\,\mathrm{kg/(kW\,h)}$ ($-18\%$, good work);
+3) In the boiler, the heat rejected by the air is gained by the water: $\dot{m}_{\mathrm{air}}= \frac{-\dot{Q}_{\mathrm{water}}}{c_{p}\,\Delta T} = \frac{\dot{W}_{\mathrm{net}}}{\eta _{\mathrm{thermal}}} \frac{1}{c_{p}(T_{\mathrm{air}\,3}-T_{\mathrm{air}\,2})} = 256.9\,\mathrm{kg\,s^{-1}}$;
 4) $\eta _{\mathrm{boiler}}= \frac{\dot{Q}_{\mathrm{water}}}{\dot{Q}_{\mathrm{received\ by\ the\ air}}}= 79.5 \%$;
 5) $\dot{V}_{\mathrm{fuel}}= \frac{\dot{Q}_{\mathrm{received\ by\ the\ air}}}{\rho _{\mathrm{fuel}}c_{\mathrm{fuel}}}= 17.7\,\mathrm{m^{3}\,h^{-1}} = 3893\,\mathrm{imp\ gal/h}$;
 6) It is an excellent idea. In this way, we reduce the heat carried away by the exhaust gases at the boiler outlet, immediately increasing $\eta _{\mathrm{boiler}}$.
@@ -760,7 +764,15 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 :label: sol-9-3
 :class: dropdown
 
-The *50 Let Podeby* actually operates between 29 and 0.75 bar, but these values are not tabulated in the steam tables for this book. 1) Using the diagram from figures 9.14 and 9.15 on page 256, $h_{\mathrm{A}}= 340.5 kJ kg^{-1}, h_{\mathrm{B}}= 343.54 kJ kg^{-1}$, $h_{\mathrm{D}}= 3017.4 kJ kg^{-1}, h_{\mathrm{E}}= 2284.5 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal}}= 27.294 \%$; 2) ssc $= 4.93 kg/(kW h)$; 3) See figure 9.20 p. 259; 4) See figure 9.21 p. 259; 5) $h_{\mathrm{bleed}}= 2673.9 kJ kg^{-1}, h_{\mathrm{pre-mix}}= 341.1 kJ kg^{-1}$, $h_{\mathrm{post-mix}}= 670.4 kJ kg^{-1}$: thus the proportion needed to saturate the water after mixing is $z = 14.1 \%$; 6) $w_{\mathrm{net} 2}= -674.87 kJ kg^{-1}(-9.2 \%$: a tragedy!); 7) $q_{\mathrm{boiler}}= 2344.4 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal} 2}= 28.786 \% (+1.49 pt$: is it really desirable in this application?).
+The *50 Let Podeby* actually operates between 29 and 0.75 bar, but these values are not tabulated in the steam tables for this book.
+
+1) Using the diagram from figures 9.14 and 9.15 on page 256, $h_{\mathrm{A}}= 340.5 kJ kg^{-1}, h_{\mathrm{B}}= 343.54 kJ kg^{-1}$, $h_{\mathrm{D}}= 3017.4 kJ kg^{-1}, h_{\mathrm{E}}= 2284.5 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal}}= 27.294 \%$;
+2) ssc $= 4.93 kg/(kW h)$;
+3) See figure 9.20 p. 259;
+4) See figure 9.21 p. 259;
+5) $h_{\mathrm{bleed}}= 2673.9 kJ kg^{-1}, h_{\mathrm{pre-mix}}= 341.1 kJ kg^{-1}$, $h_{\mathrm{post-mix}}= 670.4 kJ kg^{-1}$: thus the proportion needed to saturate the water after mixing is $z = 14.1 \%$;
+6) $w_{\mathrm{net} 2}= -674.87\,\mathrm{kJ\,kg^{-1}}$ ($-9.2\%$: a tragedy!);
+7) $q_{\mathrm{boiler}}= 2344.4 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal} 2}= 28.786\%$ ($+1.49\,\mathrm{pt}$: is it really desirable in this application?).
 
 ```
 
