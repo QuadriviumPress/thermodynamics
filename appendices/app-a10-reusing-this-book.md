@@ -6,8 +6,6 @@ label: app-a10-reusing-this-book
 
 # A10. Reusing This Book
 
-Appendix A10 323
-
 ## A10 Reusing This Book
 
 This book is protected by copyright.

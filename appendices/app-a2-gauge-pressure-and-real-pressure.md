@@ -6,8 +6,6 @@ label: app-a2-gauge-pressure-and-real-pressure
 
 # A2. Gauge Pressure and Real Pressure
 
-314 Appendix A2
-
 ## A2 Gauge Pressure and Real Pressure
 
 It is necessary to distinguish the *real* pressure $p_{\mathrm{real}}$ or simply $p$ of a fluid, which we use for our calculations throughout this book, from the *gauge* pressure often indicated by barometers and manometers.

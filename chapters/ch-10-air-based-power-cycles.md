@@ -273,7 +273,7 @@ Since the use of a turbocharger negatively affects the responsiveness of an engi
 :enumerator: 10.7
 :alt: A cutaway view of a turbo to show its internal arrangement. Atmospheric air enters from the right and is compressed as it is propelled outward by the centrifugal compressor; it is then fed into the engine. Exhaust gases enter from the center left and exit to the left after spinning the centripetal turbine, which powers the compressor via the central rotating shaft. Since the only moving part is very compact (about 20 cm here), very high rotation speeds can be achieved, typically exceeding 200 000 rpm.
 
-A cutaway view of a turbo to show its internal arrangement. Atmospheric air enters from the right and is compressed as it is propelled outward by the centrifugal compressor; it is then fed into the engine. Exhaust gases enter from the center left and exit to the left after spinning the centripetal turbine, which powers the compressor via the central rotating shaft. Since the only moving part is very compact (about $20\,\mathrm{cm}$ here), very high rotation speeds can be achieved, typically exceeding $200 000\,\mathrm{rpm}$.
+A cutaway view of a turbo to show its internal arrangement. Atmospheric air enters from the right and is compressed as it is propelled outward by the centrifugal compressor; it is then fed into the engine. Exhaust gases enter from the center left and exit to the left after spinning the centripetal turbine, which powers the compressor via the central rotating shaft. Since the only moving part is very compact (about $20\,\mathrm{cm}$ here), very high rotation speeds can be achieved, typically exceeding $200\,000\,\mathrm{rpm}$.
 :::
 
 *Photo* nasa *(public domain)*

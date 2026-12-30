@@ -6,8 +6,6 @@ label: app-a4-state-quantities-and-process-quantities
 
 # A4. State Quantities and Process Quantities
 
-316 Appendix A4
-
 ## A4 State Quantities and Process Quantities
 
 **Definition**

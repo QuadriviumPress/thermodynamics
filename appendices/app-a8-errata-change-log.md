@@ -6,8 +6,6 @@ label: app-a8-errata-change-log
 
 # A8. Errata & Change Log
 
-Appendix A8 321
-
 ## A8 Errata & Change Log
 
 This document was generated on June 7, 2026. Since its initial release in June 2025, the following changes have been carried out, in addition to minor text and formatting fixes:
@@ -215,3 +213,20 @@ No other content-loss, garbling, or orphaned-artifact defects were found in chap
 **Upright, spaced units.** Units inside formulas had been set in italics and without spaces, so that they ran together and looked like variables. They are now upright and separated by thin spaces, as described in Appendix A6 and as printed in the PDF.
 
 **Steam table excerpts.** The column headings of Tables 5.2 and 8.1 were scrambled, and their $u$ and $h$ columns were merged. The units of $u$, $h$ and $v$ were missing from Tables 5.3 and 5.4. All were restored from the PDF.
+
+### Broken Formulas and Corrections to the Source (2026-12-30)
+
+**Broken formulas.** Fractions and exponents had come apart in examples 7.1, 8.1, 8.2, 8.4, 8.5 and 9.2. Example 8.2 also appeared twice, once garbled. All were restored from the PDF (pp. 189, 218–222 and 249).
+
+**Lost answer and split headings.** The efficiency at the end of example 7.1 was missing. The headings of §5.1.3 and of three sections in chapters 7 and 8 had been split in two.
+
+**Text set as formulas.** The Clausius quotation in §8.5.4, the caption of figure 9.18 and a sentence in §5.1 had been partly set as formulas.
+
+**Digit grouping.** Thin spaces between groups of digits had been lost inside formulas. They follow Appendix A6 again.
+
+**Corrections to the source.** The PDF contains these errors, which this edition corrects:
+
+- Appendix A5, equations A5/1 to A5/6: the two units were swapped in the conversions for the inch, foot and mile.
+- Appendix A5, equation A5/21: the factor was printed as $2.067\,099 \times 10^{-6}$. The inverse of equation A5/22 is $2.952\,998 \times 10^{-4}$.
+- Example 7.1: $w_{3\rightarrow 4}$ is $-359\,\mathrm{kJ\,kg^{-1}}$, not $-359\,\mathrm{J\,kg^{-1}}$.
+- Example 8.6: the heat is $+5139\,\mathrm{kJ}$, not $+5.139\,\mathrm{kJ}$.

@@ -134,7 +134,7 @@ The fewer molecules impacting the surface, the more forcefully they must impact 
 If these two proposals are combined into a single equation, we obtain a simple model to quantify temperature: $T \propto pv$.
 
 (sec-4-1-4)=
-### 4.1.4 What does an ideal gas** *not* **represent?
+### 4.1.4 What does an ideal gas *not* represent?
 
 The behavior of molecules when they are close to each other is actually very complex, since the attractive forces then play a decisive role. The influence of these forces is all the more significant when the molecules are slow and structurally complex (the interaction between two hydrocarbon molecules, for example, is more difficult to model than the interaction between two helium molecules).
 
@@ -833,7 +833,7 @@ w_{\mathrm{A}\rightarrow \mathrm{B}}= R T_{\mathrm{cst}.}\ln (\frac{v_{\mathrm{A
 = \exp [\frac{-100 \times 10^{3}}{2.5 \times 287 \times (800 + 273.15)}] = 0.878207
 :::
 
-And since $V_{\mathrm{A}}= \frac{m R T_{\mathrm{A}}}{p_{\mathrm{A}}}$, we obtain a final volume $V_{\mathrm{B}}= \frac{V_{\mathrm{A}}}{0.878207}= 4.384\,\mathrm{m^{3}}= 1158\,\mathrm{US\ gal}$. Finally, the final pressure is obtained by comparing the final and initial states: $p_{\mathrm{A}}V_{\mathrm{A}}= m R T_{\mathrm{A}}= m R T_{\mathrm{B}}= p_{\mathrm{B}}V_{\mathrm{B}}$ (or with equation 4/27): $p_{\mathrm{B}}= p_{\mathrm{A}} \frac{V_{\mathrm{A}}}{V_{\mathrm{B}}} = 2\times 10^{5}\times 0.878 207 = 1.756\times 10^{5}\,\mathrm{Pa} = 1.756\,\mathrm{bar} = 25.47\,\mathrm{psi}$.
+And since $V_{\mathrm{A}}= \frac{m R T_{\mathrm{A}}}{p_{\mathrm{A}}}$, we obtain a final volume $V_{\mathrm{B}}= \frac{V_{\mathrm{A}}}{0.878207}= 4.384\,\mathrm{m^{3}}= 1158\,\mathrm{US\ gal}$. Finally, the final pressure is obtained by comparing the final and initial states: $p_{\mathrm{A}}V_{\mathrm{A}}= m R T_{\mathrm{A}}= m R T_{\mathrm{B}}= p_{\mathrm{B}}V_{\mathrm{B}}$ (or with equation 4/27): $p_{\mathrm{B}}= p_{\mathrm{A}} \frac{V_{\mathrm{A}}}{V_{\mathrm{B}}} = 2\times 10^{5}\times 0.878\,207 = 1.756\times 10^{5}\,\mathrm{Pa} = 1.756\,\mathrm{bar} = 25.47\,\mathrm{psi}$.
 
 The volume increases and the pressure decreases, since the gas is doing work while it receives heat.
 
@@ -1378,7 +1378,7 @@ Air intake of one of the four General Electric GEnx-2B turbofans equipping a Boe
 
 *Photo* CC-by-sa *Olivier Cleynen*
 
-During cruise at $33 000\,\mathrm{ft}$, the atmosphere is at $-50\,{}^{\circ}\mathrm{C}\ (-58\,{}^{\circ}\mathrm{F})$ and $0.25\,\mathrm{bar}\ (3.626\,\mathrm{psi})$. The fan is driven by the turbine through a mechanical shaft. It receives $55\,\mathrm{kg\,s^{-1}}$ of air at atmospheric conditions, and compresses this flow up until $8\,\mathrm{bar}\ (116\,\mathrm{psi})$.
+During cruise at $33\,000\,\mathrm{ft}$, the atmosphere is at $-50\,{}^{\circ}\mathrm{C}\ (-58\,{}^{\circ}\mathrm{F})$ and $0.25\,\mathrm{bar}\ (3.626\,\mathrm{psi})$. The fan is driven by the turbine through a mechanical shaft. It receives $55\,\mathrm{kg\,s^{-1}}$ of air at atmospheric conditions, and compresses this flow up until $8\,\mathrm{bar}\ (116\,\mathrm{psi})$.
 
 1. Starting from the following relation,
 

@@ -6,8 +6,6 @@ label: app-a11-citing-this-book
 
 # A11. Citing This Book
 
-324 Appendix A11
-
 ## A11 Citing This Book
 
 If you find this book helpful, cite it in the documents where you used it. Thank you!

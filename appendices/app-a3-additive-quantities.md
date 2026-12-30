@@ -6,8 +6,6 @@ label: app-a3-additive-quantities
 
 # A3. Additive Quantities
 
-Appendix A3 315
-
 ## A3 Additive Quantities
 
 Quantities in thermodynamics can be classified into the following categories:

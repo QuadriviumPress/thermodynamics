@@ -51,9 +51,7 @@ We have the intuition and an inner conviction that these three photos were taken
 *images derived from Photos* CC-by-sa *by Jarosław W. Tuszyński*
 
 (sec-8-1-2)=
-### 8.1.2 How can we determine the direction of a
-
-### process?
+### 8.1.2 How can we determine the direction of a process?
 
 In the vocabulary of thermodynamics, the concept of a “one-way change” is of course called *irreversibility*. We had already discussed irreversibility in section §2.4.3, where we had determined that it had two main causes:
 
@@ -136,9 +134,7 @@ We extract $2000\,\mathrm{J}$ as heat, reversibly, from a mass of air while main
 
 Since the process is reversible, we immediately apply equation 8/2:
 
-$\Delta S = S_{B}- S_{A}= \int _{\mathrm{A}}^{\mathrm{B}}\left(\frac{\delta Q}{T}\right)_{\mathrm{rev}.}= \left[\frac{1}{T_{\mathrm{cst}}}\int _{\mathrm{A}}^{\mathrm{B}}\delta Q\right]_{\mathrm{rev}.}= \left[\frac{1}{T_{\mathrm{cst}}}Q_{\mathrm{A}\rightarrow \mathrm{B}}\right]_{\mathrm{rev}.}=$
-
-$\frac{1}{30+273.15}(-2000) = -6.6\,\mathrm{J\,K^{-1}}$.
+$\Delta S = S_{B}- S_{A}= \int _{\mathrm{A}}^{\mathrm{B}}\left(\frac{\delta Q}{T}\right)_{\mathrm{rev}.}= \left[\frac{1}{T_{\mathrm{cst}}}\int _{\mathrm{A}}^{\mathrm{B}}\delta Q\right]_{\mathrm{rev}.}= \left[\frac{1}{T_{\mathrm{cst}}}Q_{\mathrm{A}\rightarrow \mathrm{B}}\right]_{\mathrm{rev}.}= \frac{1}{30+273.15}(-2000) = -6.6\,\mathrm{J\,K^{-1}}$.
 
 We have already explored reversible processes at constant temperature (isothermal processes) in sections §4.4.4 p. 98 and §5.4.4 p. 135. Here, the gas loses $2\,\mathrm{kJ}$ of heat and receives $2\,\mathrm{kJ}$ of work.
 
@@ -381,22 +377,6 @@ These two equations 8/12 and 8/13 allow us to plot isochoric (at constant volume
 
 [^ch8-fn1]: This equation 8/9 is even true for any process, but this generalization is simpler to address after equations 8/10 and 8/11.
 
-````{prf:example}
-:label: ex-8-2
-:enumerator: 8.2
-
-What is the change in specific entropy of a mass of $2\,\mathrm{kg}$ of air, when it is heated at constant pressure of $2\,\mathrm{bar}$, from $10\,{}^{\circ}\mathrm{C}$ to $100\,{}^{\circ}\mathrm{C}$?
-
-In order to calculate $\Delta S$, we start from equation 8/11, $\Delta s= c_{p}\ln\frac{T_{B}}{T_{A}} - R\ln\frac{p_{B}}{p_{A}}$ and here $p_{B}= p_{A}$.
-We thus have $\Delta s= c_{p}\ln\frac{T_{B}}{T_{A}}= 1005\ln\frac{100+273.15}{10+273.15}= +277.4\,\mathrm{J\,K^{-1}\,kg^{-1}}$.
-The change in entropy is $\Delta S= m\Delta s= 2\times 277.4= +554.8\,\mathrm{J\,K^{-1}}$.
-
-````
-
-:::{figure} ../images/art-p217-1.jpg
-:alt: Temperature increases from 10 to 100 degrees Celsius while specific entropy increases along a rising curve.
-:::
-
 :::{figure} ../images/fig-8-7.jpg
 :label: fig-8-7
 :enumerator: 8.7
@@ -407,21 +387,27 @@ Isobaric and isochoric curves on a $T-s$ diagram, for an ideal gas. Here $p_{1}>
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-Example 8.2
+````{prf:example}
+:label: ex-8-2
+:enumerator: 8.2
 
 What is the change in specific entropy of a mass of $2\,\mathrm{kg}\ (4.4\,\mathrm{lb})$ of air, when it is heated at constant pressure of 2 bar, from $50\,{}^{\circ}\mathrm{F}$ ($10\,{}^{\circ}\mathrm{C}$) to $212\,{}^{\circ}\mathrm{F}$ ($100\,{}^{\circ}\mathrm{C}$)?
 
 The process can be drawn qualitatively (that is, without showing numerical values) on a temperature-entropy diagram as shown below.
 
-In order to calculate $\Delta S$, we start from equation 8/11, $\Delta s = c_{p}\ln \frac{T_{\mathrm{B}}}{T_{\mathrm{A}}} - = p_{\mathrm{A}}$. We thus have $\Delta s = c_{p}\ln \frac{T_{\mathrm{B}}}{T_{\mathrm{A}}} =$
-
-$_{10+273,15}= +277.4\,\mathrm{J\,K^{-1}\,kg^{-1}}$.
+In order to calculate $\Delta S$, we start from equation 8/11, $\Delta s = c_{p}\ln \frac{T_{\mathrm{B}}}{T_{\mathrm{A}}} - R\ln \frac{p_{\mathrm{B}}}{p_{\mathrm{A}}}$ and here $p_{\mathrm{B}}= p_{\mathrm{A}}$. We thus have $\Delta s = c_{p}\ln \frac{T_{\mathrm{B}}}{T_{\mathrm{A}}} = 1005 \ln \frac{100+273.15}{10+273.15}= +277.4\,\mathrm{J\,K^{-1}\,kg^{-1}}$.
 
 The change in entropy is $\Delta S = m \Delta s = 2 \times 277.4 = +554.8\,\mathrm{J\,K^{-1}}$.
+
+:::{figure} ../images/art-p217-1.jpg
+:alt: Temperature increases from 10 to 100 degrees Celsius while specific entropy increases along a rising curve.
+:::
 
 It does not matter whether the process is reversible or not: we just need to know the initial and final states.
 
 We correctly state that “the entropy of the air increases” and not that “entropy is given to it” (§8.2.1).
+
+````
 
 ````{prf:example}
 :label: ex-8-3
@@ -439,9 +425,9 @@ The process can be drawn qualitatively on a temperature-entropy diagram as follo
 
 ````{prf:example}
 
-In order to quantify $\Delta S$ we start from equation 8/11, $\Delta s = c_{p}\ln \frac{T_{B}}{T_{A}} - Rln \frac{p_{B}}{p_{A}}$ and here $T_{B}= T_{A}$. We thus have $\Delta s = -Rln \frac{p_{B}}{p_{A}} = 287 \ln \frac{5}{1} = -461.9\,\mathrm{J\,K^{-1}\,kg^{-1}}$. The change in entropy is $\Delta S = m \Delta s = 0.5 \times -461.9 = -231\,\mathrm{J\,K^{-1}}$.
+In order to quantify $\Delta S$ we start from equation 8/11, $\Delta s = c_{p}\ln \frac{T_{B}}{T_{A}} - R\ln \frac{p_{B}}{p_{A}}$ and here $T_{B}= T_{A}$. We thus have $\Delta s = -R\ln \frac{p_{B}}{p_{A}} = 287 \ln \frac{5}{1} = -461.9\,\mathrm{J\,K^{-1}\,kg^{-1}}$. The change in entropy is $\Delta S = m \Delta s = 0.5 \times -461.9 = -231\,\mathrm{J\,K^{-1}}$.
 
-Since the process is reversible, the heat removed is obtained using equation 8/7: $Q_{\mathrm{A}\rightarrow \mathrm{B}}= \int ^{\mathrm{B}}_{\mathrm{A}}T dS = T_{\mathrm{cst}.}\int ^{\mathrm{B}}_{\mathrm{A}}dS = T_{\mathrm{cst}.}\Delta S = (50 + 273, 15) \times -231 = -74.6\,\mathrm{kJ}$.
+Since the process is reversible, the heat removed is obtained using equation 8/7: $Q_{\mathrm{A}\rightarrow \mathrm{B}}= \int ^{\mathrm{B}}_{\mathrm{A}}T dS = T_{\mathrm{cst}.}\int ^{\mathrm{B}}_{\mathrm{A}}dS = T_{\mathrm{cst}.}\Delta S = (50 + 273.15) \times -231 = -74.6\,\mathrm{kJ}$.
 
 We already knew how to quantify $Q_{\mathrm{A}\rightarrow \mathrm{B}}$ without using entropy, using equations 4/27 and 4/28.
 
@@ -458,32 +444,23 @@ The process can be drawn qualitatively on a temperature-entropy diagram as follo
 ````
 
 :::{figure} ../images/art-p218-2.jpg
-:alt: A vertical line connects A at 20 bar to B at 1 bar. Temperature falls at constant specific entropy.
+:alt: A vertical line connects A at 30 bar to B at 1 bar. Temperature falls at constant specific entropy.
 :::
 
 ````{prf:example}
 
-In order to quantify $\Delta S$ we again start from equation 8/11: $\Delta s = c_{p}\ln \frac{T_{\mathrm{B}}}{T_{\mathrm{A}}} - Rln \frac{p_{\mathrm{B}}}{p_{\mathrm{A}}}$ and here $\Delta s = 0$:
+In order to quantify $\Delta S$ we again start from equation 8/11: $\Delta s = c_{p}\ln \frac{T_{\mathrm{B}}}{T_{\mathrm{A}}} - R\ln \frac{p_{\mathrm{B}}}{p_{\mathrm{A}}}$ and here $\Delta s = 0$:
 
 :::{math}
-\ln \frac{T_{\mathrm{B}}0}{T_{\mathrm{A}}} == \frac{c_{p}R}{c_{p}} lnln \frac{T_{\mathrm{B}}p_{\mathrm{B}}T_{\mathrm{A}}}{p_{\mathrm{A}}} - Rln \frac{p_{\mathrm{B}}}{p_{\mathrm{A}}}
+:enumerated: false
+\begin{aligned}
+0 &= c_{p}\ln \frac{T_{\mathrm{B}}}{T_{\mathrm{A}}} - R\ln \frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} \\
+\ln \frac{T_{\mathrm{B}}}{T_{\mathrm{A}}} &= \frac{R}{c_{p}}\ln \frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} \\
+\left(\frac{T_{\mathrm{B}}}{T_{\mathrm{A}}}\right) &= \left(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}}\right)^{\frac{R}{c_{p}}}= \left(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}}\right)^{\frac{\gamma -1}{\gamma}}
+\end{aligned}
 :::
 
-:::{math}
-\frac{R}{} \frac{\gamma -1}{}
-:::
-
-:::{math}
-( ^{\frac{T_{\mathrm{B}}}{T_{\mathrm{A}}}} ) = (\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}})^{cp}= (\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}}) ^{\gamma}
-:::
-
-Here we recognize the dreaded equation 4/37 which we have wielded
-
-:::{math}
-\frac{0.4}{}
-:::
-
-in the past: $T_{\mathrm{B}}= 600 \times \frac{1}{30} ^{1.4}= 227\,\mathrm{K}$, approximately $-46\,{}^{\circ}\mathrm{C}$ or $-51\,{}^{\circ}\mathrm{F}$.
+Here we recognize the dreaded equation 4/37 which we have wielded in the past: $T_{\mathrm{B}}= 600 \times \left(\frac{1}{30}\right)^{\frac{0.4}{1.4}}= 227\,\mathrm{K}$, approximately $-46\,{}^{\circ}\mathrm{C}$ or $-51\,{}^{\circ}\mathrm{F}$.
 
 Using the reasoning “adiabatic reversible = isentropic” did not actually bring us anything we did not already know here, as the ideal gas model is already extremely simple and powerful. This will not be the case with liquids/vapors.
 
@@ -548,27 +525,13 @@ s_{x}= s_{L}+ x s_{LV}
 
 How much does the entropy of water change when it goes from a state at $240\,{}^{\circ}\mathrm{C}$ and 6 bar, to $130\,{}^{\circ}\mathrm{C}$ with an internal energy of $1000\,\mathrm{kJ\,kg^{-1}}$?
 
-A quick look at the steam tables allows us to draw the process qualitatively on a temperature-entropy diagram as shown below. We read $s_{\mathrm{A}}$ by interpolation in Steam Table 1 at $0.6\,\mathrm{MPa}$ between $200\,{}^{\circ}\mathrm{C}$ and $300\,{}^{\circ}\mathrm{C}$: $s_{\mathrm{A}}= 6.9683 + ^{40}$ Upon arrival, the water is in a liquid-vapor mixture (because $u_{\mathrm{B}}< u_{V130\,{}^{\circ}\mathrm{C}})$, so we read from Steam Table 2 (equation 5/5): $x_{\mathrm{B}}= ^{u_{\mathrm{B}}-u_{L}}$
+A quick look at the steam tables allows us to draw the process qualitatively on a temperature-entropy diagram as shown below. We read $s_{\mathrm{A}}$ by interpolation in Steam Table 1 at $0.6\,\mathrm{MPa}$ between $200\,{}^{\circ}\mathrm{C}$ and $300\,{}^{\circ}\mathrm{C}$: $s_{\mathrm{A}}= 6.9683 + \frac{40}{100}\times (7.374 - 6.9683) = 7.1306\,\mathrm{kJ\,K^{-1}\,kg^{-1}}$.
 
-````
-
-(8/14)
-
-$_{100}\times (7.374 - 6.9683) = 7.1306\,\mathrm{kJ\,K^{-1}\,kg^{-1}}$.
-
-$u_{LV}= ^{1000-546.1}_{1993.5}=$
-
-````{prf:example}
-
-$0.228$; thus with equation 8/14 we can calculate the entropy: $s_{\mathrm{B}}= s_{L}+ x_{\mathrm{B}}s_{LV}= 1.6346 + 0.228 \times 5.3918 = 2.8623\,\mathrm{kJ\,K^{-1}\,kg^{-1}}$.
-
-````
+Upon arrival, the water is in a liquid-vapor mixture (because $u_{\mathrm{B}}< u_{V130\,{}^{\circ}\mathrm{C}})$, so we read from Steam Table 2 (equation 5/5): $x_{\mathrm{B}}= \frac{u_{\mathrm{B}}-u_{L}}{u_{LV}}= \frac{1000-546.1}{1993.5}= 0.228$; thus with equation 8/14 we can calculate the entropy: $s_{\mathrm{B}}= s_{L}+ x_{\mathrm{B}}s_{LV}= 1.6346 + 0.228 \times 5.3918 = 2.8623\,\mathrm{kJ\,K^{-1}\,kg^{-1}}$.
 
 :::{figure} ../images/art-p221-1.jpg
 :alt: State A lies outside the saturation dome to the right. State B lies inside it at lower temperature and entropy.
 :::
-
-````{prf:example}
 
 We see that the entropy has decreased: $\Delta s = s_{\mathrm{B}}- s_{\mathrm{A}}= -4.268\,\mathrm{kJ\,K^{-1}\,kg^{-1}}$.
 
@@ -598,7 +561,7 @@ Since the process is reversible, we can calculate $Q_{\mathrm{A}\rightarrow \mat
 
 ````{prf:example}
 
-We can finally calculate $q_{\mathrm{A}\rightarrow \mathrm{B}}$ with equation 8/8: $Q_{\mathrm{A}\rightarrow \mathrm{B}}= \int ^{2}_{1}T dS = m T \Delta s = 2 \times (300 + 273.15) \times (7.738 - 3.2552) = +5.139\,\mathrm{kJ}$.
+We can finally calculate $q_{\mathrm{A}\rightarrow \mathrm{B}}$ with equation 8/8: $Q_{\mathrm{A}\rightarrow \mathrm{B}}= \int ^{2}_{1}T dS = m T \Delta s = 2 \times (300 + 273.15) \times (7.738 - 3.2552) = +5139\,\mathrm{kJ}$.
 
 This somewhat laborious calculation may not be spectacular, but it is important to realize that without the use of entropy, we had *no way* to quantify $Q_{\mathrm{A}\rightarrow \mathrm{B}}$ without conducting an experiment. We had gotten stuck on this issue in example 5.12 page 137.
 
@@ -699,9 +662,7 @@ Sadi Carnot, 1824 [[4](#ref-4)]
 :::
 
 (sec-8-4-2)=
-### 8.4.2 Irreversibilities during adiabatic
-
-### compressions and expansions
+### 8.4.2 Irreversibilities during adiabatic compressions and expansions
 
 Another type of process leads to irreversibilities, and thus to an increase in total entropy: it is the transfer of work in fluids.
 
@@ -868,7 +829,7 @@ It would take only ten years for the answer to be formalized: in 1875, Austrian 
 :::{math}
 :label: eq-8-17
 :enumerator: 8/17
-S \equiv kln \lambda
+S \equiv k\ln \lambda
 :::
 
 where $\lambda$ is the number of possible configurations of the system which correspond to its state, and $k$ is a constant.
@@ -896,17 +857,12 @@ We leave entropy on an open question. To the extent that we think of the univers
 William Thomson, 1852 [[12](#ref-12)]
 :::
 
-:::{math}
-If for the entire universe we conceive the same magnitude to ^{\mathrm{William} \mathrm{Thomson}, 1852 [12]}
-:::
-
-be determined [...] which for a single body I have called *entropy*, and if at the same time we introduce the other and simpler conception of *energy*, we may express in the following manner the fundamental laws of the universe which correspond to the two fundamental theorems of the mechanical theory of heat.
-
-1. *The energy of the universe is constant.*
-
-2. *The entropy of the universe tends to a maximum.*
-
-Rudolf Clausius, 1865 [[17](#ref-17), [18](#ref-18), [19](#ref-19)]
+> If for the entire universe we conceive the same magnitude to be determined [...] which for a single body I have called *entropy*, and if at the same time we introduce the other and simpler conception of *energy*, we may express in the following manner the fundamental laws of the universe which correspond to the two fundamental theorems of the mechanical theory of heat.
+>
+> 1. *The energy of the universe is constant.*
+> 2. *The entropy of the universe tends to a maximum.*
+>
+> — Rudolf Clausius, 1865 [[17](#ref-17), [18](#ref-18), [19](#ref-19)]
 
 Is the theory of refrigerators and engines capable of predicting the end of the world? To explore this question in a fun way, students may read *The Last Question* by Isaac Asimov [[29](#ref-29), [32](#ref-32)] or *Entropy and all that* by Philippe Depondt [[43](#ref-43)]. For a more formal answer, one must refer to a good physics textbook.
 
@@ -1159,7 +1115,7 @@ In this case $W_{\mathrm{B}\rightarrow \mathrm{C\ irr}.}> W_{\mathrm{B}\rightarr
 
 **Steam Turbine**
 
-In the engine room of a large ship (figure 8.14), a steam flow rate of $250\,\mathrm{t/h}\ (\sim 550 000\,\mathrm{lb/h})$ enters the turbine at 55 bar and $660\,{}^{\circ}\mathrm{C}\ (798\,\mathrm{psi}$ and $1220\,{}^{\circ}\mathrm{F})$.
+In the engine room of a large ship (figure 8.14), a steam flow rate of $250\,\mathrm{t/h}\ (\sim 550\,000\,\mathrm{lb/h})$ enters the turbine at 55 bar and $660\,{}^{\circ}\mathrm{C}\ (798\,\mathrm{psi}$ and $1220\,{}^{\circ}\mathrm{F})$.
 
 :::{figure} ../images/fig-8-14.jpg
 :label: fig-8-14

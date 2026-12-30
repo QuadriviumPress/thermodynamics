@@ -76,9 +76,7 @@ We will call the transition from liquid to vapor *boiling* or *evaporation*; con
 The concept of phase is difficult to define; there are many different phases (among which liquid, solid, gaseous, and plasma) and their boundaries are not always distinct. For example, we will see that it is possible to transform a liquid into vapor without ever observing boiling or abrupt property changes.
 
 (sec-5-1-3)=
-### 5.1.3 One way to approach evaporation and
-
-### condensation
+### 5.1.3 One way to approach evaporation and condensation
 
 When we explored the model of the ideal gas in §4.1.3, we had pictured molecules as very small billiard balls in chaotic motion, colliding with each other without ever being attracted one to the other (figure 4.1). In reality, molecules are also subject to respective attractive forces that greatly affect their behavior.
 
@@ -86,11 +84,7 @@ Let’s imagine, to start with, two very small billiard balls attracted to each 
 
 Now, let’s repeat the experiment with a lower initial speed (figure 5.3). There is a certain threshold speed below which the balls will not have enough kinetic energy to separate permanently. They will then form a pair, bouncing off each other periodically and occupying a significantly smaller average volume.
 
-This simplistic model is a good initial approach to describe the phenomenon of condensation. When we reduce the kinetic energy of a vapor’s molecules (by cooling the vapor), once a critical threshold is crossed, they assemble much more compactly while continuing to collide at the same average speed (unchanged temperature). The more energy is extracted from the gas, the greater the number of molecules in compact interaction becomes. They form small groups; if they are numerous enough, the groups of $10^{14}$ (one hundred trillion) molecules scatter light and form a suspension that is visible to the naked eye. Droplets with a diameter of $0.1\,\mathrm{mm}$ contain
-
-:::{math}
-around 10^{16} molecules.
-:::
+This simplistic model is a good initial approach to describe the phenomenon of condensation. When we reduce the kinetic energy of a vapor’s molecules (by cooling the vapor), once a critical threshold is crossed, they assemble much more compactly while continuing to collide at the same average speed (unchanged temperature). The more energy is extracted from the gas, the greater the number of molecules in compact interaction becomes. They form small groups; if they are numerous enough, the groups of $10^{14}$ (one hundred trillion) molecules scatter light and form a suspension that is visible to the naked eye. Droplets with a diameter of $0.1\,\mathrm{mm}$ contain around $10^{16}$ molecules.
 
 Any gas can thus be liquefied by cooling it and reducing its volume. The temperature and pressure required for liquefaction depend on the size and
 
@@ -164,7 +158,7 @@ As we slow down and bring the molecules of a gas closer together, the ideal gas 
 :::
 
 (sec-5-2-2)=
-### 5.2.2 The temperature-volume** $(T-v)$ **diagram
+### 5.2.2 The temperature-volume $(T-v)$ diagram
 
 Let’s observe the temperature and volume of a mass of a liquid, here water, that is steadily heated while it is placed in a container at constant pressure (figure 5.4). Then we measure the temperature of the water as a function of its volume (figure 5.5).
 
@@ -243,7 +237,7 @@ Temperature-volume diagram of water, represented with a constant pressure (isoba
 *Diagram* CC-0 *Olivier Cleynen*
 
 (sec-5-2-3)=
-### 5.2.3 The pressure-volume diagram** $(p-v)$
+### 5.2.3 The pressure-volume diagram $(p-v)$
 
 In order to fully understand the phase change phenomenon, let’s now imagine a slightly different experiment.
 
@@ -377,7 +371,7 @@ This steam table allows us to answer many questions. Here are a few examples:
 
 At 16 bar and $600\,{}^{\circ}\mathrm{C}$, what is the volume occupied by $2\,\mathrm{kg}$ of water?
 
-The pressure is $1.6\,\mathrm{MPa}$. In Steam Table 1, at this pressure, at $600\,{}^{\circ}\mathrm{C}$, we can read its specific volume as $v = 0.249 99\,\mathrm{m^{3}\,kg^{-1}}$. The total volume will thus be $V = m v = 0.499 98\,\mathrm{m^{3}}$, which we confidently round to $0.5\,\mathrm{m^{3}}$.
+The pressure is $1.6\,\mathrm{MPa}$. In Steam Table 1, at this pressure, at $600\,{}^{\circ}\mathrm{C}$, we can read its specific volume as $v = 0.249\,99\,\mathrm{m^{3}\,kg^{-1}}$. The total volume will thus be $V = m v = 0.499\,98\,\mathrm{m^{3}}$, which we confidently round to $0.5\,\mathrm{m^{3}}$.
 
 Note that the temperature is higher than the saturation temperature $(201.37\,{}^{\circ}\mathrm{C})$, indicating that the water is in the superheated vapor state.
 
@@ -482,7 +476,7 @@ As long as the water continues to boil or condense, it will remain at $133.52\,{
 
 What is the increase in volume when water is vaporized at $130\,{}^{\circ}\mathrm{C}$?
 
-Water goes from a volume $v_{L}$ (a liquid just about to boil) to a volume $v_{V}$ (when the last drop has evaporated). We refer to Steam Table 2 (excerpt in table 5.3) where the data is sorted by temperature. At $130\,{}^{\circ}\mathrm{C}$, the specific volume increases by $v_{LV}\equiv \Delta v_{L)V}\equiv v_{V}- v_{L}= 0.668 - 0.001 07 = 0.666 93\,\mathrm{m^{3}\,kg^{-1}}$ (it is multiplied by about $600)$.
+Water goes from a volume $v_{L}$ (a liquid just about to boil) to a volume $v_{V}$ (when the last drop has evaporated). We refer to Steam Table 2 (excerpt in table 5.3) where the data is sorted by temperature. At $130\,{}^{\circ}\mathrm{C}$, the specific volume increases by $v_{LV}\equiv \Delta v_{L)V}\equiv v_{V}- v_{L}= 0.668 - 0.001\,07 = 0.666\,93\,\mathrm{m^{3}\,kg^{-1}}$ (it is multiplied by about $600)$.
 
 Here, evaporation occurs entirely at $130\,{}^{\circ}\mathrm{C}$ (which is quite easy to achieve in practice, since it simply involves maintaining constant pressure, see figure 5.7). If the temperature and pressure were not held constant, the final volume would be different.
 
@@ -597,7 +591,7 @@ Approximations used in calculating the volume occupied by a liquid-vapor mixture
 
 What is the internal energy and volume occupied by a mass of $4\,\mathrm{kg}$ of water, $75 \%$ vaporized, at $115\,{}^{\circ}\mathrm{C}\ (239\,{}^{\circ}\mathrm{F})$?
 
-We have a liquid-vapor mixture and the dryness is $0.75$. We refer to Steam Table 2 (excerpt in table 5.3) to find the saturation temperature of $115\,{}^{\circ}\mathrm{C}$. Then, we simply apply equation 5/5: $u_{x}= u_{L}+ 0.75 \times u_{LV}= 482.4 + 0.75 \times 2041 = 2013.15\,\mathrm{kJ\,kg^{-1}}$. Similarly, with equation 5/6: $v_{x}= 0.75 \times v_{V}= 0.75 \times 1.0358 = 0.776 85\,\mathrm{m^{3}\,kg^{-1}}$. Therefore, we have $U = m u = 8052.6\,\mathrm{kJ}$ and $V = m v = 3.1074\,\mathrm{m^{3}}= 820.89\,\mathrm{US\ gal}$.
+We have a liquid-vapor mixture and the dryness is $0.75$. We refer to Steam Table 2 (excerpt in table 5.3) to find the saturation temperature of $115\,{}^{\circ}\mathrm{C}$. Then, we simply apply equation 5/5: $u_{x}= u_{L}+ 0.75 \times u_{LV}= 482.4 + 0.75 \times 2041 = 2013.15\,\mathrm{kJ\,kg^{-1}}$. Similarly, with equation 5/6: $v_{x}= 0.75 \times v_{V}= 0.75 \times 1.0358 = 0.776\,85\,\mathrm{m^{3}\,kg^{-1}}$. Therefore, we have $U = m u = 8052.6\,\mathrm{kJ}$ and $V = m v = 3.1074\,\mathrm{m^{3}}= 820.89\,\mathrm{US\ gal}$.
 
 ````
 
@@ -730,7 +724,7 @@ Liquid-vapor mixture? We are heading towards Steam Tables 2 and 3. We know the p
 
 The final dryness fraction is $x_{2}\approx \frac{v_{x}}{v_{V}} = \frac{0.5}{0.60576} = 0.825$ (equation 5/6). Therefore, $h_{2}= h_{L}+ x_{2}h_{LV}= 561.4 + 0.825 \times 2163.5 = 2347.2\,\mathrm{kJ\,kg^{-1}}$ (5/4).
 
-The work is obtained using equation 5/9: $W_{1\rightarrow 2}= m w_{1\rightarrow 2}= -mp_{\mathrm{cst}.}\Delta v = -2\times 0.3\times 10^{6}\times (0.5-0.001 073) = -2.994\times 10^{5}\,\mathrm{J} = -299.4\,\mathrm{kJ}$.
+The work is obtained using equation 5/9: $W_{1\rightarrow 2}= m w_{1\rightarrow 2}= -mp_{\mathrm{cst}.}\Delta v = -2\times 0.3\times 10^{6}\times (0.5-0.001\,073) = -2.994\times 10^{5}\,\mathrm{J} = -299.4\,\mathrm{kJ}$.
 
 Finally, the heat transfer is calculated using equation 5/10: $Q_{1\rightarrow 2}= m q_{1\rightarrow 2}= m \Delta h = 2 \times (2347.2 \times 10^{3}- 561.4 \times 10^{3}) = +3.5715 \times 10^{6}\,\mathrm{J} = +3571.5\,\mathrm{kJ}$.
 
@@ -866,7 +860,7 @@ How much work and heat are required to slowly heat $2\,\mathrm{kg}\ (4.41\,\math
 
 We first observe the final state. The final volume will be $v_{2}= \frac{V_{2}}{m} = 0.5\,\mathrm{m^{3}\,kg^{-1}}$, which is less than $v_{V}$ at our temperature. Therefore, at the end of the heating process, the water will still be partially liquid.
 
-The process will also occur at constant pressure (at the saturation pressure, $p_{\mathrm{sat}130\,{}^{\circ}\mathrm{C}}= 0.270 28\,\mathrm{MPa})$. The calculation is exactly the same as for example 5.10 p. 133. We obtain a dryness fraction of $0.749$, the work (done) is $W_{1\rightarrow 2}= -269.7\,\mathrm{kJ}$, and the heat received amounts to $Q_{1\rightarrow 2}= +3256.2\,\mathrm{kJ}$.
+The process will also occur at constant pressure (at the saturation pressure, $p_{\mathrm{sat}130\,{}^{\circ}\mathrm{C}}= 0.270\,28\,\mathrm{MPa})$. The calculation is exactly the same as for example 5.10 p. 133. We obtain a dryness fraction of $0.749$, the work (done) is $W_{1\rightarrow 2}= -269.7\,\mathrm{kJ}$, and the heat received amounts to $Q_{1\rightarrow 2}= +3256.2\,\mathrm{kJ}$.
 
 As long as we are in a liquid-vapor mixture (inside the saturation curve), constant temperature = constant pressure. No problem.
 
@@ -1040,7 +1034,7 @@ Their success, unfortunately, would come much less from the technological innova
 
 Regardless, the *General Conference on Weights and Measures* assigned the unit watt to power in the si system in 1960. It then dethroned the *horsepower* $(\mathrm{hp})$... a unit introduced by the very James Watt nearly a century earlier, while he was comparing his machines with the draft horses they were to replace.
 
-$1\,\mathrm{hp}_{\mathrm{imperial}}\equiv 33 000\,\mathrm{ft\,lb_{f}\,min^{-1}} = 745.6999\,\mathrm{W}$
+$1\,\mathrm{hp}_{\mathrm{imperial}}\equiv 33\,000\,\mathrm{ft\,lb_{f}\,min^{-1}} = 745.6999\,\mathrm{W}$
 
 ::::
 
@@ -1296,7 +1290,7 @@ For $\Delta p_{\mathrm{boiling}}= 9.9127 \times 10^{4}\,\mathrm{Pa}, \Delta z_{\
 
 A company is developing a small steam power plant that can be carried in a standard-sized shipping container. Once connected to an external boiler, it is capable of converting heat from unrefined fuels (such as wood, paper, or coal) into electricity with a relatively high efficiency.
 
-Within this power plant, the turbine is adiabatic and receives $5\,\mathrm{t/h}\ (11 023\,\mathrm{lb/h})$ of steam at 90 bar and $510\,{}^{\circ}\mathrm{C}$ from the boiler. The outlet pressure is barely above atmospheric pressure (we will take $1\,\mathrm{bar})$. An engineer predicts, as we will also be able to do after chapter 8 (*entropy*), that the outlet specific internal energy of the steam will then be $2676.6\,\mathrm{kJ\,kg^{-1}}$.
+Within this power plant, the turbine is adiabatic and receives $5\,\mathrm{t/h}\ (11\,023\,\mathrm{lb/h})$ of steam at 90 bar and $510\,{}^{\circ}\mathrm{C}$ from the boiler. The outlet pressure is barely above atmospheric pressure (we will take $1\,\mathrm{bar})$. An engineer predicts, as we will also be able to do after chapter 8 (*entropy*), that the outlet specific internal energy of the steam will then be $2676.6\,\mathrm{kJ\,kg^{-1}}$.
 
 The turbine is mechanically connected to a power generator with an efficiency of $85 \%$.
 
@@ -1345,12 +1339,12 @@ The barrel is removed from the heat source and hermetically sealed. The purpose 
 :class: dropdown
 
 1) If we attain $T_{\mathrm{B}}= 30\,{}^{\circ}\mathrm{C}$ with constant volume,
-then $p_{\mathrm{inside} \min.}= p_{\mathrm{sat}.30\,{}^{\circ}\mathrm{C}}= 0.004 247\,\mathrm{MPa}$. In
+then $p_{\mathrm{inside} \min.}= p_{\mathrm{sat}.30\,{}^{\circ}\mathrm{C}}= 0.004\,247\,\mathrm{MPa}$. In
 that case, $\Delta p_{\max}= -9.575 \times 10^{4}\,\mathrm{Pa} = -13.89\,\mathrm{psi}$;
 2) $F_{\max}= \Delta p_{\max}S_{\mathrm{lid}}= -22.6\,\mathrm{kN} = 5081\,\mathrm{lb_{f}}$ (the
 barrel will of course be crushed before that);
-3) $x_{\mathrm{A}}= 0.024 39, x_{\mathrm{B}}= 1.288 \times 10^{-3}$;
-4) $m_{\mathrm{condensed}}= 0.113 52\,\mathrm{kg} = 0.25\,\mathrm{lb}$;
+3) $x_{\mathrm{A}}= 0.024\,39, x_{\mathrm{B}}= 1.288 \times 10^{-3}$;
+4) $m_{\mathrm{condensed}}= 0.113\,52\,\mathrm{kg} = 0.25\,\mathrm{lb}$;
 5) $Q_{\mathrm{A}\rightarrow \mathrm{B}}= -1.669\,\mathrm{MJ}$.
 
 ```
