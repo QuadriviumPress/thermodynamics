@@ -28,6 +28,11 @@ project:
     heading_3: false
     # Only equations numbered in the source book (:enumerator:) show a number
     equation: false
+  abbreviations:
+    SI: International System of Units
+    MW: megawatt
+    MJ: megajoule
+    GW: gigawatt
   toc:
     - file: index.md
     - file: front/introduction.md
@@ -63,6 +68,7 @@ project:
 site:
   title: Engineering Thermodynamics
   options:
+    outline_maxdepth: 2
     style: css/custom.css
     favicon: images/favicon.svg
     logo: images/logo.svg
