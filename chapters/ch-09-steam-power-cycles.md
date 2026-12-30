@@ -707,8 +707,35 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 :label: prob-9-1
 :enumerator: 9.1
 
-**Superheated Rankine cycle The *Électricité de France* power plant in Porcheville (figure 9.27) received heat from the combustion of oil, and used a steam cycle to power an electric generator. In the power plant, water cycled between the pressures of $0.1$ and $140 bar (0.15$ and $2031 psi)$. The steam reached $545^{\circ}C (1013 ^{\circ} F)$, and the turbines had an isentropic efficiency of $80 \%$. For the purposes of the problem, we consider that the cycle was based on a superheated Rankine cycle. 1. Sketch the physical water circuit in the power plant; draw the cycle followed on a temperature-entropy diagram, qualitatively (that is, without showing numerical values), showing the saturation curve. 2. What is the enthalpy of the water at the outlet of the turbines? 3. What is the enthalpy of the water at the outlet of the pumps? 4. What is the thermal efficiency of the power plant? 5. What is the specific steam consumption of the power plant, namely, the mass of steam that must enter the turbine for the installation to supply $1 kWh$ of work? 6. What hourly steam flow rate is required in the circuit in order to achieve a net power of $60 MW$? *Photo* CC-0 *Olivier Cleynen***
+**Superheated Rankine cycle**
 
+The *Électricité de France* power plant in Porcheville (figure 9.27) received heat from the combustion of oil, and used a steam cycle to power an electric generator.
+
+:::{figure} ../images/fig-9-27.jpg
+:label: fig-9-27
+:enumerator: 9.27
+:alt: The Porcheville power plant, running on coal until 1987, then on oil until 2017, when it closed down. It mainly served peak demands.
+
+The Porcheville power plant, running on coal until 1987, then on oil until 2017, when it closed down. It mainly served peak demands.
+:::
+
+*Photo* CC-0 *Olivier Cleynen*
+
+In the power plant, water cycled between the pressures of $0.1$ and $140 bar (0.15$ and $2031 psi)$. The steam reached $545^{\circ}C (1013 ^{\circ} F)$, and the turbines had an isentropic efficiency of $80 \%$.
+
+For the purposes of the problem, we consider that the cycle was based on a superheated Rankine cycle.
+
+1. Sketch the physical water circuit in the power plant; draw the cycle followed on a temperature-entropy diagram, qualitatively (that is, without showing numerical values), showing the saturation curve.
+
+2. What is the enthalpy of the water at the outlet of the turbines?
+
+3. What is the enthalpy of the water at the outlet of the pumps?
+
+4. What is the thermal efficiency of the power plant?
+
+5. What is the specific steam consumption of the power plant, namely, the mass of steam that must enter the turbine for the installation to supply $1 kWh$ of work?
+
+6. What hourly steam flow rate is required in the circuit in order to achieve a net power of $60 MW$?
 ```
 
 ```{solution} prob-9-1
@@ -724,19 +751,29 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 
 ```
 
-   :::{figure} ../images/fig-9-27.jpg
-   :label: fig-9-27
-   :enumerator: 9.27
-   :alt: The Porcheville power plant, running on coal until 1987, then on oil until 2017, when it closed down. It mainly served peak demands.
-   
-   The Porcheville power plant, running on coal until 1987, then on oil until 2017, when it closed down. It mainly served peak demands.
-   :::
 ```{exercise}
 :label: prob-9-2
 :enumerator: 9.2
 
-**Implementation of a reheating process The Porcheville power plant described in Problem 9.1 is modified to accommodate a series of reheating tubes. The water expansion is stopped at 18 bar in the turbines, and the steam is brought back to the maximum temperature of the cycle (that is, $545^{\circ}C)$. The power plant is fueled by heavy fuel oil known as “ulsd”, with a density of $1050 kg m^{-3}$ and a heat of combustion of $40.2 MJ kg^{-1}$. The air used for combustion enters the boiler at a temperature of $15^{\circ}C$ and a pressure of 1 bar. It is heated to a temperature of $820^{\circ}C$ at constant pressure through combustion, before passing around the water pipes. When it leaves the boiler, its temperature is $180^{\circ}C$. 1. What is the new thermal efficiency of the power plant? 2. What is its new specific steam consumption? 3. What air flow rate must be admitted to the boiler in order to maintain a net power of $60 MW$? 4. What is the boiler efficiency? 5. What is the hourly volumetric flow rate of fuel? 6. An engineer proposes to pass the intake air duct through the exhaust gases (without mixing them) to increase its temperature before combustion. Do you think this is a good idea?**
+**Implementation of a reheating process**
 
+The Porcheville power plant described in Problem 9.1 is modified to accommodate a series of reheating tubes. The water expansion is stopped at 18 bar in the turbines, and the steam is brought back to the maximum temperature of the cycle (that is, $545^{\circ}C)$.
+
+The power plant is fueled by heavy fuel oil known as “ulsd”, with a density of $1050 kg m^{-3}$ and a heat of combustion of $40.2 MJ kg^{-1}$.
+
+The air used for combustion enters the boiler at a temperature of $15^{\circ}C$ and a pressure of 1 bar. It is heated to a temperature of $820^{\circ}C$ at constant pressure through combustion, before passing around the water pipes. When it leaves the boiler, its temperature is $180^{\circ}C$.
+
+1. What is the new thermal efficiency of the power plant?
+
+2. What is its new specific steam consumption?
+
+3. What air flow rate must be admitted to the boiler in order to maintain a net power of $60 MW$?
+
+4. What is the boiler efficiency?
+
+5. What is the hourly volumetric flow rate of fuel?
+
+6. An engineer proposes to pass the intake air duct through the exhaust gases (without mixing them) to increase its temperature before combustion. Do you think this is a good idea?
 ```
 
 ```{solution} prob-9-2
@@ -756,8 +793,41 @@ $c_{p (\mathrm{air})}= 1005Jkg^{-1}K^{-1} \gamma _{\mathrm{air}}= 1.4$
 :label: prob-9-3
 :enumerator: 9.3
 
-**Cycle with regeneration In a polar icebreaker ship (figure 9.28), the propellers are driven by a steam system, itself powered by a nuclear reactor. The cycle is based on a superheated Rankine cycle between pressures of $30$ and 0.5 bar. The steam, heated by a secondary pressurized water system that passes through the reactor, reaches $310^{\circ}C (590 ^{\circ} F)$. For the sake of not overloading this problem, we consider that the turbine is isentropic and perfectly insulated. 1. What is the thermal efficiency of the power plant? 2. We define the specific steam consumption as the inverse of the net power of the power plant: it is the mass of steam that has passed through the turbine when the power plant has generated $1 kWh$ of work. What is the specific consumption of the power plant? *Photo* CC-by-sa *by Commons User:Kiselev d* An engineer proposes to modify the cycle and make it regenerative by extracting steam from the turbine to insert it into the compression circuit. S/he suggests separating the compression into two stages, one from 0.5 bar to 6 bar, and the second from 6 bar to 30 bar; and then inserting the extracted steam into the feedwater between the two pumps. The steam extraction rate is such that the water at the outlet of the mixer is exactly at the saturation point. 1. Make a sketch of the proposed setup (that is, the physical circuit followed by the steam). 2. Draw the cycle qualitatively (that is, without showing numerical values) on a temperature-entropy diagram, showing the saturation curve. 3. What percentage of the turbine steam flow rate would need to be extracted at 6 bar in order to heat the water to saturation between the two pumps? 4. Does the shaft power increase or decrease, and by how much? 5. Does the efficiency of the power plant increase or decrease, and by how much?**
+**Cycle with regeneration**
 
+In a polar icebreaker ship (figure 9.28), the propellers are driven by a steam system, itself powered by a nuclear reactor.
+
+:::{figure} ../images/fig-9-28.jpg
+:label: fig-9-28
+:enumerator: 9.28
+:alt: The 50 Let Podeby, a 25,000-ton nuclear-turbo-electric powered icebreaker (two reactors of 171 MW_heat, three engines of 17.6 MW_mech.). Its construction started in 1989 but it only entered service in 2007.
+
+The *50 Let Podeby*, a 25,000-ton nuclear-turbo-electric powered icebreaker (two reactors of $171 MW_{\mathrm{heat}}$, three engines of $17.6 MW_{\mathrm{mech}.})$. Its construction started in 1989 but it only entered service in 2007.
+:::
+
+*Photo* CC-by-sa *by Commons User:Kiselev d*
+
+The cycle is based on a superheated Rankine cycle between pressures of $30$ and 0.5 bar. The steam, heated by a secondary pressurized water system that passes through the reactor, reaches $310^{\circ}C (590 ^{\circ} F)$.
+
+For the sake of not overloading this problem, we consider that the turbine is isentropic and perfectly insulated.
+
+1. What is the thermal efficiency of the power plant?
+
+2. We define the specific steam consumption as the inverse of the net power of the power plant: it is the mass of steam that has passed through the turbine when the power plant has generated $1 kWh$ of work. What is the specific consumption of the power plant?
+
+An engineer proposes to modify the cycle and make it regenerative by extracting steam from the turbine to insert it into the compression circuit.
+
+S/he suggests separating the compression into two stages, one from 0.5 bar to 6 bar, and the second from 6 bar to 30 bar; and then inserting the extracted steam into the feedwater between the two pumps. The steam extraction rate is such that the water at the outlet of the mixer is exactly at the saturation point.
+
+1. Make a sketch of the proposed setup (that is, the physical circuit followed by the steam).
+
+2. Draw the cycle qualitatively (that is, without showing numerical values) on a temperature-entropy diagram, showing the saturation curve.
+
+3. What percentage of the turbine steam flow rate would need to be extracted at 6 bar in order to heat the water to saturation between the two pumps?
+
+4. Does the shaft power increase or decrease, and by how much?
+
+5. Does the efficiency of the power plant increase or decrease, and by how much?
 ```
 
 ```{solution} prob-9-3
@@ -775,11 +845,3 @@ The *50 Let Podeby* actually operates between 29 and 0.75 bar, but these values 
 7) $q_{\mathrm{boiler}}= 2344.4 kJ kg^{-1}$, thus $\eta _{\mathrm{thermal} 2}= 28.786\%$ ($+1.49\,\mathrm{pt}$: is it really desirable in this application?).
 
 ```
-
-   :::{figure} ../images/fig-9-28.jpg
-   :label: fig-9-28
-   :enumerator: 9.28
-   :alt: The 50 Let Podeby, a 25,000-ton nuclear-turbo-electric powered icebreaker (two reactors of 171 MW_heat, three engines of 17.6 MW_mech.). Its construction started in 1989 but it only entered service in 2007.
-   
-   The *50 Let Podeby*, a 25,000-ton nuclear-turbo-electric powered icebreaker (two reactors of $171 MW_{\mathrm{heat}}$, three engines of $17.6 MW_{\mathrm{mech}.})$. Its construction started in 1989 but it only entered service in 2007.
-   :::

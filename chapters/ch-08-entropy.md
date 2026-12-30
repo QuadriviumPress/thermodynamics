@@ -993,8 +993,17 @@ Finally, we assume that the efficiencies of thermal machines based on a Carnot c
 :label: prob-8-1
 :enumerator: 8.1
 
-**Knowledge Recap Questions In order to tackle problems on such a substantial topic, it is necessary to first master the basics! 1. How is the change in the entropy of a body calculated during any real process? 2. Can the entropy of a body ever be reduced? 3. What is the difference between specific entropy and thermal capacity (both have the same units!)? 4. What would figure 8.10 p. 225 look like if the heat transfer was continued beyond an infinitesimal amount of heat δ$Q$ until the mug A and the water bottle B were at the same temperature?**
+**Knowledge Recap Questions**
 
+In order to tackle problems on such a substantial topic, it is necessary to first master the basics!
+
+1. How is the change in the entropy of a body calculated during any real process?
+
+2. Can the entropy of a body ever be reduced?
+
+3. What is the difference between specific entropy and thermal capacity (both have the same units!)?
+
+4. What would figure 8.10 p. 225 look like if the heat transfer was continued beyond an infinitesimal amount of heat δ$Q$ until the mug A and the water bottle B were at the same temperature?
 ```
 
 ```{solution} prob-8-1
@@ -1017,8 +1026,20 @@ Finally, we assume that the efficiencies of thermal machines based on a Carnot c
 :label: prob-8-2
 :enumerator: 8.2
 
-**Elementary Processes Undergone by an Ideal Gas Among the processes of an ideal gas described in figure 8.13, identify the process at constant temperature, constant pressure, isentropic, and constant volume (*this exercise is parallel to exercise 4.10 p. 108*). *Diagram* CC-0 *Olivier Cleynen***
+**Elementary Processes Undergone by an Ideal Gas**
 
+Among the processes of an ideal gas described in figure 8.13, identify the process at constant temperature, constant pressure, isentropic, and constant volume (*this exercise is parallel to exercise 4.10 p. 108*).
+
+:::{figure} ../images/fig-8-13.svg
+:label: fig-8-13
+:enumerator: 8.13
+:alt: Two temperature–entropy diagrams, each with four arrows leaving one point. Top: one arrow runs left, two curve down to the left, the second more steeply, and one runs straight down. Bottom: one arrow runs straight up, two curve up to the right, the first more steeply, and one runs right.
+:width: 60%
+
+Reversible elementary processes of an ideal gas, represented on a temperature-entropy diagram.
+:::
+
+*Diagram* CC-0 *Olivier Cleynen*
 ```
 
 ```{solution} prob-8-2
@@ -1033,8 +1054,15 @@ Finally, we assume that the efficiencies of thermal machines based on a Carnot c
 :label: prob-8-3
 :enumerator: 8.3
 
-**Expansion of a Liquid/Vapor** We have $10 kg (22 lb)$ of water at $45 bar$ and $600^{\circ}C$ $(653 psi$ and $1112^{\circ} F)$. 1. What is the maximum amount of work that can be extracted from this mass of water without supplying heat, if it can expand to $4 bar (58 psi)$? 2. If the expansion were continued to a lower pressure, at what temperature would the water condense? 3. Draw the process qualitatively (that is, without showing numerical values) on a temperature-entropy diagram, showing the saturation curve.
+**Expansion of a Liquid/Vapor**
 
+We have $10 kg (22 lb)$ of water at $45 bar$ and $600^{\circ}C$ $(653 psi$ and $1112^{\circ} F)$.
+
+1. What is the maximum amount of work that can be extracted from this mass of water without supplying heat, if it can expand to $4 bar (58 psi)$?
+
+2. If the expansion were continued to a lower pressure, at what temperature would the water condense?
+
+3. Draw the process qualitatively (that is, without showing numerical values) on a temperature-entropy diagram, showing the saturation curve.
 ```
 
 ```{solution} prob-8-3
@@ -1055,8 +1083,11 @@ Finally, we assume that the efficiencies of thermal machines based on a Carnot c
 :label: prob-8-4
 :enumerator: 8.4
 
-**Heating at Constant Temperature** A quantity of heat of $3000 kJ kg^{-1}$ is slowly supplied to a mass of water saturated at $200^{\circ}C$. The temperature is kept constant throughout the process. What is the amount of work delivered by the water during the process? Draw the process qualitatively on a temperature-entropy diagram, showing the saturation curve.
+**Heating at Constant Temperature**
 
+A quantity of heat of $3000 kJ kg^{-1}$ is slowly supplied to a mass of water saturated at $200^{\circ}C$. The temperature is kept constant throughout the process.
+
+What is the amount of work delivered by the water during the process? Draw the process qualitatively on a temperature-entropy diagram, showing the saturation curve.
 ```
 
 ```{solution} prob-8-4
@@ -1076,7 +1107,13 @@ $s_{2}= 8.671 kJ K^{-1}kg^{-1}$; thus $u_{2}= 2660.89 kJ kg^{-1}$; finally $w_{1
 :label: prob-8-5
 :enumerator: 8.5
 
-**Temperature-Entropy Diagrams** Draw qualitatively, on a temperature-entropy diagram (including the saturation curve when relevant), the processes that we studied in previous chapters: 1. Simple processes: problems 4.6 and 4.7 on page 108, 5.3 and 5.4 on page 143; 2. Thermodynamic cycles: problems 7.5 and 7.7 on page 202.
+**Temperature-Entropy Diagrams**
+
+Draw qualitatively, on a temperature-entropy diagram (including the saturation curve when relevant), the processes that we studied in previous chapters:
+
+1. Simple processes: problems 4.6 and 4.7 on page 108, 5.3 and 5.4 on page 143;
+
+2. Thermodynamic cycles: problems 7.5 and 7.7 on page 202.
 ```
 
 ```{solution} prob-8-5
@@ -1096,8 +1133,11 @@ From left to right and top to bottom: problems 4.6, 4.7, 5.3, 5.4, 7.5 and 7.7.
 :label: prob-8-6
 :enumerator: 8.6
 
-**Carnot Cycle** Draw the cycle undergone by the fluid inside a heat pump operating according to the Carnot cycle on a temperature-entropy diagram, qualitatively, showing also the two heat transfers. How would the cycle be modified if the compression and expansion remained adiabatic but were not reversible? How would the two heat transfers be affected?
+**Carnot Cycle**
 
+Draw the cycle undergone by the fluid inside a heat pump operating according to the Carnot cycle on a temperature-entropy diagram, qualitatively, showing also the two heat transfers.
+
+How would the cycle be modified if the compression and expansion remained adiabatic but were not reversible? How would the two heat transfers be affected?
 ```
 
 ```{solution} prob-8-6
@@ -1117,7 +1157,9 @@ In this case $W_{\mathrm{B}\rightarrow \mathrm{C\ irr}.}> W_{\mathrm{B}\rightarr
 :label: prob-8-7
 :enumerator: 8.7
 
-**Steam Turbine** In the engine room of a large ship (figure 8.14), a steam flow rate of $250 t/h (\sim 550 000 lb/h)$ enters the turbine at 55 bar and $660^{\circ}C (798 psi$ and $1220 ^{\circ} F)$. *Photo* CC-by-sa *by Tony Kent*
+**Steam Turbine**
+
+In the engine room of a large ship (figure 8.14), a steam flow rate of $250 t/h (\sim 550 000 lb/h)$ enters the turbine at 55 bar and $660^{\circ}C (798 psi$ and $1220 ^{\circ} F)$.
 
 :::{figure} ../images/fig-8-14.jpg
 :label: fig-8-14
@@ -1127,8 +1169,11 @@ In this case $W_{\mathrm{B}\rightarrow \mathrm{C\ irr}.}> W_{\mathrm{B}\rightarr
 Inspection window of one of the low-pressure turbines (power approximately $25 MW)$ of the aircraft carrier *USS Hornet* launched in 1943.
 :::
 
-In the turbine, steam expands following an approximately reversible adiabatic process. When the pressure reaches 1 bar, steam is extracted at a low flow rate $(1 kg s^{-1})$ to heat another part of the power plant. The remaining steam in the turbine is expanded to a pressure of $0.18 bar (2.6 psi)$. What is the power delivered by the turbine?
+*Photo* CC-by-sa *by Tony Kent*
 
+In the turbine, steam expands following an approximately reversible adiabatic process. When the pressure reaches 1 bar, steam is extracted at a low flow rate $(1 kg s^{-1})$ to heat another part of the power plant. The remaining steam in the turbine is expanded to a pressure of $0.18 bar (2.6 psi)$.
+
+What is the power delivered by the turbine?
 ```
 
 ```{solution} prob-8-7
@@ -1143,8 +1188,16 @@ The process is as described in example 8.7 page 223: $h_{1}= 3803.5 kJ kg^{-1}$ 
 :label: prob-8-8
 :enumerator: 8.8
 
-**Direction of Processes (1)** A mass of air undergoes a process without any heat transfer. There are two states: • State X: at 1 bar and $300^{\circ}C$; • State Y: at 5 bar and $500^{\circ}C$. In which direction (X $\rightarrow$ Y or Y $\rightarrow$ X) can the process take place? Draw the process on a pressure-volume diagram and on a temperature-entropy diagram, qualitatively.
+**Direction of Processes (1)**
 
+A mass of air undergoes a process without any heat transfer. There are two states:
+
+- State X: at 1 bar and $300^{\circ}C$;
+- State Y: at 5 bar and $500^{\circ}C$.
+
+In which direction (X $\rightarrow$ Y or Y $\rightarrow$ X) can the process take place?
+
+Draw the process on a pressure-volume diagram and on a temperature-entropy diagram, qualitatively.
 ```
 
 ```{solution} prob-8-8
@@ -1164,8 +1217,14 @@ With equation 8/11 we find $s_{\mathrm{Y}}- s_{\mathrm{X}}= -161.08 J K^{-1}kg^{
 :label: prob-8-9
 :enumerator: 8.9
 
-**Direction of Processes (2)** Water undergoes a process during which $2 MJ kg^{-1}$ of heat is extracted from it, while its temperature is fixed at $250^{\circ}C$. There are two states, one at the beginning and the other at the end: • State X: in the saturated vapor state at $200^{\circ}C$; • State Y: in the saturated liquid state at $240^{\circ}C$. Which of the two states must have occurred before the other?
+**Direction of Processes (2)**
 
+Water undergoes a process during which $2 MJ kg^{-1}$ of heat is extracted from it, while its temperature is fixed at $250^{\circ}C$. There are two states, one at the beginning and the other at the end:
+
+- State X: in the saturated vapor state at $200^{\circ}C$;
+- State Y: in the saturated liquid state at $240^{\circ}C$.
+
+Which of the two states must have occurred before the other?
 ```
 
 ```{solution} prob-8-9
@@ -1185,8 +1244,13 @@ Assuming X $\rightarrow$ Y, then $\Delta s = -3.728 kJ K^{-1}kg^{-1}$ but $\int 
 :label: prob-8-10
 :enumerator: 8.10
 
-**Expansion of Compressed Air** The air in a thermally insulated cylinder is expanded from $6.8 bar$ and $430^{\circ}C$ to $1 bar$. At the end of the expansion, the temperature is measured at $150^{\circ}C$. Is the expansion reversible? Draw the process qualitatively on a temperature-entropy diagram.
+**Expansion of Compressed Air**
 
+The air in a thermally insulated cylinder is expanded from $6.8 bar$ and $430^{\circ}C$ to $1 bar$.
+
+At the end of the expansion, the temperature is measured at $150^{\circ}C$.
+
+Is the expansion reversible? Draw the process qualitatively on a temperature-entropy diagram.
 ```
 
 ```{solution} prob-8-10
@@ -1201,8 +1265,29 @@ With equation 8/11 we get $\Delta s = +39.77 J K^{-1}kg^{-1}$ but – aha! – $
 :label: prob-8-11
 :enumerator: 8.11
 
-**Air Pump Air enters a small centrifugal pump with a flow rate of $4 kg/\min$ (figure 8.15). The pump is not isentropic, but its heat losses can be neglected. At the inlet, the air is at 1 bar and $15^{\circ}C$. At the outlet, the pressure is 2 bar and the temperature is measured at $97^{\circ}C$. 1. What is the power required to operate the compressor? 2. What would be the power if the compression were isentropic? *Photo* CC-by-sa *Jakob Voß (cropped)* 3. What would be the heat and work transfers required to return the air to its initial conditions (minimizing heat transfers)?**
+**Air Pump**
 
+Air enters a small centrifugal pump with a flow rate of $4 kg/\min$ (figure 8.15). The pump is not isentropic, but its heat losses can be neglected.
+
+:::{figure} ../images/fig-8-15.jpg
+:label: fig-8-15
+:enumerator: 8.15
+:alt: Public air compressor in Stockholm for cyclists. A heat exchanger integrated under the bodywork fortunately ensures the temperatures calculated in this problem are never attained.
+
+Public air compressor in Stockholm for cyclists. A heat exchanger integrated under the bodywork fortunately ensures the temperatures calculated in this problem are never attained.
+:::
+
+*Photo* CC-by-sa *Jakob Voß (cropped)*
+
+At the inlet, the air is at 1 bar and $15^{\circ}C$.
+
+At the outlet, the pressure is 2 bar and the temperature is measured at $97^{\circ}C$.
+
+1. What is the power required to operate the compressor?
+
+2. What would be the power if the compression were isentropic?
+
+3. What would be the heat and work transfers required to return the air to its initial conditions (minimizing heat transfers)?
 ```
 
 ```{solution} prob-8-11
@@ -1219,20 +1304,35 @@ processes with a net sum of transfers taking these values (for example during a 
 
 ```
 
-   :::{figure} ../images/fig-8-15.jpg
-   :label: fig-8-15
-   :enumerator: 8.15
-   :alt: Public air compressor in Stockholm for cyclists. A heat exchanger integrated under the bodywork fortunately ensures the temperatures calculated in this problem are never attained.
-   
-   Public air compressor in Stockholm for cyclists. A heat exchanger integrated under the bodywork fortunately ensures the temperatures calculated in this problem are never attained.
-   :::
-
 ```{exercise}
 :label: prob-8-12
 :enumerator: 8.12
 
-**Theoretical Power Plant During the design of a power plant, a group of enthusiastic engineers is studying the possibility of having water follow a Carnot cycle. The heat released by coal combustion is transferred to a steam boiler. The steam is expanded in a turbine, which powers an electric generator. **From A to B** Water is compressed in an isentropic pump. At A, the liquid-vapor mixture is at a pressure of $0.04 bar (0.58 psi)$. At B, the water is in the saturated liquid state, at a pressure of $40 bar (580 psi)$. **From B to C** Water is heated at constant pressure $(40 bar)$ in the boiler. At C, the water is in the saturated vapor state. **From C to D** Water is expanded in an isentropic turbine. At D, the water is at the initial pressure, that is, 0.04 bar. **From D to A** Water is cooled in a condenser at constant pressure (0.04 bar). 1. Sketch the elements of the circuit followed by the steam, and draw the process qualitatively on a temperature-entropy diagram, showing the saturation curve. 2. What is the dryness fraction of the water when condensation is interrupted (at A)? What is the specific enthalpy at that point? 3. What is the dryness fraction at the turbine outlet (at D) and the specific enthalpy at this point? 4. What is the power delivered by the turbine? 5. What is the power of the boiler? 6. What is the power of the pump? 7. What is the efficiency of the power plant?**
+**Theoretical Power Plant**
 
+During the design of a power plant, a group of enthusiastic engineers is studying the possibility of having water follow a Carnot cycle. The heat released by coal combustion is transferred to a steam boiler. The steam is expanded in a turbine, which powers an electric generator.
+
+**From A to B** Water is compressed in an isentropic pump. At A, the liquid-vapor mixture is at a pressure of $0.04 bar (0.58 psi)$. At B, the water is in the saturated liquid state, at a pressure of $40 bar (580 psi)$.
+
+**From B to C** Water is heated at constant pressure $(40 bar)$ in the boiler. At C, the water is in the saturated vapor state.
+
+**From C to D** Water is expanded in an isentropic turbine. At D, the water is at the initial pressure, that is, 0.04 bar.
+
+**From D to A** Water is cooled in a condenser at constant pressure (0.04 bar).
+
+1. Sketch the elements of the circuit followed by the steam, and draw the process qualitatively on a temperature-entropy diagram, showing the saturation curve.
+
+2. What is the dryness fraction of the water when condensation is interrupted (at A)? What is the specific enthalpy at that point?
+
+3. What is the dryness fraction at the turbine outlet (at D) and the specific enthalpy at this point?
+
+4. What is the power delivered by the turbine?
+
+5. What is the power of the boiler?
+
+6. What is the power of the pump?
+
+7. What is the efficiency of the power plant?
 ```
 
 ```{solution} prob-8-12
@@ -1259,8 +1359,19 @@ The diagram is presented in figure 7.17 p. 202;
 :label: prob-8-13
 :enumerator: 8.13
 
-**Irreversible Heat Transfers A steam engine operates on a Carnot cycle, with a steady flow rate of $2 kg s^{-1}$, between the saturation points of water. The engine is designed to exploit a heat source at a moderate temperature $(300^{\circ}C)$, from the combustion of industrial waste, and it rejects heat into a river at a low temperature $(5^{\circ}C)$. The boiler has thick walls to reduce the impact of manufacturing imperfections and to withstand the high pressure of the water. This thickness imposes a significant temperature gradient across the walls, adding up to$10^{\circ}C$. The same applies to the condenser (also $10^{\circ}C$ across the walls). 1. What is the rate of increase of entropy of the {heat source + water} system? 2. What is the rate of increase of entropy of the {heat sink + water} system? 3. What is the power loss associated with this increase in entropy? 4. Which physical properties of the boiler wall material are most desirable to minimize this issue?**
+**Irreversible Heat Transfers**
 
+A steam engine operates on a Carnot cycle, with a steady flow rate of $2 kg s^{-1}$, between the saturation points of water. The engine is designed to exploit a heat source at a moderate temperature $(300^{\circ}C)$, from the combustion of industrial waste, and it rejects heat into a river at a low temperature $(5^{\circ}C)$.
+
+The boiler has thick walls to reduce the impact of manufacturing imperfections and to withstand the high pressure of the water. This thickness imposes a significant temperature gradient across the walls, adding up to $10^{\circ}C$. The same applies to the condenser (also $10^{\circ}C$ across the walls).
+
+1. What is the rate of increase of entropy of the {heat source + water} system?
+
+2. What is the rate of increase of entropy of the {heat sink + water} system?
+
+3. What is the power loss associated with this increase in entropy?
+
+4. Which physical properties of the boiler wall material are most desirable to minimize this issue?
 ```
 
 ```{solution} prob-8-13
@@ -1281,8 +1392,17 @@ of course not the only quality required of them… ).
 :label: prob-8-14
 :enumerator: 8.14
 
-**Irreversible Compressions and Expansions The team of engineers in charge of the engine from the previous problem (Carnot cycle operating between $290^{\circ}C$ and $15^{\circ}C$, problem 8.13) discovers that the compression and expansion phases are not reversible. The compressor does bring the water to a high temperature, but its energy consumption is $10 \%$ higher than expected. The turbine does bring the water to a low temperature, but it supplies$10 \%$ less work than expected. 1. What is the rate of increase of entropy of the steam in each of these two components? 2. By how much do the heat rejections increase? 3. What is the efficiency loss of the system compared to a reversible system?**
+**Irreversible Compressions and Expansions**
 
+The team of engineers in charge of the engine from the previous problem (Carnot cycle operating between $290^{\circ}C$ and $15^{\circ}C$, problem 8.13) discovers that the compression and expansion phases are not reversible.
+
+The compressor does bring the water to a high temperature, but its energy consumption is $10 \%$ higher than expected. The turbine does bring the water to a low temperature, but it supplies $10 \%$ less work than expected.
+
+1. What is the rate of increase of entropy of the steam in each of these two components?
+
+2. By how much do the heat rejections increase?
+
+3. What is the efficiency loss of the system compared to a reversible system?
 ```
 
 ```{solution} prob-8-14

@@ -494,8 +494,13 @@ We assume that for a reversible adiabatic process (without heat transfer and inf
 :label: prob-6-1
 :enumerator: 6.1
 
-**Engine Efficiency** The Diesel engine of an excavator has an efficiency of $40\%$ and delivers a continuous power of $60 kW$ (approximately $80 hp$). It is powered by fuel with a calorific value of $35 MJ kg^{-1}$. 1. What is the hourly fuel consumption of the machine? 2. What is the power rejected as heat in the exhaust pipe?
+**Engine Efficiency**
 
+The Diesel engine of an excavator has an efficiency of $40\%$ and delivers a continuous power of $60 kW$ (approximately $80 hp$). It is powered by fuel with a calorific value of $35 MJ kg^{-1}$.
+
+1. What is the hourly fuel consumption of the machine?
+
+2. What is the power rejected as heat in the exhaust pipe?
 ```
 
 ```{solution} prob-6-1
@@ -511,8 +516,9 @@ We assume that for a reversible adiabatic process (without heat transfer and inf
 :label: prob-6-2
 :enumerator: 6.2
 
-**Refrigerator Efficiency** A refrigerator with a cop of $1.2$ must extract $100 kJ$ from food placed in the cold chamber. How much electrical energy must be provided for this? How much heat will it have rejected at the end of the cooling process?
+**Refrigerator Efficiency**
 
+A refrigerator with a cop of $1.2$ must extract $100 kJ$ from food placed in the cold chamber. How much electrical energy must be provided for this? How much heat will it have rejected at the end of the cooling process?
 ```
 
 ```{solution} prob-6-2
@@ -527,8 +533,9 @@ $W_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +83.
 :label: prob-6-3
 :enumerator: 6.3
 
-**Heat Pump Efficiency** A heat pump with a cop of $3.1$ provides a power of $4000 W$ to an apartment. What is the electrical power required? What is the power absorbed from the atmosphere?
+**Heat Pump Efficiency**
 
+A heat pump with a cop of $3.1$ provides a power of $4000 W$ to an apartment. What is the electrical power required? What is the power absorbed from the atmosphere?
 ```
 
 ```{solution} prob-6-3
@@ -547,6 +554,16 @@ $\dot{W}_{\mathrm{net}}= \frac{-\dot{Q}_{\mathrm{out}}}{\eta _{\mathrm{heat\ pum
 
 A group of students, made thirsty by an endless thermodynamics class, prepares for the weekend by placing ten six-packs of bottles containing a beverage containing mostly mineral water in the refrigerator (figure 6.19). An experiment conducted on a bottle shows that it is made of $172 g$ of glass with a specific thermal capacity of $0.75 kJ kg^{-1}K^{-1}$, and that it contains $25 cL (8.45 fl oz)$ of liquid with a specific thermal capacity of $4.2 kJ kg^{-1}K^{-1}$. When they are inserted in the refrigerator, the packs are at room temperature $(19^{\circ}C$ or $66.2 ^{\circ} F)$. Four hours later, they have reached a temperature of $5^{\circ}C (41 ^{\circ} F)$.
 
+:::{figure} ../images/fig-6-19.svg
+:label: fig-6-19
+:enumerator: 6.19
+:alt: A pack of six bottles containing a liquid used to drown the exasperation resulting from the study of thermodynamics
+
+A pack of six bottles containing a liquid used to drown the exasperation resulting from the study of thermodynamics
+:::
+
+*Photo* CC-by *Moritz Barcelona*
+
 The refrigerator has an efficiency of $95 \%$. The imperfectly insulated walls of the refrigerator absorb heat from the room at a rate of $10 W$.
 
 1. How much electrical energy did the refrigerator receive during these four hours?
@@ -558,7 +575,6 @@ The local electricity grid operator applies a tariff of $0.15$ €$/(kW h)$.
 3. Has the room where the refrigerator is stored cooled down or warmed up?
 
 4. Will the room cool down if the refrigerator door is left open?
-
 ```
 
 ```{solution} prob-6-4
@@ -572,20 +588,17 @@ The local electricity grid operator applies a tariff of $0.15$ €$/(kW h)$.
 
 ```
 
-   :::{figure} ../images/fig-6-19.svg
-   :label: fig-6-19
-   :enumerator: 6.19
-   :alt: A pack of six bottles containing a liquid used to drown the exasperation resulting from the study of thermodynamics
-   
-   A pack of six bottles containing a liquid used to drown the exasperation resulting from the study of thermodynamics
-   :::
-
 ```{exercise}
 :label: prob-6-5
 :enumerator: 6.5
 
-**Operation of a Heat Pump** Describe the path followed by the fluid inside a heat pump, indicating the direction of heat flows and the location (inside/outside) of the different components. Why do we let the fluid expand in a valve instead of using a turbine that could supply work? (One can also practice by focusing on the cycles and configurations of an air conditioner, a refrigerator, or an engine: which part is heated and where?)
+**Operation of a Heat Pump**
 
+Describe the path followed by the fluid inside a heat pump, indicating the direction of heat flows and the location (inside/outside) of the different components.
+
+Why do we let the fluid expand in a valve instead of using a turbine that could supply work?
+
+(One can also practice by focusing on the cycles and configurations of an air conditioner, a refrigerator, or an engine: which part is heated and where?)
 ```
 
 ```{solution} prob-6-5
@@ -600,14 +613,15 @@ See §6.2.3 p. 154, and in particular figures 6.6, 6.7 and 6.8.
 :label: prob-6-6
 :enumerator: 6.6
 
-**Algebra** Show, starting from the definition of the efficiency of an air conditioner, that it can be expressed as the relation:
+**Algebra**
+
+Show, starting from the definition of the efficiency of an air conditioner, that it can be expressed as the relation:
 
 :::{math}
 \eta _{\mathrm{air\ conditioner}}= \frac{1}{\left|\dfrac{\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}}\right| - 1}
 :::
 
 (6/7) *(This demonstration will be useful in the next chapter (§7.5). One can also practice by attacking in the same way equations eq. 6/5 p. 159 and eq. 6/9 p. 161. Pay attention to absolute values!)*
-
 ```
 
 ```{solution} prob-6-6
@@ -622,8 +636,23 @@ $\eta _{\mathrm{conditioner}}\equiv \left|\frac{\dot{Q}_{\mathrm{in}}}{\dot{W}_{
 :label: prob-6-7
 :enumerator: 6.7
 
-**Cooling of a Wind Tunnel The cryogenic wind tunnel etw (for *European Transonic Windtunnel*, figure 6.20) allows the circulation of nitrogen in a closed circuit to observe flows around models. It allows reaching Mach $0.8$ at 4 bar and $-200^{\circ}C (58 psi$ and $-328 ^{\circ} F)$, using a $50 MW$ fan. The walls of the wind tunnel are highly insulated, so that its thermal transfers with the outside are negligible compared to other energy transfers. The nitrogen cooling system has a cop of $0.8$. When the wind tunnel is operating at full capacity, what power as work is received by the cooling system? What power is rejected as heat into the atmosphere? *Photo 1* CC-by-sa *by Commons User:Dantor Photo 2 by Fred Jones (NASA, public domain)***
+**Cooling of a Wind Tunnel**
 
+The cryogenic wind tunnel etw (for *European Transonic Windtunnel*, figure 6.20) allows the circulation of nitrogen in a closed circuit to observe flows around models. It allows reaching Mach $0.8$ at 4 bar and $-200^{\circ}C (58 psi$ and $-328 ^{\circ} F)$, using a $50 MW$ fan.
+
+:::{figure} ../images/fig-6-20.svg
+:label: fig-6-20
+:enumerator: 6.20
+:alt: Buildings of the etw (European Transonic Windtunnel) in Cologne and test section of the National Transonic Facility of NASA, of similar size and capabilities.
+
+Buildings of the etw (European Transonic Windtunnel) in Cologne and test section of the National Transonic Facility of NASA, of similar size and capabilities.
+:::
+
+*Photo 1* CC-by-sa *by Commons User:Dantor; Photo 2 by Fred Jones (NASA, public domain)*
+
+The walls of the wind tunnel are highly insulated, so that its thermal transfers with the outside are negligible compared to other energy transfers. The nitrogen cooling system has a cop of $0.8$.
+
+When the wind tunnel is operating at full capacity, what power as work is received by the cooling system? What power is rejected as heat into the atmosphere?
 ```
 
 ```{solution} prob-6-7
@@ -634,20 +663,43 @@ The $50 MW$ expended by the fan are entirely dissipated as friction in the wind 
 
 ```
 
-   :::{figure} ../images/fig-6-20.svg
-   :label: fig-6-20
-   :enumerator: 6.20
-   :alt: Buildings of the etw (European Transonic Windtunnel) in Cologne and test section of the National Transonic Facility of NASA, of similar size and capabilities.
-   
-   Buildings of the etw (European Transonic Windtunnel) in Cologne and test section of the National Transonic Facility of NASA, of similar size and capabilities.
-   :::
-
 ```{exercise}
 :label: prob-6-8
 :enumerator: 6.8
 
-**Electricity Generation With a Gas Turbine A gas turbine (in English the term *gas turbine* can be used to describe the engine as a whole) is set up to operate an electric generator (figure 6.21); it operates with a flow rate of $0.5 kg s^{-1}$ of atmospheric air. The gas is typically expanded (in the turbine, between C and D) to atmospheric pressure. *Diagram* CC-by-sa *Olivier Cleynen* • The air enters the machine at $20^{\circ}C (68 ^{\circ} F)$ and 1 bar; it is compressed (A $\rightarrow$ B) to 30 bar in the compressor. • The air then receives heat through combustion, at constant pressure (B $\rightarrow$ C), until its temperature reaches $1000^{\circ}C$. • Finally, the air is expanded in a turbine (C $\rightarrow$ D) until it reaches atmospheric pressure and is discharged outside. The compressor is mechanically powered by the turbine, and the shaft connecting them also drives the electric current generator. In order to quantify the maximum efficiency that could be achieved by the machine, we consider that the compressor and the turbine are reversible adiabatic (meaning that compression and expansion occur very slowly and without heat transfer). 1. Draw the process undergone by the air during one cycle on a pressure-volume diagram, qualitatively (that is, without showing numerical values). 2. At what temperature does the air exit the compressor? 3. What is the power of the compressor? 4. At what temperature is the air rejected into the atmosphere? What power is rejected as heat into the atmosphere? 5. What is the efficiency of the machine? 6. How do the four energy transfers of this theoretical machine compare to those of a real machine, where the compressor and the turbine cannot be reversible?**
+**Electricity Generation With a Gas Turbine**
 
+A gas turbine (in English the term *gas turbine* can be used to describe the engine as a whole) is set up to operate an electric generator (figure 6.21); it operates with a flow rate of $0.5 kg s^{-1}$ of atmospheric air.
+
+:::{figure} ../images/fig-6-21.jpg
+:label: fig-6-21
+:enumerator: 6.21
+:alt: A static gas turbine engine, in this configuration named turboshaft, powering an electric generator. The gas is typically expanded (in the turbine, between C and D) to atmospheric pressure.
+
+A static gas turbine engine, in this configuration named *turboshaft*, powering an electric generator. The gas is typically expanded (in the turbine, between C and D) to atmospheric pressure.
+:::
+
+*Diagram* CC-by-sa *Olivier Cleynen*
+
+- The air enters the machine at $20^{\circ}C (68 ^{\circ} F)$ and 1 bar; it is compressed (A $\rightarrow$ B) to 30 bar in the compressor.
+- The air then receives heat through combustion, at constant pressure (B $\rightarrow$ C), until its temperature reaches $1000^{\circ}C$.
+- Finally, the air is expanded in a turbine (C $\rightarrow$ D) until it reaches atmospheric pressure and is discharged outside.
+
+The compressor is mechanically powered by the turbine, and the shaft connecting them also drives the electric current generator.
+
+In order to quantify the maximum efficiency that could be achieved by the machine, we consider that the compressor and the turbine are reversible adiabatic (meaning that compression and expansion occur very slowly and without heat transfer).
+
+1. Draw the process undergone by the air during one cycle on a pressure-volume diagram, qualitatively (that is, without showing numerical values).
+
+2. At what temperature does the air exit the compressor?
+
+3. What is the power of the compressor?
+
+4. At what temperature is the air rejected into the atmosphere? What power is rejected as heat into the atmosphere?
+
+5. What is the efficiency of the machine?
+
+6. How do the four energy transfers of this theoretical machine compare to those of a real machine, where the compressor and the turbine cannot be reversible?
 ```
 
 ```{solution} prob-6-8
@@ -675,20 +727,29 @@ efficiency also decreases.
 
 ```
 
-   :::{figure} ../images/fig-6-21.jpg
-   :label: fig-6-21
-   :enumerator: 6.21
-   :alt: A static gas turbine engine, in this configuration named turboshaft, powering an electric generator. The gas is typically expanded (in the turbine, between C and D) to atmospheric pressure.
-   
-   A static gas turbine engine, in this configuration named *turboshaft*, powering an electric generator. The gas is typically expanded (in the turbine, between C and D) to atmospheric pressure.
-   :::
-
 ```{exercise}
 :label: prob-6-9
 :enumerator: 6.9
 
-**Cycle of a Steam Engine In a steam power plant, water circulates continuously through four components: • A quasi-adiabatic pump where water enters as saturated liquid and its pressure is raised from 0.5 bar to 40 bar; • A boiler where its temperature is raised to $650^{\circ}C$ at constant pressure; • A quasi-adiabatic turbine that allows the water to return to 0.5 bar while expending energy as work; • A condenser that cools the water at constant pressure $(0.5 bar)$ until its return to the pump. We accept the following assumptions: • At the turbine outlet, the steam is at a temperature of $110^{\circ}C$ (after chapter 8, we will be able to predict this outlet temperature); • The compression in the pump is reversible, and the density of water does not vary as it passes through it. 1. Draw the process undergone by the water on a pressure-volume diagram, qualitatively (that is, without showing numerical values) and showing the saturation curve. 2. What is the efficiency of the engine? 3. What would happen if, in order to eliminate heat rejection, we removed the condenser by connecting the pump inlet directly to the turbine outlet?**
+**Cycle of a Steam Engine**
 
+In a steam power plant, water circulates continuously through four components:
+
+- A quasi-adiabatic pump where water enters as saturated liquid and its pressure is raised from 0.5 bar to 40 bar;
+- A boiler where its temperature is raised to $650^{\circ}C$ at constant pressure;
+- A quasi-adiabatic turbine that allows the water to return to 0.5 bar while expending energy as work;
+- A condenser that cools the water at constant pressure $(0.5 bar)$ until its return to the pump.
+
+We accept the following assumptions:
+
+- At the turbine outlet, the steam is at a temperature of $110^{\circ}C$ (after chapter 8, we will be able to predict this outlet temperature);
+- The compression in the pump is reversible, and the density of water does not vary as it passes through it.
+
+1. Draw the process undergone by the water on a pressure-volume diagram, qualitatively (that is, without showing numerical values) and showing the saturation curve.
+
+2. What is the efficiency of the engine?
+
+3. What would happen if, in order to eliminate heat rejection, we removed the condenser by connecting the pump inlet directly to the turbine outlet?
 ```
 
 ```{solution} prob-6-9
@@ -715,8 +776,22 @@ impossible to add heat in the boiler. We would then effectively have a machine m
 :label: prob-6-10
 :enumerator: 6.10
 
-**Industrial Refrigeration A supermarket chain is seeking your expertise to assess the profitability of an ambitious project to renew a fleet of refrigerators. All supermarkets in the company use the same model of refrigerator. Its efficiency is $100 \%$. You travel to a representative supermarket, which allows you to take measurements and quantify the thermal transfers of the building. You highlight that: • The power absorbed as heat by the cold chambers of the refrigerators, averaged over the year, is $80 kW$. • In the winter, the building loses heat with an average power of $400 kW$. It is heated with a heat pump unit of cop $4$. • In the summer, the building absorbs heat with an average power of $160 kW$. It is cooled with an air conditioning unit of cop $0.9$. • During autumn and spring, the heating/cooling needs are almost negligible. The company is considering replacing its entire fleet of refrigerators with a model of $220 \%$ efficiency, which requires a significant investment. It has a total of 100 supermarkets and pays $0.15$ € per $kW h$ on average for electricity. What would be the annual financial savings generated by changing the refrigerator model?**
+**Industrial Refrigeration**
 
+A supermarket chain is seeking your expertise to assess the profitability of an ambitious project to renew a fleet of refrigerators.
+
+All supermarkets in the company use the same model of refrigerator. Its efficiency is $100 \%$.
+
+You travel to a representative supermarket, which allows you to take measurements and quantify the thermal transfers of the building. You highlight that:
+
+- The power absorbed as heat by the cold chambers of the refrigerators, averaged over the year, is $80 kW$.
+- In the winter, the building loses heat with an average power of $400 kW$. It is heated with a heat pump unit of cop $4$.
+- In the summer, the building absorbs heat with an average power of $160 kW$. It is cooled with an air conditioning unit of cop $0.9$.
+- During autumn and spring, the heating/cooling needs are almost negligible.
+
+The company is considering replacing its entire fleet of refrigerators with a model of $220 \%$ efficiency, which requires a significant investment. It has a total of 100 supermarkets and pays $0.15$ € per $kW h$ on average for electricity.
+
+What would be the annual financial savings generated by changing the refrigerator model?
 ```
 
 ```{solution} prob-6-10
@@ -735,8 +810,39 @@ must be compared to the required investment and the costs incurred (including th
 :label: prob-6-11
 :enumerator: 6.11
 
-**Operation of an AC Unit An air conditioner operates according to the circuit schematized in figure 6.22. The fluid used in the circuit is air (in practice, fluids that liquefy and evaporate within the machine are often used instead, but the operating principle remains the same). The air inside the circuit circulates in a steady flow. Both the compressor and the turbine are adiabatic and we consider them to be reversible. Heat transfers occur at constant pressure. When the air conditioner is started, the outside temperature and the inside temperature are both $86 ^{\circ} F (30^{\circ}C)$. The temperatures of the air inside the circuit are $T_{\mathrm{A}}= 68 ^{\circ} F = 20^{\circ}C, T_{\mathrm{B}}= 140 ^{\circ} F = 60^{\circ}C$, and $T_{\mathrm{C}}= 104 ^{\circ} F = 40^{\circ}C$. 1. Draw the process qualitatively (that is, without showing numerical values) on a pressure-volume diagram; and indicate the work and heat transfers. 2. What is the pressure ratio between A and B? 3. What is the temperature of the air at point D? 4. Calculate the specific powers for each of the four energy transfers, and thus calculate the efficiency of the air conditioner. 5. The owner wants to obtain a flow of cool air at $53.6 ^{\circ} F (12^{\circ}C)$ with a flow rate of $529.7 CFM (0.25 m^{3}s^{-1})$. What electrical power must be supplied to the air conditioner for this purpose? The air in the air conditioner circuit circulates in a steady flow (A $\rightarrow$ B $\rightarrow$ C $\rightarrow$ D $\rightarrow$ A), without ever leaving the machine. *Diagram* CC-by-sa *Olivier Cleynen* 6. What will be the minimum flow rate of outside air to be circulated in the outdoor section of the air conditioner? 7. During the winter, the owner wants to modify the air conditioner to turn it into a heat pump. Describe (qualitatively) a modification of the circuit for this purpose, and draw the process undergone by the air in the circuit on a new pressure-volume diagram, indicating the energy transfers.**
+**Operation of an AC Unit**
 
+An air conditioner operates according to the circuit schematized in figure 6.22. The fluid used in the circuit is air (in practice, fluids that liquefy and evaporate within the machine are often used instead, but the operating principle remains the same).
+
+:::{figure} ../images/fig-6-22.jpg
+:label: fig-6-22
+:enumerator: 6.22
+:alt: Schematic diagram of an air conditioner. The air in the air conditioner circuit circulates in a steady flow (A → B → C → D → A), without ever leaving the machine.
+
+Schematic diagram of an air conditioner. The air in the air conditioner circuit circulates in a steady flow (A $\rightarrow$ B $\rightarrow$ C $\rightarrow$ D $\rightarrow$ A), without ever leaving the machine.
+:::
+
+*Diagram* CC-by-sa *Olivier Cleynen*
+
+The air inside the circuit circulates in a steady flow. Both the compressor and the turbine are adiabatic and we consider them to be reversible. Heat transfers occur at constant pressure.
+
+When the air conditioner is started, the outside temperature and the inside temperature are both $86 ^{\circ} F (30^{\circ}C)$.
+
+The temperatures of the air inside the circuit are $T_{\mathrm{A}}= 68 ^{\circ} F = 20^{\circ}C, T_{\mathrm{B}}= 140 ^{\circ} F = 60^{\circ}C$, and $T_{\mathrm{C}}= 104 ^{\circ} F = 40^{\circ}C$.
+
+1. Draw the process qualitatively (that is, without showing numerical values) on a pressure-volume diagram; and indicate the work and heat transfers.
+
+2. What is the pressure ratio between A and B?
+
+3. What is the temperature of the air at point D?
+
+4. Calculate the specific powers for each of the four energy transfers, and thus calculate the efficiency of the air conditioner.
+
+5. The owner wants to obtain a flow of cool air at $53.6 ^{\circ} F (12^{\circ}C)$ with a flow rate of $529.7 CFM (0.25 m^{3}s^{-1})$. What electrical power must be supplied to the air conditioner for this purpose?
+
+6. What will be the minimum flow rate of outside air to be circulated in the outdoor section of the air conditioner?
+
+7. During the winter, the owner wants to modify the air conditioner to turn it into a heat pump. Describe (qualitatively) a modification of the circuit for this purpose, and draw the process undergone by the air in the circuit on a new pressure-volume diagram, indicating the energy transfers.
 ```
 
 ```{solution} prob-6-11
@@ -771,14 +877,6 @@ $\dot{m}_{\mathrm{external\,air\,min.}}= \dfrac{-\dot{Q}_{\mathrm{out\,air\,cond
 
 ```
 
-   :::{figure} ../images/fig-6-22.jpg
-   :label: fig-6-22
-   :enumerator: 6.22
-   :alt: Schematic diagram of an air conditioner. The air in the air conditioner circuit circulates in a steady flow (A → B → C → D → A), without ever leaving the machine.
-   
-   Schematic diagram of an air conditioner. The air in the air conditioner circuit circulates in a steady flow (A $\rightarrow$ B $\rightarrow$ C $\rightarrow$ D $\rightarrow$ A), without ever leaving the machine.
-   :::
-
 ```{exercise}
 :label: prob-6-12
 :enumerator: 6.12
@@ -787,13 +885,53 @@ $\dot{m}_{\mathrm{external\,air\,min.}}= \dfrac{-\dot{Q}_{\mathrm{out\,air\,cond
 
 A “conditioning pack” or simply “air pack” is a thermodynamic machine used in commercial aircraft to pressurize the fuselage and to maintain the temperature in the cockpit, cabin, and cargo holds at a comfortable level regardless of external conditions.
 
+:::{figure} ../images/fig-6-23.jpg
+:label: fig-6-23
+:enumerator: 6.23
+:alt: An ecs intended for a Comac C919, approximately 1.5 m in length.
+
+An ecs intended for a Comac C919, approximately $1.5 m$ in length.
+:::
+
+*Photo* CC-by-sa *Olivier Cleynen*
+
 The packs (often called ecs or acm, for Environment Control System and Air Cycle Machine) are often placed around the wing box in the unpressurized area of aircraft (figure 6.27). An interesting feature of their operation is that it is the air from the thermodynamic circuit itself that is inserted into the cabin for the passengers.
+
+:::{figure} ../images/fig-6-27.jpg
+:label: fig-6-27
+:enumerator: 6.27
+:alt: Air pack positioned at the wing root of a Sukhoi SuperJet SSJ100
+
+Air pack positioned at the wing root of a Sukhoi SuperJet SSJ100
+:::
+
+*Photo* CC-by-sa *A. Katranzhi*
 
 Here we study the heating and air conditioning functions of a conditioning pack: for this purpose, we model its operation in a simplified manner.
 
 The air intended for the cabin begins its journey at the inlet of the jet engines of the airplane (except when the airplane, on the ground, is connected to a source of conditioned or pressurized air). In the compressor of one of these engines, its pressure is multiplied by $5$ during an approximately adiabatic and reversible process; then it is led to the pack.
 
 As it enters the pack, this air passes through a heat exchanger where it loses heat (figure 6.24). This heat is extracted by a separate air flow, called ram: it is air from outside at atmospheric conditions, extracted and discharged under the fuselage. The cabin air and ram air circuits are at very different pressures and are never mixed.
+
+:::{figure} ../images/fig-6-24.jpg
+:label: fig-6-24
+:enumerator: 6.24
+:alt: Diagram representing the air arriving in the conditioning pack from the engines (en1 and en2) or the auxiliary power unit (apu) on the left.
+
+Diagram representing the air arriving in the conditioning pack from the engines (en1 and en2) or the auxiliary power unit (apu) on the left. This air exits into one of the three circuits A, B, or C after losing heat to the ram air.
+:::
+
+*Diagram* CC-0 *Olivier Cleynen*
+
+:::{figure} ../images/fig-6-26.jpg
+:label: fig-6-26
+:enumerator: 6.26
+:alt: The air intakes of the ram circuit at the wing box of a Boeing 747-8I.
+
+The air intakes of the ram circuit at the wing box of a Boeing 747-8I.
+:::
+
+*Photo* CC-by-sa *Olivier Cleynen*
 
 After passing through the heat exchanger, the air can follow three distinct circuits in the conditioning pack before reaching the cabin:
 
@@ -803,17 +941,40 @@ After passing through the heat exchanger, the air can follow three distinct circ
 
 The pack automatically controls the flow of outside air (ram) and selects the circuit for the air intended for the cabin to follow, in order to bring its temperature to the value requested by the crew in the cockpit (figure 6.28).
 
+:::{figure} ../images/fig-6-28.svg
+:label: fig-6-28
+:enumerator: 6.28
+:alt: Control interface of the ecs in the center of the upper panel of the cockpit of an Airbus A320 and the corresponding efis display panel.
+
+Control interface of the ecs in the center of the upper panel of the cockpit of an Airbus A320 and the corresponding efis display panel.
+:::
+
+*Photo* CC-by-sa *Olivier Cleynen*
+
 **Circuit A: heating in cold weather**
 
 In circuit A, the air intended for the cabin is simply expanded in a valve (figure 6.25) before being inserted into the cabin.
+
+:::{figure} ../images/fig-6-25.svg
+:label: fig-6-25
+:enumerator: 6.25
+:alt: Airflow regulation valve of an ecs intended for a Comac C919.
+
+Airflow regulation valve of an ecs intended for a Comac C919.
+:::
+
+*Photos 1 and 2* CC-0 *Olivier Cleynen*
 
 In the valve, the pressure drops sharply and the specific volume increases; however, no work or heat transfer occurs. This is a process known as a “Joule & Gay-Lussac expansion” (see §4.3.2 p. 90). The process is entirely irreversible.
 
 When the airplane is on the ground in cold weather conditions $(-35^{\circ}C, 1 bar$ or $-31 ^{\circ} F$ and $14.5 psi)$:
 
 1. What is the *maximum* temperature of the air that the pack can supply to the cabin? (for this, we will fully close the outside air ram circuit).
+
 2. Draw the process qualitatively on a pressure-volume diagram.
+
 3. What is the minimum flow rate of outside air required to circulate in the ram circuit in order to bring $0.5 kg/s$ of conditioned air at $24^{\circ}C (75 ^{\circ} F)$ into the cabin?
+
 4. Draw the process that the conditioned air would undergo on the pressure-volume diagram above.
 
 **Circuit B: cabin air conditioning in moderate weather**
@@ -823,10 +984,15 @@ In practice, it is possible to lower the temperature of the air intended for the
 When the external conditions are $20^{\circ}C, 1 bar (68 ^{\circ} F$ and $14.5 psi))$:
 
 5. At what temperature will the air enter the cabin if the ram circuit is closed?
+
 6. How much energy will be extracted from the air by the turbine?
+
 7. Draw the process undergone by the air on a pressure-volume diagram, qualitatively.
+
 8. What is the *minimum* temperature to which the circuit can bring the air intended for the cabin?
+
 9. How much energy will be extracted from the air by the turbine in that case?
+
 10. Draw the process on the pressure-volume diagram above.
 
 **Circuit C: cabin air conditioning in hot weather**
@@ -842,14 +1008,16 @@ It then passes again through a heat exchanger crossed by the ram air circuit.
 Finally, it is expanded in a turbine (in practice, this is the turbine used in circuit B) down to atmospheric pressure, and then fed into the cabin. We model the expansion as a reversible adiabatic process.
 
 11. Make a sketch of the path followed by the air through the conditioner and draw the process qualitatively on a pressure-volume diagram.
+
 12. At what temperature should the air be brought to in the second heat exchanger, before expansion, to obtain an air flow at $5^{\circ}C (41 ^{\circ} F)$ in the cabin?
+
 13. What is the work that the pack receives or supplies to operate in this case?
 
 **Conclusion**
 
 14. What is the cop of the heating system generated with circuit A in question 3?
-15. What is the cop of the air conditioning performed with circuit C in question 12?
 
+15. What is the cop of the air conditioning performed with circuit C in question 12?
 ```
 
 ```{solution} prob-6-12
@@ -918,53 +1086,3 @@ Circuit C
 A few final comments: 1) In reality, adiabatic processes are not reversible, which further reduces the efficiencies calculated here. 2) The low values of these efficiencies result from compromises made to reduce the size, complexity, and especially the weight of the onboard systems. In this application, the available power as work is high, pneumatic energy is widely available, and any excess in volume or weight has disproportionate consequences. 3) In more recent aircraft (referred to as *more electric*), such as the B787 and the A350, the packs are now powered by electricity rather than using the same air intended for the cabin.
 
 ```
-
-   :::{figure} ../images/fig-6-23.jpg
-   :label: fig-6-23
-   :enumerator: 6.23
-   :alt: An ecs intended for a Comac C919, approximately 1.5 m in length.
-   
-   An ecs intended for a Comac C919, approximately $1.5 m$ in length.
-   :::
-
-   :::{figure} ../images/fig-6-24.jpg
-   :label: fig-6-24
-   :enumerator: 6.24
-   :alt: Diagram representing the air arriving in the conditioning pack from the engines (en1 and en2) or the auxiliary power unit (apu) on the left.
-   
-   Diagram representing the air arriving in the conditioning pack from the engines (en1 and en2) or the auxiliary power unit (apu) on the left. This air exits into one of the three circuits A, B, or C after losing heat to the ram air.
-   :::
-
-   :::{figure} ../images/fig-6-25.svg
-   :label: fig-6-25
-   :enumerator: 6.25
-   :alt: Airflow regulation valve of an ecs intended for a Comac C919.
-   
-   Airflow regulation valve of an ecs intended for a Comac C919.
-   :::
-
-   :::{figure} ../images/fig-6-26.jpg
-   :label: fig-6-26
-   :enumerator: 6.26
-   :alt: The air intakes of the ram circuit at the wing box of a Boeing 747-8I.
-   
-   The air intakes of the ram circuit at the wing box of a Boeing 747-8I.
-   :::
-
-   :::{figure} ../images/fig-6-27.jpg
-   :label: fig-6-27
-   :enumerator: 6.27
-   :alt: Air pack positioned at the wing root of a Sukhoi SuperJet SSJ100
-   
-   Air pack positioned at the wing root of a Sukhoi SuperJet SSJ100
-   :::
-
-   :::{figure} ../images/fig-6-28.svg
-   :label: fig-6-28
-   :enumerator: 6.28
-   :alt: Control interface of the ecs in the center of the upper panel of the cockpit of an Airbus A320 and the corresponding efis display panel.
-   
-   Control interface of the ecs in the center of the upper panel of the cockpit of an Airbus A320 and the corresponding efis display panel.
-   :::
-
-*Photo* CC-by-sa *Olivier Cleynen*
