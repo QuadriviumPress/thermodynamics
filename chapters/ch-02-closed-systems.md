@@ -469,11 +469,11 @@ First, we need to fully know the law relating $p$ to $v$; then we will proceed w
 Now, we can calculate $k_{1}$:
 
 :::{math}
-p_{\mathrm{A}} v_{\mathrm{A}}^{k_{1}} = p_{\mathrm{B}} v_{\mathrm{B}}^{k_{1}}
-\qquad
-\left(\frac{v_{\mathrm{A}}}{v_{\mathrm{B}}}\right)^{k_{1}} = \frac{p_{\mathrm{B}}}{p_{\mathrm{A}}}
-\qquad
-k_{1} = \frac{\ln(p_{\mathrm{B}}/p_{\mathrm{A}})}{\ln(v_{\mathrm{A}}/v_{\mathrm{B}})} = \frac{\ln(1/12)}{\ln(0.833/5.867)} = 1.2733
+\begin{aligned}
+p_{\mathrm{A}} v_{\mathrm{A}}^{k_{1}} &= p_{\mathrm{B}} v_{\mathrm{B}}^{k_{1}} \\
+\left(\frac{v_{\mathrm{A}}}{v_{\mathrm{B}}}\right)^{k_{1}} &= \frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} \\
+k_{1} &= \frac{\ln(p_{\mathrm{B}}/p_{\mathrm{A}})}{\ln(v_{\mathrm{A}}/v_{\mathrm{B}})} = \frac{\ln(1/12)}{\ln(0.833/5.867)} = 1.2733
+\end{aligned}
 :::
 
 And with $k_{1}$, we can calculate $k_{2}= p_{\mathrm{A}}v_{\mathrm{A}}^{k_{1}}= 12 \times 10^{5}\times 0.833^{1.2733}= 9.514 \times 10^{5}\,\mathrm{u.si}$.
@@ -485,8 +485,12 @@ Although it may seem laborious, this approach of “we have a general model for 
 We can now quantitatively describe the properties during the process: $p v^{1.2733}= 9.514 \times 10^{5}$. We just have to carry out our usual integration:
 
 :::{math}
-w_{\mathrm{A}\rightarrow \mathrm{B}}= -\int _{\mathrm{A}}^{\mathrm{B}}p\,\mathrm{d}v = -k_{2}\int _{\mathrm{A}}^{\mathrm{B}}v^{-k_{1}}\,\mathrm{d}v = \frac{-9.514\times 10^{5}}{-0.2733}\left[v^{-0.2733}\right]_{0.833}^{5.867}
-= -1.513 \times 10^{6}\,\mathrm{J\,kg^{-1}}= -1513\,\mathrm{kJ\,kg^{-1}}.
+\begin{aligned}
+w_{\mathrm{A}\rightarrow \mathrm{B}}&= -\int _{\mathrm{A}}^{\mathrm{B}}p\,\mathrm{d}v \\
+&= -k_{2}\int _{\mathrm{A}}^{\mathrm{B}}v^{-k_{1}}\,\mathrm{d}v \\
+&= \frac{-9.514\times 10^{5}}{-0.2733}\left[v^{-0.2733}\right]_{0.833}^{5.867} \\
+&= -1.513 \times 10^{6}\,\mathrm{J\,kg^{-1}}= -1513\,\mathrm{kJ\,kg^{-1}}.
+\end{aligned}
 :::
 
 We multiply by the mass of the gas to obtain the work: $W_{\mathrm{A}\rightarrow \mathrm{B}}= m w_{\mathrm{A}\rightarrow \mathrm{B}}= -453.8\,\mathrm{J}$.

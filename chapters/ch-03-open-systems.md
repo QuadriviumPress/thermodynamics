@@ -172,7 +172,11 @@ At this point, we have covered all of the energy forms that can be observed cros
 :::{math}
 :label: eq-3-8
 :enumerator: 3/8
-\dot{Q}_{1\rightarrow 2}+\dot{W}_{1\rightarrow 2}+ (\dot{W}_{\mathrm{insertion}}+\dot{U}_{1}+\dot{E}_{\mathrm{mech}1}) + (\dot{W}_{\mathrm{extraction}}+\dot{U}_{2}+\dot{E}_{\mathrm{mech}2}) = 0
+\begin{aligned}
+&\dot{Q}_{1\rightarrow 2}+\dot{W}_{1\rightarrow 2} \\
+&\quad + (\dot{W}_{\mathrm{insertion}}+\dot{U}_{1}+\dot{E}_{\mathrm{mech}1}) \\
+&\quad + (\dot{W}_{\mathrm{extraction}}+\dot{U}_{2}+\dot{E}_{\mathrm{mech}2}) = 0
+\end{aligned}
 :::
 
 where all terms are expressed in watts.
@@ -489,10 +493,15 @@ The process can be drawn qualitatively on a pressure-volume diagram as follows:
 Here the specific volume is a function of pressure: we have $v = \left(\frac{k}{p}\right)^{\frac{1}{1.35}}= k^{\frac{1}{1.35}} p^{-\frac{1}{1.35}}$. We start from equation 3/23:
 
 :::{math}
-\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}\int _{\mathrm{A}}^{\mathrm{B}}v\,\mathrm{d}p =\dot{m}\, k^{\frac{1}{1.35}} \int _{\mathrm{A}}^{\mathrm{B}}p^{-\frac{1}{1.35}}\,\mathrm{d}p =\dot{m}\, k^{\frac{1}{1.35}} \left[\frac{1}{-\frac{1}{1.35}+1}\,p^{-\frac{1}{1.35}+1}\right]_{p_{\mathrm{A}}}^{p_{\mathrm{B}}}
-= \dot{m}\,(p_{\mathrm{A}} v_{\mathrm{A}}^{1.35})^{\frac{1}{1.35}}\frac{1}{0.25926}\left[p^{0.25926}\right]_{p_{\mathrm{A}}}^{p_{\mathrm{B}}}
-= 2\,(1\times 10^{5}\times 0.8^{1.35})^{\frac{1}{1.35}}\frac{1}{0.25926}\left[(20\times 10^{5})^{0.25926}-(1\times 10^{5})^{0.25926}\right]
-= +7.247 \times 10^{5}\,\mathrm{W} = +724.7\,\mathrm{kW}.
+\begin{aligned}
+\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}&= \dot{m}\int _{\mathrm{A}}^{\mathrm{B}}v\,\mathrm{d}p \\
+&= \dot{m}\, k^{\frac{1}{1.35}} \int _{\mathrm{A}}^{\mathrm{B}}p^{-\frac{1}{1.35}}\,\mathrm{d}p \\
+&= \dot{m}\, k^{\frac{1}{1.35}} \left[\frac{1}{-\frac{1}{1.35}+1}\,p^{-\frac{1}{1.35}+1}\right]_{p_{\mathrm{A}}}^{p_{\mathrm{B}}} \\
+&= \dot{m}\,(p_{\mathrm{A}} v_{\mathrm{A}}^{1.35})^{\frac{1}{1.35}}\frac{1}{0.25926}\left[p^{0.25926}\right]_{p_{\mathrm{A}}}^{p_{\mathrm{B}}} \\
+&= 2\,(1\times 10^{5}\times 0.8^{1.35})^{\frac{1}{1.35}}\frac{1}{0.25926} \\
+&\quad \times \left[(20\times 10^{5})^{0.25926}-(1\times 10^{5})^{0.25926}\right] \\
+&= +7.247 \times 10^{5}\,\mathrm{W} = +724.7\,\mathrm{kW}.
+\end{aligned}
 :::
 
 Here the key is to correctly describe the function $v_{(p)}$ before proceeding with the integration.

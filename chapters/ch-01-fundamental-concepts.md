@@ -237,7 +237,8 @@ The student’s mechanical energy changed by
 
 $$
 \begin{aligned}
-\Delta E_{m}= E_{m2}- E_{m1}= m(e_{m2}- e_{m1}) &= m\bigl[g(z_{2}- z_{1}) + \tfrac{1}{2}(C_{2}^{2}- C_{1}^{2})\bigr] \\
+\Delta E_{m}&= E_{m2}- E_{m1}= m(e_{m2}- e_{m1}) \\
+&= m\bigl[g(z_{2}- z_{1}) + \tfrac{1}{2}(C_{2}^{2}- C_{1}^{2})\bigr] \\
 &= 70 \Bigl[9.81(490 - 540) + \tfrac{1}{2}\bigl(\bigl(\tfrac{45\times 10^{3}}{3600}\bigr)^{2} - \bigl(\tfrac{10\times 10^{3}}{3600}\bigr)^{2}\bigr)\Bigr] \\
 &= 70 [-490.5 + 74.3] = -2.91 \times 10^{4}\,\mathrm{J} = -29.1\,\mathrm{kJ}.
 \end{aligned}
@@ -318,11 +319,10 @@ The work done is obtained using equation 1/11, making sure to set the boundaries
 
 :::{math}
 \begin{aligned}
-W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int_{\mathrm{A}}^{\mathrm{B}} F_{(l)}\, dl
-&= -\int_{0.30}^{0.05} 6 \times 10^{3}\, dl
-= -6\times 10^{3}[l]_{0.30}^{0.05}
-= -6\times 10^{3}(0.05-0.30)
-= +1.5\times 10^{3}\,\mathrm{J} = +1.5\,\mathrm{kJ}.
+W_{\mathrm{A}\rightarrow \mathrm{B}}&= -\int_{\mathrm{A}}^{\mathrm{B}} F_{(l)}\, dl \\
+&= -\int_{0.30}^{0.05} 6 \times 10^{3}\, dl \\
+&= -6\times 10^{3}[l]_{0.30}^{0.05} = -6\times 10^{3}(0.05-0.30) \\
+&= +1.5\times 10^{3}\,\mathrm{J} = +1.5\,\mathrm{kJ}.
 \end{aligned}
 :::
 
@@ -347,11 +347,10 @@ The work done is still obtained using equation 1/11, and the integral is only sl
 
 :::{math}
 \begin{aligned}
-W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int_{0.30}^{0.05} (9 \times 10^{3}- 14 \times 10^{3}l)\, dl
+W_{\mathrm{A}\rightarrow \mathrm{B}}&= -\int_{0.30}^{0.05} (9 \times 10^{3}- 14 \times 10^{3}l)\, dl \\
 &= -\bigl[9 \times 10^{3}l - 7 \times 10^{3}l^{2}\bigr]_{0.30}^{0.05} \\
-&= -10^{3}\bigl[9l - 7l^{2}\bigr]_{0.30}^{0.05}
-= -10^{3}(0.4325 - 2.07)
-= +1.6375 \times 10^{3}\,\mathrm{J} = +1.638\,\mathrm{kJ}.
+&= -10^{3}\bigl[9l - 7l^{2}\bigr]_{0.30}^{0.05} = -10^{3}(0.4325 - 2.07) \\
+&= +1.6375 \times 10^{3}\,\mathrm{J} = +1.638\,\mathrm{kJ}.
 \end{aligned}
 :::
 
@@ -374,10 +373,10 @@ The work done is still obtained using equation 1/11:
 
 :::{math}
 \begin{aligned}
-W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int_{0.30}^{0.05} (14\times 10^{3}-12 \times 10^{3}l^{0.3})\, dl
+W_{\mathrm{A}\rightarrow \mathrm{B}}&= -\int_{0.30}^{0.05} (14\times 10^{3}-12 \times 10^{3}l^{0.3})\, dl \\
 &= -10^{3}\Bigl[14 l - \frac{12}{1.3} l^{1.3}\Bigr]_{0.30}^{0.05} \\
-&= -10^{3}(0.5121 - 2.2703)
-= +1.7582 \times 10^{3}\,\mathrm{J} = +1.758\,\mathrm{kJ}.
+&= -10^{3}(0.5121 - 2.2703) \\
+&= +1.7582 \times 10^{3}\,\mathrm{J} = +1.758\,\mathrm{kJ}.
 \end{aligned}
 :::
 

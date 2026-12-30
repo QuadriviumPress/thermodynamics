@@ -597,7 +597,12 @@ w_{\mathrm{A}\rightarrow \mathrm{B}}\approx v_{L}(p_{\mathrm{B}}-p_{\mathrm{A}})
 (equation 9/4). In contrast, doing the same with air requires a minimum specific power of
 
 :::{math}
-w_{\mathrm{A}\rightarrow \mathrm{B}}= c_{p}\Delta T = c_{p}\bigl(T_{\mathrm{A}}(p_{\mathrm{B}}/p_{\mathrm{A}})^{\frac{\gamma-1}{\gamma}}- T_{\mathrm{A}}\bigr) = 1005 \bigl(283.15 \times 10^{\frac{0.4}{1.4}}- 283.15\bigr) = 265\,\mathrm{kJ\,kg^{-1}}
+\begin{aligned}
+w_{\mathrm{A}\rightarrow \mathrm{B}}&= c_{p}\Delta T \\
+&= c_{p}\bigl(T_{\mathrm{A}}(p_{\mathrm{B}}/p_{\mathrm{A}})^{\frac{\gamma-1}{\gamma}}- T_{\mathrm{A}}\bigr) \\
+&= 1005 \bigl(283.15 \times 10^{\frac{0.4}{1.4}}- 283.15\bigr) \\
+&= 265\,\mathrm{kJ\,kg^{-1}}
+\end{aligned}
 :::
 
 (equations 4/34 and 4/37), almost three hundred times more!
