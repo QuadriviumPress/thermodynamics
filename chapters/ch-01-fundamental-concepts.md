@@ -172,10 +172,6 @@ A combustion chamber in a jet engine must supply a specific power $q_{\mathrm{co
 
 A power $\dot{Q}_{\mathrm{comb}.1}=\dot{m}_{1}q_{\mathrm{comb}.}= 0.5 \times 300 \times 10^{3}= 150 \times 10^{3}\,\mathrm{W} = 150\,\mathrm{kW}$ will be required in the first case, and $\dot{Q}_{\mathrm{comb}.2}=\dot{m}_{2}q_{\mathrm{comb}.}= 300\,\mathrm{kW}$ in the second case.
 
-````
-
-````{prf:example}
-
 Power $\dot{Q}$ and mass flow $\dot{m}$ are written with a dot (flow in time) but not the specific power as heat $q$, which is measured in $\mathrm{J\,kg^{-1}}$ just like specific heat.
 
 Thanks to the concepts of specific energy and specific power, we can compare the same physical process (air heated up by combustion) in this example with the previous one, in two very different machines.

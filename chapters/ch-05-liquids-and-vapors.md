@@ -462,10 +462,6 @@ What is the boiling temperature of water when the pressure is 3 bar?
 
 Water is boiling, so it is at saturation (liquid-vapor mixture). We refer to Steam Table 3 (excerpt in table 5.4) where the data is sorted by pressure. At $0.3\,\mathrm{MPa}$, the saturation temperature is $133.52\,{}^{\circ}\mathrm{C}$.
 
-````
-
-````{prf:example}
-
 As long as the water continues to boil or condense, it will remain at $133.52\,{}^{\circ}\mathrm{C}$. In order to achieve boiling at a different temperature, the pressure must be adjusted.
 
 ````

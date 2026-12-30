@@ -462,13 +462,9 @@ A pump slowly compresses $2\,\mathrm{kg\,s^{-1}}\ (4.41\,\mathrm{lb/s})$ of wate
 
 The process can be drawn qualitatively (that is, without showing numerical values) on a pressure-volume diagram as follows:
 
-````
-
 :::{figure} ../images/art-p069-1.jpg
 :alt: Pressure rises vertically from A to B at constant specific volume.
 :::
-
-````{prf:example}
 
 We use equation 3/23, being cautious with the units. Since $v$ is independent of $p$, integration is straightforward: $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}\int ^{\mathrm{B}}_{\mathrm{A}}vdp =\dot{m} v_{L}\int ^{\mathrm{B}}_{\mathrm{A}}dp =\dot{m} v_{L}[p]^{p_{\mathrm{B}}}_{p_{\mathrm{A}}}= 2 \times 10^{-3}(20 \times 10^{5}- 1 \times 10^{5}) = +3.8 \times 10^{3}\,\mathrm{W} = +3.8\,\mathrm{kW}$.
 
@@ -486,9 +482,9 @@ A compressor slowly compresses an air flow of $2\,\mathrm{kg\,s^{-1}}$ from 1 ba
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
-````
-
-````{prf:example}
+:::{figure} ../images/art-p069-2.jpg
+:alt: The compression curve rises from A to B and steepens as specific volume decreases.
+:::
 
 Here the specific volume is a function of pressure: we have $v = \left(\frac{k}{p}\right)^{\frac{1}{1.35}}= k^{\frac{1}{1.35}} p^{-\frac{1}{1.35}}$. We start from equation 3/23:
 
@@ -534,23 +530,15 @@ What will be the shape of the processes on a pressure-volume diagram?
 
 If the processes occur infinitely slowly, the pressure and specific volume always pass through the same values during the back-and-forth movements:
 
-````
-
 :::{figure} ../images/art-p071-1.jpg
 :alt: Compression and expansion retrace one pressure–specific volume curve. A, C and E coincide, as do B, D and F.
 :::
 
-````{prf:example}
-
 However, if the processes are carried out with realistic speed, at each trip the final specific volume is larger than it would have been during a slow trip:
-
-````
 
 :::{figure} ../images/art-p071-2.jpg
 :alt: Successive compression and expansion curves shift to the right. C has a greater specific volume than A at the same pressure.
 :::
-
-````{prf:example}
 
 Thus, the properties gradually shift on the pressure-volume diagram. Unless the processes are infinitely slow, running the compressor requires more energy than the turbine is able to provide. This excess energy is absorbed by the air, increasing its internal energy and temperature.
 

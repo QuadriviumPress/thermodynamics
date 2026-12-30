@@ -311,13 +311,9 @@ A closed system consists of an empty box in which there is a spring. The pressur
 
 The process can be drawn qualitatively (that is, without showing numerical values) on a pressure-volume diagram as follows:
 
-````
-
 :::{figure} ../images/art-p038-1.jpg
 :alt: A horizontal arrow from A to B points left as volume decreases at constant pressure.
 :::
-
-````{prf:example}
 
 Starting from equation 2/14: $W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int ^{\mathrm{B}}_{\mathrm{A}}pdV = -p_{\mathrm{cst}.}\int ^{\mathrm{B}}_{\mathrm{A}}dV = p_{\mathrm{cst}.}[V]^{V_{\mathrm{B}}}_{V_{\mathrm{A}}}= -10^{5}(1 \times 10^{-3}- 2 \times 10^{-3}) = +100\,\mathrm{J}.$
 
@@ -333,13 +329,9 @@ A closed system has an internal pressure related to its volume by the relation $
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
-````
-
 :::{figure} ../images/art-p038-2.jpg
 :alt: Pressure increases linearly as volume decreases from A to B.
 :::
-
-````{prf:example}
 
 Once again, starting from equation 2/14: $W_{\mathrm{A}\rightarrow \mathrm{B}}= -\int ^{\mathrm{B}}_{\mathrm{A}}pdV = -\int _{\mathrm{A}}^{\mathrm{B}}(7 \times 10^{5}-2 \times 10^{8}V) dV = -[7 \times 10^{5}V - \frac{1}{2}2 \times 10^{8}V^{2}]^{V_{\mathrm{B}}}_{V_{\mathrm{A}}}= -(700 - 100 - 1400 + 400) = +400\,\mathrm{J}$ (positive: work received by the system).
 
@@ -444,19 +436,11 @@ A gas in a cylinder is slowly compressed by a piston. It is observed that its pr
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
-````
-
 :::{figure} ../images/art-p041-1.jpg
 :alt: The compression curve from A to B steepens as volume decreases and pressure rises.
 :::
 
-````{prf:example}
-
 First, we need to calculate the value of $k$ to determine quantitatively the relation between $p$ and $v$. We obtain it with the initial conditions: $k = p_{\mathrm{A}}v^{1.2}_{\mathrm{A}}= 10^{5}\times 1^{1.2}= 10^{5}\,\mathrm{u.si}$.
-
-````
-
-````{prf:example}
 
 The physical quantity represented by $k$ is confusing: it is measured in $\mathrm{Pa\,m^{3.6}\,kg^{-1.2}}$. This is not important for us, and it is sufficient (after properly converting the input units to si!) to indicate “in si units” or $u.$si.
 
@@ -476,13 +460,9 @@ A mass of 0.3 grams of pressurized gas in a cylinder is slowly expanded as a pis
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
-````
-
 :::{figure} ../images/art-p042-1.jpg
 :alt: The expansion curve descends from A to B. Pressure falls most rapidly at small volumes.
 :::
-
-````{prf:example}
 
 First, we need to fully know the law relating $p$ to $v$; then we will proceed with the integration $-\int pdv$ during the process to calculate the work. Let us start by calculating the specific volumes at the start and end: $v_{\mathrm{A}}= \frac{V_{\mathrm{A}}}{m} = \frac{0.25\times 10^{-3}}{0.3\times 10^{-3}} = 0.833\,\mathrm{m^{3}\,kg^{-1}}$. Similarly, $v_{\mathrm{B}}= \frac{V_{\mathrm{B}}}{m} = 5.867\,\mathrm{m^{3}\,kg^{-1}}$.
 
@@ -624,23 +604,15 @@ What will the processes look like on a pressure-volume diagram?
 
 During slow processes, the pressure always passes through the same values during the back-and-forth movements:
 
-````
-
 :::{figure} ../images/art-p047-1.jpg
 :alt: Compression and expansion retrace one pressure–specific volume curve. A, C and E coincide, as do B, D and F.
 :::
 
-````{prf:example}
-
 However, when the movements are fast, at the end of each trip the final pressure is greater than it would have been with a slow movement:
-
-````
 
 :::{figure} ../images/art-p047-2.jpg
 :alt: Each rapid compression and expansion follows a different curve. The pressure at C is higher than at A for the same specific volume.
 :::
-
-````{prf:example}
 
 Thus, the pressure gradually rises on the pressure-volume diagram: the excess work invested during compressions, and the lack of work recovered during expansion, result in an increase in the internal energy of the gas, whose temperature continuously rises.
 

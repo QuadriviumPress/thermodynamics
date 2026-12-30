@@ -314,13 +314,9 @@ A turbine with an isentropic efficiency of $85 \%$ receives $35\,\mathrm{kg\,s^{
 
 The process can be drawn qualitatively on a temperature-entropy diagram as follows:
 
-````
-
 :::{figure} ../images/art-p248-1.jpg
 :alt: The vertical path from A reaches B prime inside the dome. The actual expansion curves right to B at greater entropy on the same isobar.
 :::
-
-````{prf:example}
 
 We start by imagining that we are equipped –a thermodynamicist’s irrepressible dream!– with an isentropic turbine between these same pressures. In Steam Table 1 at $4\,\mathrm{MPa}$, we read $h_{\mathrm{A}}= 3674.9\,\mathrm{kJ\,kg^{-1}}$ and $s_{\mathrm{A}}= 7.3705\,\mathrm{kJ\,K^{-1}\,kg^{-1}}$. The steam at the outlet of this hypothetical turbine (at B’) has the same entropy: $s_{\mathrm{B}^{'}}= s_{\mathrm{A}}$, and we observe that $s_{\mathrm{B}^{'}}< s_{V0.05\,\mathrm{MPa}}$: the water is partially condensed. The calculation of the dryness fraction (§5.3.3) allows us to calculate the value of its enthalpy: $h_{\mathrm{B}^{'}}= h_{L0.05\,\mathrm{MPa}}+ \frac{s_{\mathrm{B}'}-s_{L0.05\,\mathrm{MPa}}}{s_{LV0.05\,\mathrm{MPa}}}h_{LV0.05\,\mathrm{MPa}}= 2566.3\,\mathrm{kJ\,kg^{-1}}$.
 

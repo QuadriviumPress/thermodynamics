@@ -417,13 +417,9 @@ How much does the entropy of a mass of air of $0.5\,\mathrm{kg}$ change when it 
 
 The process can be drawn qualitatively on a temperature-entropy diagram as follows:
 
-````
-
 :::{figure} ../images/art-p218-1.jpg
 :alt: At 50 degrees Celsius the arrow runs left from A at 1 bar to B at 5 bar as entropy decreases.
 :::
-
-````{prf:example}
 
 In order to quantify $\Delta S$ we start from equation 8/11, $\Delta s = c_{p}\ln \frac{T_{B}}{T_{A}} - R\ln \frac{p_{B}}{p_{A}}$ and here $T_{B}= T_{A}$. We thus have $\Delta s = -R\ln \frac{p_{B}}{p_{A}} = 287 \ln \frac{5}{1} = -461.9\,\mathrm{J\,K^{-1}\,kg^{-1}}$. The change in entropy is $\Delta S = m \Delta s = 0.5 \times -461.9 = -231\,\mathrm{J\,K^{-1}}$.
 
@@ -441,13 +437,9 @@ How much does the temperature of air change when adiabatically and reversibly ex
 
 The process can be drawn qualitatively on a temperature-entropy diagram as follows:
 
-````
-
 :::{figure} ../images/art-p218-2.jpg
 :alt: A vertical line connects A at 30 bar to B at 1 bar. Temperature falls at constant specific entropy.
 :::
-
-````{prf:example}
 
 In order to quantify $\Delta S$ we again start from equation 8/11: $\Delta s = c_{p}\ln \frac{T_{\mathrm{B}}}{T_{\mathrm{A}}} - R\ln \frac{p_{\mathrm{B}}}{p_{\mathrm{A}}}$ and here $\Delta s = 0$:
 
@@ -547,19 +539,11 @@ We slowly heat $2\,\mathrm{kg}\ (4.4\,\mathrm{lb})$ of saturated liquid water at
 
 A quick look at the steam tables allows us to draw the process qualitatively on a temperature-entropy diagram as follows:
 
-````
-
 :::{figure} ../images/art-p221-2.jpg
 :alt: A horizontal line crosses the saturation dome from A on the liquid boundary to B in the superheated region.
 :::
 
-````{prf:example}
-
 Since the process is reversible, we can calculate $Q_{\mathrm{A}\rightarrow \mathrm{B}}$ by integrating the term $T ds$ between A and B. We read $s_{\mathrm{A}}$ in Steam Table 2: $s_{\mathrm{A}}= s_{L300\,{}^{\circ}\mathrm{C}}= 3.2552\,\mathrm{kJ\,kg^{-1}\,K^{-1}}$. At the end, the specific volume is $v_{\mathrm{B}}= \frac{V_{\mathrm{B}}}{m} = \frac{2}{2} = 1\,\mathrm{m^{3}\,kg^{-1}}$; in order to obtain $s_{\mathrm{B}}$ we must interpolate between two blocks of Steam Table 1 (between $0.2\,\mathrm{MPa}$ and $0.4\,\mathrm{MPa}$ at $300\,{}^{\circ}\mathrm{C})$. Let $y \equiv \frac{v_{\mathrm{B}}-v_{300\,{}^{\circ}\mathrm{C} \& 0.2\,\mathrm{MPa}}}{v_{300\,{}^{\circ}\mathrm{C} \& 0.4\,\mathrm{MPa}}-v_{300\,{}^{\circ}\mathrm{C} \& 0.2\,\mathrm{MPa}}}= \frac{1-1.3162}{0.65489-1.3162}= 0.4781$ and correspondingly, $s_{\mathrm{B}}= s_{300\,{}^{\circ}\mathrm{C} \& 0.2\,\mathrm{MPa}}+ y(s_{300\,{}^{\circ}\mathrm{C} \& 0.4\,\mathrm{MPa}}- s_{300\,{}^{\circ}\mathrm{C} \& 0.2\,\mathrm{MPa}}) = 7.8941 +0.4781(7.5677 - 7.8941) = 7.738\,\mathrm{kJ\,K^{-1}\,kg^{-1}}$.
-
-````
-
-````{prf:example}
 
 We can finally calculate $q_{\mathrm{A}\rightarrow \mathrm{B}}$ with equation 8/8: $Q_{\mathrm{A}\rightarrow \mathrm{B}}= \int ^{2}_{1}T dS = m T \Delta s = 2 \times (300 + 273.15) \times (7.738 - 3.2552) = +5139\,\mathrm{kJ}$.
 
@@ -575,13 +559,9 @@ In a turbine, steam undergoes a reversible adiabatic (isentropic) expansion. The
 
 A final look at the steam tables allows us to draw the process qualitatively on a temperature-entropy diagram as follows:
 
-````
-
 :::{figure} ../images/art-p222-1.jpg
 :alt: A vertical arrow descends from A outside the saturation dome to B inside it at constant entropy.
 :::
-
-````{prf:example}
 
 Here $q_{\mathrm{A}\rightarrow \mathrm{B}}= 0$ because the turbine is adiabatic, and we are looking for $w_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta h$. Therefore, we need to find a way to quantify $h_{\mathrm{B}}$.
 
@@ -754,11 +734,11 @@ Therefore, we have $\Delta s > \int _{\mathrm{X}}^{\mathrm{Y}}\left(\frac{\delta
 
 The process can be drawn qualitatively on a temperature-entropy diagram as follows:
 
-````
-
 :::{figure} ../images/art-p227-1.jpg
 :alt: A dashed curve descends from X to Y as entropy increases and temperature drops.
 :::
+
+````
 
 ````{prf:example}
 :label: ex-8-9
