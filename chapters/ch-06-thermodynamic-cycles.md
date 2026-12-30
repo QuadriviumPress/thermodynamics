@@ -266,11 +266,11 @@ According to definition 6/3, the efficiency $\eta _{\mathrm{engine}}$ of the the
 :label: ex-6-1
 :enumerator: 6.1
 
-A car engine receives $100 kW$ in the form of heat from gasoline combustion; it supplies $55 kW$ as work at the transmission shaft. What is its efficiency?
+A car engine receives $100\,\mathrm{kW}$ in the form of heat from gasoline combustion; it supplies $55\,\mathrm{kW}$ as work at the transmission shaft. What is its efficiency?
 
 The efficiency is $\eta _{\mathrm{engine}}= \left|\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}}\right| = \left|\frac{-55 \times 10^{3}}{+100 \times 10^{3}}\right| = 0.55 = 55 \%$.
 
-This engine rejects $\dot{Q}_{\mathrm{out}}= -\dot{W}_{\mathrm{net}}-\dot{Q}_{\mathrm{in}}= -(-55 \times 10^{3}) - 100 \times 10^{3}= -45 kW$ as heat. Most of this energy is carried away with the exhaust gases.
+This engine rejects $\dot{Q}_{\mathrm{out}}= -\dot{W}_{\mathrm{net}}-\dot{Q}_{\mathrm{in}}= -(-55 \times 10^{3}) - 100 \times 10^{3}= -45\,\mathrm{kW}$ as heat. Most of this energy is carried away with the exhaust gases.
 
 Since one must always supply at least as much heat $\dot{Q}_{\mathrm{in}}$ as the engine outputs in work $\dot{W}_{\mathrm{net}}$, the efficiency of an engine will always necessarily be less than $1$.
 
@@ -317,11 +317,11 @@ Energy transfers associated with a refrigerator or an air conditioner. We aim to
 :label: ex-6-2
 :enumerator: 6.2
 
-A refrigerator receives an electrical power of $100 W$; it extracts heat from the cold chamber with a power of $120 W$. What is its efficiency?
+A refrigerator receives an electrical power of $100\,\mathrm{W}$; it extracts heat from the cold chamber with a power of $120\,\mathrm{W}$. What is its efficiency?
 
 The efficiency (or cop) is $\eta _{\mathrm{refrigerator}}= \left|\frac{\dot{Q}_{\mathrm{in}}}{\dot{W}_{\mathrm{net}}}\right| = \left|\frac{+120}{+100}\right| = 1.2 = 120 \%$.
 
-This refrigerator rejects $\dot{Q}_{\mathrm{out}}= -\dot{W}_{\mathrm{net}}-\dot{Q}_{\mathrm{in}}= -100 - 120 = -220 W$ outside of the cold chamber (usually, within the building itself).
+This refrigerator rejects $\dot{Q}_{\mathrm{out}}= -\dot{W}_{\mathrm{net}}-\dot{Q}_{\mathrm{in}}= -100 - 120 = -220\,\mathrm{W}$ outside of the cold chamber (usually, within the building itself).
 
 Household refrigerators and air conditioners often have efficiencies greater than 1, but depending on the desired temperatures, the efficiency can indeed be lower.
 
@@ -362,7 +362,7 @@ The efficiency $\eta _{\mathrm{heat} \mathrm{pump}}$ of the heat pump, also know
 :label: ex-6-3
 :enumerator: 6.3
 
-A heat pump receives an electrical power of $100 W$; it heats the inside of a room with a power of $350 W$. What is its efficiency?
+A heat pump receives an electrical power of $100\,\mathrm{W}$; it heats the inside of a room with a power of $350\,\mathrm{W}$. What is its efficiency?
 
 The heat pump rejects more energy as heat than it receives as work – that is its whole purpose. If the cop were equal to or less than 1, it would be more economical and much simpler to use an electric heater instead.
 
@@ -472,9 +472,9 @@ Crankcase intake system. The intake air, laden with fuel for combustion and oil 
 
 Air is considered an ideal gas.
 
-$c_{v (\mathrm{air})}= 718 J kg^{-1}K^{-1} \qquad R_{\mathrm{air}}= 287 J kg^{-1}K^{-1}$
+$c_{v (\mathrm{air})}= 718\,\mathrm{J\,kg^{-1}\,K^{-1}} \qquad R_{\mathrm{air}}= 287\,\mathrm{J\,kg^{-1}\,K^{-1}}$
 
-$c_{p (\mathrm{air})}= 1005 J kg^{-1}K^{-1} \qquad \gamma _{\mathrm{air}}= 1.4$
+$c_{p (\mathrm{air})}= 1005\,\mathrm{J\,kg^{-1}\,K^{-1}} \qquad \gamma _{\mathrm{air}}= 1.4$
 
 We assume that for a reversible adiabatic process (without heat transfer and infinitely slow), the properties of air are linked according to the following three relationships:
 
@@ -496,7 +496,7 @@ We assume that for a reversible adiabatic process (without heat transfer and inf
 
 **Engine Efficiency**
 
-The Diesel engine of an excavator has an efficiency of $40\%$ and delivers a continuous power of $60 kW$ (approximately $80 hp$). It is powered by fuel with a calorific value of $35 MJ kg^{-1}$.
+The Diesel engine of an excavator has an efficiency of $40\%$ and delivers a continuous power of $60\,\mathrm{kW}$ (approximately $80\,\mathrm{hp}$). It is powered by fuel with a calorific value of $35\,\mathrm{MJ\,kg^{-1}}$.
 
 1. What is the hourly fuel consumption of the machine?
 
@@ -507,8 +507,8 @@ The Diesel engine of an excavator has an efficiency of $40\%$ and delivers a con
 :label: sol-6-1
 :class: dropdown
 
-1) $\dot{Q}_{\mathrm{in}}= \frac{-\dot{W}_{\mathrm{net}}}{\eta _{\mathrm{engine}}} = \frac{-(60\times 10^{3})}{0.4} = +150 kW$; thus $\dot{m}= \frac{\dot{Q}_{\mathrm{in}}}{c_{\mathrm{fuel}}} = 15.4 kg h^{-1}$ (about 12 liters or 3 US gallons per hour);
-2) $\dot{Q}_{\mathrm{out}}= -\dot{Q}_{\mathrm{in}}- \dot{W}_{\mathrm{net}}= -90 kW$.
+1) $\dot{Q}_{\mathrm{in}}= \frac{-\dot{W}_{\mathrm{net}}}{\eta _{\mathrm{engine}}} = \frac{-(60\times 10^{3})}{0.4} = +150\,\mathrm{kW}$; thus $\dot{m}= \frac{\dot{Q}_{\mathrm{in}}}{c_{\mathrm{fuel}}} = 15.4\,\mathrm{kg\,h^{-1}}$ (about 12 liters or 3 US gallons per hour);
+2) $\dot{Q}_{\mathrm{out}}= -\dot{Q}_{\mathrm{in}}- \dot{W}_{\mathrm{net}}= -90\,\mathrm{kW}$.
 
 ```
 
@@ -518,14 +518,14 @@ The Diesel engine of an excavator has an efficiency of $40\%$ and delivers a con
 
 **Refrigerator Efficiency**
 
-A refrigerator with a cop of $1.2$ must extract $100 kJ$ from food placed in the cold chamber. How much electrical energy must be provided for this? How much heat will it have rejected at the end of the cooling process?
+A refrigerator with a cop of $1.2$ must extract $100\,\mathrm{kJ}$ from food placed in the cold chamber. How much electrical energy must be provided for this? How much heat will it have rejected at the end of the cooling process?
 ```
 
 ```{solution} prob-6-2
 :label: sol-6-2
 :class: dropdown
 
-$W_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +83.3 kJ$; $Q_{\mathrm{out}}= -Q_{\mathrm{in}}- W_{\mathrm{net}}= -183.3 kJ$.
+$W_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +83.3\,\mathrm{kJ}$; $Q_{\mathrm{out}}= -Q_{\mathrm{in}}- W_{\mathrm{net}}= -183.3\,\mathrm{kJ}$.
 
 ```
 
@@ -535,14 +535,14 @@ $W_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +83.
 
 **Heat Pump Efficiency**
 
-A heat pump with a cop of $3.1$ provides a power of $4000 W$ to an apartment. What is the electrical power required? What is the power absorbed from the atmosphere?
+A heat pump with a cop of $3.1$ provides a power of $4000\,\mathrm{W}$ to an apartment. What is the electrical power required? What is the power absorbed from the atmosphere?
 ```
 
 ```{solution} prob-6-3
 :label: sol-6-3
 :class: dropdown
 
-$\dot{W}_{\mathrm{net}}= \frac{-\dot{Q}_{\mathrm{out}}}{\eta _{\mathrm{heat\ pump}}} = \frac{-(-4\times 10^{3})}{3.1} = +1.29 kW$; $\dot{Q}_{\mathrm{in}}= -\dot{W}_{\mathrm{net}}- \dot{Q}_{\mathrm{out}}= +2.71 kW$.
+$\dot{W}_{\mathrm{net}}= \frac{-\dot{Q}_{\mathrm{out}}}{\eta _{\mathrm{heat\ pump}}} = \frac{-(-4\times 10^{3})}{3.1} = +1.29\,\mathrm{kW}$; $\dot{Q}_{\mathrm{in}}= -\dot{W}_{\mathrm{net}}- \dot{Q}_{\mathrm{out}}= +2.71\,\mathrm{kW}$.
 
 ```
 
@@ -552,7 +552,7 @@ $\dot{W}_{\mathrm{net}}= \frac{-\dot{Q}_{\mathrm{out}}}{\eta _{\mathrm{heat\ pum
 
 **Thermodynamics Party**
 
-A group of students, made thirsty by an endless thermodynamics class, prepares for the weekend by placing ten six-packs of bottles containing a beverage containing mostly mineral water in the refrigerator (figure 6.19). An experiment conducted on a bottle shows that it is made of $172 g$ of glass with a specific thermal capacity of $0.75 kJ kg^{-1}K^{-1}$, and that it contains $25 cL (8.45 fl oz)$ of liquid with a specific thermal capacity of $4.2 kJ kg^{-1}K^{-1}$. When they are inserted in the refrigerator, the packs are at room temperature $(19^{\circ}C$ or $66.2 ^{\circ} F)$. Four hours later, they have reached a temperature of $5^{\circ}C (41 ^{\circ} F)$.
+A group of students, made thirsty by an endless thermodynamics class, prepares for the weekend by placing ten six-packs of bottles containing a beverage containing mostly mineral water in the refrigerator (figure 6.19). An experiment conducted on a bottle shows that it is made of $172\,\mathrm{g}$ of glass with a specific thermal capacity of $0.75\,\mathrm{kJ\,kg^{-1}\,K^{-1}}$, and that it contains $25\,\mathrm{cL}\ (8.45\,\mathrm{fl\ oz})$ of liquid with a specific thermal capacity of $4.2\,\mathrm{kJ\,kg^{-1}\,K^{-1}}$. When they are inserted in the refrigerator, the packs are at room temperature $(19\,{}^{\circ}\mathrm{C}$ or $66.2\,{}^{\circ}\mathrm{F})$. Four hours later, they have reached a temperature of $5\,{}^{\circ}\mathrm{C}\ (41\,{}^{\circ}\mathrm{F})$.
 
 :::{figure} ../images/fig-6-19.svg
 :label: fig-6-19
@@ -564,11 +564,11 @@ A pack of six bottles containing a liquid used to drown the exasperation resulti
 
 *Photo* CC-by *Moritz Barcelona*
 
-The refrigerator has an efficiency of $95 \%$. The imperfectly insulated walls of the refrigerator absorb heat from the room at a rate of $10 W$.
+The refrigerator has an efficiency of $95 \%$. The imperfectly insulated walls of the refrigerator absorb heat from the room at a rate of $10\,\mathrm{W}$.
 
 1. How much electrical energy did the refrigerator receive during these four hours?
 
-The local electricity grid operator applies a tariff of $0.15$ €$/(kW h)$.
+The local electricity grid operator applies a tariff of $0.15$ €$/(\mathrm{kW\,h})$.
 
 2. What is the financial cost of the cooling performed?
 
@@ -581,9 +581,9 @@ The local electricity grid operator applies a tariff of $0.15$ €$/(kW h)$.
 :label: sol-6-4
 :class: dropdown
 
-1) If we assume that the density of the liquid is equal to that of liquid water $(\rho _{\mathrm{liquid}}= 10^{3}kg m^{-3})$, the heat $Q_{\mathrm{in}}$ absorbed by the refrigerator is $Q_{\mathrm{in}}= -Q_{\mathrm{glass}}- Q_{\mathrm{liquid}}- Q_{\mathrm{walls}}= -n_{\mathrm{bottles}}(m_{\mathrm{glass}}c_{\mathrm{glass}}+ m_{\mathrm{liquid}}c_{\mathrm{liquid}})(\Delta T)_{\mathrm{packs}}-\dot{Q}_{\mathrm{walls}}\Delta t = -60(0.172 \times 0.75\times 10^{3}+0.25\times 4.2\times 10^{3})\times (5-19)-10\times 4\times 3600 = +1134.4 kJ$. Thus, $W_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +1194.1 kJ$.
-2) $W_{\mathrm{net}}= +1194.1 kJ = +1194.1 kW s = +0.332 kW h$. Thus the cost adds up to $0.05$ € (!).
-3) The room will be heated up by the heat rejection $Q_{\mathrm{out}}= -Q_{\mathrm{in}}- W_{\mathrm{net}}= -2.329 MJ$.
+1) If we assume that the density of the liquid is equal to that of liquid water $(\rho _{\mathrm{liquid}}= 10^{3}\,\mathrm{kg\,m^{-3}})$, the heat $Q_{\mathrm{in}}$ absorbed by the refrigerator is $Q_{\mathrm{in}}= -Q_{\mathrm{glass}}- Q_{\mathrm{liquid}}- Q_{\mathrm{walls}}= -n_{\mathrm{bottles}}(m_{\mathrm{glass}}c_{\mathrm{glass}}+ m_{\mathrm{liquid}}c_{\mathrm{liquid}})(\Delta T)_{\mathrm{packs}}-\dot{Q}_{\mathrm{walls}}\Delta t = -60(0.172 \times 0.75\times 10^{3}+0.25\times 4.2\times 10^{3})\times (5-19)-10\times 4\times 3600 = +1134.4\,\mathrm{kJ}$. Thus, $W_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +1194.1\,\mathrm{kJ}$.
+2) $W_{\mathrm{net}}= +1194.1\,\mathrm{kJ} = +1194.1\,\mathrm{kW\,s} = +0.332\,\mathrm{kW\,h}$. Thus the cost adds up to $0.05$ € (!).
+3) The room will be heated up by the heat rejection $Q_{\mathrm{out}}= -Q_{\mathrm{in}}- W_{\mathrm{net}}= -2.329\,\mathrm{MJ}$.
 4) Opening the door only increases the heat $Q_{\mathrm{in}}$ that needs to be extracted from the cold chamber, which will consequently increase $Q_{\mathrm{out}}$ and the warming of the room (with a net power $\dot{Q}_{\mathrm{net}}= \dot{Q}_{\mathrm{in}}+\dot{Q}_{\mathrm{out}}= -\dot{W}_{\mathrm{net}})$.
 
 ```
@@ -638,7 +638,7 @@ $\eta _{\mathrm{conditioner}}\equiv \left|\frac{\dot{Q}_{\mathrm{in}}}{\dot{W}_{
 
 **Cooling of a Wind Tunnel**
 
-The cryogenic wind tunnel etw (for *European Transonic Windtunnel*, figure 6.20) allows the circulation of nitrogen in a closed circuit to observe flows around models. It allows reaching Mach $0.8$ at 4 bar and $-200^{\circ}C (58 psi$ and $-328 ^{\circ} F)$, using a $50 MW$ fan.
+The cryogenic wind tunnel etw (for *European Transonic Windtunnel*, figure 6.20) allows the circulation of nitrogen in a closed circuit to observe flows around models. It allows reaching Mach $0.8$ at 4 bar and $-200\,{}^{\circ}\mathrm{C}\ (58\,\mathrm{psi}$ and $-328\,{}^{\circ}\mathrm{F})$, using a $50\,\mathrm{MW}$ fan.
 
 :::{figure} ../images/fig-6-20.svg
 :label: fig-6-20
@@ -659,7 +659,7 @@ When the wind tunnel is operating at full capacity, what power as work is receiv
 :label: sol-6-7
 :class: dropdown
 
-The $50 MW$ expended by the fan are entirely dissipated as friction in the wind tunnel, and thus converted into heat that must be removed if we want to maintain a constant temperature. Therefore, $\dot{W}_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +62.5 MW$ (quite a refrigerator...). It follows that $\dot{Q}_{\mathrm{out}}= -\dot{Q}_{\mathrm{in}}-\dot{W}_{\mathrm{net}}= -112.5 MW$.
+The $50\,\mathrm{MW}$ expended by the fan are entirely dissipated as friction in the wind tunnel, and thus converted into heat that must be removed if we want to maintain a constant temperature. Therefore, $\dot{W}_{\mathrm{net}}= \frac{Q_{\mathrm{in}}}{\eta _{\mathrm{refrigeration}}} = +62.5\,\mathrm{MW}$ (quite a refrigerator...). It follows that $\dot{Q}_{\mathrm{out}}= -\dot{Q}_{\mathrm{in}}-\dot{W}_{\mathrm{net}}= -112.5\,\mathrm{MW}$.
 
 ```
 
@@ -669,7 +669,7 @@ The $50 MW$ expended by the fan are entirely dissipated as friction in the wind 
 
 **Electricity Generation With a Gas Turbine**
 
-A gas turbine (in English the term *gas turbine* can be used to describe the engine as a whole) is set up to operate an electric generator (figure 6.21); it operates with a flow rate of $0.5 kg s^{-1}$ of atmospheric air.
+A gas turbine (in English the term *gas turbine* can be used to describe the engine as a whole) is set up to operate an electric generator (figure 6.21); it operates with a flow rate of $0.5\,\mathrm{kg\,s^{-1}}$ of atmospheric air.
 
 :::{figure} ../images/fig-6-21.jpg
 :label: fig-6-21
@@ -681,8 +681,8 @@ A static gas turbine engine, in this configuration named *turboshaft*, powering 
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-- The air enters the machine at $20^{\circ}C (68 ^{\circ} F)$ and 1 bar; it is compressed (A $\rightarrow$ B) to 30 bar in the compressor.
-- The air then receives heat through combustion, at constant pressure (B $\rightarrow$ C), until its temperature reaches $1000^{\circ}C$.
+- The air enters the machine at $20\,{}^{\circ}\mathrm{C}\ (68\,{}^{\circ}\mathrm{F})$ and 1 bar; it is compressed (A $\rightarrow$ B) to 30 bar in the compressor.
+- The air then receives heat through combustion, at constant pressure (B $\rightarrow$ C), until its temperature reaches $1000\,{}^{\circ}\mathrm{C}$.
 - Finally, the air is expanded in a turbine (C $\rightarrow$ D) until it reaches atmospheric pressure and is discharged outside.
 
 The compressor is mechanically powered by the turbine, and the shaft connecting them also drives the electric current generator.
@@ -711,10 +711,10 @@ In order to quantify the maximum efficiency that could be achieved by the machin
 :alt: Two pressure–specific volume diagrams. Left: compression from A to B, heating at constant pressure to C, expansion to D, and cooling at atmospheric pressure back to A. Right: dashed curves show the irreversible compression ending at B2 and the irreversible expansion ending at D2, both at larger volumes.
 :::
 
-2) With equation 4/37, $T_{\mathrm{B}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} )^{\frac{\gamma -1}{\gamma}} = 774.7 K$;
-3) With equations 3/14 and 4/14, $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}c_{p}(T_{\mathrm{B}}- T_{\mathrm{A}}) = +242 kW$;
-4) With equation 4/37, $T_{\mathrm{D}}= T_{\mathrm{C}}(\frac{p_{\mathrm{D}}}{p_{\mathrm{C}}} )^{\frac{\gamma -1}{\gamma}} = T_{\mathrm{C}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} )^{-\frac{\gamma -1}{\gamma}} = 481.8 K$. Therefore, the rejected
-air must lose $\dot{Q}_{\mathrm{D}\rightarrow \mathrm{A}}= c_{p}\Delta T = -94.8 kW$ in order
+2) With equation 4/37, $T_{\mathrm{B}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} )^{\frac{\gamma -1}{\gamma}} = 774.7\,\mathrm{K}$;
+3) With equations 3/14 and 4/14, $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}c_{p}(T_{\mathrm{B}}- T_{\mathrm{A}}) = +242\,\mathrm{kW}$;
+4) With equation 4/37, $T_{\mathrm{D}}= T_{\mathrm{C}}(\frac{p_{\mathrm{D}}}{p_{\mathrm{C}}} )^{\frac{\gamma -1}{\gamma}} = T_{\mathrm{C}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} )^{-\frac{\gamma -1}{\gamma}} = 481.8\,\mathrm{K}$. Therefore, the rejected
+air must lose $\dot{Q}_{\mathrm{D}\rightarrow \mathrm{A}}= c_{p}\Delta T = -94.8\,\mathrm{kW}$ in order
 to return to its initial state (§6.2.1);
 5) $\eta _{\mathrm{engine}}\equiv \left|\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}}\right| = \left|\frac{\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}+\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}}{\dot{Q}_{\mathrm{B}\rightarrow \mathrm{C}}}\right| = 62.3\%$ (quite honorable, only attainable with perfect turbine and compressor);
 6) With a real compressor $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}_{2}}>\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}$ and
@@ -736,13 +736,13 @@ efficiency also decreases.
 In a steam power plant, water circulates continuously through four components:
 
 - A quasi-adiabatic pump where water enters as saturated liquid and its pressure is raised from 0.5 bar to 40 bar;
-- A boiler where its temperature is raised to $650^{\circ}C$ at constant pressure;
+- A boiler where its temperature is raised to $650\,{}^{\circ}\mathrm{C}$ at constant pressure;
 - A quasi-adiabatic turbine that allows the water to return to 0.5 bar while expending energy as work;
-- A condenser that cools the water at constant pressure $(0.5 bar)$ until its return to the pump.
+- A condenser that cools the water at constant pressure $(0.5\,\mathrm{bar})$ until its return to the pump.
 
 We accept the following assumptions:
 
-- At the turbine outlet, the steam is at a temperature of $110^{\circ}C$ (after chapter 8, we will be able to predict this outlet temperature);
+- At the turbine outlet, the steam is at a temperature of $110\,{}^{\circ}\mathrm{C}$ (after chapter 8, we will be able to predict this outlet temperature);
 - The compression in the pump is reversible, and the density of water does not vary as it passes through it.
 
 1. Draw the process undergone by the water on a pressure-volume diagram, qualitatively (that is, without showing numerical values) and showing the saturation curve.
@@ -764,10 +764,10 @@ We accept the following assumptions:
 1) To assist in constructing these diagrams, one
 can review figures 5.7 p. 121 and 5.9 p. 122, as well
 as section §5.4 p. 131.
-2) $h_{\mathrm{A}}= h_{L\,0.5\,\mathrm{bar}}$; $h_{\mathrm{B}}= h_{\mathrm{A}}+ \int _{\mathrm{A}}^{\mathrm{B}}v\,\mathrm{d}p = h_{\mathrm{A}}+ v_{L}\Delta p$ (5/13 \& 5/14 with $q_{\mathrm{A}\rightarrow \mathrm{B}}= 0$); $h_{\mathrm{C}}= h_{650^{\circ}\mathrm{C}\,\&\,4\,\mathrm{MPa}}$; $h_{\mathrm{D}}= h_{110^{\circ}\mathrm{C}\,\&\,0.05\,\mathrm{MPa}}$. With these data, we easily calculate $\eta_{\mathrm{engine}}\equiv \left|\frac{w_{\mathrm{net}}}{q_{\mathrm{in}}}\right|= -\frac{w_{\mathrm{net}}}{q_{\mathrm{in}}}= -\frac{w_{\mathrm{turbine}}+w_{\mathrm{pump}}}{q_{\mathrm{boiler}}}= \frac{-(h_{\mathrm{D}}-h_{\mathrm{C}})+(h_{\mathrm{B}}-h_{\mathrm{A}})}{h_{\mathrm{C}}-h_{\mathrm{B}}}= 31.47\%$ (interesting insofar as any type of fuel can be used).
+2) $h_{\mathrm{A}}= h_{L\,0.5\,\mathrm{bar}}$; $h_{\mathrm{B}}= h_{\mathrm{A}}+ \int _{\mathrm{A}}^{\mathrm{B}}v\,\mathrm{d}p = h_{\mathrm{A}}+ v_{L}\Delta p$ (5/13 \& 5/14 with $q_{\mathrm{A}\rightarrow \mathrm{B}}= 0$); $h_{\mathrm{C}}= h_{650\,{}^{\circ}\mathrm{C}\,\&\,4\,\mathrm{MPa}}$; $h_{\mathrm{D}}= h_{110\,{}^{\circ}\mathrm{C}\,\&\,0.05\,\mathrm{MPa}}$. With these data, we easily calculate $\eta_{\mathrm{engine}}\equiv \left|\frac{w_{\mathrm{net}}}{q_{\mathrm{in}}}\right|= -\frac{w_{\mathrm{net}}}{q_{\mathrm{in}}}= -\frac{w_{\mathrm{turbine}}+w_{\mathrm{pump}}}{q_{\mathrm{boiler}}}= \frac{-(h_{\mathrm{D}}-h_{\mathrm{C}})+(h_{\mathrm{B}}-h_{\mathrm{A}})}{h_{\mathrm{C}}-h_{\mathrm{B}}}= 31.47\%$ (interesting insofar as any type of fuel can be used).
 3) In this case, the pump would (almost) force the
 vapor to follow the path from D to C, bringing
-it back to a temperature of $650^{\circ}C$ and making it
+it back to a temperature of $650\,{}^{\circ}\mathrm{C}$ and making it
 impossible to add heat in the boiler. We would then effectively have a machine made up of a turbine and a pump exchanging water: it would be impossible to generate work this way...
 
 ```
@@ -784,12 +784,12 @@ All supermarkets in the company use the same model of refrigerator. Its efficien
 
 You travel to a representative supermarket, which allows you to take measurements and quantify the thermal transfers of the building. You highlight that:
 
-- The power absorbed as heat by the cold chambers of the refrigerators, averaged over the year, is $80 kW$.
-- In the winter, the building loses heat with an average power of $400 kW$. It is heated with a heat pump unit of cop $4$.
-- In the summer, the building absorbs heat with an average power of $160 kW$. It is cooled with an air conditioning unit of cop $0.9$.
+- The power absorbed as heat by the cold chambers of the refrigerators, averaged over the year, is $80\,\mathrm{kW}$.
+- In the winter, the building loses heat with an average power of $400\,\mathrm{kW}$. It is heated with a heat pump unit of cop $4$.
+- In the summer, the building absorbs heat with an average power of $160\,\mathrm{kW}$. It is cooled with an air conditioning unit of cop $0.9$.
 - During autumn and spring, the heating/cooling needs are almost negligible.
 
-The company is considering replacing its entire fleet of refrigerators with a model of $220 \%$ efficiency, which requires a significant investment. It has a total of 100 supermarkets and pays $0.15$ € per $kW h$ on average for electricity.
+The company is considering replacing its entire fleet of refrigerators with a model of $220 \%$ efficiency, which requires a significant investment. It has a total of 100 supermarkets and pays $0.15$ € per $\mathrm{kW\,h}$ on average for electricity.
 
 What would be the annual financial savings generated by changing the refrigerator model?
 ```
@@ -799,9 +799,9 @@ What would be the annual financial savings generated by changing the refrigerato
 :class: dropdown
 
 In a supermarket, both in spring and autumn, the energy savings provided by the new refrigerators
-amount to $43.6 kW$.
-In summer, the heat to be absorbed by the air conditioners is reduced. Therefore, an additional saving of $48.5 kW$ in electricity can be added at the level of the air conditioners. In winter, the heat required by the heat pumps is increased. Therefore, an additional expense of $10.9 kW$ must be added at the level of the heat pumps. In the end, this represents an annual savings of
-$1.672 \times 10^{12}J$, or 69.7 k€ per supermarket, which
+amount to $43.6\,\mathrm{kW}$.
+In summer, the heat to be absorbed by the air conditioners is reduced. Therefore, an additional saving of $48.5\,\mathrm{kW}$ in electricity can be added at the level of the air conditioners. In winter, the heat required by the heat pumps is increased. Therefore, an additional expense of $10.9\,\mathrm{kW}$ must be added at the level of the heat pumps. In the end, this represents an annual savings of
+$1.672 \times 10^{12}\,\mathrm{J}$, or 69.7 k€ per supermarket, which
 must be compared to the required investment and the costs incurred (including the call for your expertise...).
 
 ```
@@ -826,9 +826,9 @@ Schematic diagram of an air conditioner. The air in the air conditioner circuit 
 
 The air inside the circuit circulates in a steady flow. Both the compressor and the turbine are adiabatic and we consider them to be reversible. Heat transfers occur at constant pressure.
 
-When the air conditioner is started, the outside temperature and the inside temperature are both $86 ^{\circ} F (30^{\circ}C)$.
+When the air conditioner is started, the outside temperature and the inside temperature are both $86\,{}^{\circ}\mathrm{F}\ (30\,{}^{\circ}\mathrm{C})$.
 
-The temperatures of the air inside the circuit are $T_{\mathrm{A}}= 68 ^{\circ} F = 20^{\circ}C, T_{\mathrm{B}}= 140 ^{\circ} F = 60^{\circ}C$, and $T_{\mathrm{C}}= 104 ^{\circ} F = 40^{\circ}C$.
+The temperatures of the air inside the circuit are $T_{\mathrm{A}}= 68\,{}^{\circ}\mathrm{F} = 20\,{}^{\circ}\mathrm{C}, T_{\mathrm{B}}= 140\,{}^{\circ}\mathrm{F} = 60\,{}^{\circ}\mathrm{C}$, and $T_{\mathrm{C}}= 104\,{}^{\circ}\mathrm{F} = 40\,{}^{\circ}\mathrm{C}$.
 
 1. Draw the process qualitatively (that is, without showing numerical values) on a pressure-volume diagram; and indicate the work and heat transfers.
 
@@ -838,7 +838,7 @@ The temperatures of the air inside the circuit are $T_{\mathrm{A}}= 68 ^{\circ} 
 
 4. Calculate the specific powers for each of the four energy transfers, and thus calculate the efficiency of the air conditioner.
 
-5. The owner wants to obtain a flow of cool air at $53.6 ^{\circ} F (12^{\circ}C)$ with a flow rate of $529.7 CFM (0.25 m^{3}s^{-1})$. What electrical power must be supplied to the air conditioner for this purpose?
+5. The owner wants to obtain a flow of cool air at $53.6\,{}^{\circ}\mathrm{F}\ (12\,{}^{\circ}\mathrm{C})$ with a flow rate of $529.7\,\mathrm{CFM}\ (0.25\,\mathrm{m^{3}\,s^{-1}})$. What electrical power must be supplied to the air conditioner for this purpose?
 
 6. What will be the minimum flow rate of outside air to be circulated in the outdoor section of the air conditioner?
 
@@ -859,7 +859,7 @@ The labels in the diagram are in French: *été* is summer and *hiver* is winter
 2) With equation 4/37, $\dfrac{p_{\mathrm{B}}}{p_{\mathrm{A}}} = \left(\dfrac{T_{\mathrm{B}}}{T_{\mathrm{A}}}\right)^{\frac{\gamma}{\gamma -1}} = 1.565$;
 
 3) Idem, expansion C → D is reversible adiabatic,
-$T_{\mathrm{D}}= T_{\mathrm{C}}\left(\dfrac{p_{\mathrm{D}}}{p_{\mathrm{C}}}\right)^{\frac{\gamma -1}{\gamma}}= T_{\mathrm{C}}\left(\dfrac{p_{\mathrm{A}}}{p_{\mathrm{B}}}\right)^{\frac{\gamma -1}{\gamma}}= T_{\mathrm{C}}\dfrac{T_{\mathrm{A}}}{T_{\mathrm{B}}} = 275.6\,\mathrm{K}$ or $2.4^{\circ}\mathrm{C}$ or $36.3^{\circ}\mathrm{F}$;
+$T_{\mathrm{D}}= T_{\mathrm{C}}\left(\dfrac{p_{\mathrm{D}}}{p_{\mathrm{C}}}\right)^{\frac{\gamma -1}{\gamma}}= T_{\mathrm{C}}\left(\dfrac{p_{\mathrm{A}}}{p_{\mathrm{B}}}\right)^{\frac{\gamma -1}{\gamma}}= T_{\mathrm{C}}\dfrac{T_{\mathrm{A}}}{T_{\mathrm{B}}} = 275.6\,\mathrm{K}$ or $2.4\,{}^{\circ}\mathrm{C}$ or $36.3\,{}^{\circ}\mathrm{F}$;
 
 4) With equations 3/15 and 4/14, $w_{\mathrm{in}}= +40.2\,\mathrm{kJ\,kg^{-1}}$; $q_{\mathrm{out}}= -20.1\,\mathrm{kJ\,kg^{-1}}$; $w_{\mathrm{out}}= +37.76\,\mathrm{kJ\,kg^{-1}}$; $q_{\mathrm{in}}= +17.6\,\mathrm{kJ\,kg^{-1}}$. Thus with equation 6/6, $\eta_{\mathrm{conditioner}}= 7.213$;
 
@@ -890,7 +890,7 @@ A “conditioning pack” or simply “air pack” is a thermodynamic machine us
 :enumerator: 6.23
 :alt: An ecs intended for a Comac C919, approximately 1.5 m in length.
 
-An ecs intended for a Comac C919, approximately $1.5 m$ in length.
+An ecs intended for a Comac C919, approximately $1.5\,\mathrm{m}$ in length.
 :::
 
 *Photo* CC-by-sa *Olivier Cleynen*
@@ -967,21 +967,21 @@ Airflow regulation valve of an ecs intended for a Comac C919.
 
 In the valve, the pressure drops sharply and the specific volume increases; however, no work or heat transfer occurs. This is a process known as a “Joule & Gay-Lussac expansion” (see §4.3.2 p. 90). The process is entirely irreversible.
 
-When the airplane is on the ground in cold weather conditions $(-35^{\circ}C, 1 bar$ or $-31 ^{\circ} F$ and $14.5 psi)$:
+When the airplane is on the ground in cold weather conditions $(-35\,{}^{\circ}\mathrm{C}, 1\,\mathrm{bar}$ or $-31\,{}^{\circ}\mathrm{F}$ and $14.5\,\mathrm{psi})$:
 
 1. What is the *maximum* temperature of the air that the pack can supply to the cabin? (for this, we will fully close the outside air ram circuit).
 
 2. Draw the process qualitatively on a pressure-volume diagram.
 
-3. What is the minimum flow rate of outside air required to circulate in the ram circuit in order to bring $0.5 kg/s$ of conditioned air at $24^{\circ}C (75 ^{\circ} F)$ into the cabin?
+3. What is the minimum flow rate of outside air required to circulate in the ram circuit in order to bring $0.5\,\mathrm{kg/s}$ of conditioned air at $24\,{}^{\circ}\mathrm{C}\ (75\,{}^{\circ}\mathrm{F})$ into the cabin?
 
 4. Draw the process that the conditioned air would undergo on the pressure-volume diagram above.
 
 **Circuit B: cabin air conditioning in moderate weather**
 
-In practice, it is possible to lower the temperature of the air intended for the cabin with a much lower ram air flow. For this reason, when cooling needs are significant, the air intended for the cabin goes through circuit B. It is then expanded using a turbine to the cabin pressure $(1 bar)$. We assume that the turbine is ideal (reversible adiabatic expansion).
+In practice, it is possible to lower the temperature of the air intended for the cabin with a much lower ram air flow. For this reason, when cooling needs are significant, the air intended for the cabin goes through circuit B. It is then expanded using a turbine to the cabin pressure $(1\,\mathrm{bar})$. We assume that the turbine is ideal (reversible adiabatic expansion).
 
-When the external conditions are $20^{\circ}C, 1 bar (68 ^{\circ} F$ and $14.5 psi))$:
+When the external conditions are $20\,{}^{\circ}\mathrm{C}, 1\,\mathrm{bar}\ (68\,{}^{\circ}\mathrm{F}$ and $14.5\,\mathrm{psi}))$:
 
 5. At what temperature will the air enter the cabin if the ram circuit is closed?
 
@@ -997,11 +997,11 @@ When the external conditions are $20^{\circ}C, 1 bar (68 ^{\circ} F$ and $14.5 p
 
 **Circuit C: cabin air conditioning in hot weather**
 
-When the aircraft is on the ground in very hot weather conditions $(45^{\circ}C$ or $113 ^{\circ} F, 1 bar)$, the air intended for the cabin goes through circuit C.
+When the aircraft is on the ground in very hot weather conditions $(45\,{}^{\circ}\mathrm{C}$ or $113\,{}^{\circ}\mathrm{F}, 1\,\mathrm{bar})$, the air intended for the cabin goes through circuit C.
 
-Upon passing through the heat exchanger, its temperature only drops to $217^{\circ}C (422.6 ^{\circ} F)$.
+Upon passing through the heat exchanger, its temperature only drops to $217\,{}^{\circ}\mathrm{C}\ (422.6\,{}^{\circ}\mathrm{F})$.
 
-It is then compressed in a compressor (reversible adiabatic process) to $20 bar (290.1 psi)$.
+It is then compressed in a compressor (reversible adiabatic process) to $20\,\mathrm{bar}\ (290.1\,\mathrm{psi})$.
 
 It then passes again through a heat exchanger crossed by the ram air circuit.
 
@@ -1009,7 +1009,7 @@ Finally, it is expanded in a turbine (in practice, this is the turbine used in c
 
 11. Make a sketch of the path followed by the air through the conditioner and draw the process qualitatively on a pressure-volume diagram.
 
-12. At what temperature should the air be brought to in the second heat exchanger, before expansion, to obtain an air flow at $5^{\circ}C (41 ^{\circ} F)$ in the cabin?
+12. At what temperature should the air be brought to in the second heat exchanger, before expansion, to obtain an air flow at $5\,{}^{\circ}\mathrm{C}\ (41\,{}^{\circ}\mathrm{F})$ in the cabin?
 
 13. What is the work that the pack receives or supplies to operate in this case?
 
@@ -1055,29 +1055,29 @@ Circuit B
 Circuit C
 :::
 
-1) If the ram circuit is closed, then $T_{3\mathrm{A}}= T_{2\mathrm{A}}$; and since $T_{4\mathrm{A}}= T_{3\mathrm{A}}$ (§4.3.2) we obtain $T_{4\mathrm{A}}= T_{1\mathrm{A}}(\frac{p_{2\mathrm{B}}}{p_{1\mathrm{B}}} ) ^{\frac{\gamma -1}{\gamma}}= 377.19 K = 104.1^{\circ}C = 219.4 ^{\circ} F$.
+1) If the ram circuit is closed, then $T_{3\mathrm{A}}= T_{2\mathrm{A}}$; and since $T_{4\mathrm{A}}= T_{3\mathrm{A}}$ (§4.3.2) we obtain $T_{4\mathrm{A}}= T_{1\mathrm{A}}(\frac{p_{2\mathrm{B}}}{p_{1\mathrm{B}}} ) ^{\frac{\gamma -1}{\gamma}}= 377.19\,\mathrm{K} = 104.1\,{}^{\circ}\mathrm{C} = 219.4\,{}^{\circ}\mathrm{F}$.
 
 % numbering gap
 
-3) In the ram exchanger we have $\dot{Q}_{\mathrm{cabin\ air}}= -\dot{Q}_{\mathrm{ram\ air}}$ so $\dot{m}_{\mathrm{cabin\ air}}q_{\mathrm{cabin\ air}}= -\dot{m}_{\mathrm{ram\ air}}q_{\mathrm{ram\ air}}$ or $\dot{m}_{\mathrm{cabin\ air}}c_{p}(T_{3\mathrm{A}}- T_{2\mathrm{A}}) = -\dot{m}_{\mathrm{ram\ air}}c_{p}(T_{\mathrm{ram\ outlet}}- T_{\mathrm{ram\ inlet}})$. Thus, $\dot{m}_{\mathrm{ram\ air}}$ is minimized when $T_{\mathrm{ram\ outlet}}$ is maximized; now we necessarily have $T_{\mathrm{ram\ outlet}}\le T_{2\mathrm{C}}$. Thus, $\dot{m}_{\mathrm{ram\ air} \min.}= -\dot{m}_{\mathrm{cabin\ air}}\frac{T_{3\mathrm{A}}-T_{2\mathrm{A}}}{T_{2\mathrm{C}}-T_{\mathrm{ram\ inlet}}}= 0.29 kg s^{-1}$ (so about $200 L s^{-1}$ or $424 CFM$ at the inlet).
+3) In the ram exchanger we have $\dot{Q}_{\mathrm{cabin\ air}}= -\dot{Q}_{\mathrm{ram\ air}}$ so $\dot{m}_{\mathrm{cabin\ air}}q_{\mathrm{cabin\ air}}= -\dot{m}_{\mathrm{ram\ air}}q_{\mathrm{ram\ air}}$ or $\dot{m}_{\mathrm{cabin\ air}}c_{p}(T_{3\mathrm{A}}- T_{2\mathrm{A}}) = -\dot{m}_{\mathrm{ram\ air}}c_{p}(T_{\mathrm{ram\ outlet}}- T_{\mathrm{ram\ inlet}})$. Thus, $\dot{m}_{\mathrm{ram\ air}}$ is minimized when $T_{\mathrm{ram\ outlet}}$ is maximized; now we necessarily have $T_{\mathrm{ram\ outlet}}\le T_{2\mathrm{C}}$. Thus, $\dot{m}_{\mathrm{ram\ air} \min.}= -\dot{m}_{\mathrm{cabin\ air}}\frac{T_{3\mathrm{A}}-T_{2\mathrm{A}}}{T_{2\mathrm{C}}-T_{\mathrm{ram\ inlet}}}= 0.29\,\mathrm{kg\,s^{-1}}$ (so about $200\,\mathrm{L\,s^{-1}}$ or $424\,\mathrm{CFM}$ at the inlet).
 
 % numbering gap
 
-5) If the ram circuit is closed, then $T_{3\mathrm{B}}= T_{2\mathrm{B}}$; we have $T_{4\mathrm{B}}= T_{3\mathrm{B}}\left(\frac{p_{4\mathrm{B}}}{p_{3\mathrm{B}}}\right)^{\frac{\gamma -1}{\gamma}}= T_{2\mathrm{B}}\left(\frac{p_{1\mathrm{B}}}{p_{2\mathrm{B}}}\right)^{\frac{\gamma -1}{\gamma}}= T_{1\mathrm{B}}= 293.15\,\mathrm{K} = 20^{\circ}\mathrm{C} = 68^{\circ}\mathrm{F}$.
+5) If the ram circuit is closed, then $T_{3\mathrm{B}}= T_{2\mathrm{B}}$; we have $T_{4\mathrm{B}}= T_{3\mathrm{B}}\left(\frac{p_{4\mathrm{B}}}{p_{3\mathrm{B}}}\right)^{\frac{\gamma -1}{\gamma}}= T_{2\mathrm{B}}\left(\frac{p_{1\mathrm{B}}}{p_{2\mathrm{B}}}\right)^{\frac{\gamma -1}{\gamma}}= T_{1\mathrm{B}}= 293.15\,\mathrm{K} = 20\,{}^{\circ}\mathrm{C} = 68\,{}^{\circ}\mathrm{F}$.
 
-6) $w_{\mathrm{turbine\ B}}= c_{p}(T_{4\mathrm{B}}- T_{3\mathrm{B}}) = -w_{\mathrm{compression\ B}}= -172 kJ kg^{-1}$
-
-% numbering gap
-
-8) We obtain $T_{4\mathrm{Bmin}.}$ when $T_{3\mathrm{B}}= T_{3\mathrm{Bmin}.}= T_{\mathrm{external}}$. Then $T_{4\mathrm{Bmin}.}= T_{3\mathrm{Bmin}.}\left(\frac{p_{4\mathrm{B}}}{p_{3\mathrm{B}}}\right)^{\frac{\gamma -1}{\gamma}}= 185.1\,\mathrm{K} = -88.1^{\circ}\mathrm{C} = -127^{\circ}\mathrm{F}$ (a purely theoretical result, of course);
-
-9) It decreases: $w_{\mathrm{turbine\ B}2}= c_{p}(T_{4\mathrm{Bmin}.}-T_{3\mathrm{Bmin}.}) = -108.6 kJ kg^{-1}$.
+6) $w_{\mathrm{turbine\ B}}= c_{p}(T_{4\mathrm{B}}- T_{3\mathrm{B}}) = -w_{\mathrm{compression\ B}}= -172\,\mathrm{kJ\,kg^{-1}}$
 
 % numbering gap
 
-12) $T_{5\mathrm{C}}= T_{6\mathrm{C}}(\frac{p_{5\mathrm{B}}}{p_{6\mathrm{B}}} )^{\frac{\gamma -1}{\gamma}} = 654.6 K = 381.5^{\circ}C = 718.7 ^{\circ} F$.
+8) We obtain $T_{4\mathrm{Bmin}.}$ when $T_{3\mathrm{B}}= T_{3\mathrm{Bmin}.}= T_{\mathrm{external}}$. Then $T_{4\mathrm{Bmin}.}= T_{3\mathrm{Bmin}.}\left(\frac{p_{4\mathrm{B}}}{p_{3\mathrm{B}}}\right)^{\frac{\gamma -1}{\gamma}}= 185.1\,\mathrm{K} = -88.1\,{}^{\circ}\mathrm{C} = -127\,{}^{\circ}\mathrm{F}$ (a purely theoretical result, of course);
 
-13) We first calculate $T_{4\mathrm{C}}= T_{3\mathrm{C}}(\frac{p_{4\mathrm{C}}}{p_{3\mathrm{C}}} )^{\frac{\gamma -1}{\gamma}} = 728.4 K$. In the pack, the work transfers are $w_{\mathrm{pack}}= w_{\mathrm{pack\ compressor}}+ w_{\mathrm{pack\ turbine}}= c_{p}(T_{4\mathrm{C}}- T_{3\mathrm{C}}) + c_{p}(T_{6\mathrm{C}}- T_{5\mathrm{C}}) = -138.9 kJ kg^{-1}$; Thus, the air supplies net work in the pack, which in this case has a net surplus of shaft power.
+9) It decreases: $w_{\mathrm{turbine\ B}2}= c_{p}(T_{4\mathrm{Bmin}.}-T_{3\mathrm{Bmin}.}) = -108.6\,\mathrm{kJ\,kg^{-1}}$.
+
+% numbering gap
+
+12) $T_{5\mathrm{C}}= T_{6\mathrm{C}}(\frac{p_{5\mathrm{B}}}{p_{6\mathrm{B}}} )^{\frac{\gamma -1}{\gamma}} = 654.6\,\mathrm{K} = 381.5\,{}^{\circ}\mathrm{C} = 718.7\,{}^{\circ}\mathrm{F}$.
+
+13) We first calculate $T_{4\mathrm{C}}= T_{3\mathrm{C}}(\frac{p_{4\mathrm{C}}}{p_{3\mathrm{C}}} )^{\frac{\gamma -1}{\gamma}} = 728.4\,\mathrm{K}$. In the pack, the work transfers are $w_{\mathrm{pack}}= w_{\mathrm{pack\ compressor}}+ w_{\mathrm{pack\ turbine}}= c_{p}(T_{4\mathrm{C}}- T_{3\mathrm{C}}) + c_{p}(T_{6\mathrm{C}}- T_{5\mathrm{C}}) = -138.9\,\mathrm{kJ\,kg^{-1}}$; Thus, the air supplies net work in the pack, which in this case has a net surplus of shaft power.
 
 14) In order to calculate these cop values, the cycles must be completed by returning the air from the cabin condition back to the inlet condition (§6.2.1). In question 3 we have $\eta _{\mathrm{heat\ pump}}= \left|\frac{q_{\mathrm{out}}}{w_{\mathrm{in}}}\right| = -\frac{c_{p}(T_{4\mathrm{A}}-T_{1\mathrm{A}})}{c_{p}(T_{2\mathrm{A}}-T_{1\mathrm{A}})} = 0.424$ (a rare application where a cop less than $100 \%$ is acceptable).
 

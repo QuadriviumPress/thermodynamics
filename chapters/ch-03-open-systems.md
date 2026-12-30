@@ -96,7 +96,7 @@ The work $W_{\mathrm{insertion}}$ received by the system when the element is pus
 W_{\mathrm{insertion}}= p_{1}V_{\mathrm{element}}
 :::
 
-where $W_{\mathrm{insertion}}$ is the insertion work $(J)$, and $V_{\mathrm{element}}$ is the volume of the fluid element $(m^{3})$.
+where $W_{\mathrm{insertion}}$ is the insertion work $(\mathrm{J})$, and $V_{\mathrm{element}}$ is the volume of the fluid element $(\mathrm{m^{3}})$.
 
 If such a volume of fluid enters the system every second, then the system receives power in the form of work, which we call *insertion power*, $\dot{W}_{\mathrm{insertion}}$.
 
@@ -124,7 +124,7 @@ W_{\mathrm{insertion}}= p_{1}\dot{V}_{1}=\dot{m}_{1}p_{1}v_{1}=\dot{m} p_{1}v_{1
 w_{\mathrm{insertion}}= p_{1}v_{1}
 :::
 
-where $\dot{W}_{\mathrm{insertion}}$ is the insertion power $(W)$, $w_{\mathrm{insertion}}$ is the specific insertion power $(J kg^{-1})$, $\dot{m}_{1}$ is the net mass flow rate at 1 $(kg s^{-1})$, $\dot{m}$ is the mass flow rate crossing the system (always positive, $kg s^{-1})$, $V_{1}$ is the volumetric flow rate of fluid $(m^{3}s^{-1})$, and $v_{1}$ is the specific volume of the fluid at the inlet $(m^{3}kg^{-1})$.
+where $\dot{W}_{\mathrm{insertion}}$ is the insertion power $(\mathrm{W})$, $w_{\mathrm{insertion}}$ is the specific insertion power $(\mathrm{J\,kg^{-1}})$, $\dot{m}_{1}$ is the net mass flow rate at 1 $(\mathrm{kg\,s^{-1}})$, $\dot{m}$ is the mass flow rate crossing the system (always positive, $\mathrm{kg\,s^{-1}})$, $V_{1}$ is the volumetric flow rate of fluid $(\mathrm{m^{3}\,s^{-1}})$, and $v_{1}$ is the specific volume of the fluid at the inlet $(\mathrm{m^{3}\,kg^{-1}})$.
 
 Similarly, for the fluid to exit the system at the other end, the system must continuously supply a power called *extraction power*:
 
@@ -140,7 +140,7 @@ W_{\mathrm{extraction}}= -p_{2}\dot{V}_{2}=\dot{m}_{2}p_{2}v_{2}= -\dot{m} p_{2}
 w_{\mathrm{extraction}}= -p_{2}v_{2}
 :::
 
-where the outgoing mass flow rate $\dot{m}_{2}$ (negative) is expressed in terms of the mass flow rate $\dot{m}$ crossing the system (always positive, $kg s^{-1})$.
+where the outgoing mass flow rate $\dot{m}_{2}$ (negative) is expressed in terms of the mass flow rate $\dot{m}$ crossing the system (always positive, $\mathrm{kg\,s^{-1}})$.
 
 The net sum of these two powers at the boundaries is called *flow power*, $W_{\mathrm{flow}}\equiv \dot{W}_{\mathrm{insertion}}+\dot{W}_{\mathrm{extraction}}$. Its sign depends on the operating conditions – the student is encouraged to visualize and formulate the conditions under which the flow power can be negative, zero, or positive.
 
@@ -217,13 +217,13 @@ Equations 3/9 and 3/11 are extremely useful in thermodynamics, because they allo
 :label: ex-3-1
 :enumerator: 3.1
 
-The compressor of a turbofan admits $1.5 kg s^{-1}$ of air at a pressure of 0.8 bar, internal energy of $192.5 kJ kg^{-1}$, and specific volume of $0.96 m^{3}kg^{-1}$. It compresses the air to 30 bar, releasing it with an internal energy of $643.1 kJ kg^{-1}$ and a specific volume of $8.57 \times 10^{-2}m^{3}kg^{-1}$. The velocity and altitude of the air remain unchanged.
+The compressor of a turbofan admits $1.5\,\mathrm{kg\,s^{-1}}$ of air at a pressure of 0.8 bar, internal energy of $192.5\,\mathrm{kJ\,kg^{-1}}$, and specific volume of $0.96\,\mathrm{m^{3}\,kg^{-1}}$. It compresses the air to 30 bar, releasing it with an internal energy of $643.1\,\mathrm{kJ\,kg^{-1}}$ and a specific volume of $8.57 \times 10^{-2}\,\mathrm{m^{3}\,kg^{-1}}$. The velocity and altitude of the air remain unchanged.
 
 What is the power of the compressor if its heat transfers are negligible?
 
 We apply equation 3/10 to obtain: $W_{1\rightarrow 2}= -\dot{Q}_{1\rightarrow 2}+\dot{m}[\Delta u + \Delta (pv) + \frac{1}{2}\Delta (C^{2}) + g \Delta z] = 0 +\dot{m}[\Delta u + \Delta (pv) + 0 + 0] = 1.5 [(643.1 \times 10^{3}- 192.5 \times 10^{3}) + (30 \times 10^{5}\times 8.57 \times 10^{-2}- 0.8 \times 10^{5}\times 0.96)]$
 
-$= +9.464 \times 10^{5}W = +946.4 kW$.
+$= +9.464 \times 10^{5}\,\mathrm{W} = +946.4\,\mathrm{kW}$.
 
 The only difficulty in applying this equation concerns the proper conversion of units. Pressure and energy should always be converted from their usual units to si units.
 
@@ -246,7 +246,7 @@ We call the sum of the terms $u$ and $pv$ the *specific enthalpy*, and assign it
 h \equiv u + p v
 :::
 
-where the terms are expressed in $J kg^{-1}$.
+where the terms are expressed in $\mathrm{J\,kg^{-1}}$.
 
 Of course, the *enthalpy* $H$ is simply defined as:
 
@@ -290,7 +290,7 @@ Thus, in an open system, we see that heat and work transfers change the *enthalp
 :label: ex-3-2
 :enumerator: 3.2
 
-In a nozzle, air expands without any work or heat transfer. It enters with a specific enthalpy of $776 kJ kg^{-1}$ and a velocity of $30 km/h (18.6 mph)$ and exits at the same altitude, with an enthalpy of $754 kJ kg^{-1}$.
+In a nozzle, air expands without any work or heat transfer. It enters with a specific enthalpy of $776\,\mathrm{kJ\,kg^{-1}}$ and a velocity of $30\,\mathrm{km/h}\ (18.6\,\mathrm{mph})$ and exits at the same altitude, with an enthalpy of $754\,\mathrm{kJ\,kg^{-1}}$.
 
 What is the air ejection velocity?
 
@@ -312,7 +312,7 @@ q_{1\rightarrow 2}+ w_{1\rightarrow 2}= \Delta h + \Delta e_{\mathrm{mech}.}
 C_{2}= [-2 \Delta h + C_{1}^{2}]^{\frac{1}{2}}
 :::
 
-So $C_{2}= \left[-2 \times (754 \times 10^{3}- 776 \times 10^{3}) + \left(\frac{30}{3.6}\right)^{2}\right]^{\frac{1}{2}} = 209.9 m s^{-1}= 755.7 km/h = 470 mph$.
+So $C_{2}= \left[-2 \times (754 \times 10^{3}- 776 \times 10^{3}) + \left(\frac{30}{3.6}\right)^{2}\right]^{\frac{1}{2}} = 209.9\,\mathrm{m\,s^{-1}}= 755.7\,\mathrm{km/h} = 470\,\mathrm{mph}$.
 
 Care must be used with conversions: in the equations, velocities and energies are always in si units.
 
@@ -458,7 +458,7 @@ Work measured in an open system, during a reversible process. The integral of $v
 :label: ex-3-3
 :enumerator: 3.3
 
-A pump slowly compresses $2 kg s^{-1}(4.41 lb/s)$ of water from $1$ to 20 bar (from $14.5$ to $290 psi)$. During compression, the specific volume of water remains constant at $v_{L}= 10^{-3}m^{3}kg^{-1}$. What is the power required in the form of work?
+A pump slowly compresses $2\,\mathrm{kg\,s^{-1}}\ (4.41\,\mathrm{lb/s})$ of water from $1$ to 20 bar (from $14.5$ to $290\,\mathrm{psi})$. During compression, the specific volume of water remains constant at $v_{L}= 10^{-3}\,\mathrm{m^{3}\,kg^{-1}}$. What is the power required in the form of work?
 
 The process can be drawn qualitatively (that is, without showing numerical values) on a pressure-volume diagram as follows:
 
@@ -470,7 +470,7 @@ The process can be drawn qualitatively (that is, without showing numerical value
 
 ````{prf:example}
 
-We use equation 3/23, being cautious with the units. Since $v$ is independent of $p$, integration is straightforward: $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}\int ^{\mathrm{B}}_{\mathrm{A}}vdp =\dot{m} v_{L}\int ^{\mathrm{B}}_{\mathrm{A}}dp =\dot{m} v_{L}[p]^{p_{\mathrm{B}}}_{p_{\mathrm{A}}}= 2 \times 10^{-3}(20 \times 10^{5}- 1 \times 10^{5}) = +3.8 \times 10^{3}W = +3.8 kW$.
+We use equation 3/23, being cautious with the units. Since $v$ is independent of $p$, integration is straightforward: $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}=\dot{m}\int ^{\mathrm{B}}_{\mathrm{A}}vdp =\dot{m} v_{L}\int ^{\mathrm{B}}_{\mathrm{A}}dp =\dot{m} v_{L}[p]^{p_{\mathrm{B}}}_{p_{\mathrm{A}}}= 2 \times 10^{-3}(20 \times 10^{5}- 1 \times 10^{5}) = +3.8 \times 10^{3}\,\mathrm{W} = +3.8\,\mathrm{kW}$.
 
 This power is indeed positive, since the fluid in the system is receiving the work.
 
@@ -482,7 +482,7 @@ Here the specific volume $v_{L}$ is constant (as always with liquid water). If i
 :label: ex-3-4
 :enumerator: 3.4
 
-A compressor slowly compresses an air flow of $2 kg s^{-1}$ from 1 bar to 20 bar. During compression, the specific volume and pressure of the air are related by the expression $p v^{1.35}= k$. At the inlet, the specific volume of the air is $v_{\mathrm{A}}= 0.8 m^{3}kg^{-1}$. What is the power required in the form of work?
+A compressor slowly compresses an air flow of $2\,\mathrm{kg\,s^{-1}}$ from 1 bar to 20 bar. During compression, the specific volume and pressure of the air are related by the expression $p v^{1.35}= k$. At the inlet, the specific volume of the air is $v_{\mathrm{A}}= 0.8\,\mathrm{m^{3}\,kg^{-1}}$. What is the power required in the form of work?
 
 The process can be drawn qualitatively on a pressure-volume diagram as follows:
 
@@ -501,7 +501,7 @@ Here the specific volume is a function of pressure: we have $v = \left(\frac{k}{
 
 Here the key is to correctly describe the function $v_{(p)}$ before proceeding with the integration.
 
-The power of the compressor is $190$ times larger than that of the pump in the previous example. Additionally, the specific volume of the air at the inlet is $800$ times larger: a much larger machine will be required (it must handle a volumetric flow rate $V_{\mathrm{A}}=\dot{m} v_{\mathrm{A}}= 1.6 m^{3}s^{-1}= 1600 L s^{-1}= 423 US gal/s$ at the inlet).
+The power of the compressor is $190$ times larger than that of the pump in the previous example. Additionally, the specific volume of the air at the inlet is $800$ times larger: a much larger machine will be required (it must handle a volumetric flow rate $V_{\mathrm{A}}=\dot{m} v_{\mathrm{A}}= 1.6\,\mathrm{m^{3}\,s^{-1}}= 1600\,\mathrm{L\,s^{-1}}= 423\,\mathrm{US\ gal/s}$ at the inlet).
 
 ````
 
@@ -591,7 +591,7 @@ In the second half of the 17th century, we started to concern ourselves with the
 
 Our understanding of heat is largely tied to the sensation of hot or cold: we get burned from contact with boiling water, we feel cold when holding an ice cube in our hand. We can “feel” more or less hot, or more or less cold, an object containing “heat” would “be” more or less hot, all of this was a bit the same... In this context, the idea of a materiality of heat, the idea that a measurable quantity of heat could be transferred from one body to another and induce predictable and measurable temperature changes, remained far off!
 
-Joseph Black (1728-1799), in Edinburgh, Scotland, then took a decisive step forward: he observed that snow does not instantly melt even though the ambient temperature can be well above the melting temperature of ice. Piles of snow, even in full sunlight, can take several days to disappear... He then posed the question: what is the temperature of the water capable of completely melting its own weight of snow at $0^{\circ}C (32 ^{\circ} F)$ without changing its temperature? The experiment provided the answer: $78^{\circ}C (172.4 ^{\circ} F)$! The lukewarm water cooled down, while the snow remained at the same temperature: the 78 degrees of heat brought by the lukewarm water were incorporated into the ice. The conclusion drawn was that the melting of the snow required the supply of these 78 degrees of heat by the liquid water. He called this heat *latent heat* [[39](#ref-39)], to differentiate it from *sensible heat* associated with measurable temperature changes. Beyond a clever experiment and a brilliant interpretation, a new concept had emerged.
+Joseph Black (1728-1799), in Edinburgh, Scotland, then took a decisive step forward: he observed that snow does not instantly melt even though the ambient temperature can be well above the melting temperature of ice. Piles of snow, even in full sunlight, can take several days to disappear... He then posed the question: what is the temperature of the water capable of completely melting its own weight of snow at $0\,{}^{\circ}\mathrm{C}\ (32\,{}^{\circ}\mathrm{F})$ without changing its temperature? The experiment provided the answer: $78\,{}^{\circ}\mathrm{C}\ (172.4\,{}^{\circ}\mathrm{F})$! The lukewarm water cooled down, while the snow remained at the same temperature: the 78 degrees of heat brought by the lukewarm water were incorporated into the ice. The conclusion drawn was that the melting of the snow required the supply of these 78 degrees of heat by the liquid water. He called this heat *latent heat* [[39](#ref-39)], to differentiate it from *sensible heat* associated with measurable temperature changes. Beyond a clever experiment and a brilliant interpretation, a new concept had emerged.
 
 Black continued his activities by conducting a whole series of calorimetry experiments, mixing water at different temperatures, mixing bodies of different natures at different temperatures; each time he demonstrated that the specific heat depends on the nature of the body:
 
@@ -636,23 +636,23 @@ Schematic diagram and photo of a steam turbine.
 
 At the inlet of the turbine, the steam has the following properties:
 
-- Pressure: $45 bar (652.7 psi)$
-- Temperature: $400^{\circ}C (932 ^{\circ} F)$
-- Specific volume: $0.064 77 m^{3}kg^{-1}$
-- Internal energy: $2914.2 kJ kg^{-1}$
+- Pressure: $45\,\mathrm{bar}\ (652.7\,\mathrm{psi})$
+- Temperature: $400\,{}^{\circ}\mathrm{C}\ (932\,{}^{\circ}\mathrm{F})$
+- Specific volume: $0.064 77\,\mathrm{m^{3}\,kg^{-1}}$
+- Internal energy: $2914.2\,\mathrm{kJ\,kg^{-1}}$
 
 At the outlet of the turbine, the following properties are measured:
 
-- Pressure: $0.75 bar (10.8 psi)$
-- Temperature: $91.61^{\circ}C (196.9 ^{\circ} F)$
-- Specific volume: $2.122 m^{3}kg^{-1}$
-- Internal energy: $2316.3 kJ kg^{-1}$
+- Pressure: $0.75\,\mathrm{bar}\ (10.8\,\mathrm{psi})$
+- Temperature: $91.61\,{}^{\circ}\mathrm{C}\ (196.9\,{}^{\circ}\mathrm{F})$
+- Specific volume: $2.122\,\mathrm{m^{3}\,kg^{-1}}$
+- Internal energy: $2316.3\,\mathrm{kJ\,kg^{-1}}$
 
 The heat losses are negligible.
 
 1. What is the specific power output released by the turbine in the form of work?
 
-2. What steam flow rate is required to produce a power of $4 MW$?
+2. What steam flow rate is required to produce a power of $4\,\mathrm{MW}$?
 ```
 
 ```{solution} prob-3-1
@@ -686,27 +686,27 @@ The compressor brings the air from atmospheric conditions to a high pressure and
 
 Compressor inlet:
 
-- Pressure: $1 bar (14.5 psi)$
-- Specific volume: $0.751 m^{3}kg^{-1}$
-- Internal energy: $206.78 kJ kg^{-1}$
+- Pressure: $1\,\mathrm{bar}\ (14.5\,\mathrm{psi})$
+- Specific volume: $0.751\,\mathrm{m^{3}\,kg^{-1}}$
+- Internal energy: $206.78\,\mathrm{kJ\,kg^{-1}}$
 
 Compressor outlet:
 
-- Pressure: $35 bar (507.6 psi)$
-- Specific volume: $6.602 \times 10^{-2}m^{3}kg^{-1}$
-- Internal energy: $578.13 kJ kg^{-1}$
+- Pressure: $35\,\mathrm{bar}\ (507.6\,\mathrm{psi})$
+- Specific volume: $6.602 \times 10^{-2}\,\mathrm{m^{3}\,kg^{-1}}$
+- Internal energy: $578.13\,\mathrm{kJ\,kg^{-1}}$
 
-Between the compressor and the turbine, the combustion chamber raises the temperature. The combustion takes place at constant pressure; it brings the gases to a specific volume of $0.1168 m^{3}kg^{-1}$ and an internal energy of $1028.8 kJ kg^{-1}$.
+Between the compressor and the turbine, the combustion chamber raises the temperature. The combustion takes place at constant pressure; it brings the gases to a specific volume of $0.1168\,\mathrm{m^{3}\,kg^{-1}}$ and an internal energy of $1028.8\,\mathrm{kJ\,kg^{-1}}$.
 
 At the turbine outlet, the gases are ready to be cooled in a catalytic exhaust system designed, among other things, to reduce noise emissions.
 
 Turbine outlet:
 
-- Pressure: $1.2 bar (17.4 psi)$
-- Specific volume: $1.526 m^{3}kg^{-1}$
-- Internal energy: $460.88 kJ kg^{-1}$
+- Pressure: $1.2\,\mathrm{bar}\ (17.4\,\mathrm{psi})$
+- Specific volume: $1.526\,\mathrm{m^{3}\,kg^{-1}}$
+- Internal energy: $460.88\,\mathrm{kJ\,kg^{-1}}$
 
-The air flow rate admitted into the machine is $8 kg s^{-1}$; the changes in its mechanical energy are nearly zero. Heat losses through the walls of the machine are negligible. Mechanical losses are $2 \%$ of the power transmitted to the generator. The electric generator itself has an efficiency of $85 \%$.
+The air flow rate admitted into the machine is $8\,\mathrm{kg\,s^{-1}}$; the changes in its mechanical energy are nearly zero. Heat losses through the walls of the machine are negligible. Mechanical losses are $2 \%$ of the power transmitted to the generator. The electric generator itself has an efficiency of $85 \%$.
 
 1. What power is received or rejected by the air in the compressor?
 
@@ -741,7 +741,7 @@ The air flow rate admitted into the machine is $8 kg s^{-1}$; the changes in its
 
 A power plant provides electricity as well as industrial and domestic heat from the combustion of household waste (known as a *cogeneration* plant). It is equipped with a water circuit that receives some of the heat released by the combustion, at constant pressure, in a boiler.
 
-Water enters the boiler (figure 3.12) in a liquid state, pressurized at $71.89 kg_{f}/cm^{2}(70.5 bar)$. Its internal energy is then $1160.2 kJ kg^{-1}$. We want to feed the turbine with $317 t h^{-1}$ of steam at an enthalpy of $3595.9 kJ kg^{-1}$.
+Water enters the boiler (figure 3.12) in a liquid state, pressurized at $71.89\,\mathrm{kg_{f}/cm^{2}}\ (70.5\,\mathrm{bar})$. Its internal energy is then $1160.2\,\mathrm{kJ\,kg^{-1}}$. We want to feed the turbine with $317\,\mathrm{t\,h^{-1}}$ of steam at an enthalpy of $3595.9\,\mathrm{kJ\,kg^{-1}}$.
 
 :::{figure} ../images/fig-3-12.jpg
 :label: fig-3-12
@@ -753,7 +753,7 @@ Schematic diagram of a boiler operating from the combustion of waste.
 
 *Diagram* CC-0 *Olivier Cleynen*
 
-The combustion of household waste generates between $9$ and $11 MJ kg^{-1}$ of heat; the boiler efficiency is $76 \%$.
+The combustion of household waste generates between $9$ and $11\,\mathrm{MJ\,kg^{-1}}$ of heat; the boiler efficiency is $76 \%$.
 
 What is the minimum flow rate of waste that the power plant must receive in order to produce the required amount of steam?
 ```
@@ -772,7 +772,7 @@ What is the minimum flow rate of waste that the power plant must receive in orde
 
 **Turbine Engine Nozzle**
 
-In the nozzle of a small turbojet engine, the air pressure drops while its speed increases. The nozzle (figure 3.13) is a component without any moving parts: no work is done there. Heat losses are negligible, and the air flow rate is $26 kg s^{-1}(57.22 lb/s)$.
+In the nozzle of a small turbojet engine, the air pressure drops while its speed increases. The nozzle (figure 3.13) is a component without any moving parts: no work is done there. Heat losses are negligible, and the air flow rate is $26\,\mathrm{kg\,s^{-1}}\ (57.22\,\mathrm{lb/s})$.
 
 :::{figure} ../images/fig-3-13.png
 :label: fig-3-13
@@ -786,18 +786,18 @@ Schematic diagram of a nozzle and installation (with variable geometry) on the *
 
 At the inlet, the following characteristics are measured:
 
-- Specific enthalpy: $1092 kJ kg^{-1}$
-- Velocity: $10 m s^{-1}(32.8 ft/s)$
-- Temperature: $1250.33 ^{\circ} F (950 K)$
-- Specific volume: $1.36 m^{3}kg^{-1}$
-- Pressure: $2.325 kg_{f}/cm^{2}(2.28 bar)$
-- Internal energy: $781.85 kJ kg^{-1}$
+- Specific enthalpy: $1092\,\mathrm{kJ\,kg^{-1}}$
+- Velocity: $10\,\mathrm{m\,s^{-1}}\ (32.8\,\mathrm{ft/s})$
+- Temperature: $1250.33\,{}^{\circ}\mathrm{F}\ (950\,\mathrm{K})$
+- Specific volume: $1.36\,\mathrm{m^{3}\,kg^{-1}}$
+- Pressure: $2.325\,\mathrm{kg_{f}/cm^{2}}\ (2.28\,\mathrm{bar})$
+- Internal energy: $781.85\,\mathrm{kJ\,kg^{-1}}$
 
-At the outlet, the air is brought back down to atmospheric pressure $(1 bar)$. It is predicted (we will see how in chapter 4) that the air characteristics will reach:
+At the outlet, the air is brought back down to atmospheric pressure $(1\,\mathrm{bar})$. It is predicted (we will see how in chapter 4) that the air characteristics will reach:
 
-- Temperature: $944.7 ^{\circ} F (780.2 K)$
-- Specific volume: $2.55 m^{3}kg^{-1}$
-- Internal energy: $642.1 kJ kg^{-1}$
+- Temperature: $944.7\,{}^{\circ}\mathrm{F}\ (780.2\,\mathrm{K})$
+- Specific volume: $2.55\,\mathrm{m^{3}\,kg^{-1}}$
+- Internal energy: $642.1\,\mathrm{kJ\,kg^{-1}}$
 
 1. What is the ejection speed of the gases?
 
@@ -808,8 +808,8 @@ At the outlet, the air is brought back down to atmospheric pressure $(1 bar)$. I
 :label: sol-3-4
 :class: dropdown
 
-1) $C_{2}= 624 m s^{-1}$ (about $2250 km/h$ or
-$1400 mph$...)
+1) $C_{2}= 624\,\mathrm{m\,s^{-1}}$ (about $2250\,\mathrm{km/h}$ or
+$1400\,\mathrm{mph}$...)
 2) $\dot{V}_{1}=\dot{m} v_{1}= 35.4\,\mathrm{m^{3}\,s^{-1}}$ & $\dot{V}_{2}= 66.3\,\mathrm{m^{3}\,s^{-1}}$.
 
 ```
@@ -820,7 +820,7 @@ $1400 mph$...)
 
 **Water Turbine**
 
-An engineer is working on a small hydroelectric power plant project. The objective is to harness the flow of a river $(3170 US gal/s$ or $12 m^{3}s^{-1})$ with a turbine connected to an electric generator (figure 3.14).
+An engineer is working on a small hydroelectric power plant project. The objective is to harness the flow of a river $(3170\,\mathrm{US\ gal/s}$ or $12\,\mathrm{m^{3}\,s^{-1}})$ with a turbine connected to an electric generator (figure 3.14).
 
 :::{figure} ../images/fig-3-14.jpg
 :label: fig-3-14
@@ -834,11 +834,11 @@ Schematic diagram of a hydroelectric power plant
 
 In its liquid state, water is essentially incompressible (meaning its density does not change when its pressure changes). Its internal energy also varies negligibly during adiabatic compressions and expansions.
 
-The engineer first considers placing the turbine at the foot of a water reservoir, where the pressure is 4 bar and the velocity is nearly zero. The water falls through a height of $2 m (6.56 ft)$ through the turbine, and its ejection velocity is $4 m s^{-1}$ at atmospheric pressure $(1 bar)$.
+The engineer first considers placing the turbine at the foot of a water reservoir, where the pressure is 4 bar and the velocity is nearly zero. The water falls through a height of $2\,\mathrm{m}\ (6.56\,\mathrm{ft})$ through the turbine, and its ejection velocity is $4\,\mathrm{m\,s^{-1}}$ at atmospheric pressure $(1\,\mathrm{bar})$.
 
 1. What power could the turbine transmit to the generator?
 
-The engineer then studies a different configuration (figure 3.15). The turbine would keep the same characteristics but would be positioned further downstream from the water reservoir (shifted horizontally and vertically by $25 m$, or $82 ft$, each).
+The engineer then studies a different configuration (figure 3.15). The turbine would keep the same characteristics but would be positioned further downstream from the water reservoir (shifted horizontally and vertically by $25\,\mathrm{m}$, or $82\,\mathrm{ft}$, each).
 
 :::{figure} ../images/fig-3-15.jpg
 :label: fig-3-15
@@ -882,13 +882,13 @@ Schematic diagram of an afterburner system. Its operation is studied in §10.6.2
 
 At the inlet, the conditions are the same as those indicated in problem 3.4.
 
-The specific power added in the form of heat by the burners reaches $1322.5 kJ kg^{-1}$. The burnt fuel has a specific thermal capacity of $30 MJ kg^{-1}$. The combustion takes place at constant pressure, and it does not increase the gas’s kinetic energy.
+The specific power added in the form of heat by the burners reaches $1322.5\,\mathrm{kJ\,kg^{-1}}$. The burnt fuel has a specific thermal capacity of $30\,\mathrm{MJ\,kg^{-1}}$. The combustion takes place at constant pressure, and it does not increase the gas’s kinetic energy.
 
-When the air completes its acceleration, its internal energy is predicted to be $1406.4 kJ kg^{-1}$ and its specific volume to be $5.59 m^{3}kg^{-1}$.
+When the air completes its acceleration, its internal energy is predicted to be $1406.4\,\mathrm{kJ\,kg^{-1}}$ and its specific volume to be $5.59\,\mathrm{m^{3}\,kg^{-1}}$.
 
 1. What is the increase in ejection speed (and thus thrust) generated by the afterburner?
 
-2. How much fuel flow rate should be injected into the burners, in $kg/h$?
+2. How much fuel flow rate should be injected into the burners, in $\mathrm{kg/h}$?
 
 3. What is the volumetric flow rate of air after its final acceleration?
 
@@ -913,21 +913,21 @@ why it is never used on civilian aircraft)
 
 **Steam Turbine**
 
-A small steam turbine produces $500 kW$ of power, with a mass flow rate of $1.35 kg s^{-1} (\sim 3 lb/s)$.
+A small steam turbine produces $500\,\mathrm{kW}$ of power, with a mass flow rate of $1.35\,\mathrm{kg\,s^{-1}}\ (\sim 3\,\mathrm{lb/s})$.
 
-The average speed of the steam is $60 m s^{-1}$ at the inlet, $360 m s^{-1}$ at the outlet; it gains $3 m$ in altitude during the process. The heat loss is $3 kW$.
+The average speed of the steam is $60\,\mathrm{m\,s^{-1}}$ at the inlet, $360\,\mathrm{m\,s^{-1}}$ at the outlet; it gains $3\,\mathrm{m}$ in altitude during the process. The heat loss is $3\,\mathrm{kW}$.
 
 1. What are the changes in kinetic energy, potential energy, and enthalpy of the steam as it passes through the turbine?
 
-2. Since the heat loss is $3 kW$, why not thermally isolate the turbine to be able to recover this power in the form of work?
+2. Since the heat loss is $3\,\mathrm{kW}$, why not thermally isolate the turbine to be able to recover this power in the form of work?
 ```
 
 ```{solution} prob-3-7
 :label: sol-3-7
 :class: dropdown
 
-1) $\Delta e_{c}= +63 kJ kg^{-1}$, $\Delta e_{p}= +0.0294 kJ kg^{-1}$ (!), $\Delta h = -435.6 kJ kg^{-1}$.
-2) In equation 3/15, setting $q_{1\rightarrow 2}= 0$ does not guarantee that $w_{1\rightarrow 2}$ will increase. It is probable that the outlet conditions are modified: the $3 kW$ will at least partly be found in the $\Delta$ values calculated above.
+1) $\Delta e_{c}= +63\,\mathrm{kJ\,kg^{-1}}$, $\Delta e_{p}= +0.0294\,\mathrm{kJ\,kg^{-1}}$ (!), $\Delta h = -435.6\,\mathrm{kJ\,kg^{-1}}$.
+2) In equation 3/15, setting $q_{1\rightarrow 2}= 0$ does not guarantee that $w_{1\rightarrow 2}$ will increase. It is probable that the outlet conditions are modified: the $3\,\mathrm{kW}$ will at least partly be found in the $\Delta$ values calculated above.
 
 ```
 
@@ -939,9 +939,9 @@ The average speed of the steam is $60 m s^{-1}$ at the inlet, $360 m s^{-1}$ at 
 
 In the free turbine of a helicopter’s turboshaft engine, air is expanded to extract work which is transmitted to the two rotors. The characteristics are as follows:
 
-- Mass flow rate: $2 kg s^{-1}$
+- Mass flow rate: $2\,\mathrm{kg\,s^{-1}}$
 - Heat losses: negligible
-- Inlet: 4 bar and $0.41 m^{3}kg^{-1}$
+- Inlet: 4 bar and $0.41\,\mathrm{m^{3}\,kg^{-1}}$
 - Outlet pressure: 1.1 bar
 
 In the most favorable case, the expansion would take place reversibly, and the air would follow a relationship of the form $pv^{1.4}= k$ (where $k$ is a constant).
@@ -983,7 +983,7 @@ energy), and maybe also higher kinetic energy.
 
 **Compressor and Turbine of a Turboprop Engine**
 
-The compressor within a turboprop engine (figure 3.17) admits a constant flow of air at ambient conditions $(0.8 bar/11.6 psi$ and $1 m^{3}kg^{-1})$. It must bring this air to a final pressure of $11 bar (159.5 psi)$, without any heat transfer.
+The compressor within a turboprop engine (figure 3.17) admits a constant flow of air at ambient conditions $(0.8\,\mathrm{bar}/11.6\,\mathrm{psi}$ and $1\,\mathrm{m^{3}\,kg^{-1}})$. It must bring this air to a final pressure of $11\,\mathrm{bar}\ (159.5\,\mathrm{psi})$, without any heat transfer.
 
 :::{figure} ../images/fig-3-17.jpg
 :label: fig-3-17
@@ -1008,26 +1008,26 @@ Within the same engine, the turbine, which is adiabatic, must power not only the
 At its inlet, the following properties are measured:
 
 - Pressure 11 bar
-- Velocity $12 m s^{-1}$
-- Specific volume $0.36 m^{3}kg^{-1}$
-- Internal energy $985.8 kJ kg^{-1}$
+- Velocity $12\,\mathrm{m\,s^{-1}}$
+- Specific volume $0.36\,\mathrm{m^{3}\,kg^{-1}}$
+- Internal energy $985.8\,\mathrm{kJ\,kg^{-1}}$
 
 At the outlet, the properties of the air have become:
 
 - Pressure 0.8 bar
-- Velocity $12 m s^{-1}$
-- Specific enthalpy $652.5 kJ kg^{-1}$
+- Velocity $12\,\mathrm{m\,s^{-1}}$
+- Specific enthalpy $652.5\,\mathrm{kJ\,kg^{-1}}$
 
 4. What is the specific power of the turbine?
 
-5. What condition must be met within the engine to provide the propeller with a power of $600 kW$?
+5. What condition must be met within the engine to provide the propeller with a power of $600\,\mathrm{kW}$?
 ```
 
 ```{solution} prob-3-9
 :label: sol-3-9
 :class: dropdown
 
-1) $w_{\mathrm{A}\rightarrow \mathrm{B}}\ge \int ^{\mathrm{B}}_{\mathrm{A}}vdp = +312 kJ kg^{-1}$
+1) $w_{\mathrm{A}\rightarrow \mathrm{B}}\ge \int ^{\mathrm{B}}_{\mathrm{A}}vdp = +312\,\mathrm{kJ\,kg^{-1}}$
 2) see fig. 3.8 p. 71;
 3) see fig. 3.8 p. 71;
 4) $w_{\mathrm{C}\rightarrow \mathrm{D}}= -729.3\,\mathrm{kJ\,kg^{-1}}$

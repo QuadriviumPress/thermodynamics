@@ -67,7 +67,7 @@ Sadi Carnot, 1824
 (sec-5-1-2)=
 ### 5.1.2 Phase changes
 
-Heating liquid water at ambient pressure (for example in a saucepan) makes it easy to see that the transition from the liquid state to the gaseous state occurs with a very large volume change. At 1 bar and $100^{\circ}C$, the specific volume of water is multiplied by about a thousand before the temperature can increase again.
+Heating liquid water at ambient pressure (for example in a saucepan) makes it easy to see that the transition from the liquid state to the gaseous state occurs with a very large volume change. At 1 bar and $100\,{}^{\circ}\mathrm{C}$, the specific volume of water is multiplied by about a thousand before the temperature can increase again.
 
 The abrupt change in one physical quantity while another changes is called a *phase change*. In this chapter, we will focus on the two phases: liquid and gaseous. In applications where it may change phase, we call a gas a *vapor*, and water vapor is called *steam*.
 
@@ -86,7 +86,7 @@ Let’s imagine, to start with, two very small billiard balls attracted to each 
 
 Now, let’s repeat the experiment with a lower initial speed (figure 5.3). There is a certain threshold speed below which the balls will not have enough kinetic energy to separate permanently. They will then form a pair, bouncing off each other periodically and occupying a significantly smaller average volume.
 
-This simplistic model is a good initial approach to describe the phenomenon of condensation. When we reduce the kinetic energy of a vapor’s molecules (by cooling the vapor), once a critical threshold is crossed, they assemble much more compactly while continuing to collide at the same average speed (unchanged temperature). The more energy is extracted from the gas, the greater the number of molecules in compact interaction becomes. They form small groups; if they are numerous enough, the groups of $10^{14}$ (one hundred trillion) molecules scatter light and form a suspension that is visible to the naked eye. Droplets with a diameter of $0.1 mm$ contain
+This simplistic model is a good initial approach to describe the phenomenon of condensation. When we reduce the kinetic energy of a vapor’s molecules (by cooling the vapor), once a critical threshold is crossed, they assemble much more compactly while continuing to collide at the same average speed (unchanged temperature). The more energy is extracted from the gas, the greater the number of molecules in compact interaction becomes. They form small groups; if they are numerous enough, the groups of $10^{14}$ (one hundred trillion) molecules scatter light and form a suspension that is visible to the naked eye. Droplets with a diameter of $0.1\,\mathrm{mm}$ contain
 
 :::{math}
 around 10^{16} molecules.
@@ -339,35 +339,35 @@ François-Marie Guyonneau de Pambour, 1835
 *Theoretical and Practical Treatise on Locomotive Engines* [[6](#ref-6)]
 :::
 
-:::{table} Excerpt from Steam Table 1 (see in Appendix A1 pp. 306-309). Here the measurements are made at $1.6 MPa$, in other words, $16 bar (232 psi)$. A discontinuity is observed between $200^{\circ}C$ and $300^{\circ}C$: this is the state change that occurred at $T_{\mathrm{sat}.}= 201.37^{\circ}C$, the saturation temperature for this pressure.
+:::{table} Excerpt from Steam Table 1 (see in Appendix A1 pp. 306-309). Here the measurements are made at $1.6\,\mathrm{MPa}$, in other words, $16\,\mathrm{bar}\ (232\,\mathrm{psi})$. A discontinuity is observed between $200\,{}^{\circ}\mathrm{C}$ and $300\,{}^{\circ}\mathrm{C}$: this is the state change that occurred at $T_{\mathrm{sat}.}= 201.37\,{}^{\circ}\mathrm{C}$, the saturation temperature for this pressure.
 :label: tab-5-2
 :enumerator: 5.2
 
-| °C $T$ | $m^{3}$ $kg$ $v$ | $kJ$ $kJ$ $kg$ $kg$ $u$ $h$ | $kJ$ $Kkg$ $s$ |
-| --- | --- | --- | --- |
-|   |   | $p = 1.6MPa$ |   |
-|   |   | $(T_{\mathrm{sat}.}= 201.37^{\circ}C)$ |   |
-| $10$ | $0.001$ | $42$ $43.6$ | $0.1509$ |
-| $20$ | $0.001001$ | $83.8$ $85.4$ | $0.2962$ |
-| $50$ | $0.001011$ | $209.1$ $210.7$ | $0.7031$ |
-| $100$ | $0.001043$ | $418.6$ $420.3$ | $1.306$ |
-| $200$ | $0.001156$ | $850.4$ $852.3$ | $2.3305$ |
-| $300$ | $0.15866$ | $2781.5$ $3035.4$ | $6.8863$ |
-| $500$ | $0.22029$ | $3120.1$ $3472.6$ | $7.5409$ |
-| $600$ | $0.24999$ | $3293.9$ $3693.9$ | $7.81$ |
-| $700$ | $0.2794$ | $3473.5$ $3920.5$ | $8.0557$ |
-| $800$ | $0.30865$ | $3659.5$ $4153.3$ | $8.2834$ |
-| $900$ | $0.3378$ | $3852.1$ $4392.6$ | $8.4965$ |
-| $1000$ | $0.36687$ | $4051.2$ $4638.2$ | $8.6974$ |
-| $1100$ | $0.39589$ | $4256.6$ $4890$ | $8.8878$ |
-| $1200$ | $0.42487$ | $4467.9$ $5147.7$ | $9.0689$ |
-| $1500$ | $0.51169$ | $5133.7$ $5952.4$ | $9.5656$ |
-| $2000$ | $0.65615$ | $6326.8$ $7376.6$ | $10.272$ |
+| $T$ (°C) | $v$ ($\mathrm{m^{3}\,kg^{-1}}$) | $u$ ($\mathrm{kJ\,kg^{-1}}$) | $h$ ($\mathrm{kJ\,kg^{-1}}$) | $s$ ($\mathrm{kJ\,K^{-1}\,kg^{-1}}$) |
+| --- | --- | --- | --- | --- |
+|  |  | $p = 1.6\,\mathrm{MPa}$ |  |  |
+|  |  | $(T_{\mathrm{sat}.}= 201.37\,{}^{\circ}\mathrm{C})$ |  |  |
+| $10$ | $0.001$ | $42$ | $43.6$ | $0.1509$ |
+| $20$ | $0.001001$ | $83.8$ | $85.4$ | $0.2962$ |
+| $50$ | $0.001011$ | $209.1$ | $210.7$ | $0.7031$ |
+| $100$ | $0.001043$ | $418.6$ | $420.3$ | $1.306$ |
+| $200$ | $0.001156$ | $850.4$ | $852.3$ | $2.3305$ |
+| $300$ | $0.15866$ | $2781.5$ | $3035.4$ | $6.8863$ |
+| $500$ | $0.22029$ | $3120.1$ | $3472.6$ | $7.5409$ |
+| $600$ | $0.24999$ | $3293.9$ | $3693.9$ | $7.81$ |
+| $700$ | $0.2794$ | $3473.5$ | $3920.5$ | $8.0557$ |
+| $800$ | $0.30865$ | $3659.5$ | $4153.3$ | $8.2834$ |
+| $900$ | $0.3378$ | $3852.1$ | $4392.6$ | $8.4965$ |
+| $1000$ | $0.36687$ | $4051.2$ | $4638.2$ | $8.6974$ |
+| $1100$ | $0.39589$ | $4256.6$ | $4890$ | $8.8878$ |
+| $1200$ | $0.42487$ | $4467.9$ | $5147.7$ | $9.0689$ |
+| $1500$ | $0.51169$ | $5133.7$ | $5952.4$ | $9.5656$ |
+| $2000$ | $0.65615$ | $6326.8$ | $7376.6$ | $10.272$ |
 :::
 
-Here the measurements are made at $1.6 MPa$, in other words, $16 bar (232 psi)$.
+Here the measurements are made at $1.6\,\mathrm{MPa}$, in other words, $16\,\mathrm{bar}\ (232\,\mathrm{psi})$.
 
-A discontinuity is observed between $200^{\circ}C$ and $300^{\circ}C$: this is the state change that occurred at $T_{\mathrm{sat}.}= 201.37^{\circ}C$, the saturation temperature for this pressure.
+A discontinuity is observed between $200\,{}^{\circ}\mathrm{C}$ and $300\,{}^{\circ}\mathrm{C}$: this is the state change that occurred at $T_{\mathrm{sat}.}= 201.37\,{}^{\circ}\mathrm{C}$, the saturation temperature for this pressure.
 
 This steam table allows us to answer many questions. Here are a few examples:
 
@@ -375,11 +375,11 @@ This steam table allows us to answer many questions. Here are a few examples:
 :label: ex-5-1
 :enumerator: 5.1
 
-At 16 bar and $600^{\circ}C$, what is the volume occupied by $2 kg$ of water?
+At 16 bar and $600\,{}^{\circ}\mathrm{C}$, what is the volume occupied by $2\,\mathrm{kg}$ of water?
 
-The pressure is $1.6 MPa$. In Steam Table 1, at this pressure, at $600^{\circ}C$, we can read its specific volume as $v = 0.249 99 m^{3}kg^{-1}$. The total volume will thus be $V = m v = 0.499 98 m^{3}$, which we confidently round to $0.5 m^{3}$.
+The pressure is $1.6\,\mathrm{MPa}$. In Steam Table 1, at this pressure, at $600\,{}^{\circ}\mathrm{C}$, we can read its specific volume as $v = 0.249 99\,\mathrm{m^{3}\,kg^{-1}}$. The total volume will thus be $V = m v = 0.499 98\,\mathrm{m^{3}}$, which we confidently round to $0.5\,\mathrm{m^{3}}$.
 
-Note that the temperature is higher than the saturation temperature $(201.37^{\circ}C)$, indicating that the water is in the superheated vapor state.
+Note that the temperature is higher than the saturation temperature $(201.37\,{}^{\circ}\mathrm{C})$, indicating that the water is in the superheated vapor state.
 
 With an ideal gas, we could simply *calculate* the result $(v = \frac{RT}{p})$; but this method does not work for liquid/vapor mixtures.
 
@@ -389,9 +389,9 @@ With an ideal gas, we could simply *calculate* the result $(v = \frac{RT}{p})$; 
 :label: ex-5-2
 :enumerator: 5.2
 
-How much energy does this water lose as it undergoes a process from $600^{\circ}C$ and 16 bar to $20^{\circ}C$ and 6 bar?
+How much energy does this water lose as it undergoes a process from $600\,{}^{\circ}\mathrm{C}$ and 16 bar to $20\,{}^{\circ}\mathrm{C}$ and 6 bar?
 
-From Steam Table 1, at $1.6 MPa$ and $600^{\circ}C$, we read $u_{1}= 3293.9 kJ kg^{-1}$. For a pressure of $0.6 MPa$ at $20^{\circ}C$, we read $u_{2}= 83.9 kJ kg^{-1}$. We can then quantify the change in energy as $\Delta U = m(u_{2}- u_{1}) = -6420 kJ$ (hence a loss by the water).
+From Steam Table 1, at $1.6\,\mathrm{MPa}$ and $600\,{}^{\circ}\mathrm{C}$, we read $u_{1}= 3293.9\,\mathrm{kJ\,kg^{-1}}$. For a pressure of $0.6\,\mathrm{MPa}$ at $20\,{}^{\circ}\mathrm{C}$, we read $u_{2}= 83.9\,\mathrm{kJ\,kg^{-1}}$. We can then quantify the change in energy as $\Delta U = m(u_{2}- u_{1}) = -6420\,\mathrm{kJ}$ (hence a loss by the water).
 
 We were able to quantify $\Delta U$, but we cannot determine the proportions of heat $(Q_{1\rightarrow 2})$ and work $(W_{1\rightarrow 2})$ in this change. The less reversible the process, the smaller the work $W_{1\rightarrow 2}$ will be compared to $Q_{1\rightarrow 2}$. After chapter 8 (*entropy*), we will be able to use *entropy* to quantify the maximum amount of work that can be obtained between $1$ and $2$.
 
@@ -401,9 +401,9 @@ We were able to quantify $\Delta U$, but we cannot determine the proportions of 
 :label: ex-5-3
 :enumerator: 5.3
 
-A medium-sized turbine operates with a steam flow rate of $3 kg s^{-1} (6.61 lb/s)$ and a heat loss of $200 kW$. At the inlet, the steam is at $600^{\circ}C$ and 16 bar; at the outlet, the steam is at 1 bar and $300^{\circ}C$. What is the power delivered in the form of work?
+A medium-sized turbine operates with a steam flow rate of $3\,\mathrm{kg\,s^{-1}}\ (6.61\,\mathrm{lb/s})$ and a heat loss of $200\,\mathrm{kW}$. At the inlet, the steam is at $600\,{}^{\circ}\mathrm{C}$ and 16 bar; at the outlet, the steam is at 1 bar and $300\,{}^{\circ}\mathrm{C}$. What is the power delivered in the form of work?
 
-At the inlet $(1.6 MPa$ and $600^{\circ}C)$, we read $h_{1}= 3693.9 kJ kg^{-1}$. At the outlet $(0.1 MPa$ and $300^{\circ}C)$, we read $h_{2}= 3074.5 kJ kg^{-1}$. Now, in an open system operating in steady state, neglecting changes in mechanical energy, we have $q_{1\rightarrow 2}+ w_{1\rightarrow 2}= \Delta h$ (equation 3/15). Therefore, $W_{1\rightarrow 2}=\dot{m} \Delta h-\dot{Q}_{1\rightarrow 2}= 3\times (3074.5\times 10^{3}-3693.9\times 10^{3})-(-200\times 10^{3}) = -1.6582 \times 10^{6}W = -1658.2 kW$.
+At the inlet $(1.6\,\mathrm{MPa}$ and $600\,{}^{\circ}\mathrm{C})$, we read $h_{1}= 3693.9\,\mathrm{kJ\,kg^{-1}}$. At the outlet $(0.1\,\mathrm{MPa}$ and $300\,{}^{\circ}\mathrm{C})$, we read $h_{2}= 3074.5\,\mathrm{kJ\,kg^{-1}}$. Now, in an open system operating in steady state, neglecting changes in mechanical energy, we have $q_{1\rightarrow 2}+ w_{1\rightarrow 2}= \Delta h$ (equation 3/15). Therefore, $W_{1\rightarrow 2}=\dot{m} \Delta h-\dot{Q}_{1\rightarrow 2}= 3\times (3074.5\times 10^{3}-3693.9\times 10^{3})-(-200\times 10^{3}) = -1.6582 \times 10^{6}\,\mathrm{W} = -1658.2\,\mathrm{kW}$.
 
 ````
 
@@ -411,11 +411,11 @@ At the inlet $(1.6 MPa$ and $600^{\circ}C)$, we read $h_{1}= 3693.9 kJ kg^{-1}$.
 :label: ex-5-4
 :enumerator: 5.4
 
-What is the specific internal energy of water at 16 bar and $585^{\circ}C$?
+What is the specific internal energy of water at 16 bar and $585\,{}^{\circ}\mathrm{C}$?
 
-We interpolate between two lines of Steam Table 1. We have $u_{500^{\circ}C}= 3120.1 kJ kg^{-1}$ and $u_{600^{\circ}C}= 3293.9 kJ kg^{-1}$. We have progressed by a factor $y = \frac{585-500}{600-500} = 0.85$ between the two lines. We obtain by interpolation $u_{585^{\circ}C}= u_{500^{\circ}C}+ y \times (u_{600^{\circ}C}- u_{580^{\circ}C}) = 3267.83 kJ kg^{-1}$.
+We interpolate between two lines of Steam Table 1. We have $u_{500\,{}^{\circ}\mathrm{C}}= 3120.1\,\mathrm{kJ\,kg^{-1}}$ and $u_{600\,{}^{\circ}\mathrm{C}}= 3293.9\,\mathrm{kJ\,kg^{-1}}$. We have progressed by a factor $y = \frac{585-500}{600-500} = 0.85$ between the two lines. We obtain by interpolation $u_{585\,{}^{\circ}\mathrm{C}}= u_{500\,{}^{\circ}\mathrm{C}}+ y \times (u_{600\,{}^{\circ}\mathrm{C}}- u_{580\,{}^{\circ}\mathrm{C}}) = 3267.83\,\mathrm{kJ\,kg^{-1}}$.
 
-After interpolating, always quickly check the order of magnitude of the results. Here $u_{585^{\circ}C}$ is indeed between $u_{500^{\circ}C}$ and $u_{600^{\circ}C}$, and closer to $u_{600^{\circ}C}$.
+After interpolating, always quickly check the order of magnitude of the results. Here $u_{585\,{}^{\circ}\mathrm{C}}$ is indeed between $u_{500\,{}^{\circ}\mathrm{C}}$ and $u_{600\,{}^{\circ}\mathrm{C}}$, and closer to $u_{600\,{}^{\circ}\mathrm{C}}$.
 
 ````
 
@@ -430,7 +430,7 @@ In Steam Table 2 (see pp. 310-311), the data is sorted by temperature (with each
 
 (with each pressure corresponding to a single saturation temperature). Excerpts from these steam tables are presented in [Tables 5.3](#tab-5-3) and [5.4](#tab-5-4).
 
-:::{table} Excerpt from Steam Table 2 (see in Appendix A1 pp. 310-311). Subscript $L$ corresponds to saturated liquid, and subscript $V$ corresponds to saturated vapor. The difference between these values is sometimes noted with an index $LV$: for example $u_{LV}\equiv \Delta u_{L)V}\equiv u_{V}- u_{L}$.
+:::{table} Excerpt from Steam Table 2 (see in Appendix A1 pp. 310-311). Subscript $L$ corresponds to saturated liquid, and subscript $V$ corresponds to saturated vapor. The difference between these values is sometimes noted with an index $LV$: for example $u_{LV}\equiv \Delta u_{L)V}\equiv u_{V}- u_{L}$. Values of $u$ and $h$ are in $\mathrm{kJ\,kg^{-1}}$, and values of $v$ in $\mathrm{m^{3}\,kg^{-1}}$.
 :label: tab-5-3
 :enumerator: 5.3
 
@@ -444,7 +444,7 @@ In Steam Table 2 (see pp. 310-311), the data is sorted by temperature (with each
 | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ | ⋮ |
 :::
 
-:::{table} Excerpt from Steam Table 3 (see in Appendix A1 pp. 312-313). These are the same data as in Steam Table 2; they are merely sorted by pressure instead of temperature.
+:::{table} Excerpt from Steam Table 3 (see in Appendix A1 pp. 312-313). These are the same data as in Steam Table 2; they are merely sorted by pressure instead of temperature. Values of $u$ and $h$ are in $\mathrm{kJ\,kg^{-1}}$, and values of $v$ in $\mathrm{m^{3}\,kg^{-1}}$.
 :label: tab-5-4
 :enumerator: 5.4
 
@@ -466,13 +466,13 @@ We can already answer simple questions using these tables:
 
 What is the boiling temperature of water when the pressure is 3 bar?
 
-Water is boiling, so it is at saturation (liquid-vapor mixture). We refer to Steam Table 3 (excerpt in table 5.4) where the data is sorted by pressure. At $0.3 MPa$, the saturation temperature is $133.52^{\circ}C$.
+Water is boiling, so it is at saturation (liquid-vapor mixture). We refer to Steam Table 3 (excerpt in table 5.4) where the data is sorted by pressure. At $0.3\,\mathrm{MPa}$, the saturation temperature is $133.52\,{}^{\circ}\mathrm{C}$.
 
 ````
 
 ````{prf:example}
 
-As long as the water continues to boil or condense, it will remain at $133.52^{\circ}C$. In order to achieve boiling at a different temperature, the pressure must be adjusted.
+As long as the water continues to boil or condense, it will remain at $133.52\,{}^{\circ}\mathrm{C}$. In order to achieve boiling at a different temperature, the pressure must be adjusted.
 
 ````
 
@@ -480,11 +480,11 @@ As long as the water continues to boil or condense, it will remain at $133.52^{\
 :label: ex-5-6
 :enumerator: 5.6
 
-What is the increase in volume when water is vaporized at $130^{\circ}C$?
+What is the increase in volume when water is vaporized at $130\,{}^{\circ}\mathrm{C}$?
 
-Water goes from a volume $v_{L}$ (a liquid just about to boil) to a volume $v_{V}$ (when the last drop has evaporated). We refer to Steam Table 2 (excerpt in table 5.3) where the data is sorted by temperature. At $130^{\circ}C$, the specific volume increases by $v_{LV}\equiv \Delta v_{L)V}\equiv v_{V}- v_{L}= 0.668 - 0.001 07 = 0.666 93 m^{3}kg^{-1}$ (it is multiplied by about $600)$.
+Water goes from a volume $v_{L}$ (a liquid just about to boil) to a volume $v_{V}$ (when the last drop has evaporated). We refer to Steam Table 2 (excerpt in table 5.3) where the data is sorted by temperature. At $130\,{}^{\circ}\mathrm{C}$, the specific volume increases by $v_{LV}\equiv \Delta v_{L)V}\equiv v_{V}- v_{L}= 0.668 - 0.001 07 = 0.666 93\,\mathrm{m^{3}\,kg^{-1}}$ (it is multiplied by about $600)$.
 
-Here, evaporation occurs entirely at $130^{\circ}C$ (which is quite easy to achieve in practice, since it simply involves maintaining constant pressure, see figure 5.7). If the temperature and pressure were not held constant, the final volume would be different.
+Here, evaporation occurs entirely at $130\,{}^{\circ}\mathrm{C}$ (which is quite easy to achieve in practice, since it simply involves maintaining constant pressure, see figure 5.7). If the temperature and pressure were not held constant, the final volume would be different.
 
 ````
 
@@ -492,11 +492,11 @@ Here, evaporation occurs entirely at $130^{\circ}C$ (which is quite easy to achi
 :label: ex-5-7
 :enumerator: 5.7
 
-How much heat is needed to fully (and slowly) vaporize $4 L$ of saturated liquid water at 3 bar?
+How much heat is needed to fully (and slowly) vaporize $4\,\mathrm{L}$ of saturated liquid water at 3 bar?
 
-The water will receive heat, but will also do work (by expanding at constant pressure of $3 bar)$. We will calculate $q_{\mathrm{evap}.}= q_{1\rightarrow 2}= (u_{2}- u_{1}) - w_{1\rightarrow 2}$ (equation 2/2). The water starts as a saturated liquid (state 1 = subscript $L)$ and ends up as a saturated vapor (state 2 = subscript $V)$. Since the process is slow and at constant pressure, the work $w_{1\rightarrow 2}= -\int ^{2}_{1}pdv$ simply becomes $-p_{\mathrm{cst}.}(v_{2}- v_{1})$. Let’s gather all of this information in one equation: $q_{\mathrm{evap}.}= (u_{V}-u_{L}) + p_{\mathrm{cst}.}(v_{V}- v_{L}) = h_{V}- h_{L}= h_{LV}\equiv \Delta h_{L)V}= 2163.5 kJ kg^{-1}$. At 3 bar, our $4 L$ of saturated liquid water corresponds to a mass $m = \frac{V}{v_{L}} = \frac{4\times 10^{-3}}{0.001073} = 3.7279 kg$. So, in the end, $Q_{\mathrm{evap}.}= m q_{\mathrm{evap}.}= 8065.2 kJ$.
+The water will receive heat, but will also do work (by expanding at constant pressure of $3\,\mathrm{bar})$. We will calculate $q_{\mathrm{evap}.}= q_{1\rightarrow 2}= (u_{2}- u_{1}) - w_{1\rightarrow 2}$ (equation 2/2). The water starts as a saturated liquid (state 1 = subscript $L)$ and ends up as a saturated vapor (state 2 = subscript $V)$. Since the process is slow and at constant pressure, the work $w_{1\rightarrow 2}= -\int ^{2}_{1}pdv$ simply becomes $-p_{\mathrm{cst}.}(v_{2}- v_{1})$. Let’s gather all of this information in one equation: $q_{\mathrm{evap}.}= (u_{V}-u_{L}) + p_{\mathrm{cst}.}(v_{V}- v_{L}) = h_{V}- h_{L}= h_{LV}\equiv \Delta h_{L)V}= 2163.5\,\mathrm{kJ\,kg^{-1}}$. At 3 bar, our $4\,\mathrm{L}$ of saturated liquid water corresponds to a mass $m = \frac{V}{v_{L}} = \frac{4\times 10^{-3}}{0.001073} = 3.7279\,\mathrm{kg}$. So, in the end, $Q_{\mathrm{evap}.}= m q_{\mathrm{evap}.}= 8065.2\,\mathrm{kJ}$.
 
-If we had used the usual approximation of $1000$ liters per cubic meter of liquid water $(v_{L}\approx 10^{-3}m^{3}kg^{-1})$, we would have made an error of +7.3%.
+If we had used the usual approximation of $1000$ liters per cubic meter of liquid water $(v_{L}\approx 10^{-3}\,\mathrm{m^{3}\,kg^{-1}})$, we would have made an error of +7.3%.
 
 ````
 
@@ -509,7 +509,7 @@ Finally, we want to quantify the properties of water *between* the saturation po
 
 In order to “position” a liquid-vapor mixture between the two saturation points, we define the *quality* or *dryness fraction* $x$ as the mass fraction of saturated vapor in the mixture.
 
-For example, a mass of $1 kg$ of water with a dryness fraction of $0.2$ contains $0.8 kg$ of saturated liquid and $0.2 kg$ of saturated vapor. This $0.2 kg$ does occupy the majority of the available volume. We could say that the dryness fraction quantifies the progression of a liquid-vapor mixture between its two saturation points (figure 5.11). The concept of dryness fraction applies only to two-phase mixtures, thus we always have $0 \le x \le 1$.
+For example, a mass of $1\,\mathrm{kg}$ of water with a dryness fraction of $0.2$ contains $0.8\,\mathrm{kg}$ of saturated liquid and $0.2\,\mathrm{kg}$ of saturated vapor. This $0.2\,\mathrm{kg}$ does occupy the majority of the available volume. We could say that the dryness fraction quantifies the progression of a liquid-vapor mixture between its two saturation points (figure 5.11). The concept of dryness fraction applies only to two-phase mixtures, thus we always have $0 \le x \le 1$.
 
 :::{figure} ../images/fig-5-11.jpg
 :label: fig-5-11
@@ -539,7 +539,7 @@ h_{x}= (1 - x)h_{L}+ x h_{V}
 h_{x}= h_{L}+ x h_{LV}
 :::
 
-where $h_{x}$ is the specific enthalpy of the mixture at hand $(J kg^{-1})$, $x$ is its dryness fraction (unitless), and $h_{LV}\equiv \Delta h_{L)V}\equiv h_{V}- h_{L}$ (tabulated value) is the specific enthalpy of vaporization at its temperature $(J kg^{-1})$.
+where $h_{x}$ is the specific enthalpy of the mixture at hand $(\mathrm{J\,kg^{-1}})$, $x$ is its dryness fraction (unitless), and $h_{LV}\equiv \Delta h_{L)V}\equiv h_{V}- h_{L}$ (tabulated value) is the specific enthalpy of vaporization at its temperature $(\mathrm{J\,kg^{-1}})$.
 
 :::{figure} ../images/fig-5-12.jpg
 :label: fig-5-12
@@ -559,7 +559,7 @@ Enthalpy $h_{x}$ of a mixture as a function of the enthalpies in the saturated s
 u_{x}= u_{L}+ x u_{LV}
 :::
 
-where $u_{x}$ is the specific energy of the mixture under study $(J kg^{-1})$, $x$ is its dryness fraction (unitless), and $u_{LV}\equiv \Delta u_{L)V}\equiv u_{V}-u_{L}$ (tabulated value) is the difference of specific internal energies at saturation, at its temperature $(J kg^{-1})$.
+where $u_{x}$ is the specific energy of the mixture under study $(\mathrm{J\,kg^{-1}})$, $x$ is its dryness fraction (unitless), and $u_{LV}\equiv \Delta u_{L)V}\equiv u_{V}-u_{L}$ (tabulated value) is the difference of specific internal energies at saturation, at its temperature $(\mathrm{J\,kg^{-1}})$.
 
 **The specific volume** of a liquid-vapor mixture, finally, is quantified even more simply. The total volume of the mixture equals the volume of the gas plus the volume of the liquid, thus:
 
@@ -575,7 +575,7 @@ However, the specific volume $v_{L}$ of the saturated liquid is usually small co
 v_{x}\approx x v_{V}
 :::
 
-where $v_{x}$ is the specific volume of the mixture under study $(m^{3}kg^{-1})$, $x$ is its dryness fraction (unitless), and $v_{V}$ (tabulated value) is the specific volume of the saturated vapor at its temperature $(m^{3}kg^{-1})$.
+where $v_{x}$ is the specific volume of the mixture under study $(\mathrm{m^{3}\,kg^{-1}})$, $x$ is its dryness fraction (unitless), and $v_{V}$ (tabulated value) is the specific volume of the saturated vapor at its temperature $(\mathrm{m^{3}\,kg^{-1}})$.
 
 This approximation is illustrated in figure 5.13.
 
@@ -595,9 +595,9 @@ Approximations used in calculating the volume occupied by a liquid-vapor mixture
 :label: ex-5-8
 :enumerator: 5.8
 
-What is the internal energy and volume occupied by a mass of $4 kg$ of water, $75 \%$ vaporized, at $115^{\circ}C (239 ^{\circ} F)$?
+What is the internal energy and volume occupied by a mass of $4\,\mathrm{kg}$ of water, $75 \%$ vaporized, at $115\,{}^{\circ}\mathrm{C}\ (239\,{}^{\circ}\mathrm{F})$?
 
-We have a liquid-vapor mixture and the dryness is $0.75$. We refer to Steam Table 2 (excerpt in table 5.3) to find the saturation temperature of $115^{\circ}C$. Then, we simply apply equation 5/5: $u_{x}= u_{L}+ 0.75 \times u_{LV}= 482.4 + 0.75 \times 2041 = 2013.15 kJ kg^{-1}$. Similarly, with equation 5/6: $v_{x}= 0.75 \times v_{V}= 0.75 \times 1.0358 = 0.776 85 m^{3}kg^{-1}$. Therefore, we have $U = m u = 8052.6 kJ$ and $V = m v = 3.1074 m^{3}= 820.89 US gal$.
+We have a liquid-vapor mixture and the dryness is $0.75$. We refer to Steam Table 2 (excerpt in table 5.3) to find the saturation temperature of $115\,{}^{\circ}\mathrm{C}$. Then, we simply apply equation 5/5: $u_{x}= u_{L}+ 0.75 \times u_{LV}= 482.4 + 0.75 \times 2041 = 2013.15\,\mathrm{kJ\,kg^{-1}}$. Similarly, with equation 5/6: $v_{x}= 0.75 \times v_{V}= 0.75 \times 1.0358 = 0.776 85\,\mathrm{m^{3}\,kg^{-1}}$. Therefore, we have $U = m u = 8052.6\,\mathrm{kJ}$ and $V = m v = 3.1074\,\mathrm{m^{3}}= 820.89\,\mathrm{US\ gal}$.
 
 ````
 
@@ -605,11 +605,11 @@ We have a liquid-vapor mixture and the dryness is $0.75$. We refer to Steam Tabl
 :label: ex-5-9
 :enumerator: 5.9
 
-What is the dryness of water at 2.5 bar whose enthalpy is $1500 kJ kg^{-1}$?
+What is the dryness of water at 2.5 bar whose enthalpy is $1500\,\mathrm{kJ\,kg^{-1}}$?
 
-We have a liquid-vapor mixture; we look in Steam Table 3 (excerpt in table 5.4) for the line corresponding to $p_{\mathrm{sat}.}= 0.25 MPa$. We use equation 5/4. From there, we get: $x = \frac{h_{x}-h_{L}}{h_{LV}}= \frac{1500-535.3}{2181.1}= 0.442$.
+We have a liquid-vapor mixture; we look in Steam Table 3 (excerpt in table 5.4) for the line corresponding to $p_{\mathrm{sat}.}= 0.25\,\mathrm{MPa}$. We use equation 5/4. From there, we get: $x = \frac{h_{x}-h_{L}}{h_{LV}}= \frac{1500-535.3}{2181.1}= 0.442$.
 
-A quick check: at $1500 kJ kg^{-1}$ we are roughly halfway between $h_{L}\approx 500$ and $h_{V}\approx 2700 kJ kg^{-1}$.
+A quick check: at $1500\,\mathrm{kJ\,kg^{-1}}$ we are roughly halfway between $h_{L}\approx 500$ and $h_{V}\approx 2700\,\mathrm{kJ\,kg^{-1}}$.
 
 ````
 
@@ -720,19 +720,19 @@ in a reversible process at constant pressure, in an open system.
 :label: ex-5-10
 :enumerator: 5.10
 
-How much work and heat are needed to slowly heat $2 kg$ of saturated liquid water at constant pressure $(3 bar)$ until the volume reaches $1 m^{3}$?
+How much work and heat are needed to slowly heat $2\,\mathrm{kg}$ of saturated liquid water at constant pressure $(3\,\mathrm{bar})$ until the volume reaches $1\,\mathrm{m^{3}}$?
 
-We start from the saturated liquid state, with $v_{1}= v_{L}$ and $h_{1}= h_{L}$. We need the final specific volume and enthalpy in order to quantify $W_{1\rightarrow 2}$ and $Q_{1\rightarrow 2}$. The final volume will be $v_{2}= \frac{V_{2}}{m} = 0.5 m^{3}kg^{-1}$.
+We start from the saturated liquid state, with $v_{1}= v_{L}$ and $h_{1}= h_{L}$. We need the final specific volume and enthalpy in order to quantify $W_{1\rightarrow 2}$ and $Q_{1\rightarrow 2}$. The final volume will be $v_{2}= \frac{V_{2}}{m} = 0.5\,\mathrm{m^{3}\,kg^{-1}}$.
 
 We notice that $v_{2}$ is less than $v_{V}$ at our temperature. At the end of the heating process, the water will still be partially liquid, and we will need to calculate its dryness fraction.
 
-Liquid-vapor mixture? We are heading towards Steam Tables 2 and 3. We know the pressure $(0.3 MPa)$, therefore we need Steam Table 3.
+Liquid-vapor mixture? We are heading towards Steam Tables 2 and 3. We know the pressure $(0.3\,\mathrm{MPa})$, therefore we need Steam Table 3.
 
-The final dryness fraction is $x_{2}\approx \frac{v_{x}}{v_{V}} = \frac{0.5}{0.60576} = 0.825$ (equation 5/6). Therefore, $h_{2}= h_{L}+ x_{2}h_{LV}= 561.4 + 0.825 \times 2163.5 = 2347.2 kJ kg^{-1}$ (5/4).
+The final dryness fraction is $x_{2}\approx \frac{v_{x}}{v_{V}} = \frac{0.5}{0.60576} = 0.825$ (equation 5/6). Therefore, $h_{2}= h_{L}+ x_{2}h_{LV}= 561.4 + 0.825 \times 2163.5 = 2347.2\,\mathrm{kJ\,kg^{-1}}$ (5/4).
 
-The work is obtained using equation 5/9: $W_{1\rightarrow 2}= m w_{1\rightarrow 2}= -mp_{\mathrm{cst}.}\Delta v = -2\times 0.3\times 10^{6}\times (0.5-0.001 073) = -2.994\times 10^{5}J = -299.4 kJ$.
+The work is obtained using equation 5/9: $W_{1\rightarrow 2}= m w_{1\rightarrow 2}= -mp_{\mathrm{cst}.}\Delta v = -2\times 0.3\times 10^{6}\times (0.5-0.001 073) = -2.994\times 10^{5}\,\mathrm{J} = -299.4\,\mathrm{kJ}$.
 
-Finally, the heat transfer is calculated using equation 5/10: $Q_{1\rightarrow 2}= m q_{1\rightarrow 2}= m \Delta h = 2 \times (2347.2 \times 10^{3}- 561.4 \times 10^{3}) = +3.5715 \times 10^{6}J = +3571.5 kJ$.
+Finally, the heat transfer is calculated using equation 5/10: $Q_{1\rightarrow 2}= m q_{1\rightarrow 2}= m \Delta h = 2 \times (2347.2 \times 10^{3}- 561.4 \times 10^{3}) = +3.5715 \times 10^{6}\,\mathrm{J} = +3571.5\,\mathrm{kJ}$.
 
 The heat transfer involved is ten times more significant than the work done. In this case, we are heating a lot, and the fluid, at low pressure, does little work.
 
@@ -862,11 +862,11 @@ Expansion (heating) at constant temperature of a liquid-vapor, represented on a 
 :label: ex-5-11
 :enumerator: 5.11
 
-How much work and heat are required to slowly heat $2 kg (4.41 lb)$ of saturated liquid water at constant temperature $(130^{\circ}C = 266 ^{\circ} F)$, until its volume reaches $1 m^{3}(220 imp gal)$?
+How much work and heat are required to slowly heat $2\,\mathrm{kg}\ (4.41\,\mathrm{lb})$ of saturated liquid water at constant temperature $(130\,{}^{\circ}\mathrm{C} = 266\,{}^{\circ}\mathrm{F})$, until its volume reaches $1\,\mathrm{m^{3}}\ (220\,\mathrm{imp\ gal})$?
 
-We first observe the final state. The final volume will be $v_{2}= \frac{V_{2}}{m} = 0.5 m^{3}kg^{-1}$, which is less than $v_{V}$ at our temperature. Therefore, at the end of the heating process, the water will still be partially liquid.
+We first observe the final state. The final volume will be $v_{2}= \frac{V_{2}}{m} = 0.5\,\mathrm{m^{3}\,kg^{-1}}$, which is less than $v_{V}$ at our temperature. Therefore, at the end of the heating process, the water will still be partially liquid.
 
-The process will also occur at constant pressure (at the saturation pressure, $p_{\mathrm{sat}130^{\circ}C}= 0.270 28 MPa)$. The calculation is exactly the same as for example 5.10 p. 133. We obtain a dryness fraction of $0.749$, the work (done) is $W_{1\rightarrow 2}= -269.7 kJ$, and the heat received amounts to $Q_{1\rightarrow 2}= +3256.2 kJ$.
+The process will also occur at constant pressure (at the saturation pressure, $p_{\mathrm{sat}130\,{}^{\circ}\mathrm{C}}= 0.270 28\,\mathrm{MPa})$. The calculation is exactly the same as for example 5.10 p. 133. We obtain a dryness fraction of $0.749$, the work (done) is $W_{1\rightarrow 2}= -269.7\,\mathrm{kJ}$, and the heat received amounts to $Q_{1\rightarrow 2}= +3256.2\,\mathrm{kJ}$.
 
 As long as we are in a liquid-vapor mixture (inside the saturation curve), constant temperature = constant pressure. No problem.
 
@@ -876,11 +876,11 @@ As long as we are in a liquid-vapor mixture (inside the saturation curve), const
 :label: ex-5-12
 :enumerator: 5.12
 
-We revisit the same question as in Example 5.11 above with a larger final volume: $2 m^{3}(440 imp gal)$. How much heat and work are needed?
+We revisit the same question as in Example 5.11 above with a larger final volume: $2\,\mathrm{m^{3}}\ (440\,\mathrm{imp\ gal})$. How much heat and work are needed?
 
 We cannot yet answer this question! The final specific volume exceeds $v_{V}$ and towards the end of the process, the pressure decreases (figure 5.19).
 
-We could quantify the energy $u_{2}$ by interpolating between the *rows and columns* of Steam Table 1 (by looking for a volume $v_{2}$ at $130^{\circ}C)$, which would be imprecise and cumbersome. However, even if we quantified $\Delta u = u_{2}- u_{1}$, we would be unable to determine the share of work and heat within: both the pressure and volume change, and we are missing a relationship between them to carry out the integral $\int pdv$.
+We could quantify the energy $u_{2}$ by interpolating between the *rows and columns* of Steam Table 1 (by looking for a volume $v_{2}$ at $130\,{}^{\circ}\mathrm{C})$, which would be imprecise and cumbersome. However, even if we quantified $\Delta u = u_{2}- u_{1}$, we would be unable to determine the share of work and heat within: both the pressure and volume change, and we are missing a relationship between them to carry out the integral $\int pdv$.
 
 With the ideal gas model, we could write that $pv =$ cst. at constant temperature, and thus calculate the work during expansion. But with a liquid-vapor mixture, this no longer works.
 
@@ -953,7 +953,7 @@ w_{1\rightarrow 2}= \Delta h
 
 for any adiabatic process in an open system.
 
-How to quantify this $\Delta u$ or $\Delta h$? Let’s consider the example of an adiabatic expansion, starting from 40 bar and $500^{\circ}C$. We try to extract the maximum work from the steam before releasing it at atmospheric pressure $(1 bar)$.
+How to quantify this $\Delta u$ or $\Delta h$? Let’s consider the example of an adiabatic expansion, starting from 40 bar and $500\,{}^{\circ}\mathrm{C}$. We try to extract the maximum work from the steam before releasing it at atmospheric pressure $(1\,\mathrm{bar})$.
 
 • If the expansion is completely irreversible (very abrupt), then the work is zero. The steam is released with the same amount of energy $(u, h)$ as at the inlet.
 
@@ -1020,7 +1020,7 @@ The *Boulton & Watt* engine with separate condensation and double-acting piston.
 
 *Engraving by Robert Henry Thurston (1878, public domain)*
 
-The second modification consisted of exploiting the two faces of the piston. By using a system of pipes controlled by valves, it became possible to increase the pressure difference driving the piston movement. While the steam condensed at $0.2 bar (2.9 psi)$ on one side, the other face now met steam pressurized at $1.4 bar (20.3 psi)$. Not only was the work done during each piston movement greater, but also the speed (and thus the power) was doubled, since the piston was providing work in both the upward and downward movements.
+The second modification consisted of exploiting the two faces of the piston. By using a system of pipes controlled by valves, it became possible to increase the pressure difference driving the piston movement. While the steam condensed at $0.2\,\mathrm{bar}\ (2.9\,\mathrm{psi})$ on one side, the other face now met steam pressurized at $1.4\,\mathrm{bar}\ (20.3\,\mathrm{psi})$. Not only was the work done during each piston movement greater, but also the speed (and thus the power) was doubled, since the piston was providing work in both the upward and downward movements.
 
 Finally, a series of mechanical devices reduced the attention that had to be paid to the formidable machinery thus assembled. A large flywheel maintained speed, valve openings were mechanically linked to the engine’s advancement, and the centrifugal ball governor, a technology imported from water mills, prevented engine runaway or stalling (figure 5.25).
 
@@ -1038,9 +1038,9 @@ The young laboratory assistant, who went by the name of James Watt, found fortun
 
 Their success, unfortunately, would come much less from the technological innovations they brought than from the high-profile lawsuits they led to monetize them. Indeed, the two partners excelled in political connections and were at home in the peculiar world of patents and the royalties that result from them. The two Scotsmen in top hats, for example, received a percentage of the coal savings generated by the machines they sold across the country. And it would take nearly fifteen years before the legal possibility, in the United Kingdom, to use the “expansive power of steam” became finally open to everyone, a process deviously patented by the two partners!
 
-Regardless, the *General Conference on Weights and Measures* assigned the unit watt to power in the si system in 1960. It then dethroned the *horsepower* $(hp)$... a unit introduced by the very James Watt nearly a century earlier, while he was comparing his machines with the draft horses they were to replace.
+Regardless, the *General Conference on Weights and Measures* assigned the unit watt to power in the si system in 1960. It then dethroned the *horsepower* $(\mathrm{hp})$... a unit introduced by the very James Watt nearly a century earlier, while he was comparing his machines with the draft horses they were to replace.
 
-$1 hp_{\mathrm{imperial}}\equiv 33 000 ft lb_{f}\min ^{-1} = 745.6999 W$
+$1\,\mathrm{hp}_{\mathrm{imperial}}\equiv 33 000\,\mathrm{ft\,lb_{f}\,min^{-1}} = 745.6999\,\mathrm{W}$
 
 ::::
 
@@ -1055,7 +1055,7 @@ The properties of water are tabulated in Steam Tables 1, 2, and 3 (see Appendix 
 
 **Temperature and Boiling Pressure**
 
-A student is traveling on a commercial flight and is served a hot drink by the cabin crew (figure 5.26); the drink is almost boiling. S/he measures the temperature to be $190.8 ^{\circ} F (88.2^{\circ}C)$.
+A student is traveling on a commercial flight and is served a hot drink by the cabin crew (figure 5.26); the drink is almost boiling. S/he measures the temperature to be $190.8\,{}^{\circ}\mathrm{F}\ (88.2\,{}^{\circ}\mathrm{C})$.
 
 :::{figure} ../images/fig-5-26.jpg
 :label: fig-5-26
@@ -1069,7 +1069,7 @@ An aerial hot drink with an unidentified taste
 
 1. What is the pressure in the cabin?
 
-The aircraft undergoes rapid depressurization and the cabin pressure equalizes with the local atmospheric pressure $(0.175 kg_{f}/cm^{2}$ or $17.2 kPa)$. The student puts on their oxygen mask and unpleasantly notices that the drink, which is cooling down, has started to boil.
+The aircraft undergoes rapid depressurization and the cabin pressure equalizes with the local atmospheric pressure $(0.175\,\mathrm{kg_{f}/cm^{2}}$ or $17.2\,\mathrm{kPa})$. The student puts on their oxygen mask and unpleasantly notices that the drink, which is cooling down, has started to boil.
 
 2. At what temperature will the boiling stop?
 ```
@@ -1078,10 +1078,10 @@ The aircraft undergoes rapid depressurization and the cabin pressure equalizes w
 :label: sol-5-1
 :class: dropdown
 
-1) Interpolating between $T_{\mathrm{sat}.}= 85^{\circ}C$ and $T_{\mathrm{sat}.}= 90^{\circ}C$ in Steam Table 2, we obtain $p_{\mathrm{sat}.}= 0.67 bar$
-2) Interpolating between $p_{\mathrm{sat}.}= 0.016 MPa$ and
-$p_{\mathrm{sat}.}= 0.018 MPa$ in Steam Table 3, we obtain
-$T_{\mathrm{sat}.}= 56.8^{\circ}C = 134.2 ^{\circ} F$ (yuck!)
+1) Interpolating between $T_{\mathrm{sat}.}= 85\,{}^{\circ}\mathrm{C}$ and $T_{\mathrm{sat}.}= 90\,{}^{\circ}\mathrm{C}$ in Steam Table 2, we obtain $p_{\mathrm{sat}.}= 0.67\,\mathrm{bar}$
+2) Interpolating between $p_{\mathrm{sat}.}= 0.016\,\mathrm{MPa}$ and
+$p_{\mathrm{sat}.}= 0.018\,\mathrm{MPa}$ in Steam Table 3, we obtain
+$T_{\mathrm{sat}.}= 56.8\,{}^{\circ}\mathrm{C} = 134.2\,{}^{\circ}\mathrm{F}$ (yuck!)
 
 ```
 
@@ -1091,11 +1091,11 @@ $T_{\mathrm{sat}.}= 56.8^{\circ}C = 134.2 ^{\circ} F$ (yuck!)
 
 **Evaporation of Water**
 
-1. How much heat is needed to completely evaporate a pot of water (figure 5.27)? The container contains $2.5 L (0.66 US gal)$ of water at $50 ^{\circ} F (10^{\circ}C)$, and the ambient atmospheric pressure is $1 bar (14.5 psi)$.
+1. How much heat is needed to completely evaporate a pot of water (figure 5.27)? The container contains $2.5\,\mathrm{L}\ (0.66\,\mathrm{US\ gal})$ of water at $50\,{}^{\circ}\mathrm{F}\ (10\,{}^{\circ}\mathrm{C})$, and the ambient atmospheric pressure is $1\,\mathrm{bar}\ (14.5\,\mathrm{psi})$.
 
 2. Draw the process qualitatively (that is, without showing numerical values) on a temperature-volume diagram, showing the saturation curve.
 
-3. The water is heated with an electric heating plate of $1500 W$. How long does it take to vaporize the water, and what is the cost incurred by the experiment? The operator charges $0.15$ € per $kW h$ and the losses from the plate to the room are around $10 \%$.
+3. The water is heated with an electric heating plate of $1500\,\mathrm{W}$. How long does it take to vaporize the water, and what is the cost incurred by the experiment? The operator charges $0.15$ € per $\mathrm{kW\,h}$ and the losses from the plate to the room are around $10 \%$.
 
 :::{figure} ../images/fig-5-27.jpg
 :label: fig-5-27
@@ -1117,11 +1117,11 @@ An ordinary physics experiment
 :alt: Temperature against specific volume with the saturation curve. The line rises from A to B on the liquid side of the curve, then runs right at constant temperature to C on the vapor side.
 :::
 
-1) To heat up the water until the boiling point (B) then complete evaporation (C): $Q_{\mathrm{A}\rightarrow \mathrm{C}}= m(q_{\mathrm{A}\rightarrow \mathrm{B}}+ q_{\mathrm{B}\rightarrow \mathrm{C}}) = \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} (h_{L 0.1 MPa}-h_{\mathrm{A}}+h_{LV 0.1 MPa}) = +6582 kJ$.
+1) To heat up the water until the boiling point (B) then complete evaporation (C): $Q_{\mathrm{A}\rightarrow \mathrm{C}}= m(q_{\mathrm{A}\rightarrow \mathrm{B}}+ q_{\mathrm{B}\rightarrow \mathrm{C}}) = \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} (h_{L 0.1\,\mathrm{MPa}}-h_{\mathrm{A}}+h_{LV 0.1\,\mathrm{MPa}}) = +6582\,\mathrm{kJ}$.
 
 % numbering gap
 
-3) $\Delta t = \frac{Q_{\mathrm{A}\rightarrow \mathrm{C}}}{\dot{Q}_{\mathrm{average}}} = 1 h 21 \min$ with a cost of $0.29$ €.
+3) $\Delta t = \frac{Q_{\mathrm{A}\rightarrow \mathrm{C}}}{\dot{Q}_{\mathrm{average}}} = 1\,\mathrm{h} 21\,\mathrm{min}$ with a cost of $0.29$ €.
 
 ```
 
@@ -1153,7 +1153,7 @@ see §5.2.3 p. 121 & figure 5.9.
 
 **High-Pressure Steam Generation**
 
-An industrial chemical process requires a steam flow rate of $2 kg s^{-1}(4.41 lb/s)$ at $6 bar$ and $875^{\circ}C (87 psi$ and $1607 ^{\circ} F)$. The machine responsible for providing this steam is fed by a pressurized liquid water pipeline at $10^{\circ}C$ and $6 bar (50 ^{\circ} F$ and $87 psi)$.
+An industrial chemical process requires a steam flow rate of $2\,\mathrm{kg\,s^{-1}}\ (4.41\,\mathrm{lb/s})$ at $6\,\mathrm{bar}$ and $875\,{}^{\circ}\mathrm{C}\ (87\,\mathrm{psi}$ and $1607\,{}^{\circ}\mathrm{F})$. The machine responsible for providing this steam is fed by a pressurized liquid water pipeline at $10\,{}^{\circ}\mathrm{C}$ and $6\,\mathrm{bar}\ (50\,{}^{\circ}\mathrm{F}$ and $87\,\mathrm{psi})$.
 
 1. What power in the form of work and heat is required to generate this steam flow?
 
@@ -1164,7 +1164,7 @@ An industrial chemical process requires a steam flow rate of $2 kg s^{-1}(4.41 l
 :label: sol-5-4
 :class: dropdown
 
-1) Reading in Steam Table 1 @ $p_{\mathrm{A}}= 0.6 MPa$, $h_{\mathrm{A}}= 42.6 kJ kg^{-1}$. Interpolating between 800 and $900^{\circ}C$ in this table, we obtain $h_{\mathrm{B}}= 4336.6 kJ kg^{-1}$. Thus with equation 5/10, $\dot{Q}_{\mathrm{A}\rightarrow \mathrm{B}}= \dot{m}\Delta h = +8.59 MW$. $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= 0 W$ (5/9).
+1) Reading in Steam Table 1 @ $p_{\mathrm{A}}= 0.6\,\mathrm{MPa}$, $h_{\mathrm{A}}= 42.6\,\mathrm{kJ\,kg^{-1}}$. Interpolating between 800 and $900\,{}^{\circ}\mathrm{C}$ in this table, we obtain $h_{\mathrm{B}}= 4336.6\,\mathrm{kJ\,kg^{-1}}$. Thus with equation 5/10, $\dot{Q}_{\mathrm{A}\rightarrow \mathrm{B}}= \dot{m}\Delta h = +8.59\,\mathrm{MW}$. $\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= 0\,\mathrm{W}$ (5/9).
 
 ```
 
@@ -1186,7 +1186,7 @@ A pressure cooker, in which the increased pressure results in higher boiling tem
 
 *Photo* CC-by-sa *by Commons User:rama*
 
-The valve of the pressure cooker is a small metal cylinder that is partly hollowed out, and sits freely on top of a small vertical exhaust pipe on the lid. The valve weighs $0.476 lb (216 g)$; it is placed on an exhaust pipe with a diameter of $5 mm (0.197 in)$. The ambient atmospheric pressure is $1.122 kg_{f}/cm^{2}(1.1 bar)$.
+The valve of the pressure cooker is a small metal cylinder that is partly hollowed out, and sits freely on top of a small vertical exhaust pipe on the lid. The valve weighs $0.476\,\mathrm{lb}\ (216\,\mathrm{g})$; it is placed on an exhaust pipe with a diameter of $5\,\mathrm{mm}\ (0.197\,\mathrm{in})$. The ambient atmospheric pressure is $1.122\,\mathrm{kg_{f}/cm^{2}}\ (1.1\,\mathrm{bar})$.
 
 1. At which temperature does the pressure cooker allow the student to cook their food?
 
@@ -1197,8 +1197,8 @@ The valve of the pressure cooker is a small metal cylinder that is partly hollow
 :label: sol-5-5
 :class: dropdown
 
-1) $p_{\mathrm{inner}}= p_{\mathrm{valve}}+ p_{\mathrm{atm}.}= \frac{F_{\mathrm{weight}}}{S_{\mathrm{outlet}}} + 1 bar = 2.0797 bar$. Interpolating in Steam Table 2,
-$T_{\mathrm{sat}.p=2.0797 bar}= 121.37^{\circ}C = 250.47 ^{\circ} F$.
+1) $p_{\mathrm{inner}}= p_{\mathrm{valve}}+ p_{\mathrm{atm}.}= \frac{F_{\mathrm{weight}}}{S_{\mathrm{outlet}}} + 1\,\mathrm{bar} = 2.0797\,\mathrm{bar}$. Interpolating in Steam Table 2,
+$T_{\mathrm{sat}.p=2.0797\,\mathrm{bar}}= 121.37\,{}^{\circ}\mathrm{C} = 250.47\,{}^{\circ}\mathrm{F}$.
 
 ```
 
@@ -1220,9 +1220,9 @@ A very basic concept of a steam engine
 
 *Diagram* CC-0 *by Olivier Cleynen*
 
-S/he puts $2 L (0.44 imp gal)$ of liquid water at $20^{\circ}C$ into a large cylinder. The water is compressed to 2 bar by a piston.
+S/he puts $2\,\mathrm{L}\ (0.44\,\mathrm{imp\ gal})$ of liquid water at $20\,{}^{\circ}\mathrm{C}$ into a large cylinder. The water is compressed to 2 bar by a piston.
 
-S/he then heats the water, and the piston moves while maintaining constant pressure, until the volume reaches $300 L (66 imp gal)$.
+S/he then heats the water, and the piston moves while maintaining constant pressure, until the volume reaches $300\,\mathrm{L}\ (66\,\mathrm{imp\ gal})$.
 
 1. Draw the process qualitatively (that is, without showing numerical values) on a pressure-volume diagram, showing the saturation curve.
 
@@ -1230,7 +1230,7 @@ S/he then heats the water, and the piston moves while maintaining constant press
 
 3. How much heat had to be supplied?
 
-4. What would be the transfers of work and heat if the expansion were continued until $4500 L (990 imp gal)$?
+4. What would be the transfers of work and heat if the expansion were continued until $4500\,\mathrm{L}\ (990\,\mathrm{imp\ gal})$?
 ```
 
 ```{solution} prob-5-6
@@ -1243,11 +1243,11 @@ S/he then heats the water, and the piston moves while maintaining constant press
 :::
 
 2) $W_{\mathrm{A}\rightarrow \mathrm{B}}\approx 0$ (equation 5/11); with $m = \frac{V_{\mathrm{B}}}{v_{\mathrm{B}}}$ and $v_{\mathrm{D}}= \frac{V_{\mathrm{D}}}{m}$,
-we calculate $W_{\mathrm{B}\rightarrow \mathrm{D}}= -mp_{\mathrm{cst}.}(v_{\mathrm{D}}-v_{\mathrm{B}}) = -59.6 kJ$
+we calculate $W_{\mathrm{B}\rightarrow \mathrm{D}}= -mp_{\mathrm{cst}.}(v_{\mathrm{D}}-v_{\mathrm{B}}) = -59.6\,\mathrm{kJ}$
 (equation 5/7).
-3) With $v_{\mathrm{D}}$ we calculate the dryness fraction $x_{\mathrm{D}}\approx \frac{v_{\mathrm{D}}}{v_{V0.2MPa}} = 0.1697$. Thus, $Q_{\mathrm{B}\rightarrow \mathrm{D}}= m(h_{\mathrm{D}}- h_{\mathrm{B}}) = m(h_{L}+ x_{\mathrm{D}}h_{LV}-h_{\mathrm{B}}) = +1585.2 kJ$ (equation 5/8), so twenty-five times more...
+3) With $v_{\mathrm{D}}$ we calculate the dryness fraction $x_{\mathrm{D}}\approx \frac{v_{\mathrm{D}}}{v_{V0.2\,\mathrm{MPa}}} = 0.1697$. Thus, $Q_{\mathrm{B}\rightarrow \mathrm{D}}= m(h_{\mathrm{D}}- h_{\mathrm{B}}) = m(h_{L}+ x_{\mathrm{D}}h_{LV}-h_{\mathrm{B}}) = +1585.2\,\mathrm{kJ}$ (equation 5/8), so twenty-five times more...
 4) The relationships are identical and yield
-$W_{\mathrm{B}\rightarrow \mathrm{E}}= -899.6 kJ$ and $Q_{\mathrm{B}\rightarrow \mathrm{E}}= +7694.3 kJ$ (the
+$W_{\mathrm{B}\rightarrow \mathrm{E}}= -899.6\,\mathrm{kJ}$ and $Q_{\mathrm{B}\rightarrow \mathrm{E}}= +7694.3\,\mathrm{kJ}$ (the
 efficiency jumps from $3.8$ to $11.7 \%$... there is a
 lead to follow here...)
 
@@ -1259,7 +1259,7 @@ lead to follow here...)
 
 **Pumping Water**
 
-A pump is installed to draw liquid water at $5^{\circ}C$ up from a lower tank (figure 5.30).
+A pump is installed to draw liquid water at $5\,{}^{\circ}\mathrm{C}$ up from a lower tank (figure 5.30).
 
 :::{figure} ../images/fig-5-30.jpg
 :label: fig-5-30
@@ -1283,7 +1283,7 @@ Water pumping from a reservoir located below. The first observation of the heigh
 1) Hydrostatic pressure in the pipe depends on
 height $(\Delta p = \rho g\Delta z)$. When the pressure at the
 pump goes below $p_{\mathrm{sat}.}$, the water starts boiling.
-For $\Delta p_{\mathrm{boiling}}= 9.9127 \times 10^{4}Pa, \Delta z_{\mathrm{boiling}}= 10.1 m$.
+For $\Delta p_{\mathrm{boiling}}= 9.9127 \times 10^{4}\,\mathrm{Pa}, \Delta z_{\mathrm{boiling}}= 10.1\,\mathrm{m}$.
 2) One can do better than heating up the tank...
 
 ```
@@ -1296,13 +1296,13 @@ For $\Delta p_{\mathrm{boiling}}= 9.9127 \times 10^{4}Pa, \Delta z_{\mathrm{boil
 
 A company is developing a small steam power plant that can be carried in a standard-sized shipping container. Once connected to an external boiler, it is capable of converting heat from unrefined fuels (such as wood, paper, or coal) into electricity with a relatively high efficiency.
 
-Within this power plant, the turbine is adiabatic and receives $5 t/h (11 023 lb/h)$ of steam at 90 bar and $510^{\circ}C$ from the boiler. The outlet pressure is barely above atmospheric pressure (we will take $1 bar)$. An engineer predicts, as we will also be able to do after chapter 8 (*entropy*), that the outlet specific internal energy of the steam will then be $2676.6 kJ kg^{-1}$.
+Within this power plant, the turbine is adiabatic and receives $5\,\mathrm{t/h}\ (11 023\,\mathrm{lb/h})$ of steam at 90 bar and $510\,{}^{\circ}\mathrm{C}$ from the boiler. The outlet pressure is barely above atmospheric pressure (we will take $1\,\mathrm{bar})$. An engineer predicts, as we will also be able to do after chapter 8 (*entropy*), that the outlet specific internal energy of the steam will then be $2676.6\,\mathrm{kJ\,kg^{-1}}$.
 
 The turbine is mechanically connected to a power generator with an efficiency of $85 \%$.
 
 1. What is the power output of the generator?
 
-At the other end of the container, an electric pump (the only other mechanical element in the plant) collects the condensed water in a saturated liquid state $(1 bar)$ and increases its pressure back to 90 bar to feed the boiler. It is assumed that during pumping, the specific volume of water varies negligibly, and that the compression is reversible.
+At the other end of the container, an electric pump (the only other mechanical element in the plant) collects the condensed water in a saturated liquid state $(1\,\mathrm{bar})$ and increases its pressure back to 90 bar to feed the boiler. It is assumed that during pumping, the specific volume of water varies negligibly, and that the compression is reversible.
 
 2. What is the power required to power the pump?
 ```
@@ -1311,9 +1311,9 @@ At the other end of the container, an electric pump (the only other mechanical e
 :label: sol-5-8
 :class: dropdown
 
-1) In A in Steam Table 1 we interpolate at $9 MPa$
-between $500$ and $600^{\circ}C$ to obtain $h_{510^{\circ}C\&90 bar}= 3412 kJ kg^{-1}$. The same is done in B where $u_{\mathrm{B}}> u_{V1 bar}(h_{\mathrm{B}}= 2899.4 kJ kg^{-1})$. Finally $\dot{W}_{\mathrm{electrical}}= \eta _{\mathrm{conversion}}\dot{m}\Delta h = -605.8 kW$.
-2) $\dot{W}_{\mathrm{pump}}=\dot{m}\int vdp \approx \dot{m}v_{L}\Delta p = +12.9 kW$.
+1) In A in Steam Table 1 we interpolate at $9\,\mathrm{MPa}$
+between $500$ and $600\,{}^{\circ}\mathrm{C}$ to obtain $h_{510\,{}^{\circ}\mathrm{C}\&90\,\mathrm{bar}}= 3412\,\mathrm{kJ\,kg^{-1}}$. The same is done in B where $u_{\mathrm{B}}> u_{V1\,\mathrm{bar}}(h_{\mathrm{B}}= 2899.4\,\mathrm{kJ\,kg^{-1}})$. Finally $\dot{W}_{\mathrm{electrical}}= \eta _{\mathrm{conversion}}\dot{m}\Delta h = -605.8\,\mathrm{kW}$.
+2) $\dot{W}_{\mathrm{pump}}=\dot{m}\int vdp \approx \dot{m}v_{L}\Delta p = +12.9\,\mathrm{kW}$.
 
 ```
 
@@ -1323,7 +1323,7 @@ between $500$ and $600^{\circ}C$ to obtain $h_{510^{\circ}C\&90 bar}= 3412 kJ kg
 
 **The Crushed Barrel**
 
-In order to perform a physics demonstration, a group of students bring water to a boil at ambient pressure in a steel drum. The drum’s capacity is $55 US gal (208 L)$ and it is $34.6 in (88 cm)$ high.
+In order to perform a physics demonstration, a group of students bring water to a boil at ambient pressure in a steel drum. The drum’s capacity is $55\,\mathrm{US\ gal}\ (208\,\mathrm{L})$ and it is $34.6\,\mathrm{in}\ (88\,\mathrm{cm})$ high.
 
 The barrel is removed from the heat source and hermetically sealed. The purpose of the operation is to observe the barrel being crushed by the atmosphere due to the change of internal pressure as the contained water condenses.
 
@@ -1333,7 +1333,7 @@ The barrel is removed from the heat source and hermetically sealed. The purpose 
 
 *Some more challenging questions:*
 
-3. There are $5 L (1.32 US gal)$ of liquid left at the bottom of the barrel when the lid is closed. What is the steam dryness fraction?
+3. There are $5\,\mathrm{L}\ (1.32\,\mathrm{US\ gal})$ of liquid left at the bottom of the barrel when the lid is closed. What is the steam dryness fraction?
 
 4. How much steam has condensed during cooling?
 
@@ -1344,14 +1344,14 @@ The barrel is removed from the heat source and hermetically sealed. The purpose 
 :label: sol-5-9
 :class: dropdown
 
-1) If we attain $T_{\mathrm{B}}= 30^{\circ}C$ with constant volume,
-then $p_{\mathrm{inside} \min.}= p_{\mathrm{sat}.30^{\circ}C}= 0.004 247 MPa$. In
-that case, $\Delta p_{\max}= -9.575 \times 10^{4}Pa = -13.89 psi$;
-2) $F_{\max}= \Delta p_{\max}S_{\mathrm{lid}}= -22.6 kN = 5081 lb_{f}$ (the
+1) If we attain $T_{\mathrm{B}}= 30\,{}^{\circ}\mathrm{C}$ with constant volume,
+then $p_{\mathrm{inside} \min.}= p_{\mathrm{sat}.30\,{}^{\circ}\mathrm{C}}= 0.004 247\,\mathrm{MPa}$. In
+that case, $\Delta p_{\max}= -9.575 \times 10^{4}\,\mathrm{Pa} = -13.89\,\mathrm{psi}$;
+2) $F_{\max}= \Delta p_{\max}S_{\mathrm{lid}}= -22.6\,\mathrm{kN} = 5081\,\mathrm{lb_{f}}$ (the
 barrel will of course be crushed before that);
 3) $x_{\mathrm{A}}= 0.024 39, x_{\mathrm{B}}= 1.288 \times 10^{-3}$;
-4) $m_{\mathrm{condensed}}= 0.113 52 kg = 0.25 lb$;
-5) $Q_{\mathrm{A}\rightarrow \mathrm{B}}= -1.669 MJ$.
+4) $m_{\mathrm{condensed}}= 0.113 52\,\mathrm{kg} = 0.25\,\mathrm{lb}$;
+5) $Q_{\mathrm{A}\rightarrow \mathrm{B}}= -1.669\,\mathrm{MJ}$.
 
 ```
 
@@ -1361,7 +1361,7 @@ barrel will of course be crushed before that);
 
 **Newcomen Engine**
 
-In their time, around 1720, Newcomen engines (figure 5.23) were at the forefront of technology. Slightly overheated steam $(1 bar, 250^{\circ}C)$ was injected into a large cylinder (height $1 m$, diameter $1.5 m)$.
+In their time, around 1720, Newcomen engines (figure 5.23) were at the forefront of technology. Slightly overheated steam $(1\,\mathrm{bar}, 250\,{}^{\circ}\mathrm{C})$ was injected into a large cylinder (height $1\,\mathrm{m}$, diameter $1.5\,\mathrm{m})$.
 
 :::{figure} ../images/fig-5-31.jpg
 :label: fig-5-31
@@ -1375,7 +1375,7 @@ The ingenious atmospheric engine by Newcomen, the first true success in steam po
 
 This steam was then cooled (by allowing a small amount of liquid water at atmospheric pressure and temperature to enter), maintaining the internal pressure at 0.1 bar. The piston would then descend, providing work.
 
-The water available to the engine was at $1 bar, 10^{\circ}C$.
+The water available to the engine was at $1\,\mathrm{bar}, 10\,{}^{\circ}\mathrm{C}$.
 
 1. Plot the process on a pressure-volume or temperature-volume diagram, showing the saturation curve.
 
@@ -1395,10 +1395,10 @@ The water available to the engine was at $1 bar, 10^{\circ}C$.
 :alt: The cycle A, B, C, D on two diagrams with the saturation curve. Left, temperature against specific volume; right, pressure against specific volume. Heating from A to B occurs at 1 bar, cooling from B to C at constant volume, and cooling from C to D at 0.1 bar.
 :::
 
-2) Reading Steam Table 1 gives us $h_{\mathrm{A}}= 42.1 kJ kg^{-1}$. Through interpolation we obtain
-$h_{\mathrm{B}}= 2975 kJ kg^{-1}$ and $m = \frac{V_{\mathrm{B}}}{v_{\mathrm{B}}} = 0.7354 kg$. Thus
-we calculate $Q_{\mathrm{A}\rightarrow \mathrm{B}}= m\Delta h = +2154 kJ$ (equation 5/8).
-3) While calculating $m$ we already obtained $v_{\mathrm{B}}= 2.406 m^{3}kg^{-1}$. Thus $W_{\mathrm{piston}\rightarrow \mathrm{shaft}}= W_{\mathrm{atm}.\rightarrow \mathrm{piston}}+ W_{\mathrm{piston}\rightarrow \mathrm{steam}}= m(p_{\mathrm{C}}-p_{\mathrm{ext}.})(v_{\mathrm{D}}-v_{\mathrm{C}}) = -159 kJ$.
+2) Reading Steam Table 1 gives us $h_{\mathrm{A}}= 42.1\,\mathrm{kJ\,kg^{-1}}$. Through interpolation we obtain
+$h_{\mathrm{B}}= 2975\,\mathrm{kJ\,kg^{-1}}$ and $m = \frac{V_{\mathrm{B}}}{v_{\mathrm{B}}} = 0.7354\,\mathrm{kg}$. Thus
+we calculate $Q_{\mathrm{A}\rightarrow \mathrm{B}}= m\Delta h = +2154\,\mathrm{kJ}$ (equation 5/8).
+3) While calculating $m$ we already obtained $v_{\mathrm{B}}= 2.406\,\mathrm{m^{3}\,kg^{-1}}$. Thus $W_{\mathrm{piston}\rightarrow \mathrm{shaft}}= W_{\mathrm{atm}.\rightarrow \mathrm{piston}}+ W_{\mathrm{piston}\rightarrow \mathrm{steam}}= m(p_{\mathrm{C}}-p_{\mathrm{ext}.})(v_{\mathrm{D}}-v_{\mathrm{C}}) = -159\,\mathrm{kJ}$.
 4) $\eta \equiv \frac{Q_{\mathrm{supplied}}}{W_{\mathrm{useful}}} = 7.38 \%$ (realistic value).
 
 ```
@@ -1409,11 +1409,11 @@ we calculate $Q_{\mathrm{A}\rightarrow \mathrm{B}}= m\Delta h = +2154 kJ$ (equat
 
 **Condenser of a Steam Power Plant**
 
-In a high-power electric power plant, the condenser is responsible for recovering water at the output of the turbines and removing energy from it, so that it may return to the liquid state and re-enter the pumps $\rightarrow$ boilers $\rightarrow$ turbines circuit. The water from the system $(180 t/h)$ arrives at 0.5 bar with a specific volume of $3.1247 m^{3}kg^{-1}$; it must leave at the same pressure, in a saturated liquid state.
+In a high-power electric power plant, the condenser is responsible for recovering water at the output of the turbines and removing energy from it, so that it may return to the liquid state and re-enter the pumps $\rightarrow$ boilers $\rightarrow$ turbines circuit. The water from the system $(180\,\mathrm{t/h})$ arrives at 0.5 bar with a specific volume of $3.1247\,\mathrm{m^{3}\,kg^{-1}}$; it must leave at the same pressure, in a saturated liquid state.
 
-In order to extract heat from the water in the power plant, the condensers use a secondary water circuit directly from a river, where water is drawn at $10^{\circ}C$.
+In order to extract heat from the water in the power plant, the condensers use a secondary water circuit directly from a river, where water is drawn at $10\,{}^{\circ}\mathrm{C}$.
 
-In order to reduce the ecological impact of the power plant, the goal is to discharge the secondary water into the river at a temperature no higher than $35^{\circ}C$.
+In order to reduce the ecological impact of the power plant, the goal is to discharge the secondary water into the river at a temperature no higher than $35\,{}^{\circ}\mathrm{C}$.
 
 1. What flow rate of secondary water should be drawn from the river?
 
@@ -1424,8 +1424,8 @@ In order to reduce the ecological impact of the power plant, the goal is to disc
 :label: sol-5-11
 :class: dropdown
 
-1) $x_{\mathrm{A}}= 96.44 \% \& x_{\mathrm{B}}= 0$; thus $\dot{Q}_{\mathrm{A}\rightarrow \mathrm{B}}= -111.13 MW$, which is the reason why we need
-$\dot{m}_{\mathrm{secondary}}\ge 1062.4 kg s^{-1}$ or $2342.2 lb/s$.
+1) $x_{\mathrm{A}}= 96.44 \% \& x_{\mathrm{B}}= 0$; thus $\dot{Q}_{\mathrm{A}\rightarrow \mathrm{B}}= -111.13\,\mathrm{MW}$, which is the reason why we need
+$\dot{m}_{\mathrm{secondary}}\ge 1062.4\,\mathrm{kg\,s^{-1}}$ or $2342.2\,\mathrm{lb/s}$.
 2) Into the atmosphere, through the secondary water which is released through the large towers...
 
 ```
@@ -1458,11 +1458,11 @@ Piston of a steam catapult from the aircraft carrier *Charles de Gaulle*.
 
 *Photo* CC-by-sa *by Jean-Michel Roche, Netmarine&#46;net*
 
-At the beginning of the catapult launch, the steam is at 140 bar and $700^{\circ}C$. After a brief run of $50 m$, the aircraft has left the deck and the steam is at 4 bar and $410^{\circ}C$.
+At the beginning of the catapult launch, the steam is at 140 bar and $700\,{}^{\circ}\mathrm{C}$. After a brief run of $50\,\mathrm{m}$, the aircraft has left the deck and the steam is at 4 bar and $410\,{}^{\circ}\mathrm{C}$.
 
 1. How much energy did the catapult provide to the aircraft per kilogram of steam?
 
-2. What must be the diameter of the piston and the total mass of steam, for the thrust provided to the aircraft to always exceed $2.5 t_{f}(5512 lbf)$?
+2. What must be the diameter of the piston and the total mass of steam, for the thrust provided to the aircraft to always exceed $2.5\,\mathrm{t_{f}}\ (5512\,\mathrm{lbf})$?
 
 (And a question which we can not yet answer: what is the *maximum* amount of energy that the catapult could have supplied to the aircraft by allowing the steam to expand?)
 ```
@@ -1471,8 +1471,8 @@ At the beginning of the catapult launch, the steam is at 140 bar and $700^{\circ
 :label: sol-5-12
 :class: dropdown
 
-1) $\Delta u = -433.1 kJ kg^{-1}(= w_{\mathrm{A}\rightarrow \mathrm{B}}$ if we suppose that the process is adiabatic);
-2) $D_{\min.}= 32.26 cm$ (care must be taken to take atmospheric pressure into account); $m = \frac{V_{\max}-V_{\min}}{v_{\max}-v_{\min}} = 5.243 kg$. Nota: the data given in this problem is hypothetical, for lack of reliable published data.
+1) $\Delta u = -433.1\,\mathrm{kJ\,kg^{-1}}\ (= w_{\mathrm{A}\rightarrow \mathrm{B}}$ if we suppose that the process is adiabatic);
+2) $D_{\min.}= 32.26\,\mathrm{cm}$ (care must be taken to take atmospheric pressure into account); $m = \frac{V_{\max}-V_{\min}}{v_{\max}-v_{\min}} = 5.243\,\mathrm{kg}$. Nota: the data given in this problem is hypothetical, for lack of reliable published data.
 
 ```
 
@@ -1489,18 +1489,18 @@ In a nuclear power plant, the electricity generator is driven by a steam turbine
 :enumerator: 5.34
 :alt: One of the turbines at the Russian Balakovo nuclear power station plant power), in maintenance (top) and during installation (bottom).
 
-One of the turbines at the Russian Balakovo nuclear power station $(\sim 1 GW$ plant power), in maintenance (top) and during installation (bottom).
+One of the turbines at the Russian Balakovo nuclear power station $(\sim 1\,\mathrm{GW}$ plant power), in maintenance (top) and during installation (bottom).
 :::
 
 *Photos 1 and 2* CC-by-sa *The Center of the Public Information Balakovo NPP*
 
-Most of the steam (heated by the nuclear reactor) passes through the entire turbine. However, in the middle of the turbine, a steam bleed is carried out. It allows, on one hand, to heat the water in another part of the circuit (§9.4.5), and on the other hand, to precisely control the mass flow rate in circulation. The total flow rate at the inlet is $317 t/h$ of steam.
+Most of the steam (heated by the nuclear reactor) passes through the entire turbine. However, in the middle of the turbine, a steam bleed is carried out. It allows, on one hand, to heat the water in another part of the circuit (§9.4.5), and on the other hand, to precisely control the mass flow rate in circulation. The total flow rate at the inlet is $317\,\mathrm{t/h}$ of steam.
 
 We measure the following steam properties:
 
-- Inlet: 120 bar; $565^{\circ}C$
-- Extraction: 10 bar; $250^{\circ}C$; $1.2 kg s^{-1}$
-- Outlet: 1 bar; $115^{\circ}C$
+- Inlet: 120 bar; $565\,{}^{\circ}\mathrm{C}$
+- Extraction: 10 bar; $250\,{}^{\circ}\mathrm{C}$; $1.2\,\mathrm{kg\,s^{-1}}$
+- Outlet: 1 bar; $115\,{}^{\circ}\mathrm{C}$
 
 What is the shaft power of the turbine?
 ```
@@ -1509,6 +1509,6 @@ What is the shaft power of the turbine?
 :label: sol-5-13
 :class: dropdown
 
-$\dot{W}_{\mathrm{turbine}}= -71 MW$.
+$\dot{W}_{\mathrm{turbine}}= -71\,\mathrm{MW}$.
 
 ```
