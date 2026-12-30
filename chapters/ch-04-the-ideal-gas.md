@@ -1122,8 +1122,8 @@ w_{1\rightarrow 2}= RT_{\mathrm{cst}.}\ln \left(\frac{p_{2}}{p_{1}}\right) = RT_
 1) $m_{1}= \frac{p_{1}V_{1}}{RT_{1}} = 3.006 kg$; $v_{1}= 0.3991 m^{3}kg^{-1}$;
 $\rho _{1}= 2.505 kg m^{-3}$; $p_{1}= 2 bar$;
 $m_{2}= m_{1}; v_{1}= v_{2}; \rho _{1}= \rho _{2}; p_{2}= \frac{RT_{2}}{v_{2}} = 2.395bar.$
-2) $m_{3}= 2.51 kg$, thus $m_{\mathrm{exhaust}}= m_{3}-m_{2}0.4959 kg$;
-$3) p_{4}= \frac{RT_{4}m_{4}}{V_{4}} = 1.67bar.$
+2) $m_{3}= 2.51 kg$, thus $m_{\mathrm{exhaust}}= m_{2}-m_{3}= 0.4959\,\mathrm{kg}$;
+3) $p_{4}= \frac{RT_{4}m_{4}}{V_{4}} = 1.67\,\mathrm{bar}$.
 
 ```
 
@@ -1333,10 +1333,13 @@ valid for a reversible adiabatic process undergone by a perfect gas, show (witho
 1) Replace $v_{2}$ with $\frac{RT_{2}}{p_{2}}$, do the same with $v_{1}$. Work
 out the algebra and the result will come naturally;
 2) With eq. 4/37, we obtain $T_{\mathrm{B}}= 600.7 K$, thus
-$W_{\mathrm{A}\rightarrow \mathrm{B}}= +20.87 MW$;
+$\dot{W}_{\mathrm{A}\rightarrow \mathrm{B}}= +20.87 MW$;
 3) see §4.4.5 p. 100;
+
+% numbering gap
+
 5) $T_{\mathrm{C}}= 279.8 K$; $T_{\mathrm{D}}= 753.1 K$; thus
-$W_{\mathrm{real} \mathrm{compressor}}=\dot{W}_{\mathrm{friction} \mathrm{losses} \mathrm{A}\rightarrow \mathrm{C}}+\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}= +29.29 MW (+40 \%)$.
+$\dot{W}_{\mathrm{real\ compressor}}=\dot{W}_{\mathrm{friction\ losses\ A}\rightarrow \mathrm{C}}+\dot{W}_{\mathrm{C}\rightarrow \mathrm{D}}= +29.29 MW (+40 \%)$.
 
 ```
 
@@ -1376,6 +1379,9 @@ $W_{\mathrm{real} \mathrm{compressor}}=\dot{W}_{\mathrm{friction} \mathrm{losses
 1) see §1.3 p. 16 & §2.4.1 p. 36;
 2) $W_{\mathrm{A}\rightarrow \mathrm{B}}= -m\int ^{\mathrm{B}}_{\mathrm{A}}pdv = +1.298 kJ$
 3) $p_{\mathrm{B}}= kv_{\mathrm{B}}^{-1.5}= 31.6 bar$, we have $T_{\mathrm{B}}= 926.3 K$. Then, $Q_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta U -W_{\mathrm{A}\rightarrow \mathrm{B}}= +0.3254 kJ$.
+
+% numbering gap
+
 5) With constant pressure, with equation 4/17,
 $T_{\mathrm{C}}= \frac{Q_{\mathrm{B}\rightarrow \mathrm{C}}}{m c_{p}} + T_{\mathrm{B}}= 1483.7 K (1211^{\circ}C)$.
 6) $A_{\max}= \frac{F_{\max}}{p_{\mathrm{B}}} = 3.164 \times 10^{-3}m^{2}$ (diameter $D_{\max}= 6.35 cm)$.
@@ -1445,7 +1451,13 @@ valid for a reversible adiabatic process undergone by a perfect gas, show (witho
 :alt: Two pressure–specific volume diagrams. Left: compression from A to B, heating at constant pressure to C, then expansion through D to E. Right: the same cycle with a dashed real compression that reaches B at a larger volume, and a lower turbine outlet pressure at D.
 :::
 
-2) With equation 4/37, $T_{\mathrm{B}}= 664.83 K$; 3) With equation 3/15, $w_{\mathrm{compressor}}= w_{\mathrm{A}\rightarrow \mathrm{B}}= +388.61 kJ kg^{-1}$; 4) $T_{\mathrm{C}}= 1373.15 K$; thus $q_{\mathrm{combustion}}= q_{\mathrm{B}\rightarrow \mathrm{C}}= +711.86 kJ kg^{-1}$; 5) Since $w_{\mathrm{turbine}}= -w_{\mathrm{compressor}}$, we have $T_{D}= 986.47 K$; 6) With equation 4/37, $p_{\mathrm{D}}= 5.97 bar$; 7) Idem, with equation 4/37, $T_{\mathrm{E}}= 574.49 K$; 8) With equation 3/15, $C_{\mathrm{E}}= (-2\Delta h)^{\frac{1}{2}} = 909.98 m s^{-1}$. Of course, these values do not account for the irreversibilities in an actual turbojet. These effects are approached in problem 4.11 p. 108 and formalized in chapter 10 (*air-based power cycles*).
+2) With equation 4/37, $T_{\mathrm{B}}= 664.83 K$;
+3) With equation 3/15, $w_{\mathrm{compressor}}= w_{\mathrm{A}\rightarrow \mathrm{B}}= +388.61 kJ kg^{-1}$;
+4) $T_{\mathrm{C}}= 1373.15 K$; thus $q_{\mathrm{combustion}}= q_{\mathrm{B}\rightarrow \mathrm{C}}= +711.86 kJ kg^{-1}$;
+5) Since $w_{\mathrm{turbine}}= -w_{\mathrm{compressor}}$, we have $T_{D}= 986.47 K$;
+6) With equation 4/37, $p_{\mathrm{D}}= 5.97 bar$;
+7) Idem, with equation 4/37, $T_{\mathrm{E}}= 574.49 K$;
+8) With equation 3/15, $C_{\mathrm{E}}= (-2\Delta h)^{\frac{1}{2}} = 909.98 m s^{-1}$. Of course, these values do not account for the irreversibilities in an actual turbojet. These effects are approached in problem 4.11 p. 108 and formalized in chapter 10 (*air-based power cycles*).
 
 ```
 

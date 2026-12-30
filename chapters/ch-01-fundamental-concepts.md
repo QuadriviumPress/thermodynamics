@@ -734,7 +734,9 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 :label: sol-1-3
 :class: dropdown
 
-1) $W_{\mathrm{A}}= \int _{l_{1}}^{l_{2}}F_{(l)}\,\mathrm{d}l = -10^{3}\left[8l - \frac{1}{2}2l^{2}\right]_{0.4}^{0.12}= +2.094\,\mathrm{kJ}$. 2) $W_{\mathrm{B}}= +2.138\,\mathrm{kJ}$ 3) $W_{\mathrm{C}}= +3.157\,\mathrm{kJ}$.
+1) $W_{\mathrm{A}}= \int _{l_{1}}^{l_{2}}F_{(l)}\,\mathrm{d}l = -10^{3}\left[8l - \frac{1}{2}2l^{2}\right]_{0.4}^{0.12}= +2.094\,\mathrm{kJ}$.
+2) $W_{\mathrm{B}}= +2.138\,\mathrm{kJ}$
+3) $W_{\mathrm{C}}= +3.157\,\mathrm{kJ}$.
 
 ```
 
@@ -763,7 +765,11 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 :alt: Force F against length l. Compression runs up a sloping line from 1 to 2, the force jumps vertically to 3, the return runs down a parallel line to 4, then the force drops back to 1.
 :::
 
-2) $W_{1\rightarrow 2}= +3.196 kJ$ 3) $F_{(l)3\rightarrow 4}= 35.2 \times 10^{3}- 40 \times 10^{3}l$ 4) $W_{3\rightarrow 4}= -4.862 kJ$ 5) $W_{\mathrm{cycle}}= 1.666 kJ$ 6) $f = 11.04 s^{-1}$ (11 times per second)
+2) $W_{1\rightarrow 2}= +3.196 kJ$
+3) $F_{(l)3\rightarrow 4}= 35.2 \times 10^{3}- 40 \times 10^{3}l$
+4) $W_{3\rightarrow 4}= -4.862 kJ$
+5) $W_{\mathrm{cycle}}= 1.666 kJ$
+6) $f = 11.04 s^{-1}$ (11 times per second)
 
 ```
 
@@ -804,8 +810,10 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 :label: sol-1-6
 :class: dropdown
 
-1) $A_{2}\le \frac{F_{2}}{p_{2}} = \frac{F_{2}}{p_{1}} = 5.89 \times 10^{-2}m^{2}= 589 cm^{2} (91.3 sq in) 2)\dot{W} = 0 W$ of course, since there is no movement… 3) By calculating the swept oil volume $V, d_{1}= \frac{V_{1}}{A_{1}} = \frac{V_{2}}{A_{1}} = 29.43 m$, an impracticable length, which can be avoided by adding a pumping mechanism. $4)\dot{W}_{\mathrm{mean}}\le \frac{W_{\mathrm{A}\rightarrow \mathrm{B}}}{\Delta t} = 98.1 W$.
-*Engineering Thermodynamics* by Olivier Cleynen
+1) $A_{2}\le \frac{F_{2}}{p_{2}} = \frac{F_{2}}{p_{1}} = 5.89 \times 10^{-2}m^{2}= 589\,\mathrm{cm^{2}}$ ($91.3\,\mathrm{sq\,in}$)
+2) $\dot{W} = 0\,\mathrm{W}$ of course, since there is no movement…
+3) By calculating the swept oil volume $V$, $d_{1}= \frac{V_{1}}{A_{1}} = \frac{V_{2}}{A_{1}} = 29.43 m$, an impracticable length, which can be avoided by adding a pumping mechanism.
+4) $\dot{W}_{\mathrm{mean}}\le \frac{W_{\mathrm{A}\rightarrow \mathrm{B}}}{\Delta t} = 98.1 W$.
 
 ```
 
@@ -830,7 +838,8 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 :class: dropdown
 
 1) $\Delta e_{m}= -697.9 J kg^{-1}$ (so, a loss by water)
-2) $q_{1\rightarrow 2}= +168 J kg^{-1} 3)\dot{W}_{\mathrm{turbine}}=\dot{m}(\Delta e_{m}+ q_{1\rightarrow 2}) = -635.9 kW$.
+2) $q_{1\rightarrow 2}= +168\,\mathrm{J\,kg^{-1}}$
+3) $\dot{W}_{\mathrm{turbine}}=\dot{m}(\Delta e_{m}+ q_{1\rightarrow 2}) = -635.9 kW$.
 
 ```
 
@@ -886,7 +895,7 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 :class: dropdown
 
 1) $q_{\mathrm{rejected}}= +362.25 kJ kg^{-1}$
-2) $q_{\mathrm{chamber}}+ w_{\mathrm{shaft}}+ q_{\mathrm{atmospheric} \mathrm{cooling}}= 0$ or
+2) $q_{\mathrm{chamber}}+ w_{\mathrm{shaft}}+ q_{\mathrm{atmospheric\ cooling}}= 0$ or
 $q_{\mathrm{chamber}}+ w_{\mathrm{shaft}}- q_{\mathrm{rejected}}= 0$; thus we have
 $w_{\mathrm{shaft}}= -q_{\mathrm{chamber}}+ q_{\mathrm{rejected}}= -190.1 kJ kg^{-1}$
 (these powers do not depend on the mass flow,

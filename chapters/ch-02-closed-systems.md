@@ -828,6 +828,9 @@ Different steam compound systems.
 3) $v_{\mathrm{A}}= 0.336 m^{3}kg^{-1}$ and $v_{\mathrm{B}}= 0.125 m^{3}kg^{-1}$; so
 $w_{\mathrm{A}\rightarrow \mathrm{B}}= -k[\frac{1}{-0.4} v^{-0.4}]^{v_{\mathrm{B}}}_{v_{\mathrm{A}}}= +102.1kJkg^{-1}.$
 4) $w_{\mathrm{B}\rightarrow \mathrm{A}}= -w_{\mathrm{A}\rightarrow \mathrm{B}}$
+
+% numbering gap
+
 6) Cooling at constant pressure, for example.
 
 ```
@@ -853,7 +856,8 @@ $w_{\mathrm{A}\rightarrow \mathrm{B}}= -k[\frac{1}{-0.4} v^{-0.4}]^{v_{\mathrm{B
 :class: dropdown
 
 1) $q_{\mathrm{A}\rightarrow \mathrm{B}}= \Delta u - w_{\mathrm{A}\rightarrow \mathrm{B}}= -w_{\mathrm{A}\rightarrow \mathrm{B}}$.
-$2) m = \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} = 3.534 \times 10^{-4}kg 3) \frac{v_{\mathrm{B}}}{v_{\mathrm{A}}} = \exp [- \frac{w_{\mathrm{A}\rightarrow \mathrm{B}}}{k}]; \mathrm{so} p_{\mathrm{B}}= p_{\mathrm{A}} \frac{v_{\mathrm{A}}}{v_{\mathrm{B}}} = 6.05bar$
+2) $m = \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} = 3.534 \times 10^{-4}\,\mathrm{kg}$
+3) $\frac{v_{\mathrm{B}}}{v_{\mathrm{A}}} = \exp \left[- \frac{w_{\mathrm{A}\rightarrow \mathrm{B}}}{k}\right]$; so $p_{\mathrm{B}}= p_{\mathrm{A}} \frac{v_{\mathrm{A}}}{v_{\mathrm{B}}} = 6.05\,\mathrm{bar}$
 
 ```
 
@@ -882,8 +886,8 @@ $2) m = \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} = 3.534 \times 10^{-4}kg 3) \frac{
 :alt: Pressure against specific volume. The cycle rises along a curve from A to B, vertically from B to C, falls along a curve from C to D, then drops vertically from D to A.
 :::
 
-$2) V_{\mathrm{A}}= 3.149 \times 10^{-4}m^{3}; \mathrm{so} m_{\mathrm{A}}= \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} = 3.748 \times 10^{-4}kg$
-3) $k_{1}= 1.3699$ and $k_{2}= 7.8753 \times 10^{4}u.$si; so
+2) $V_{\mathrm{A}}= 3.149 \times 10^{-4}\,\mathrm{m^{3}}$; so $m_{\mathrm{A}}= \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} = 3.748 \times 10^{-4}\,\mathrm{kg}$
+3) $k_{1}= 1.3699$ and $k_{2}= 7.8753 \times 10^{4}\,\mathrm{u.si}$; so
 $w_{\mathrm{A}\rightarrow \mathrm{B}}= -k_{2}[\frac{1}{-k_{1}+1} v^{-k_{1}+1}]^{v_{\mathrm{B}}}_{v_{\mathrm{A}}}= +260.7kJkg^{-1}.$
 4) $q_{\mathrm{B}\rightarrow \mathrm{C}}= \Delta u-w_{\mathrm{B}\rightarrow \mathrm{C}}= \Delta u-0 = +1543.3 kJ kg^{-1}$
 5) $w_{\mathrm{C}\rightarrow \mathrm{D}}= -k_{3}[\frac{1}{-k_{1}+1} v^{-k_{1}+1}]^{v_{\mathrm{D}}}_{v_{\mathrm{C}}}= - \frac{k_{3}}{k_{2}} w_{\mathrm{A}\rightarrow \mathrm{B}}= - \frac{p_{\mathrm{C}}}{p_{\mathrm{B}}} w_{\mathrm{A}\rightarrow \mathrm{B}}= -1152.2kJkg^{-1}$
@@ -921,7 +925,7 @@ Cutaway view of pistons and cylinders of an automobile engine.
 2) $W_{\mathrm{cyl}.\,\mathrm{B}}= -p_{\mathrm{B}}[V]_{V_{\mathrm{min}}}^{V_{\mathrm{max}}}= -p_{\mathrm{B}}\left(\frac{V_{\mathrm{displacement}}}{4}\right) = -30\,\mathrm{J}$; $W_{\mathrm{cyl}.\,\mathrm{C}}= +41.3\,\mathrm{J}$
 3) $V_{\mathrm{A}1}= \frac{22}{21\times 4}V_{\mathrm{swept}}= 3.9286 \times 10^{-4}\,\mathrm{m}^{3}$ and $V_{\mathrm{A}2}= \frac{V_{\mathrm{A}1}}{22} = 1.7857 \times 10^{-5}\,\mathrm{m}^{3}$. So, $k_{1}= 2.9895\,\mathrm{u.si}$, and
 finally $W_{\mathrm{cyl}.\,\mathrm{A}}= \frac{k_{1}}{0.3} (V_{\mathrm{A}2}^{-0.3}- V_{\mathrm{A}1}^{-0.3}) = +160\,\mathrm{J}$.
-$4)\;\dot{n} = 2000\,\mathrm{rpm} = 33.3\,\mathrm{rps}$: there are therefore $66.7$ processes per second $(f = 66.7\,\mathrm{Hz})$.
+4) $\dot{n} = 2000\,\mathrm{rpm} = 33.3\,\mathrm{rps}$: there are therefore $66.7$ processes per second $(f = 66.7\,\mathrm{Hz})$.
 We obtain $W_{4\,\mathrm{cylinders}}= \frac{1}{f}\frac{1}{\eta_{\mathrm{mech}}}\dot{W}_{\mathrm{engine}}$; and finally
 $W_{\mathrm{cyl}.\,\mathrm{D}}= W_{4\,\mathrm{cylinders}}-W_{\mathrm{cyl}.\,\mathrm{A}}-W_{\mathrm{cyl}.\,\mathrm{B}}-W_{\mathrm{cyl}.\,\mathrm{C}}= -700.7\,\mathrm{J}$.
 5) We calculate $k_{2}$ based on $W_{\mathrm{cyl}.\,\mathrm{D}}$, and we obtain
@@ -960,6 +964,5 @@ $p_{\mathrm{D}1}= 194.8\,\mathrm{bar} = 2825\,\mathrm{psi}$.
 6) $W_{\mathrm{cycle}}= +326.86 J$, so work done by the student.
 7) $Q_{\mathrm{C}\rightarrow \mathrm{A}}= -934.26 J$
 8) It is a matter of temperature...
-*Engineering Thermodynamics* by Olivier Cleynen
 
 ```

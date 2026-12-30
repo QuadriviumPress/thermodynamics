@@ -1006,7 +1006,10 @@ Finally, we assume that the efficiencies of thermal machines based on a Carnot c
 :alt: Temperature against entropy. The line for A slopes down to the left as the mug cools. The line for B slopes up to the right as the bottle warms. The two end at the same temperature.
 :::
 
-1) See §8.2.2 page 211; 2) Yes, a simple heat extraction is enough: see example 8.1 page 211; 3) Specific thermal capacity: heat per unit mass δ$q$ needed to generate a temperature change $dT$ (equation 1/16 page 21: $c \equiv \frac{\mathrm{δ}q}{dT}$). Specific entropy: specific heat divided by the temperature at which it is supplied during a reversible process(equation8/2 page 211); 4) Both temperatures change until they equalize; $\Delta s_{\mathrm{A}}+ \Delta s_{\mathrm{B}}> 0$.
+1) See §8.2.2 page 211;
+2) Yes, a simple heat extraction is enough: see example 8.1 page 211;
+3) Specific thermal capacity: heat per unit mass δ$q$ needed to generate a temperature change $dT$ (equation 1/16 page 21: $c \equiv \frac{\mathrm{δ}q}{dT}$). Specific entropy: specific heat divided by the temperature at which it is supplied during a reversible process (equation 8/2 page 211);
+4) Both temperatures change until they equalize; $\Delta s_{\mathrm{A}}+ \Delta s_{\mathrm{B}}> 0$.
 
 ```
 
@@ -1242,7 +1245,8 @@ processes with a net sum of transfers taking these values (for example during a 
 :::
 
 The diagram is presented in figure 7.17 p. 202;
-$2) x_{\mathrm{A}}= \frac{s_{\mathrm{B}}-s_{L}}{s_{LV}} = 0.2949; \mathrm{thus} h_{\mathrm{A}}= h_{L}+ x_{\mathrm{A}}h_{LV}= 838.7 kJ kg^{-1}$;
+
+2) $x_{\mathrm{A}}= \frac{s_{\mathrm{B}}-s_{L}}{s_{LV}} = 0.2949$; thus $h_{\mathrm{A}}= h_{L}+ x_{\mathrm{A}}h_{LV}= 838.7\,\mathrm{kJ\,kg^{-1}}$;
 3) Same process: $x_{\mathrm{D}}= 0.7014$ thus $h_{\mathrm{D}}= 1827.5 kJ kg^{-1}$;
 4) $w_{\mathrm{turbine}}= h_{\mathrm{D}}- h_{\mathrm{C}}= -973.3 kJ kg^{-1}$;
 5) $q_{\mathrm{boiler}}= h_{\mathrm{C}}- h_{\mathrm{B}}= +1713 kJ kg^{-1}$;
@@ -1263,10 +1267,10 @@ $2) x_{\mathrm{A}}= \frac{s_{\mathrm{B}}-s_{L}}{s_{LV}} = 0.2949; \mathrm{thus} 
 :label: sol-8-13
 :class: dropdown
 
-$1)\dot{S}_{\mathrm{high} \mathrm{temp}. \mathrm{wall}}=\dot{m} (\Delta s_{\mathrm{combustion}}+ \Delta s_{\mathrm{water}}) = +91.77 J/(K s) = +91.77 W K^{-1}$;
-$2)\dot{S}_{\mathrm{low} \mathrm{temp}. \mathrm{wall}}= +188.3 W K^{-1}$, and we see that a
+1) $\dot{S}_{\mathrm{high\ temp.\ wall}}=\dot{m} (\Delta s_{\mathrm{combustion}}+ \Delta s_{\mathrm{water}}) = +91.77\,\mathrm{J/(K\,s)} = +91.77\,\mathrm{W\,K^{-1}}$;
+2) $\dot{S}_{\mathrm{low\ temp.\ wall}}= +188.3\,\mathrm{W\,K^{-1}}$, and we see that a
 gradient of $10^{\circ}C$ is more penalizing at low temperature than at high temperature;
-$3)\dot{W}_{\mathrm{lost}}=\dot{Q}_{i}nn(\eta _{\mathrm{high} \mathrm{temp}.}- \eta _{\mathrm{low} \mathrm{temp}.}) = 77.9 kW$
+3) $\dot{W}_{\mathrm{lost}}=\dot{Q}_{\mathrm{in}}(\eta _{\mathrm{high\ temp.}}- \eta _{\mathrm{low\ temp.}}) = 77.9\,\mathrm{kW}$
 4) To reduce temperature gradients, materials with
 very high thermal conductivity are needed (this is
 of course not the only quality required of them… ).
@@ -1287,6 +1291,6 @@ of course not the only quality required of them… ).
 
 1) $\Delta s_{\mathrm{compressor}}= +67 J K^{-1}kg^{-1}$; $\Delta s_{\mathrm{turbine}}= +382 J K^{-1}kg^{-1}$;
 2) $\Delta q_{\mathrm{out}}= -110.2 kJ kg^{-1}$, or $+14.6 \%$;
-3) $\eta _{\mathrm{real} \mathrm{plant}}= 39.82 \%$, or $-9 pt$.
+3) $\eta _{\mathrm{real\ plant}}= 39.82 \%$, or $-9 pt$.
 
 ```
