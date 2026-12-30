@@ -4,10 +4,6 @@ short_title: "Chapter 8"
 label: ch-08-entropy
 ---
 
-:::{figure} ../images/art-p215-1.jpg
-:alt: A shaded closed loop on a temperature–entropy diagram encloses the area between two process paths.
-:::
-
 # 8. Entropy
 
 [Problems](#review-08-problems)
@@ -283,6 +279,16 @@ When the system loses heat, its entropy decreases and we move from right to left
 Note also that when a fluid completes a cycle, the temperature at which entropy decreases can be lower than the temperature at which it increases (just like volume with pressure). The net heat transfer is then negative: the fluid has *absorbed* heat which has been converted into work. If it were to follow the reverse path, the fluid cycle would be a source of heat: this is the operating principle of the refrigerator (§6.2.3).
 
 When the processes are reversible, this net heat is represented by the area enclosed by the path taken by the fluid on a temperature-entropy diagram (figure 8.5): a thermodynamic cycle during which heat has been absorbed, and therefore transformed into work; when the path is reversed, heat is rejected (and work absorbed) by the fluid.
+
+:::{figure} ../images/art-p215-1.jpg
+:label: fig-8-5
+:enumerator: 8.5
+:alt: A closed loop on a temperature–entropy diagram. The hatched area enclosed by the path is the net heat absorbed and transformed into work.
+
+Thermodynamic cycle during which heat has been absorbed, and therefore transformed into work. When the path is reversed, heat is rejected (and work absorbed) by the fluid.
+:::
+
+*Diagram* CC-0 *Olivier Cleynen*
 
 Finally, we are pleased to note that the Carnot cycle, consisting of two isothermal phases $(T =$ constant) separated by two isentropic phases $(s =$ constant), benefits greatly from being represented on a temperature-entropy diagram, as shown in figure 8.6.
 
@@ -995,6 +1001,11 @@ Finally, we assume that the efficiencies of thermal machines based on a Carnot c
 :label: sol-8-1
 :class: dropdown
 
+:::{figure} ../images/art-p235-2.svg
+:width: 45%
+:alt: Temperature against entropy. The line for A slopes down to the left as the mug cools. The line for B slopes up to the right as the bottle warms. The two end at the same temperature.
+:::
+
 1) See §8.2.2 page 211; 2) Yes, a simple heat extraction is enough: see example 8.1 page 211; 3) Specific thermal capacity: heat per unit mass δ$q$ needed to generate a temperature change $dT$ (equation 1/16 page 21: $c \equiv \frac{\mathrm{δ}q}{dT}$). Specific entropy: specific heat divided by the temperature at which it is supplied during a reversible process(equation8/2 page 211); 4) Both temperatures change until they equalize; $\Delta s_{\mathrm{A}}+ \Delta s_{\mathrm{B}}> 0$.
 
 ```
@@ -1027,6 +1038,11 @@ Finally, we assume that the efficiencies of thermal machines based on a Carnot c
 :label: sol-8-3
 :class: dropdown
 
+:::{figure} ../images/art-p235-3.svg
+:width: 45%
+:alt: Temperature against entropy with the saturation curve. A vertical line descends from A, above the curve, through B to C on the vapor side of the curve, and continues below it.
+:::
+
 1) $u_{1}= 3276.4 kJ kg^{-1}$ and $u_{2}= 2703.3 kJ kg^{-1}$: $W_{\max.}= -5.731 MJ$;
 2) $T_{3}= 103.51^{\circ}C = 218.32 ^{\circ} F$.
 
@@ -1044,6 +1060,11 @@ Finally, we assume that the efficiencies of thermal machines based on a Carnot c
 :label: sol-8-4
 :class: dropdown
 
+:::{figure} ../images/art-p235-4.svg
+:width: 45%
+:alt: Temperature against entropy with the saturation curve. A horizontal line runs right from A on the liquid side, across the curve, to B beyond the vapor side. The area under it is shaded.
+:::
+
 $s_{2}= 8.671 kJ K^{-1}kg^{-1}$; thus $u_{2}= 2660.89 kJ kg^{-1}$; finally $w_{1\rightarrow 2}= -1.19 MJ kg^{-1}$.
 
 ```
@@ -1053,6 +1074,19 @@ $s_{2}= 8.671 kJ K^{-1}kg^{-1}$; thus $u_{2}= 2660.89 kJ kg^{-1}$; finally $w_{1
 :enumerator: 8.5
 
 **Temperature-Entropy Diagrams** Draw qualitatively, on a temperature-entropy diagram (including the saturation curve when relevant), the processes that we studied in previous chapters: 1. Simple processes: problems 4.6 and 4.7 on page 108, 5.3 and 5.4 on page 143; 2. Thermodynamic cycles: problems 7.5 and 7.7 on page 202.
+```
+
+```{solution} prob-8-5
+:label: sol-8-5
+:class: dropdown
+
+:::{figure} ../images/art-p235-1.svg
+:width: 85%
+:alt: Six temperature–entropy diagrams. Problem 4.6: a horizontal line runs left from A at 2 bar to B at 45 bar, at 15 °C. Problem 4.7: the line descends to the left from A to B, then more steeply to C. Problem 5.3: a horizontal line crosses the saturation curve from A to B. Problem 5.4: the line rises from A to the curve, crosses it horizontally, then rises to B. Problem 7.5: a rectangular cycle A, B, C1, D1 within the saturation curve, extended to C2 and D2 beyond it. Problem 7.7: a rectangular cycle A, B, C, D, cut short by a sloping line from E back to A.
+
+From left to right and top to bottom: problems 4.6, 4.7, 5.3, 5.4, 7.5 and 7.7.
+:::
+
 ```
 
 ```{exercise}
@@ -1066,6 +1100,11 @@ $s_{2}= 8.671 kJ K^{-1}kg^{-1}$; thus $u_{2}= 2660.89 kJ kg^{-1}$; finally $w_{1
 ```{solution} prob-8-6
 :label: sol-8-6
 :class: dropdown
+
+:::{figure} ../images/art-p235-6.svg
+:width: 45%
+:alt: Temperature against entropy. The reversible heat pump cycle is a rectangle: heat enters along the lower line from A to B and leaves along the upper line from C to D. Dashed lines show the irreversible compression from B and expansion from D, each leaning toward higher entropy.
+:::
 
 In this case $W_{\mathrm{B}\rightarrow \mathrm{C\ irr}.}> W_{\mathrm{B}\rightarrow \mathrm{C}'}$ and, as negative values, $W_{\mathrm{D}\rightarrow \mathrm{A\ irr}.}> W_{\mathrm{D}\rightarrow \mathrm{A}'}$. Thus the rejected heat $Q_{\mathrm{C}\rightarrow \mathrm{D}}$ increases (which may initially seem like an interesting result) and the heat intake $Q_{\mathrm{A}\rightarrow \mathrm{B}}$ decreases (and we see that the increase in $Q_{\mathrm{C}\rightarrow \mathrm{D}}$ is actually only due to the inefficiencies of the compressor and the turbine and only serves to reduce the efficiency).
 
@@ -1109,6 +1148,11 @@ The process is as described in example 8.7 page 223: $h_{1}= 3803.5 kJ kg^{-1}$ 
 :label: sol-8-8
 :class: dropdown
 
+:::{figure} ../images/art-p235-5.svg
+:width: 45%
+:alt: Temperature against entropy. A dashed curve joins Y, at high temperature and low entropy, to X, at lower temperature and higher entropy, with the arrow pointing from Y to X.
+:::
+
 With equation 8/11 we find $s_{\mathrm{Y}}- s_{\mathrm{X}}= -161.08 J K^{-1}kg^{-1}< \int _{\mathrm{X}}^{\mathrm{Y}}\left(\frac{\delta q}{T}\right)_{\mathrm{real\ path}}= 0 kJ K^{-1}kg^{-1}$ (since the process is adiabatic). Therefore, the direction is Y $\rightarrow$ X.
 
 ```
@@ -1124,6 +1168,11 @@ With equation 8/11 we find $s_{\mathrm{Y}}- s_{\mathrm{X}}= -161.08 J K^{-1}kg^{
 ```{solution} prob-8-9
 :label: sol-8-9
 :class: dropdown
+
+:::{figure} ../images/art-p236-1.svg
+:width: 45%
+:alt: Temperature against entropy with the saturation curve. From X on the vapor side a horizontal line runs left across the curve, and a dashed line leads to Y on the liquid side at a higher temperature.
+:::
 
 Assuming X $\rightarrow$ Y, then $\Delta s = -3.728 kJ K^{-1}kg^{-1}$ but $\int _{\mathrm{X}}^{\mathrm{Y}}\left(\frac{\delta q}{T}\right)_{\mathrm{real\ path}}= -3.823 kJ K^{-1}kg^{-1}$, so we are reassured: the direction is indeed X $\rightarrow$ Y.
 
@@ -1186,6 +1235,11 @@ processes with a net sum of transfers taking these values (for example during a 
 ```{solution} prob-8-12
 :label: sol-8-12
 :class: dropdown
+
+:::{figure} ../images/art-p236-2.svg
+:width: 45%
+:alt: Temperature against entropy with the saturation curve. The cycle is a rectangle: B to C at high temperature between the two sides of the curve, C down to D, D to A at low temperature, and A up to B.
+:::
 
 The diagram is presented in figure 7.17 p. 202;
 $2) x_{\mathrm{A}}= \frac{s_{\mathrm{B}}-s_{L}}{s_{LV}} = 0.2949; \mathrm{thus} h_{\mathrm{A}}= h_{L}+ x_{\mathrm{A}}h_{LV}= 838.7 kJ kg^{-1}$;

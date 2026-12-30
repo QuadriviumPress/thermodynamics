@@ -4,10 +4,6 @@ short_title: "Chapter 4"
 label: ch-04-the-ideal-gas
 ---
 
-:::{figure} ../images/art-p110-1.svg
-:alt: A curve rises toward the left from A to B as the gas is compressed.
-:::
-
 # 4. The Ideal Gas
 
 [Problems](#review-04-problems)
@@ -1200,6 +1196,11 @@ $w_{1\rightarrow 2}= \Delta h = c_{p}\Delta T = +85.4 kJ kg^{-1}$ (3/15 & 4/13)
 :label: sol-4-6
 :class: dropdown
 
+:::{figure} ../images/art-p110-3.svg
+:width: 45%
+:alt: Pressure against specific volume. An isothermal compression curve rises to the left from A to B, with the area under it shaded.
+:::
+
 2) With equation 4/26, $w_{1\rightarrow 2}= +257.58 kJ kg^{-1}$ (so, an amount of work received); $W_{1\rightarrow 2}= +901.2 kJ$; $Q_{1\rightarrow 2}= -W_{1\rightarrow 2}$ (so, an amount of heat expended)
 3) Yes, we would have $v_{2 \mathrm{ad.rev}.}= v_{1}\left(\frac{p_{1}}{p_{2}}\right)^{\frac{1}{\gamma}} > v_{2 \mathrm{isoth}.}= v_{1}\left(\frac{p_{1}}{p_{2}}\right)$.
 
@@ -1217,6 +1218,11 @@ $w_{1\rightarrow 2}= \Delta h = c_{p}\Delta T = +85.4 kJ kg^{-1}$ (3/15 & 4/13)
 :label: sol-4-7
 :class: dropdown
 
+:::{figure} ../images/art-p110-5.svg
+:width: 45%
+:alt: Pressure against specific volume. A horizontal line runs left from A to B at constant pressure, then a vertical arrow descends from B to C at constant volume. The area under A to B is shaded.
+:::
+
 2) $W_{1\rightarrow 3}= -\int_{1}^{2} pdV - \int_{2}^{3} pdV = -p_{\mathrm{cst}.}\Delta V - 0 = +144 kJ$
 3) $Q_{1\rightarrow 3}= U_{3}- U_{1}- W_{1\rightarrow 3}= mc_{v}\left(T_{3}- \frac{p_{1}V_{1}}{mR}\right) - W_{1\rightarrow 3}= -616.5 kJ$
 
@@ -1233,6 +1239,11 @@ $w_{1\rightarrow 2}= \Delta h = c_{p}\Delta T = +85.4 kJ kg^{-1}$ (3/15 & 4/13)
 ```{solution} prob-4-8
 :label: sol-4-8
 :class: dropdown
+
+:::{figure} ../images/art-p110-1.svg
+:width: 45%
+:alt: Pressure against specific volume. An isentropic compression curve rises steeply to the left from A to B, with the area under it shaded.
+:::
 
 Optimal case: reversible adiabatic compression. Using equation 4/37, we calculate $T_{\mathrm{B}}= 896.4 K$; $W_{\mathrm{minimal}}= mc_{v}(T_{\mathrm{B}}- T_{\mathrm{A}}) = +2.166 MJ$.
 
@@ -1314,6 +1325,11 @@ valid for a reversible adiabatic process undergone by a perfect gas, show (witho
 :label: sol-4-11
 :class: dropdown
 
+:::{figure} ../images/art-p110-2.svg
+:width: 45%
+:alt: Pressure against specific volume. The ideal compression rises from A to B. The modeled real process first moves right at constant pressure from A to C, then rises from C to D, at the same pressure as B but a larger volume. The area to the left of A to B is shaded.
+:::
+
 1) Replace $v_{2}$ with $\frac{RT_{2}}{p_{2}}$, do the same with $v_{1}$. Work
 out the algebra and the result will come naturally;
 2) With eq. 4/37, we obtain $T_{\mathrm{B}}= 600.7 K$, thus
@@ -1351,6 +1367,11 @@ $W_{\mathrm{real} \mathrm{compressor}}=\dot{W}_{\mathrm{friction} \mathrm{losses
 ```{solution} prob-4-12
 :label: sol-4-12
 :class: dropdown
+
+:::{figure} ../images/art-p110-4.svg
+:width: 45%
+:alt: Pressure against specific volume. A compression curve rises to the left from A to B, then combustion moves right at constant pressure from B to C.
+:::
 
 1) see §1.3 p. 16 & §2.4.1 p. 36;
 2) $W_{\mathrm{A}\rightarrow \mathrm{B}}= -m\int ^{\mathrm{B}}_{\mathrm{A}}pdv = +1.298 kJ$
@@ -1418,6 +1439,11 @@ valid for a reversible adiabatic process undergone by a perfect gas, show (witho
 ```{solution} prob-4-13
 :label: sol-4-13
 :class: dropdown
+
+:::{figure} ../images/art-p111-1.svg
+:width: 85%
+:alt: Two pressure–specific volume diagrams. Left: compression from A to B, heating at constant pressure to C, then expansion through D to E. Right: the same cycle with a dashed real compression that reaches B at a larger volume, and a lower turbine outlet pressure at D.
+:::
 
 2) With equation 4/37, $T_{\mathrm{B}}= 664.83 K$; 3) With equation 3/15, $w_{\mathrm{compressor}}= w_{\mathrm{A}\rightarrow \mathrm{B}}= +388.61 kJ kg^{-1}$; 4) $T_{\mathrm{C}}= 1373.15 K$; thus $q_{\mathrm{combustion}}= q_{\mathrm{B}\rightarrow \mathrm{C}}= +711.86 kJ kg^{-1}$; 5) Since $w_{\mathrm{turbine}}= -w_{\mathrm{compressor}}$, we have $T_{D}= 986.47 K$; 6) With equation 4/37, $p_{\mathrm{D}}= 5.97 bar$; 7) Idem, with equation 4/37, $T_{\mathrm{E}}= 574.49 K$; 8) With equation 3/15, $C_{\mathrm{E}}= (-2\Delta h)^{\frac{1}{2}} = 909.98 m s^{-1}$. Of course, these values do not account for the irreversibilities in an actual turbojet. These effects are approached in problem 4.11 p. 108 and formalized in chapter 10 (*air-based power cycles*).
 

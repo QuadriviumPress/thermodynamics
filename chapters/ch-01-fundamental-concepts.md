@@ -758,6 +758,11 @@ The water flow rate circulating in the plant is $15 kg s^{-1}$.
 :label: sol-1-4
 :class: dropdown
 
+:::{figure} ../images/art-p029-1.svg
+:width: 45%
+:alt: Force F against length l. Compression runs up a sloping line from 1 to 2, the force jumps vertically to 3, the return runs down a parallel line to 4, then the force drops back to 1.
+:::
+
 2) $W_{1\rightarrow 2}= +3.196 kJ$ 3) $F_{(l)3\rightarrow 4}= 35.2 \times 10^{3}- 40 \times 10^{3}l$ 4) $W_{3\rightarrow 4}= -4.862 kJ$ 5) $W_{\mathrm{cycle}}= 1.666 kJ$ 6) $f = 11.04 s^{-1}$ (11 times per second)
 
 ```

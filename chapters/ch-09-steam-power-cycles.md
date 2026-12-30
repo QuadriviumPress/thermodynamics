@@ -4,10 +4,6 @@ short_title: "Chapter 9"
 label: ch-09-steam-power-cycles
 ---
 
-:::{figure} ../images/art-p245-1.jpg
-:alt: A short vertical line rises from A near the left edge of the saturation dome to B at the same entropy.
-:::
-
 # 9. Steam Power Cycles
 
 [Problems](#review-09-problems)
@@ -207,6 +203,10 @@ in the case of an approximately reversible pump operating with liquid water.
 In a power plant, a pump is fed with a mass flow of $35 kg s^{-1}(77.2 lb/s)$ of liquid saturated water at $0.5 bar (7.25 psi)$. The water is compressed in an approximately isentropic manner until $40 bar (580.2 psi$. What is the required power?
 
 The process can be drawn qualitatively on a temperature-entropy diagram as shown below.
+
+:::{figure} ../images/art-p245-1.jpg
+:alt: A short vertical line rises from A near the left edge of the saturation dome to B at the same entropy.
+:::
 
 In Steam Table 3 at $0.05 MPa$ we read the inlet enthalpy $h_{\mathrm{A}}= h_{L0.05 MPa}= 340.5 kJ kg^{-1}$. The specific volume will remain almost constant in the pump, at the value $v_{\mathrm{A}}= v_{L0.05 MPa}= 0.001 03 m^{3}kg^{-1}$.
 

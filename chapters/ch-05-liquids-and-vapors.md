@@ -1088,6 +1088,11 @@ $T_{\mathrm{sat}.}= 56.8^{\circ}C = 134.2 ^{\circ} F$ (yuck!)
 :label: sol-5-2
 :class: dropdown
 
+:::{figure} ../images/art-p146-1.svg
+:width: 45%
+:alt: Temperature against specific volume with the saturation curve. The line rises from A to B on the liquid side of the curve, then runs right at constant temperature to C on the vapor side.
+:::
+
 1) To heat up the water until the boiling point (B) then complete evaporation (C): $Q_{\mathrm{A}\rightarrow \mathrm{C}}= m(q_{\mathrm{A}\rightarrow \mathrm{B}}+ q_{\mathrm{B}\rightarrow \mathrm{C}}) = \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} (h_{L 0.1 MPa}-h_{\mathrm{A}}+h_{LV 0.1 MPa}) = +6582 kJ$.
 3) $\Delta t = \frac{Q_{\mathrm{A}\rightarrow \mathrm{C}}}{\dot{Q}_{\mathrm{average}}} = 1 h 21 \min$ with a cost of $0.29$ €.
 
@@ -1112,6 +1117,11 @@ $T_{\mathrm{sat}.}= 56.8^{\circ}C = 134.2 ^{\circ} F$ (yuck!)
 ```{solution} prob-5-3
 :label: sol-5-3
 :class: dropdown
+
+:::{figure} ../images/art-p146-2.svg
+:width: 45%
+:alt: Pressure against specific volume with the saturation curve. At constant temperature the pressure drops steeply in the liquid, stays constant across the saturation curve, then falls gradually in the vapor.
+:::
 
 see §5.2.3 p. 121 & figure 5.9.
 
@@ -1169,6 +1179,11 @@ $T_{\mathrm{sat}.p=2.0797 bar}= 121.37^{\circ}C = 250.47 ^{\circ} F$.
 ```{solution} prob-5-6
 :label: sol-5-6
 :class: dropdown
+
+:::{figure} ../images/art-p146-4.svg
+:width: 85%
+:alt: Two diagrams with the saturation curve. Left, temperature against specific volume: from A the water is compressed to B, heated to C on the curve, then heated at constant temperature through D and on to E beyond the curve. Right, pressure against specific volume: the pressure rises from A to B, then stays constant through C and D to E.
+:::
 
 2) $W_{\mathrm{A}\rightarrow \mathrm{B}}\approx 0$ (equation 5/11); with $m = \frac{V_{\mathrm{B}}}{v_{\mathrm{B}}}$ and $v_{\mathrm{D}}= \frac{V_{\mathrm{D}}}{m}$,
 we calculate $W_{\mathrm{B}\rightarrow \mathrm{D}}= -mp_{\mathrm{cst}.}(v_{\mathrm{D}}-v_{\mathrm{B}}) = -59.6 kJ$
@@ -1268,6 +1283,11 @@ barrel will of course be crushed before that);
 ```{solution} prob-5-10
 :label: sol-5-10
 :class: dropdown
+
+:::{figure} ../images/art-p146-3.svg
+:width: 85%
+:alt: The cycle A, B, C, D on two diagrams with the saturation curve. Left, temperature against specific volume; right, pressure against specific volume. Heating from A to B occurs at 1 bar, cooling from B to C at constant volume, and cooling from C to D at 0.1 bar.
+:::
 
 2) Reading Steam Table 1 gives us $h_{\mathrm{A}}= 42.1 kJ kg^{-1}$. Through interpolation we obtain
 $h_{\mathrm{B}}= 2975 kJ kg^{-1}$ and $m = \frac{V_{\mathrm{B}}}{v_{\mathrm{B}}} = 0.7354 kg$. Thus

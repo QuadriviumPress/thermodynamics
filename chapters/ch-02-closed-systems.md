@@ -798,6 +798,11 @@ Different steam compound systems.
 :label: sol-2-2
 :class: dropdown
 
+:::{figure} ../images/art-p056-2.svg
+:width: 45%
+:alt: Pressure against volume. A horizontal arrow runs left from A to B at constant pressure, then a vertical arrow rises from B to C at constant volume.
+:::
+
 2) $W_{\mathrm{A}\rightarrow \mathrm{C}}= W_{\mathrm{A}\rightarrow \mathrm{B}}+ W_{\mathrm{B}\rightarrow \mathrm{C}}= -p_{\mathrm{cst}.}\left[V\right]_{V_{\mathrm{A}}}^{V_{\mathrm{B}}} + 0 = +4 kJ$
 
 ```
@@ -813,6 +818,11 @@ Different steam compound systems.
 ```{solution} prob-2-3
 :label: sol-2-3
 :class: dropdown
+
+:::{figure} ../images/art-p056-3.svg
+:width: 45%
+:alt: Pressure against specific volume. A solid curve joins A at low pressure to B at high pressure. A dashed curve from B, for the abrupt unloading, ends at C, at the same pressure as A but a larger volume.
+:::
 
 2) see §1.3 p. 16 & §2.4.1 p. 36
 3) $v_{\mathrm{A}}= 0.336 m^{3}kg^{-1}$ and $v_{\mathrm{B}}= 0.125 m^{3}kg^{-1}$; so
@@ -867,6 +877,11 @@ $2) m = \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} = 3.534 \times 10^{-4}kg 3) \frac{
 :label: sol-2-5
 :class: dropdown
 
+:::{figure} ../images/art-p056-5.svg
+:width: 45%
+:alt: Pressure against specific volume. The cycle rises along a curve from A to B, vertically from B to C, falls along a curve from C to D, then drops vertically from D to A.
+:::
+
 $2) V_{\mathrm{A}}= 3.149 \times 10^{-4}m^{3}; \mathrm{so} m_{\mathrm{A}}= \frac{V_{\mathrm{A}}}{v_{\mathrm{A}}} = 3.748 \times 10^{-4}kg$
 3) $k_{1}= 1.3699$ and $k_{2}= 7.8753 \times 10^{4}u.$si; so
 $w_{\mathrm{A}\rightarrow \mathrm{B}}= -k_{2}[\frac{1}{-k_{1}+1} v^{-k_{1}+1}]^{v_{\mathrm{B}}}_{v_{\mathrm{A}}}= +260.7kJkg^{-1}.$
@@ -898,6 +913,11 @@ Cutaway view of pistons and cylinders of an automobile engine.
 :label: sol-2-6
 :class: dropdown
 
+:::{figure} ../images/art-p056-1.svg
+:width: 45%
+:alt: Pressure against volume for the four cylinders. D expands along the highest curve, A is compressed along a lower curve, and B and C move in opposite directions along two low horizontal lines, C slightly above B.
+:::
+
 2) $W_{\mathrm{cyl}.\,\mathrm{B}}= -p_{\mathrm{B}}[V]_{V_{\mathrm{min}}}^{V_{\mathrm{max}}}= -p_{\mathrm{B}}\left(\frac{V_{\mathrm{displacement}}}{4}\right) = -30\,\mathrm{J}$; $W_{\mathrm{cyl}.\,\mathrm{C}}= +41.3\,\mathrm{J}$
 3) $V_{\mathrm{A}1}= \frac{22}{21\times 4}V_{\mathrm{swept}}= 3.9286 \times 10^{-4}\,\mathrm{m}^{3}$ and $V_{\mathrm{A}2}= \frac{V_{\mathrm{A}1}}{22} = 1.7857 \times 10^{-5}\,\mathrm{m}^{3}$. So, $k_{1}= 2.9895\,\mathrm{u.si}$, and
 finally $W_{\mathrm{cyl}.\,\mathrm{A}}= \frac{k_{1}}{0.3} (V_{\mathrm{A}2}^{-0.3}- V_{\mathrm{A}1}^{-0.3}) = +160\,\mathrm{J}$.
@@ -928,6 +948,11 @@ $p_{\mathrm{D}1}= 194.8\,\mathrm{bar} = 2825\,\mathrm{psi}$.
 ```{solution} prob-2-7
 :label: sol-2-7
 :class: dropdown
+
+:::{figure} ../images/art-p056-4.svg
+:width: 45%
+:alt: Pressure against specific volume. The pressure falls along a curve from A to B, rises vertically from B to C, then a horizontal line returns left from C to A.
+:::
 
 3) After obtaining $p_{\mathrm{B}}= 4.61 \times 10^{-2}bar$, we calculate $W_{\mathrm{A}\rightarrow \mathrm{B}}= \frac{p_{\mathrm{B}}V_{\mathrm{B}}-p_{\mathrm{A}}V_{\mathrm{A}}}{k_{1}-1} = -73.14 J$.
 4) $Q_{\mathrm{B}\rightarrow \mathrm{C}}= mc_{v}\Delta T = +607.4 J$

@@ -4,10 +4,6 @@ short_title: "Chapter 7"
 label: ch-07-the-second-law
 ---
 
-:::{figure} ../images/art-p184-1.svg
-:alt: A red block represents the high-temperature reservoir at temperature T sub H.
-:::
-
 # 7. The Second Law
 
 [Problems](#review-07-problems)
@@ -288,6 +284,10 @@ In this stage, we aim to raise the temperature of the fluid to a high level with
 The cycle starts at 1, when the fluid is in the cylinder at the low temperature $T_{L}$. In order to raise it to a high temperature (thus enabling a reversible heat transfer in the following phase $2 \rightarrow 3)$, the fluid is reversibly adiabatically compressed (§4.4.5 & §5.4.5). The fluid’s temperature increases from $T_{L}$ to $T_{H}$.
 
 This phase requires work *input* $(W_{1\rightarrow 2}> 0)$.
+
+:::{figure} ../images/art-p184-1.svg
+:alt: A red block represents the high-temperature reservoir at temperature T sub H.
+:::
 
 **Isothermal heating from 2 to 3** In this stage, we aim to absorb a quantity $Q_{TH}$ of heat from the high-temperature source.
 
@@ -909,6 +909,11 @@ $\eta _{\max.}= 73.1\%$ (eq. 7/6, see example 7.3 p. 196).
 :label: sol-7-5
 :class: dropdown
 
+:::{figure} ../images/art-p203-3.svg
+:width: 85%
+:alt: Two pressure–specific volume diagrams of the Carnot cycle with the saturation curve. Left: B to C lies on a constant-pressure line inside the curve. Right: heating at constant temperature continues past the curve to C, at a lower pressure, before the expansion to D.
+:::
+
 We see that when performed under the saturation curve, the Carnot cycle is already easier to perform in practice, since heat transfers occur at constant pressure (and thus do not require a moving part);
 2) $T_{B}= (1 - \eta)T_{H}= 55.74^{\circ}C$; thus by interpolation between $55$ and $60^{\circ}C$ we get $p_{\mathrm{sat}. 55.74^{\circ}C}= 0.1285 bar$. The condenser is thus depressurized;
 3) $q_{\mathrm{in}}= h_{\mathrm{LV} 275^{\circ}C}= +1574.3 kJ kg^{-1}$: we obtain $\dot{W}_{\mathrm{net}}= -\dot{m}\eta q_{\mathrm{in}}= -566.7 kW$;
@@ -936,6 +941,11 @@ We see that when performed under the saturation curve, the Carnot cycle is alrea
 :label: sol-7-6
 :class: dropdown
 
+:::{figure} ../images/art-p203-1.jpg
+:width: 65%
+:alt: A Carnot engine drives a hypothetical heat pump between a high and a low temperature reservoir. The engine takes 100 W from the hot side, rejects 80 W and delivers 20 W. The pump uses those 20 W to carry 120 W from the cold side and deliver 140 W to the hot side.
+:::
+
 A heat pump like this could be powered by a Carnot engine; together, they would form a machine capable of carrying heat from $T_{L}$ to $T_{H}$ without the need for external work (with the arbitrary values shown here, $\dot{Q}_{\mathrm{out\ together}}= -40 W$).
 
 ```
@@ -951,6 +961,11 @@ A heat pump like this could be powered by a Carnot engine; together, they would 
 ```{solution} prob-7-7
 :label: sol-7-7
 :class: dropdown
+
+:::{figure} ../images/art-p203-2.svg
+:width: 45%
+:alt: Pressure against specific volume. The Carnot cycle A, B, C, D is a narrow loop. In the modified engine the expansion from C stops at E, and a horizontal line at constant pressure joins E to A.
+:::
 
 1) This is the arrangement shown in fig. 7.9 p. 187;
 2) By starting from the definition 6/4: $\eta _{\mathrm{engine}}\equiv \left|\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}}\right| = -\frac{\dot{W}_{\mathrm{net}}}{\dot{Q}_{\mathrm{in}}} = -\frac{-\dot{Q}_{\mathrm{in}}-\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}} = 1+\frac{\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}} = 1-\left|\frac{\dot{Q}_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}}\right| = 1-\left|\frac{\dot{Q}_{TH}}{\dot{Q}_{TL}}\right|$; with definition eq. 7/4 p. 192 we arrive at the requested equation 7/6;
@@ -976,6 +991,11 @@ very honorable given the considerable simplification of the machine!
 :label: sol-7-8
 :class: dropdown
 
+:::{figure} ../images/art-p203-4.svg
+:width: 85%
+:alt: Two pressure–specific volume diagrams of the refrigeration cycle. Left: the reversible cycle with arrows for the heat transfers in and out and the four work transfers. Right: dashed curves show the irreversible expansion from B ending at A2 and the irreversible compression from D ending at C2, both at larger volumes.
+:::
+
 3) $w_{1\rightarrow 4}$ decreases, $w_{4\rightarrow 3}$ and $w_{3\rightarrow 2}$ increase, $w_{2\rightarrow 1}$
 decreases; $q_{3\rightarrow 2}$ increases and $q_{1\rightarrow 4}$ decreases;
 4) Since $w_{\mathrm{net}}$ increases and $q_{\mathrm{in}}= q_{1\rightarrow 4}$ decreases,
@@ -994,6 +1014,11 @@ the cop $= \frac{q_{\mathrm{in}}}{w_{\mathrm{net}}}$ necessarily decreases.
 ```{solution} prob-7-9
 :label: sol-7-9
 :class: dropdown
+
+:::{figure} ../images/art-p204-1.svg
+:width: 85%
+:alt: Two pressure–specific volume diagrams, each with two adjoining cycles: the refrigerator between B and C and the line A to D, and the heat pump between that line and F to E. Right: dashed curves show the irreversible expansions, starting at F2 and A2.
+:::
 
 Let’s bet that the student did better than the beginner engineer in the problem: with two reversible systems in series pumping a quantity
 $q_{\mathrm{in}}$ of heat at temperature $T_{1}= -50^{\circ}C$, with exchange temperature $T_{2}= 10^{\circ}C$ and final high temperature $T_{3}= 40^{\circ}C$, the necessary work

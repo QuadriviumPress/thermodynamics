@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="124.33241pt" height="37pt" viewBox="0 0 124.33241 37">
-<rect x="0" y="0" width="124.33" height="37.00" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="149" height="77" viewBox="0 0 149 77">
+<rect x="0" y="0" width="149.00" height="77.00" fill="#ffffff"/>
 <defs>
 <clipPath id="clip_1">
-<path transform="matrix(1,0,0,-1,-87.4,176.89002)" d="M87.4 139.89002H211.7324V176.89002H87.4Z"/>
+<path transform="matrix(1,0,0,-1,-87,176.89002)" d="M87 99.890018H236V176.89002H87Z"/>
 </clipPath>
 <clipPath id="clip_2">
-<path transform="matrix(1,0,0,-1,-87.4,176.89002)" d="M0 0H595.276V841.89H0Z"/>
+<path transform="matrix(1,0,0,-1,-87,176.89002)" d="M0 0H595.276V841.89H0Z"/>
 </clipPath>
 <mask id="mask_3">
-<g transform="matrix(.20131798,0,0,.20131792,1.9919968,2.0178834)">
+<g transform="matrix(.20131798,0,0,.20131792,2.3919984,2.0178834)">
 <image id="image_4" width="352" height="359" xlink:href="data:image/png;base64,
 iVBORw0KGgoAAAANSUhEUgAAAWAAAAFnCAAAAAC9D8woAAAACXBIWXMAAA7EAAAO
 xAGVKw4bAAAVK0lEQVR4nO2deWAN1/7AbxLZ7UUJKk1tXSyhqgvl96x5KE9b1XqW
@@ -128,7 +128,7 @@ BAcFJTQwuh6uy2NC3v+jh9G1cGFuEvJ4ltGVcGViCfnWzehKuDK7yHp3o+vg0kyY
 </g>
 </mask>
 <mask id="mask_6">
-<g transform="matrix(.19905402,0,0,.19905405,75.348,3.029663)">
+<g transform="matrix(.19905402,0,0,.19905405,75.748,3.029663)">
 <image id="image_7" width="356" height="358" xlink:href="data:image/png;base64,
 iVBORw0KGgoAAAANSUhEUgAAAWQAAAFmCAAAAAB/uL/3AAAACXBIWXMAAA7EAAAO
 xAGVKw4bAAAR7ElEQVR4nO2daWAURRaAOyERCOESuSJHBFEwKiKuK8gRUXYVRQIq
@@ -235,7 +235,7 @@ AABJRU5ErkJggg=="/>
 <g clip-path="url(#clip_1)">
 <g clip-path="url(#clip_2)">
 <g mask="url(#mask_3)">
-<g transform="matrix(.20131798,0,0,.20131792,1.9919968,2.0178834)">
+<g transform="matrix(.20131798,0,0,.20131792,2.3919984,2.0178834)">
 <image id="image_5" width="352" height="359" xlink:href="data:image/png;base64,
 iVBORw0KGgoAAAANSUhEUgAAAWAAAAFnCAIAAAAXBgSjAAAACXBIWXMAAA7EAAAO
 xAGVKw4bAAAMbUlEQVR4nO3cPZLbNhiAYXkSp824cK6QKrlD2twlbVpX7nJnxpn1
@@ -308,7 +308,7 @@ mFNOHRaBgDkJBBDKqcMiEDCnnDp88y8OSbtmoBIYwgAAAABJRU5ErkJggg=="/>
 </g>
 </g>
 <g mask="url(#mask_6)">
-<g transform="matrix(.19905402,0,0,.19905405,75.348,3.029663)">
+<g transform="matrix(.19905402,0,0,.19905405,75.748,3.029663)">
 <image id="image_8" width="356" height="358" xlink:href="data:image/png;base64,
 iVBORw0KGgoAAAANSUhEUgAAAWQAAAFmCAIAAADVsXd8AAAACXBIWXMAAA7EAAAO
 xAGVKw4bAAAT7klEQVR4nO3dSYxV5bqH8QIFFWkciYkxojdxohMTjXFinGCMUSfO
