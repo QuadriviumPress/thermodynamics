@@ -208,9 +208,9 @@ The process can be drawn qualitatively on a temperature-entropy diagram as shown
 :alt: A short vertical line rises from A near the left edge of the saturation dome to B at the same entropy.
 :::
 
-In Steam Table 3 at $0.05\,\mathrm{MPa}$ we read the inlet enthalpy $h_{\mathrm{A}}= h_{L0.05\,\mathrm{MPa}}= 340.5\,\mathrm{kJ\,kg^{-1}}$. The specific volume will remain almost constant in the pump, at the value $v_{\mathrm{A}}= v_{L0.05\,\mathrm{MPa}}= 0.001 03\,\mathrm{m^{3}\,kg^{-1}}$.
+In Steam Table 3 at $0.05\,\mathrm{MPa}$ we read the inlet enthalpy $h_{\mathrm{A}}= h_{L0.05\,\mathrm{MPa}}= 340.5\,\mathrm{kJ\,kg^{-1}}$. The specific volume will remain almost constant in the pump, at the value $v_{\mathrm{A}}= v_{L0.05\,\mathrm{MPa}}= 0.001\,03\,\mathrm{m^{3}\,kg^{-1}}$.
 
-Using equation 9/4 we calculate $\dot{W}_{\mathrm{pump}}\approx \dot{m} v_{L}(p_{\mathrm{B}}- p_{\mathrm{A}}) = 35 \times 0.001 03(40 \times 10^{5}- 0.5 \times 10^{5}) = +142.4\,\mathrm{kW}$.
+Using equation 9/4 we calculate $\dot{W}_{\mathrm{pump}}\approx \dot{m} v_{L}(p_{\mathrm{B}}- p_{\mathrm{A}}) = 35 \times 0.001\,03(40 \times 10^{5}- 0.5 \times 10^{5}) = +142.4\,\mathrm{kW}$.
 
 Since the compression is assumed to be isentropic, we could also start from the fact that $s_{\mathrm{A}}= s_{\mathrm{B}}$ to obtain $h_{\mathrm{B}}$ by interpolation in Steam Table 1 and thus calculate the power of the pump. A calculation of $v_{\mathrm{B}}$ using this method allows us to see that the specific volume varies imperceptibly (less than $0.1 \%)$ during this process.
 
@@ -322,9 +322,9 @@ The process can be drawn qualitatively on a temperature-entropy diagram as follo
 
 ````{prf:example}
 
-We start by imagining that we are equipped –a thermodynamicist’s irrepressible dream!– with an isentropic turbine between these same pressures. In Steam Table 1 at $4\,\mathrm{MPa}$, we read $h_{\mathrm{A}}= 3674.9\,\mathrm{kJ\,kg^{-1}}$ and $s_{\mathrm{A}}= 7.3705\,\mathrm{kJ\,K^{-1}\,kg^{-1}}$. The steam at the outlet of this hypothetical turbine (at B’) has the same entropy: $s_{\mathrm{B}^{'}}= s_{\mathrm{A}}$, and we observe that $s_{\mathrm{B}^{'}}< s_{V0.05\,\mathrm{MPa}}$: the water is partially condensed. The calculation of the dryness fraction (§5.3.3) allows us to calculate the value of its enthalpy: $h_{\mathrm{B}^{'}}= h_{L0.05\,\mathrm{MPa}}+ ^{s_{\mathrm{B}'}-s_{L0.05\,\mathrm{MPa}}}_{s_{LV0.05\,\mathrm{MPa}}}h_{LV0.05\,\mathrm{MPa}}= 2566.3\,\mathrm{kJ\,kg^{-1}}$.
+We start by imagining that we are equipped –a thermodynamicist’s irrepressible dream!– with an isentropic turbine between these same pressures. In Steam Table 1 at $4\,\mathrm{MPa}$, we read $h_{\mathrm{A}}= 3674.9\,\mathrm{kJ\,kg^{-1}}$ and $s_{\mathrm{A}}= 7.3705\,\mathrm{kJ\,K^{-1}\,kg^{-1}}$. The steam at the outlet of this hypothetical turbine (at B’) has the same entropy: $s_{\mathrm{B}^{'}}= s_{\mathrm{A}}$, and we observe that $s_{\mathrm{B}^{'}}< s_{V0.05\,\mathrm{MPa}}$: the water is partially condensed. The calculation of the dryness fraction (§5.3.3) allows us to calculate the value of its enthalpy: $h_{\mathrm{B}^{'}}= h_{L0.05\,\mathrm{MPa}}+ \frac{s_{\mathrm{B}'}-s_{L0.05\,\mathrm{MPa}}}{s_{LV0.05\,\mathrm{MPa}}}h_{LV0.05\,\mathrm{MPa}}= 2566.3\,\mathrm{kJ\,kg^{-1}}$.
 
-We can now return to the painful reality: the actual turbine delivers only $85 \%$ of the power of this hypothetical turbine, so $\dot{W}_{\mathrm{real} \mathrm{turbine}}=\dot{m}\eta _{\mathrm{T}}(h_{\mathrm{B}^{'}}-h_{\mathrm{A}}) = 35\times 0.85\times (2566.3\times 10^{3}-3674.9\times 10^{3}) = -32 980\,\mathrm{kW} = -32.98\,\mathrm{MW}$.
+We can now return to the painful reality: the actual turbine delivers only $85 \%$ of the power of this hypothetical turbine, so $\dot{W}_{\mathrm{real} \mathrm{turbine}}=\dot{m}\eta _{\mathrm{T}}(h_{\mathrm{B}^{'}}-h_{\mathrm{A}}) = 35\times 0.85\times (2566.3\times 10^{3}-3674.9\times 10^{3}) = -32\,980\,\mathrm{kW} = -32.98\,\mathrm{MW}$.
 
 [Equation 9/7](#eq-9-7) allows us to calculate the enthalpy $h_{\mathrm{B}}$ actually obtained at the outlet of the turbine: $h_{\mathrm{B}}=\frac{\dot{W}_{\mathrm{turbine}}}{\dot{m}} +h_{\mathrm{A}}= 2732.6\,\mathrm{kJ\,kg^{-1}}$, which is very useful for later calculating the power of the condenser. A glance at Steam Table 2 shows us that $h_{\mathrm{B}}> h_{V0.05\,\mathrm{MPa}}$: the steam is dry throughout its expansion.
 
@@ -532,12 +532,10 @@ In the limit case where all the heat used during regeneration is transferred wit
 :enumerator: 9.18
 :alt: Diagram of a steam power plant with regeneration. Heat is extracted from the turbine to heat the liquid water before it enters the boiler. Ideally, heat transfer is reversible.
 
-Diagram of a steam power plant with regeneration. Heat is extracted from the turbine to heat the liquid water before it enters the boiler. Ideally, heat
+Diagram of a steam power plant with regeneration. Heat is extracted from the turbine to heat the liquid water before it enters the boiler. Ideally, heat transfer is reversible.
 :::
 
-:::{math}
-transfer is reversible. ^{\mathrm{Diagram} \mathrm{CC-by-sa} \mathrm{Olivier} \mathrm{Cleynen}}
-:::
+*Diagram* CC-by-sa *Olivier Cleynen*
 
 :::{figure} ../images/fig-9-19.jpg
 :label: fig-9-19
@@ -625,7 +623,7 @@ In the realm of air-based engines, the situation was quite different: until the 
 :enumerator: 9.24
 :alt: Cross-section of a Pratt & Whitney Twin Wasp engine (1932), showing the internal arrangement with connecting rods and crankshafts connecting the two rows of seven pistons arranged in a star pattern. The engine, with a displacement of 30 L, produced over 1000 hp and was produced in over 170 000 units.
 
-Cross-section of a *Pratt & Whitney Twin Wasp* engine (1932), showing the internal arrangement with connecting rods and crankshafts connecting the two rows of seven pistons arranged in a star pattern. The engine, with a displacement of $30\,\mathrm{L}$, produced over $1000\,\mathrm{hp}$ and was produced in over $170 000$ units.
+Cross-section of a *Pratt & Whitney Twin Wasp* engine (1932), showing the internal arrangement with connecting rods and crankshafts connecting the two rows of seven pistons arranged in a star pattern. The engine, with a displacement of $30\,\mathrm{L}$, produced over $1000\,\mathrm{hp}$ and was produced in over $170\,000$ units.
 :::
 
 *Photo* CC-by-sa *Olivier Cleynen*
@@ -672,7 +670,7 @@ Jacques Darolles, 1998
 *Le plus beau bureau du monde* [[42](#ref-42)]
 :::
 
-Nearly sixty years after the first flight of the *707*, airliners still fly at the same speed, but jet engine technology has continued to advance [[47](#ref-47)]. With their carbon-epoxy or blown titanium fan blades, turbine stators printed in ceramics, their multiple laser-drilled pneumatic turbine cooling circuits, their electronic control, diagnostic and remote monitoring systems, they slowly but surely continue to increase in efficiency. Reliability is also remarkable: a modern engine on average only experiences an in-flight failure every $200 000$ flight hours, and is separated from the aircraft for maintenance only every $20 000$ hours or $10 000$ flights. Will a new type of engine ever render the jet engine obsolete and propel aviation forward into a new era?
+Nearly sixty years after the first flight of the *707*, airliners still fly at the same speed, but jet engine technology has continued to advance [[47](#ref-47)]. With their carbon-epoxy or blown titanium fan blades, turbine stators printed in ceramics, their multiple laser-drilled pneumatic turbine cooling circuits, their electronic control, diagnostic and remote monitoring systems, they slowly but surely continue to increase in efficiency. Reliability is also remarkable: a modern engine on average only experiences an in-flight failure every $200\,000$ flight hours, and is separated from the aircraft for maintenance only every $20\,000$ hours or $10\,000$ flights. Will a new type of engine ever render the jet engine obsolete and propel aviation forward into a new era?
 
 :::{figure} ../images/fig-9-26.png
 :label: fig-9-26

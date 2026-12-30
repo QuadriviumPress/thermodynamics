@@ -6,8 +6,6 @@ label: app-a9-contributors
 
 # A9. Contributors
 
-322 Appendix A9
-
 ## A9 Contributors
 
 Olivier Cleynen wrote the book, starting with the French original [[51](#ref-51)] first published in 2015, and created most diagrams. His deepest thanks go to the following individuals for their contributions:

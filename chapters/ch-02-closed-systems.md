@@ -224,7 +224,7 @@ but three other units are commonly used instead:
 :::{math}
 :label: eq-2-8
 :enumerator: 2/8
-1\,\mathrm{kg_{f}/cm^{2}}= 9.806 65 \times 10^{4}\,\mathrm{Pa}
+1\,\mathrm{kg_{f}/cm^{2}}= 9.806\,65 \times 10^{4}\,\mathrm{Pa}
 :::
 
 - and the *pound per square inch*:
@@ -232,10 +232,10 @@ but three other units are commonly used instead:
 :::{math}
 :label: eq-2-9
 :enumerator: 2/9
-1\,\mathrm{psi} = 6.894 757 \times 10^{3}\,\mathrm{Pa}
+1\,\mathrm{psi} = 6.894\,757 \times 10^{3}\,\mathrm{Pa}
 :::
 
-Note that atmospheric pressure at low altitude is of the order of one bar or one kilogram-force per square centimeter $(p_{\mathrm{atm.std}.}\equiv 1\,\mathrm{atm} \equiv 1.013 25\,\mathrm{bar} \approx 14.7\,\mathrm{psi})$. Care is needed when reading pressure on measurement devices, which often indicate *gauge pressure* and not real pressure. This difference is described in Appendix A2 p. 314.
+Note that atmospheric pressure at low altitude is of the order of one bar or one kilogram-force per square centimeter $(p_{\mathrm{atm.std}.}\equiv 1\,\mathrm{atm} \equiv 1.013\,25\,\mathrm{bar} \approx 14.7\,\mathrm{psi})$. Care is needed when reading pressure on measurement devices, which often indicate *gauge pressure* and not real pressure. This difference is described in Appendix A2 p. 314.
 
 **Volume** can also be easily expressed. If the system is deformed by a piston with area $A$, such that its length varies by $dl$, we have:
 
@@ -262,7 +262,7 @@ In the SI system of units, volume is measured in $\mathrm{m^{3}}$, but the stude
 :::{math}
 :label: eq-2-12
 :enumerator: 2/12
-1\,\mathrm{US\ gal} \equiv 3.785 411 784 \times 10^{-3}\,\mathrm{m^{3}}
+1\,\mathrm{US\ gal} \equiv 3.785\,411\,784 \times 10^{-3}\,\mathrm{m^{3}}
 :::
 
 - The imperial gallon
@@ -270,7 +270,7 @@ In the SI system of units, volume is measured in $\mathrm{m^{3}}$, but the stude
 :::{math}
 :label: eq-2-13
 :enumerator: 2/13
-1\,\mathrm{imp\ gal} \equiv 4.546 09 \times 10^{-3}\,\mathrm{m^{3}}
+1\,\mathrm{imp\ gal} \equiv 4.546\,09 \times 10^{-3}\,\mathrm{m^{3}}
 :::
 
 Let’s now express the work of a closed system in terms of volume and pressure. By inserting equations 2/5 and 2/10 into equation 1/11, we obtain:

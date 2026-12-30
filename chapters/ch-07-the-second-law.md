@@ -375,27 +375,17 @@ This phase’s sole purpose is to raise the temperature so that we can later abs
 
 ````{prf:example}
 
-We can now absorb heat at constant temperature $(2 \rightarrow 3)$. We choose to expand the gas to $p_{3}= 4\,\mathrm{bar}$. Thus the heat transfer is $q_{2\rightarrow 3}= -R T_{2}\ln (\frac{p_{3}}{p_{2}} ) =$
-
-$-287 \times (600 + 273.15) \times \ln ( \frac{4}{19.6}) = +398.2\,\mathrm{kJ\,kg^{-1}}$ (4/27, received by the gas) and the work is $w_{2\rightarrow 3}= -q_{2\rightarrow 3}= -398.2\,\mathrm{kJ\,kg^{-1}}$ (4/28, supplied by the gas).
+We can now absorb heat at constant temperature $(2 \rightarrow 3)$. We choose to expand the gas to $p_{3}= 4\,\mathrm{bar}$. Thus the heat transfer is $q_{2\rightarrow 3}= -R T_{2}\ln \left(\frac{p_{3}}{p_{2}}\right) = -287 \times (600 + 273.15) \times \ln \left(\frac{4}{19.6}\right) = +398.2\,\mathrm{kJ\,kg^{-1}}$ (4/27, received by the gas) and the work is $w_{2\rightarrow 3}= -q_{2\rightarrow 3}= -398.2\,\mathrm{kJ\,kg^{-1}}$ (4/28, supplied by the gas).
 
 A promise has been kept: we had studied isothermal processes in sections §4.4.4 and §5.4.4 precisely in order to be able to use them here…
 
-The choice of the pressure $p_{3}$ or its corresponding volume $v_{3}$
+The choice of the pressure $p_{3}$ or its corresponding volume $v_{3}$ is entirely arbitrary and does not affect any of the results obtained here.
 
-is entirely arbitrary and does not affect any of the results obtained here.
-
-We proceed with the expansion of the gas, aiming to recover as much work as possible and to reduce its temperature $(3 \rightarrow 4)$. The process is adiabatic, therefore $w_{3\rightarrow 4}= c_{v}\Delta T = -w_{1\rightarrow 2}= -359\,\mathrm{J\,kg^{-1}}$ and $q_{3\rightarrow 4}= 0$. Using equation 4/37 we obtain the final pressure: $p_{4}=$
-
-:::{math}
-\gamma
-:::
-
-$p_{3}(\frac{T_{4}}{T_{3}} )^{\gamma -1}= 0.2\,\mathrm{bar} = 2.9\,\mathrm{psi}$.
+We proceed with the expansion of the gas, aiming to recover as much work as possible and to reduce its temperature $(3 \rightarrow 4)$. The process is adiabatic, therefore $w_{3\rightarrow 4}= c_{v}\Delta T = -w_{1\rightarrow 2}= -359\,\mathrm{kJ\,kg^{-1}}$ and $q_{3\rightarrow 4}= 0$. Using equation 4/37 we obtain the final pressure: $p_{4}= p_{3}\left(\frac{T_{4}}{T_{3}}\right)^{\frac{\gamma}{\gamma -1}}= 0.2\,\mathrm{bar} = 2.9\,\mathrm{psi}$.
 
 The work recovered from 3 to 4 is exactly opposite to the one invested from 1 to 2. In a Carnot cycle, it is during the heat transfers that the work leads to the production of a net work.
 
-Finally, to bring the fluid back to its initial state (§6.2.1), we need to cool the gas $(4 \rightarrow 1)$. This cooling is done at constant temperature, so $q_{4\rightarrow 1}= -R T_{4}\ln (\frac{p_{1}}{p_{4}} ) = -170.2\,\mathrm{kJ\,kg^{-1}}$ (4/27, supplied by the gas) and the work is $w_{4\rightarrow 1}= -q_{4\rightarrow 1}= +170.2\,\mathrm{kJ\,kg^{-1}}$ (4/28, received by the gas).
+Finally, to bring the fluid back to its initial state (§6.2.1), we need to cool the gas $(4 \rightarrow 1)$. This cooling is done at constant temperature, so $q_{4\rightarrow 1}= -R T_{4}\ln \left(\frac{p_{1}}{p_{4}}\right) = -170.2\,\mathrm{kJ\,kg^{-1}}$ (4/27, supplied by the gas) and the work is $w_{4\rightarrow 1}= -q_{4\rightarrow 1}= +170.2\,\mathrm{kJ\,kg^{-1}}$ (4/28, received by the gas).
 
 It is a complex process for such an inglorious step: the rejection of unusable heat! Not only do we need to proceed infinitely slowly with significant volume fluctuations, but we also need to *invest* considerable work to return to 1.
 
@@ -404,6 +394,8 @@ What is the cycle’s balance? The compression phases required $w_{\mathrm{compr
 We included the gas mass as late as possible. If we had studied a cycle carried out continuously as depicted in figure 7.9, we would only need to replace $m$ with $\dot{m}$ to obtain the sought powers in watts.
 
 Compared to the recovered quantity, a substantial amount of work must be invested, an undesirable characteristic that will be quantified in chapter 10 (*air-based power cycles*) under the name of *work ratio* (10/1).
+
+The efficiency (6/4), finally, is $\eta _{\mathrm{engine}}= \left|\frac{w_{\mathrm{net}}}{q_{\mathrm{in}}}\right| = -\frac{w_{\mathrm{net}}}{q_{2\rightarrow 3}}= -\frac{-228}{398.2}= 57.3 \%$.
 
 Although the cycle is already impracticable in reality, this meager efficiency is the greatest that can physically be attained between temperatures of $600\,{}^{\circ}\mathrm{C}$ and $100\,{}^{\circ}\mathrm{C}$.
 
@@ -467,9 +459,7 @@ In order to quantify a property in physics (for example, quantify “mass” or 
 **A scale** which allows us to *define* the property between the zero point and the standard (for example, what is “twice as much” or “half as much” mass, light, etc.).
 
 (sec-7-4-3)=
-### 7.4.3 The limits of the Celsius and Fahrenheit
-
-### thermometers
+### 7.4.3 The limits of the Celsius and Fahrenheit thermometers
 
 At the beginning of the 19th century, the two temperature scales that we use today in everyday life, those of the Swedish Anders Celsius and the German Daniel Gabriel Fahrenheit, were already in use. How are these scales defined from a physical point of view?
 
@@ -767,7 +757,7 @@ A nine-cylinder *Sulzer RTA76* Diesel engine producing $25\,\mathrm{MW}$ of powe
 
 *Photo* CC-by-sa *by de:Wikipedia User:Sleipnir*
 
-Today, it is used wherever constraints of economy and durability take precedence over lightness and responsiveness. In merchant ships, Diesel engines several stories high operate on highly turbocharged two-stroke cycles. In these engines exceeding 2000 tons and $18 000\,\mathrm{hp}$ (figure 7.16), the cylinders move slowly on strokes of over two meters, allowing for nearly isothermal combustion at $80\,\mathrm{rpm}$ and an efficiency exceeding $50 \%$.
+Today, it is used wherever constraints of economy and durability take precedence over lightness and responsiveness. In merchant ships, Diesel engines several stories high operate on highly turbocharged two-stroke cycles. In these engines exceeding 2000 tons and $18\,000\,\mathrm{hp}$ (figure 7.16), the cylinders move slowly on strokes of over two meters, allowing for nearly isothermal combustion at $80\,\mathrm{rpm}$ and an efficiency exceeding $50 \%$.
 
 At the other end of the spectrum, Diesels powering the smallest utility vehicles benefit from numerous systems to increase their responsiveness and extend their power and torque ranges. In these tiny machines of $80\,\mathrm{hp}$ rotating beyond $2000\,\mathrm{rpm}$, electronic control systems perform up to four fuel injections at 2000 bar directly into the cylinder for each combustion, optimizing combustion based on the demanded power [[46](#ref-46)].
 

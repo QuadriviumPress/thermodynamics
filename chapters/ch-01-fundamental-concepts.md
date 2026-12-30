@@ -953,7 +953,7 @@ Schematic diagram of a boiler used for heating a building. The water (C $\righta
 
 *Diagram* CC-by-sa *Olivier Cleynen*
 
-The water enters the boiler at a temperature $T_{\mathrm{C}}= 20\,{}^{\circ}\mathrm{C}\ (68\,{}^{\circ}\mathrm{F})$ and exits at $T_{\mathrm{D}}= 70\,{}^{\circ}\mathrm{C}\ (158\,{}^{\circ}\mathrm{F})$, with a flow rate $\dot{V}_{\mathrm{water}}= 0.25\,\mathrm{L\,s^{-1}}\ (0.054 99\,\mathrm{imp\ gal})$.
+The water enters the boiler at a temperature $T_{\mathrm{C}}= 20\,{}^{\circ}\mathrm{C}\ (68\,{}^{\circ}\mathrm{F})$ and exits at $T_{\mathrm{D}}= 70\,{}^{\circ}\mathrm{C}\ (158\,{}^{\circ}\mathrm{F})$, with a flow rate $\dot{V}_{\mathrm{water}}= 0.25\,\mathrm{L\,s^{-1}}\ (0.054\,99\,\mathrm{imp\ gal})$.
 
 The combustion chamber admits air at $T_{\mathrm{A}}= 8\,{}^{\circ}\mathrm{C}\ (46.4\,{}^{\circ}\mathrm{F})$ and it exits through the chimney at a temperature $T_{\mathrm{B}}= 120\,{}^{\circ}\mathrm{C}\ (248\,{}^{\circ}\mathrm{F})$; the air flow rate is $\dot{m}_{\mathrm{air}}= 0.5\,\mathrm{kg\,s^{-1}}$.
 

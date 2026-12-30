@@ -6,8 +6,6 @@ label: app-a7-mental-health-for-the-engineering-student
 
 # A7. Mental Health For the Engineering Student
 
-320 Appendix A7
-
 ## A7 Mental Health For the Engineering Student
 
 Sadi Carnot died of cholera aged 36. The lives of Boltzmann, Lavoisier, Julius von Mayer, and Rudolf Diesel were likewise marked by tragedy. In my lectures, I like to joke (darkly) about this and tell my students that thermodynamics is a dangerous discipline. But this does not mean it has to be dangerous for *you*, dear reader. So please forgive me for breaking with this book’s tone just for the length of this appendix.

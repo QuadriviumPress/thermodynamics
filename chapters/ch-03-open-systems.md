@@ -638,7 +638,7 @@ At the inlet of the turbine, the steam has the following properties:
 
 - Pressure: $45\,\mathrm{bar}\ (652.7\,\mathrm{psi})$
 - Temperature: $400\,{}^{\circ}\mathrm{C}\ (932\,{}^{\circ}\mathrm{F})$
-- Specific volume: $0.064 77\,\mathrm{m^{3}\,kg^{-1}}$
+- Specific volume: $0.064\,77\,\mathrm{m^{3}\,kg^{-1}}$
 - Internal energy: $2914.2\,\mathrm{kJ\,kg^{-1}}$
 
 At the outlet of the turbine, the following properties are measured:
