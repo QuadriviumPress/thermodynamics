@@ -371,10 +371,6 @@ We start by raising the temperature to $600\,{}^{\circ}\mathrm{C}$ with a revers
 
 This phase’s sole purpose is to raise the temperature so that we can later absorb heat reversibly, which would be impossible if the gas temperature were below $600\,{}^{\circ}\mathrm{C}$.
 
-````
-
-````{prf:example}
-
 We can now absorb heat at constant temperature $(2 \rightarrow 3)$. We choose to expand the gas to $p_{3}= 4\,\mathrm{bar}$. Thus the heat transfer is $q_{2\rightarrow 3}= -R T_{2}\ln \left(\frac{p_{3}}{p_{2}}\right) = -287 \times (600 + 273.15) \times \ln \left(\frac{4}{19.6}\right) = +398.2\,\mathrm{kJ\,kg^{-1}}$ (4/27, received by the gas) and the work is $w_{2\rightarrow 3}= -q_{2\rightarrow 3}= -398.2\,\mathrm{kJ\,kg^{-1}}$ (4/28, supplied by the gas).
 
 A promise has been kept: we had studied isothermal processes in sections §4.4.4 and §5.4.4 precisely in order to be able to use them here…
@@ -542,10 +538,6 @@ Kelvin’s work thus definitively separated the concept of temperature from real
 In order to illustrate the nature of the Kelvin scale, we carry out the following conceptual experiment. We have a Carnot engine and a standard: a solid titanium block that we know melts at $1668\,{}^{\circ}\mathrm{C}$. We operate the machine between the standard temperature and an object whose temperature we want to measure. The machine absorbs $200\,\mathrm{W}$ and produces $45\,\mathrm{W}$ as work. What is the temperature of the object?
 
 $T_{B}= -\frac{Q_{\mathrm{out}}}{\dot{Q}_{\mathrm{in}}} T_{H}= -\frac{-155}{200} (1668 + 273.15) = 1504.4\,\mathrm{K} = 1231.2\,{}^{\circ}\mathrm{C}$.
-
-````
-
-````{prf:example}
 
 Here we see that Kelvin used the Carnot engine as a thermometer. In order to construct the scale, he carried out this experiment between the two standards of $100\,{}^{\circ}\mathrm{C}$ and $0\,{}^{\circ}\mathrm{C}$, and ensured they were separated by one hundred intervals in absolute units.
 

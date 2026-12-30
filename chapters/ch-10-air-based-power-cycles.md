@@ -346,13 +346,9 @@ The process can be qualitatively represented on a $T - s$ diagram as shown below
 
 We start by calculating the power of an ideal (isentropic) compressor; the outlet temperature in that case would be (4/37): $T_{\mathrm{B}^{'}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} ) ^{\frac{\gamma-1}{\gamma}}= (5 + 273.15) (40)^{\frac{0.4}{1.4}}= 798\,\mathrm{K} = 524.9\,{}^{\circ}\mathrm{C} = 976.7\,{}^{\circ}\mathrm{F}$. The ideal compressor would then receive $w_{\mathrm{isentropic} \mathrm{compressor}}= c_{p(\mathrm{air})}(T_{\mathrm{B}^{'}}-T_{\mathrm{A}}) = 1005 (798 - 278.15) = +5.225 \times 10^{5}\,\mathrm{J\,kg^{-1}}= +522.5\,\mathrm{kJ\,kg^{-1}}$.
 
-````
-
 :::{figure} ../images/art-p279-1.jpg
 :alt: Compression from A at 1 bar to 40 bar reaches B at higher entropy and temperature than the ideal endpoint B prime.
 :::
-
-````{prf:example}
 
 With equation 10/5, the power of the compressor naturally comes as: $\dot{W}_{\mathrm{compressor}}=\dot{m} \frac{1}{\eta _{\mathrm{C}}} w_{\mathrm{isentropic} \mathrm{compressor}}= 38 \times \frac{1}{0.85} \times 5.225 \times 10^{5}= 2.336 \times 10^{7}\,\mathrm{W} = 23.36\,\mathrm{MW}$.
 
@@ -510,13 +506,9 @@ For burnt gases, we have $c_{p (\mathrm{gases})}= 1150\,\mathrm{J\,kg^{-1}\,K^{-
 
 The process which would allow the highest ejection speed is an isentropic expansion; therefore, $T_{\mathrm{B}}= T_{\mathrm{A}}(\frac{p_{\mathrm{B}}}{p_{\mathrm{A}}} ) ^{\frac{\gamma-1}{\gamma}}= (400 + 273.15) (\frac{1}{2})^{\frac{0.333}{1.333}} = 566.1\,\mathrm{K} = 293\,{}^{\circ}\mathrm{C} = 559\,{}^{\circ}\mathrm{F}$. Such a process can be qualitatively represented on a $T - s$ diagram as follows:
 
-````
-
 :::{figure} ../images/art-p283-1.jpg
 :alt: A vertical arrow from A at 7 bar to B at 1 bar shows a temperature drop at constant entropy.
 :::
-
-````{prf:example}
 
 With equation 10/11, the outlet speed would therefore be:
 

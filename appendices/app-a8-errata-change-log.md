@@ -230,3 +230,7 @@ No other content-loss, garbling, or orphaned-artifact defects were found in chap
 - Appendix A5, equation A5/21: the factor was printed as $2.067\,099 \times 10^{-6}$. The inverse of equation A5/22 is $2.952\,998 \times 10^{-4}$.
 - Example 7.1: $w_{3\rightarrow 4}$ is $-359\,\mathrm{kJ\,kg^{-1}}$, not $-359\,\mathrm{J\,kg^{-1}}$.
 - Example 8.6: the heat is $+5139\,\mathrm{kJ}$, not $+5.139\,\mathrm{kJ}$.
+
+### Split Examples (2026-12-30)
+
+**Examples in several boxes.** Nineteen worked examples had been split into two or three boxes, and the later parts carried stray numbers such as "Example 2". Each example is one box again, with its diagram inside. The missing diagram of example 3.4 was restored from the PDF (p. 70).
