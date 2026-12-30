@@ -22,6 +22,13 @@ This MyST edition is a faithful web-native conversion of the free PDF from
 `chapters/`, `appendices/`, `front/`, and `back/` is generated from that PDF
 by the scripts in `scripts/` and is the editable source for this site.
 
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->
+
 ## Source and license
 
 Original work © Olivier Cleynen (2015–2025), ISBN 9781446710067.
