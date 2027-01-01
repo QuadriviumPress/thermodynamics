@@ -8,6 +8,12 @@ label: ch-03-open-systems
 
 [Problems](#review-03-problems)
 
+```{admonition} What does steady operation imply about the mass flow through a device with one inlet and one outlet?
+:class: dropdown qp-review qp-chapter
+
+Mass does not accumulate, so the inlet and outlet mass flow rates are equal.
+```
+
 (ch-3)=
 
 Open Systems

@@ -8,6 +8,12 @@ label: ch-01-fundamental-concepts
 
 [Problems](#review-01-problems)
 
+```{admonition} Can a system contain heat as a stored property?
+:class: dropdown qp-review qp-chapter
+
+Heat describes energy crossing a boundary because of a temperature difference. Internal energy is a property of the system.
+```
+
 (ch-1)=
 
 :::{important} Executive summary

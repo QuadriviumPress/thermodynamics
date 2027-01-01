@@ -8,6 +8,12 @@ label: ch-07-the-second-law
 
 [Problems](#review-07-problems)
 
+```{admonition} Could a cyclic engine turn heat from a single reservoir entirely into work with no other effect?
+:class: dropdown qp-review qp-chapter
+
+No. The second law rules out that cycle even though its energy balance could close.
+```
+
 (ch-7)=
 
 The Second Law

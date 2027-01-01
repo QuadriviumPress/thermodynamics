@@ -8,6 +8,12 @@ label: ch-06-thermodynamic-cycles
 
 [Problems](#review-06-problems)
 
+```{admonition} What is the net change in internal energy over a complete cycle?
+:class: dropdown qp-review qp-chapter
+
+Zero. Internal energy returns to its starting value, even when the cycle delivers work.
+```
+
 (ch-6)=
 
 Thermodynamic Cycles

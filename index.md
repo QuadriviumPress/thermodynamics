@@ -22,6 +22,34 @@ This MyST edition is a faithful web-native conversion of the free PDF from
 `chapters/`, `appendices/`, `front/`, and `back/` is generated from that PDF
 by the scripts in `scripts/` and is the editable source for this site.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} Can a closed system gain energy without gaining mass?
+:class: dropdown qp-review
+
+Yes. Heat transfer or work done on the system can raise its energy while the same mass stays inside.
+
+[Review closed systems](chapters/ch-02-closed-systems.md)
+```
+
+```{admonition} An ideal gas in a sealed rigid tank doubles its absolute temperature. What happens to the pressure?
+:class: dropdown qp-review
+
+The pressure doubles. With a fixed amount of gas and a fixed volume, pressure is proportional to absolute temperature.
+
+[Review the ideal gas](chapters/ch-04-the-ideal-gas.md)
+```
+
+```{admonition} Can the entropy of one part of an isolated system decrease?
+:class: dropdown qp-review
+
+Yes, provided the rest gains at least as much entropy. The second law constrains the total entropy of the isolated system.
+
+[Review entropy](chapters/ch-08-entropy.md)
+```
+
 ## Downloadable editions
 
 <!-- export-downloads:start -->

@@ -8,6 +8,12 @@ label: ch-05-liquids-and-vapors
 
 [Problems](#review-05-problems)
 
+```{admonition} What does a vapor quality of 0.25 mean?
+:class: dropdown qp-review qp-chapter
+
+One quarter of the mass in the saturated mixture is vapor. The volume fraction can be very different.
+```
+
 (ch-5)=
 
 Liquids and Vapors

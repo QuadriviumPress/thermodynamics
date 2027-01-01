@@ -8,6 +8,12 @@ label: ch-04-the-ideal-gas
 
 [Problems](#review-04-problems)
 
+```{admonition} Can the internal energy of a fixed amount of ideal gas change at constant temperature?
+:class: dropdown qp-review qp-chapter
+
+No. For an ideal gas of fixed composition, internal energy depends only on temperature.
+```
+
 (ch-4)=
 
 The Ideal Gas

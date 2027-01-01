@@ -8,6 +8,12 @@ label: ch-10-air-based-power-cycles
 
 [Problems](#review-10-problems)
 
+```{admonition} What distinguishes the heat addition steps in the ideal Otto and Diesel cycles?
+:class: dropdown qp-review qp-chapter
+
+The Otto model adds heat at constant volume. The Diesel model adds it at constant pressure.
+```
+
 (ch-10)=
 
 Air-Based Power Cycles

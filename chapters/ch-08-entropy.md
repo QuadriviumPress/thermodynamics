@@ -8,6 +8,12 @@ label: ch-08-entropy
 
 [Problems](#review-08-problems)
 
+```{admonition} Can entropy increase during an adiabatic process?
+:class: dropdown qp-review qp-chapter
+
+Yes. Irreversibility generates entropy even when no heat crosses the boundary.
+```
+
 (ch-8)=
 
 Entropy

@@ -8,6 +8,12 @@ label: ch-02-closed-systems
 
 [Problems](#review-02-problems)
 
+```{admonition} Can a rigid closed tank exchange energy without boundary expansion work?
+:class: dropdown qp-review qp-chapter
+
+Yes. Heat or shaft work can cross the boundary while the volume remains fixed.
+```
+
 (ch-2)=
 
 Closed Systems

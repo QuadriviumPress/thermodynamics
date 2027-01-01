@@ -8,6 +8,12 @@ label: ch-09-steam-power-cycles
 
 [Problems](#review-09-problems)
 
+```{admonition} Why does a steam plant condense the working fluid before pumping it?
+:class: dropdown qp-review qp-chapter
+
+Liquid has a much smaller specific volume, reducing the work needed to raise its pressure.
+```
+
 (ch-9)=
 
 Steam Power Cycles
