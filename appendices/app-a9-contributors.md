@@ -1,6 +1,6 @@
 ---
 title: "A9. Contributors"
-short_title: "Appendix A9"
+short_title: "Appendix A9. Contributors"
 label: app-a9-contributors
 ---
 

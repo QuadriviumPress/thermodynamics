@@ -1,6 +1,6 @@
 ---
 title: "5. Liquids and Vapors"
-short_title: "Chapter 5"
+short_title: "Chapter 5. Liquids and Vapors"
 label: ch-05-liquids-and-vapors
 ---
 

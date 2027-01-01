@@ -1,6 +1,6 @@
 ---
 title: "A5. Conversion of Units to SI"
-short_title: "Appendix A5"
+short_title: "Appendix A5. Conversion of Units to SI"
 label: app-a5-conversion-of-units-to-si
 ---
 

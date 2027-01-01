@@ -1,6 +1,6 @@
 ---
 title: "A4. State Quantities and Process Quantities"
-short_title: "Appendix A4"
+short_title: "Appendix A4. State Quantities and Process Quantities"
 label: app-a4-state-quantities-and-process-quantities
 ---
 

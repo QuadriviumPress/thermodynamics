@@ -1,6 +1,6 @@
 ---
 title: "A8. Errata & Change Log"
-short_title: "Appendix A8"
+short_title: "Appendix A8. Errata & Change Log"
 label: app-a8-errata-change-log
 ---
 

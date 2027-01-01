@@ -1,6 +1,6 @@
 ---
 title: "A2. Gauge Pressure and Real Pressure"
-short_title: "Appendix A2"
+short_title: "Appendix A2. Gauge Pressure and Real Pressure"
 label: app-a2-gauge-pressure-and-real-pressure
 ---
 

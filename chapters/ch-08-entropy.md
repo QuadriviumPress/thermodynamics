@@ -1,6 +1,6 @@
 ---
 title: "8. Entropy"
-short_title: "Chapter 8"
+short_title: "Chapter 8. Entropy"
 label: ch-08-entropy
 ---
 

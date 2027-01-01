@@ -1,6 +1,6 @@
 ---
 title: "A1. Steam Tables"
-short_title: "Appendix A1"
+short_title: "Appendix A1. Steam Tables"
 label: app-a1-steam-tables
 ---
 

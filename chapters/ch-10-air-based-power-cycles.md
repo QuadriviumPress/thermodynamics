@@ -1,6 +1,6 @@
 ---
 title: "10. Air-Based Power Cycles"
-short_title: "Chapter 10"
+short_title: "Chapter 10. Air-Based Power Cycles"
 label: ch-10-air-based-power-cycles
 ---
 

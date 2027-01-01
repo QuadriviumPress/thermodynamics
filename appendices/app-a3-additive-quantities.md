@@ -1,6 +1,6 @@
 ---
 title: "A3. Additive Quantities"
-short_title: "Appendix A3"
+short_title: "Appendix A3. Additive Quantities"
 label: app-a3-additive-quantities
 ---
 

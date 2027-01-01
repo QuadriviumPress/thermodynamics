@@ -1,6 +1,6 @@
 ---
 title: "A7. Mental Health For the Engineering Student"
-short_title: "Appendix A7"
+short_title: "Appendix A7. Mental Health For the Engineering Student"
 label: app-a7-mental-health-for-the-engineering-student
 ---
 

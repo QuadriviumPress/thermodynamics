@@ -544,7 +544,7 @@ def build_specs(pages, outline, only_slug=None):
         specs.append({
             "path": f"chapters/{ch['slug']}.md",
             "title": f"{ch['number']}. {ch['title']}",
-            "short": f"Chapter {ch['number']}",
+            "short": f"Chapter {ch['number']}. {ch['title']}",
             "label": ch["slug"],
             "heading": f"{ch['number']}. {ch['title']}",
             "number": ch["number"],
@@ -559,7 +559,7 @@ def build_specs(pages, outline, only_slug=None):
             specs.append({
                 "path": f"appendices/{ap['slug']}.md",
                 "title": f"{ap['id']}. {ap['title']}",
-                "short": f"Appendix {ap['id']}",
+                "short": f"Appendix {ap['id']}. {ap['title']}",
                 "label": ap["slug"],
                 "heading": f"{ap['id']}. {ap['title']}",
                 "first": ap["start_page"] - 1,

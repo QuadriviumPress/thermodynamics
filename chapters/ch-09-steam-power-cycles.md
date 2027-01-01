@@ -1,6 +1,6 @@
 ---
 title: "9. Steam Power Cycles"
-short_title: "Chapter 9"
+short_title: "Chapter 9. Steam Power Cycles"
 label: ch-09-steam-power-cycles
 ---
 

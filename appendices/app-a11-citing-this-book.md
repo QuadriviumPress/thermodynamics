@@ -1,6 +1,6 @@
 ---
 title: "A11. Citing This Book"
-short_title: "Appendix A11"
+short_title: "Appendix A11. Citing This Book"
 label: app-a11-citing-this-book
 ---
 

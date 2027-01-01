@@ -1,6 +1,6 @@
 ---
 title: "A10. Reusing This Book"
-short_title: "Appendix A10"
+short_title: "Appendix A10. Reusing This Book"
 label: app-a10-reusing-this-book
 ---
 

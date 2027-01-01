@@ -1,6 +1,6 @@
 ---
 title: "2. Closed Systems"
-short_title: "Chapter 2"
+short_title: "Chapter 2. Closed Systems"
 label: ch-02-closed-systems
 ---
 

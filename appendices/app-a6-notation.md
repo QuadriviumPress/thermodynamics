@@ -1,6 +1,6 @@
 ---
 title: "A6. Notation"
-short_title: "Appendix A6"
+short_title: "Appendix A6. Notation"
 label: app-a6-notation
 ---
 

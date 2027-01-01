@@ -1,6 +1,6 @@
 ---
 title: "4. The Ideal Gas"
-short_title: "Chapter 4"
+short_title: "Chapter 4. The Ideal Gas"
 label: ch-04-the-ideal-gas
 ---
 

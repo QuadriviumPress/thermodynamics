@@ -1,6 +1,6 @@
 ---
 title: "7. The Second Law"
-short_title: "Chapter 7"
+short_title: "Chapter 7. The Second Law"
 label: ch-07-the-second-law
 ---
 
