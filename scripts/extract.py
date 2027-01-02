@@ -29,7 +29,7 @@ from mathtext import (  # noqa: E402
     render_fraction_region, render_line, render_math_only,
 )
 
-from config import PDF, BUILD  # noqa: E402
+from config import PDF, BUILD, load_outline  # noqa: E402
 
 DOT_LEADER = re.compile(r"\.\s?\.\s?\.\s?\.")
 
@@ -428,7 +428,12 @@ def block_records(doc, i):
 def main():
     doc = pymupdf.open(PDF)
     pages = []
+    # Keep source page indices stable without extracting unused cover artwork.
+    first = load_outline()["front"]["introduction"]["start_page"] - 1
     for i in range(len(doc)):
+        if i < first:
+            pages.append({"index": i, "blocks": []})
+            continue
         try:
             pages.append({"index": i, "blocks": block_records(doc, i)})
         except Exception as exc:                      # pragma: no cover
