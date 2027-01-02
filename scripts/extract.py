@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from pdf_blocks import (  # noqa: E402
     merge_baselines, icons, caption_blocks, fraction_bars, note_rules, horizontal_rules,
-    rule_chains, assign_tables, table_rows, _coalesce_loose_artwork, _ink_rects,
+    rule_chains, assign_tables, table_rows, _coalesce_loose_artwork,
     _split_shared_artwork, assign_clusters, _has_math, _math_density, _is_wide_page,
     _column_of, _container_of, _render_frags, _strip_eq_number,
 )
@@ -142,7 +142,7 @@ def process_page(doc, i):
                      "column": "main", "bbox": chain["rect"], "art": [],
                      "region": chain["rect"], "header_y": chain["header_y"]})
     assignment, leftovers = assign_clusters(clusters, caps)
-    _split_shared_artwork(caps, assignment, leftovers, _ink_rects(page))
+    _split_shared_artwork(caps, assignment)
     leftovers = _coalesce_loose_artwork(leftovers)
 
     # fragments swallowed by artwork are figure labels, not prose
