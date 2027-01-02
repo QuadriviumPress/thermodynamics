@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-08-entropy.pdf
+    title: Download chapter PDF
+    static: true
 title: "8. Entropy"
 short_title: "Chapter 8. Entropy"
 label: ch-08-entropy

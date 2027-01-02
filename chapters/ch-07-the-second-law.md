@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-07-the-second-law.pdf
+    title: Download chapter PDF
+    static: true
 title: "7. The Second Law"
 short_title: "Chapter 7. The Second Law"
 label: ch-07-the-second-law

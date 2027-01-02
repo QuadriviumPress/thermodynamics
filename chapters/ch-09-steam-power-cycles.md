@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-09-steam-power-cycles.pdf
+    title: Download chapter PDF
+    static: true
 title: "9. Steam Power Cycles"
 short_title: "Chapter 9. Steam Power Cycles"
 label: ch-09-steam-power-cycles

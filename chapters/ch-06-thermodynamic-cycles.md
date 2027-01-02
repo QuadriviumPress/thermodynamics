@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-06-thermodynamic-cycles.pdf
+    title: Download chapter PDF
+    static: true
 title: "6. Thermodynamic Cycles"
 short_title: "Chapter 6. Thermodynamic Cycles"
 label: ch-06-thermodynamic-cycles

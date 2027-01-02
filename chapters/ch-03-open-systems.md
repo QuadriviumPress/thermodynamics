@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03-open-systems.pdf
+    title: Download chapter PDF
+    static: true
 title: "3. Open Systems"
 short_title: "Chapter 3. Open Systems"
 label: ch-03-open-systems

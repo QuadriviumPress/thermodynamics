@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-10-air-based-power-cycles.pdf
+    title: Download chapter PDF
+    static: true
 title: "10. Air-Based Power Cycles"
 short_title: "Chapter 10. Air-Based Power Cycles"
 label: ch-10-air-based-power-cycles

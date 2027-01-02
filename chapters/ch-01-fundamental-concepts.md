@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-01-fundamental-concepts.pdf
+    title: Download chapter PDF
+    static: true
 title: "1. Fundamental Concepts"
 short_title: "Chapter 1. Fundamental Concepts"
 label: ch-01-fundamental-concepts

@@ -70,3 +70,19 @@ python3 ../bindery/skills/quadrivium-book-to-myst/scripts/pdf_to_images.py therm
 
 Conventions: problem answers as collapsible `{dropdown}` under each
 `{exercise}`; index omitted; equation numbers like `2/16`.
+
+## Individual chapter PDFs
+
+With the full PDF in `exports/` (from `npm run build:pdf` or the Exports
+artifact), run the following in a Python virtual environment before building
+the site.
+
+```sh
+python3 -m pip install PyMuPDF==1.26.7 PyYAML==6.0.3
+npm run build:chapters
+npm run build
+```
+
+Each chapter keeps the book's printed page numbers and includes its attribution
+page. Pages deployment runs the extraction automatically when a compatible
+book PDF is available.

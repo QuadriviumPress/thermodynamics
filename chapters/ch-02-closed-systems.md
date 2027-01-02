@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-02-closed-systems.pdf
+    title: Download chapter PDF
+    static: true
 title: "2. Closed Systems"
 short_title: "Chapter 2. Closed Systems"
 label: ch-02-closed-systems
