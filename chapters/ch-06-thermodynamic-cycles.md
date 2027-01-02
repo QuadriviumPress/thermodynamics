@@ -6,7 +6,7 @@ label: ch-06-thermodynamic-cycles
 
 # 6. Thermodynamic Cycles
 
-[Problems](#review-06-problems)
+[Executive summary](#goals-06) · [Problems](#review-06-problems) · [Before you move on](#check-06)
 
 ```{admonition} What is the net change in internal energy over a complete cycle?
 :class: dropdown qp-review qp-chapter
@@ -21,6 +21,8 @@ Thermodynamic Cycles
 *A Foray into the Sorcery of Heat Mechanics*
 
 :::{important} Executive summary
+
+(goals-06)=
 When a compressed fluid is heated, it provides more work upon expansion than was spent during compression. As a fluid expands, its temperature drops and thus we can absorb heat from a relatively “cooler” body. With these two processes, we transform heat into work and vice versa.
 :::
 
@@ -1092,3 +1094,10 @@ Circuit C
 A few final comments: 1) In reality, adiabatic processes are not reversible, which further reduces the efficiencies calculated here. 2) The low values of these efficiencies result from compromises made to reduce the size, complexity, and especially the weight of the onboard systems. In this application, the available power as work is high, pneumatic energy is widely available, and any excess in volume or weight has disproportionate consequences. 3) In more recent aircraft (referred to as *more electric*), such as the B787 and the A350, the packs are now powered by electricity rather than using the same air intended for the cabin.
 
 ```
+
+(check-06)=
+## Before you move on
+
+Which quantities must return to their starting values over a complete cycle?
+
+Next · [7. The Second Law](ch-07-the-second-law.md)

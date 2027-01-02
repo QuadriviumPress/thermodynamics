@@ -6,7 +6,7 @@ label: ch-08-entropy
 
 # 8. Entropy
 
-[Problems](#review-08-problems)
+[Executive summary](#goals-08) · [Problems](#review-08-problems) · [Before you move on](#check-08)
 
 ```{admonition} Can entropy increase during an adiabatic process?
 :class: dropdown qp-review qp-chapter
@@ -21,6 +21,8 @@ Entropy
 *The Terrifying Prophecy of Professor Clausius*
 
 :::{important} Executive summary
+
+(goals-08)=
 Entropy is a property of bodies. We quantify its changes in order to measure the irreversibility of energy transfers (always undesirable for the engineer). The total entropy always increases during irreversible transfers: of work (with abrupt motion), of heat (with temperature gradient).
 :::
 
@@ -1356,3 +1358,10 @@ The compressor does bring the water to a high temperature, but its energy consum
 3) $\eta _{\mathrm{real\ plant}}= 39.82 \%$, or $-9\,\mathrm{pt}$.
 
 ```
+
+(check-08)=
+## Before you move on
+
+How can the entropy of one component decrease while the total entropy increases?
+
+Next · [9. Steam Power Cycles](ch-09-steam-power-cycles.md)

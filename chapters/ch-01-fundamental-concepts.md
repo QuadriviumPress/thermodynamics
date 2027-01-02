@@ -6,7 +6,7 @@ label: ch-01-fundamental-concepts
 
 # 1. Fundamental Concepts
 
-[Problems](#review-01-problems)
+[Executive summary](#goals-01) · [Problems](#review-01-problems) · [Before you move on](#check-01)
 
 ```{admonition} Can a system contain heat as a stored property?
 :class: dropdown qp-review qp-chapter
@@ -17,6 +17,8 @@ Heat describes energy crossing a boundary because of a temperature difference. I
 (ch-1)=
 
 :::{important} Executive summary
+
+(goals-01)=
 The first law states that energy is constant and indestructible: we transform it from one form to another. Work is a transfer involving a force and a displacement. Heat is a chaotic transfer associated with a potential, temperature.
 :::
 
@@ -1029,3 +1031,10 @@ taken into account).
 5) $\dot{m}_{\mathrm{kerosene}}= \frac{\dot{Q}_{\mathrm{chambers}}}{q_{\mathrm{kerosene}}} = 300.2\,\mathrm{kg\,h^{-1}}$ (realistic value).
 
 ```
+
+(check-01)=
+## Before you move on
+
+Classify heat, work, and internal energy as transfers or properties.
+
+Next · [2. Closed Systems](ch-02-closed-systems.md)

@@ -6,7 +6,7 @@ label: ch-04-the-ideal-gas
 
 # 4. The Ideal Gas
 
-[Problems](#review-04-problems)
+[Executive summary](#goals-04) · [Problems](#review-04-problems) · [Before you move on](#check-04)
 
 ```{admonition} Can the internal energy of a fixed amount of ideal gas change at constant temperature?
 :class: dropdown qp-review qp-chapter
@@ -21,6 +21,8 @@ The Ideal Gas
 *The Improbable Thermometer of Scholar Clapeyron*
 
 :::{important} Executive summary
+
+(goals-04)=
 The ideal gas is a mathematical model that allows us to predict the properties (internal energy, enthalpy) of a gas simply based on its temperature. By approximation, air is an ideal gas.
 :::
 
@@ -1591,3 +1593,10 @@ valid for a reversible adiabatic process undergone by a perfect gas, show (witho
 8) With equation 3/15, $C_{\mathrm{E}}= (-2\Delta h)^{\frac{1}{2}} = 909.98\,\mathrm{m\,s^{-1}}$. Of course, these values do not account for the irreversibilities in an actual turbojet. These effects are approached in problem 4.11 p. 108 and formalized in chapter 10 (*air-based power cycles*).
 
 ```
+
+(check-04)=
+## Before you move on
+
+Which observations would make you question the ideal gas approximation?
+
+Next · [5. Liquids and Vapors](ch-05-liquids-and-vapors.md)

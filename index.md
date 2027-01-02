@@ -10,6 +10,10 @@ title: Engineering Thermodynamics
 is an open textbook on energy accounting in fluids, thermodynamic cycles, and
 the operation of heat engines and refrigeration systems.
 
+## Who this book is for
+
+Engineering and physics students who know introductory mechanics and calculus can use this book to track energy and entropy through real devices. Practice converting units and reading property tables as you work through the examples.
+
 ## Start reading
 
 Read the [Introduction](front/introduction.md) or begin with
@@ -31,7 +35,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 Yes. Heat transfer or work done on the system can raise its energy while the same mass stays inside.
 
-[Review closed systems](chapters/ch-02-closed-systems.md)
+[Review the first law for closed systems](chapters/ch-02-closed-systems.md#sec-2-3)
 ```
 
 ```{admonition} An ideal gas in a sealed rigid tank doubles its absolute temperature. What happens to the pressure?
@@ -39,7 +43,7 @@ Yes. Heat transfer or work done on the system can raise its energy while the sam
 
 The pressure doubles. With a fixed amount of gas and a fixed volume, pressure is proportional to absolute temperature.
 
-[Review the ideal gas](chapters/ch-04-the-ideal-gas.md)
+[Review the ideal gas equation of state](chapters/ch-04-the-ideal-gas.md#sec-4-1-2)
 ```
 
 ```{admonition} Can the entropy of one part of an isolated system decrease?
@@ -47,7 +51,7 @@ The pressure doubles. With a fixed amount of gas and a fixed volume, pressure is
 
 Yes, provided the rest gains at least as much entropy. The second law constrains the total entropy of the isolated system.
 
-[Review entropy](chapters/ch-08-entropy.md)
+[Review the second law and entropy](chapters/ch-08-entropy.md#sec-8-4-3)
 ```
 
 ## Downloadable editions

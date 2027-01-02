@@ -6,7 +6,7 @@ label: ch-03-open-systems
 
 # 3. Open Systems
 
-[Problems](#review-03-problems)
+[Executive summary](#goals-03) · [Problems](#review-03-problems) · [Before you move on](#check-03)
 
 ```{admonition} What does steady operation imply about the mass flow through a device with one inlet and one outlet?
 :class: dropdown qp-review qp-chapter
@@ -21,6 +21,8 @@ Open Systems
 *Measuring the Intangible in the Ungraspable*
 
 :::{important} Executive summary
+
+(goals-03)=
 An open system is crossed by a mass flow. Heat and work transfers cause variations in the enthalpy of the fluid. For work to be reversible, the movement must be infinitely slow.
 :::
 
@@ -1037,3 +1039,10 @@ At the outlet, the properties of the air have become:
 5) $\dot{m}_{\mathrm{air}}= \frac{\dot{W}_{\mathrm{propeller}}}{w_{\mathrm{propeller}}} = \frac{\dot{W}_{\mathrm{propeller}}}{w_{\mathrm{A}\rightarrow \mathrm{B}}+w_{\mathrm{C}\rightarrow \mathrm{D}}}= 1.438\,\mathrm{kg\,s^{-1}}$.
 
 ```
+
+(check-03)=
+## Before you move on
+
+What terms remain in a steady-flow energy balance for an insulated nozzle?
+
+Next · [4. The Ideal Gas](ch-04-the-ideal-gas.md)

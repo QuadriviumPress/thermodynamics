@@ -6,7 +6,7 @@ label: ch-07-the-second-law
 
 # 7. The Second Law
 
-[Problems](#review-07-problems)
+[Executive summary](#goals-07) · [Problems](#review-07-problems) · [Before you move on](#check-07)
 
 ```{admonition} Could a cyclic engine turn heat from a single reservoir entirely into work with no other effect?
 :class: dropdown qp-review qp-chapter
@@ -21,6 +21,8 @@ The Second Law
 *Engineer Carnot’s Troubling Discovery*
 
 :::{important} Executive summary
+
+(goals-07)=
 Heat only moves towards a body at a lower temperature. This poses a fundamental limit on the efficiency of work-heat transformations. This limit depends on the maximum and minimum temperatures at which a machine operates, and is usually very low. Carnot described an engine of maximum efficiency.
 :::
 
@@ -1134,3 +1136,10 @@ If we consider the best engine that can be designed:
 4) $\dot{m}_{\mathrm{fuel}}= 14.3\,\mathrm{kg/h} = 31.5\,\mathrm{lb/h}$.
 
 ```
+
+(check-07)=
+## Before you move on
+
+Why can a cyclic engine receiving heat from one reservoir alone produce no net work?
+
+Next · [8. Entropy](ch-08-entropy.md)

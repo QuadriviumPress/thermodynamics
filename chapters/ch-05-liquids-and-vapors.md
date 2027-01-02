@@ -6,7 +6,7 @@ label: ch-05-liquids-and-vapors
 
 # 5. Liquids and Vapors
 
-[Problems](#review-05-problems)
+[Executive summary](#goals-05) · [Problems](#review-05-problems) · [Before you move on](#check-05)
 
 ```{admonition} What does a vapor quality of 0.25 mean?
 :class: dropdown qp-review qp-chapter
@@ -21,6 +21,8 @@ Liquids and Vapors
 *The Dissociative Disorder of Liquefying Fluids*
 
 :::{important} Executive summary
+
+(goals-05)=
 Water generally follows the same trends as an ideal gas, but when it condenses or evaporates, its properties change abruptly. They cannot be calculated like those of an ideal gas: they must be tabulated.
 :::
 
@@ -1508,3 +1510,10 @@ What is the shaft power of the turbine?
 $\dot{W}_{\mathrm{turbine}}= -71\,\mathrm{MW}$.
 
 ```
+
+(check-05)=
+## Before you move on
+
+How would you decide whether a state lies inside the liquid–vapor dome?
+
+Next · [6. Thermodynamic Cycles](ch-06-thermodynamic-cycles.md)

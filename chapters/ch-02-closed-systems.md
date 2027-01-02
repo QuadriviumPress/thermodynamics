@@ -6,7 +6,7 @@ label: ch-02-closed-systems
 
 # 2. Closed Systems
 
-[Problems](#review-02-problems)
+[Executive summary](#goals-02) · [Problems](#review-02-problems) · [Before you move on](#check-02)
 
 ```{admonition} Can a rigid closed tank exchange energy without boundary expansion work?
 :class: dropdown qp-review qp-chapter
@@ -21,6 +21,8 @@ Closed Systems
 *A Short Treatise for Energy Accounting*
 
 :::{important} Executive summary
+
+(goals-02)=
 A closed system contains a fixed amount of mass. Heat and work transfers cause variations in the internal energy of the fluid. For work to be reversible, the movement must be infinitely slow.
 :::
 
@@ -1085,3 +1087,10 @@ Initially, the air in the cylinder occupies a volume of $0.5\,\mathrm{L}\ (0.132
 8) It is a matter of temperature...
 
 ```
+
+(check-02)=
+## Before you move on
+
+Draw the system boundary and mark every energy transfer for a rigid tank being heated.
+
+Next · [3. Open Systems](ch-03-open-systems.md)

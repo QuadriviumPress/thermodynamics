@@ -6,7 +6,7 @@ label: ch-09-steam-power-cycles
 
 # 9. Steam Power Cycles
 
-[Problems](#review-09-problems)
+[Executive summary](#goals-09) · [Problems](#review-09-problems) · [Before you move on](#check-09)
 
 ```{admonition} Why does a steam plant condense the working fluid before pumping it?
 :class: dropdown qp-review qp-chapter
@@ -21,6 +21,8 @@ Steam Power Cycles
 *The Understated Charm of Thermal Power Plant Water Circuits*
 
 :::{important} Executive summary
+
+(goals-09)=
 Steam engines are used in stationary applications. Many modifications are made to ideal cycles to reduce cost and increase machine power.
 :::
 
@@ -850,3 +852,10 @@ The *50 Let Podeby* actually operates between 29 and 0.75 bar, but these values 
 7) $q_{\mathrm{boiler}}= 2344.4\,\mathrm{kJ\,kg^{-1}}$, thus $\eta _{\mathrm{thermal} 2}= 28.786\%$ ($+1.49\,\mathrm{pt}$: is it really desirable in this application?).
 
 ```
+
+(check-09)=
+## Before you move on
+
+Trace the water through a steam power plant and mark the work transfers.
+
+Next · [10. Air-Based Power Cycles](ch-10-air-based-power-cycles.md)

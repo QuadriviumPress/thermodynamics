@@ -6,7 +6,7 @@ label: ch-10-air-based-power-cycles
 
 # 10. Air-Based Power Cycles
 
-[Problems](#review-10-problems)
+[Executive summary](#goals-10) · [Problems](#review-10-problems) · [Before you move on](#check-10)
 
 ```{admonition} What distinguishes the heat addition steps in the ideal Otto and Diesel cycles?
 :class: dropdown qp-review qp-chapter
@@ -21,6 +21,8 @@ Air-Based Power Cycles
 *Build Your Own Combustion Cycle: the Essential Starter Pack*
 
 :::{important} Executive summary
+
+(goals-10)=
 Air-based engines are more compact and lighter than steam engines. Many modifications are made to ideal cycles to reduce bulk and adapt to the temperature limits of engine components.
 :::
 
@@ -1208,3 +1210,8 @@ a marginal efficiency of $29.7 \%$. The overall efficiency decreases to $\eta _{
 an interesting compromise!
 
 ```
+
+(check-10)=
+## Before you move on
+
+Which assumptions let you model an engine cycle using air alone?
