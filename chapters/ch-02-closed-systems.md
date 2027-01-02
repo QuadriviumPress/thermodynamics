@@ -6,7 +6,7 @@ label: ch-02-closed-systems
 
 # 2. Closed Systems
 
-[Executive summary](#goals-02) · [Problems](#review-02-problems) · [Before you move on](#check-02)
+[Executive summary](#goals-02) · [Problems](#review-02-problems) · [Accounting for work received](#worked-02) · [Before you move on](#check-02)
 
 ```{admonition} Can a rigid closed tank exchange energy without boundary expansion work?
 :class: dropdown qp-review qp-chapter
@@ -1087,6 +1087,27 @@ Initially, the air in the cylinder occupies a volume of $0.5\,\mathrm{L}\ (0.132
 8) It is a matter of temperature...
 
 ```
+
+(worked-02)=
+## Accounting for work received
+
+**Quick reference** — For a closed system with negligible changes in kinetic and potential energy, $\Delta U=Q+W$ when transfers into the system are positive.
+
+```{admonition} Worked example
+**Problem** — A gas receives 60 J of heat and does 25 J of expansion work. How does its internal energy change?
+
+**Strategy** — Assign signs from the gas’s point of view.
+
+**Solution** — Heat enters, so $Q=+60$ J. Work leaves, so $W=-25$ J. The increase is 35 J.
+
+**Check** — The 35 J stored and 25 J delivered add to the 60 J supplied.
+```
+
+```{warning} Common mistake
+Sign conventions vary between books. Identify whether positive work means work received or work delivered before substituting.
+```
+
+**Explore further** — See [energy transfers in introductory thermodynamics](https://quadriviumpress.com/universityPhysicsIClassicalMechanics/ch-13-thermodynamics/) in *University Physics I: Classical Mechanics*.
 
 (check-02)=
 ## Before you move on

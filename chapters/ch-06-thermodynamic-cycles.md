@@ -6,7 +6,7 @@ label: ch-06-thermodynamic-cycles
 
 # 6. Thermodynamic Cycles
 
-[Executive summary](#goals-06) · [Problems](#review-06-problems) · [Before you move on](#check-06)
+[Executive summary](#goals-06) · [Problems](#review-06-problems) · [Computing cycle efficiency](#worked-06) · [Before you move on](#check-06)
 
 ```{admonition} What is the net change in internal energy over a complete cycle?
 :class: dropdown qp-review qp-chapter
@@ -1094,6 +1094,27 @@ Circuit C
 A few final comments: 1) In reality, adiabatic processes are not reversible, which further reduces the efficiencies calculated here. 2) The low values of these efficiencies result from compromises made to reduce the size, complexity, and especially the weight of the onboard systems. In this application, the available power as work is high, pneumatic energy is widely available, and any excess in volume or weight has disproportionate consequences. 3) In more recent aircraft (referred to as *more electric*), such as the B787 and the A350, the packs are now powered by electricity rather than using the same air intended for the cabin.
 
 ```
+
+(worked-06)=
+## Computing cycle efficiency
+
+**Quick reference** — A heat engine has thermal efficiency $\eta=W_{\rm net,out}/Q_{\rm in}$ using positive output and input magnitudes.
+
+```{admonition} Worked example
+**Problem** — A cycle receives 1200 kJ, delivers 500 kJ through a turbine and requires 80 kJ of pump work. What is its efficiency?
+
+**Strategy** — Deduct the work needed to operate the pump.
+
+**Solution** — Net output is 420 kJ. The ratio $420/1200=0.35$ gives 35%.
+
+**Check** — The remaining 780 kJ must leave as heat if there are no other transfers.
+```
+
+```{warning} Common mistake
+Using gross turbine work in the numerator overstates the useful output of the whole cycle.
+```
+
+**Explore further** — See [practical uses of heat engines](https://quadriviumpress.com/energyAndHumanAmbitions/ch-06-putting-thermal-energy-to-work/) in *Energy and Human Ambitions on a Finite Planet*.
 
 (check-06)=
 ## Before you move on

@@ -6,7 +6,7 @@ label: ch-04-the-ideal-gas
 
 # 4. The Ideal Gas
 
-[Executive summary](#goals-04) · [Problems](#review-04-problems) · [Before you move on](#check-04)
+[Executive summary](#goals-04) · [Problems](#review-04-problems) · [Choosing a gas constant](#worked-04) · [Before you move on](#check-04)
 
 ```{admonition} Can the internal energy of a fixed amount of ideal gas change at constant temperature?
 :class: dropdown qp-review qp-chapter
@@ -1593,6 +1593,27 @@ valid for a reversible adiabatic process undergone by a perfect gas, show (witho
 8) With equation 3/15, $C_{\mathrm{E}}= (-2\Delta h)^{\frac{1}{2}} = 909.98\,\mathrm{m\,s^{-1}}$. Of course, these values do not account for the irreversibilities in an actual turbojet. These effects are approached in problem 4.11 p. 108 and formalized in chapter 10 (*air-based power cycles*).
 
 ```
+
+(worked-04)=
+## Choosing a gas constant
+
+**Quick reference** — The ideal gas law can use $pV=mRT$ with the specific gas constant or $pV=nR_uT$ with the universal constant.
+
+```{admonition} Worked example
+**Problem** — For 2.0 kg of idealized dry air at 300 K and 100 kPa absolute, what volume follows from $R=0.287$ kJ/(kg K)?
+
+**Strategy** — Pair the mass with the specific constant and use kPa for pressure.
+
+**Solution** — The volume is $2.0(0.287)(300)/100=1.722$ cubic meters, about 1.7 cubic meters.
+
+**Check** — One kPa times one cubic meter equals one kJ, so the units cancel correctly.
+```
+
+```{warning} Common mistake
+Using the universal molar constant with a mass in kilograms mixes two different measures of gas quantity.
+```
+
+**Explore further** — See [the molar gas law](https://quadriviumpress.com/generalChemistry/ch-10-gases/) in *General Chemistry: Principles, Patterns, and Applications*.
 
 (check-04)=
 ## Before you move on

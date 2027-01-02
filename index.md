@@ -26,6 +26,8 @@ This MyST edition is a faithful web-native conversion of the free PDF from
 `chapters/`, `appendices/`, `front/`, and `back/` is generated from that PDF
 by the scripts in `scripts/` and is the editable source for this site.
 
+**Worked examples** · [Accounting for work received](chapters/ch-02-closed-systems.md#worked-02) · [Choosing a gas constant](chapters/ch-04-the-ideal-gas.md#worked-04) · [Computing cycle efficiency](chapters/ch-06-thermodynamic-cycles.md#worked-06)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.
